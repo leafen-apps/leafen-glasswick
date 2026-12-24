@@ -1,0 +1,476 @@
+{
+  "name": "Glasswick",
+  "tagline": "Bestig tornet som slukade ljuset.",
+  "title": {
+    "climb": "Klättra",
+    "go": "Fortsätt klättra",
+    "where": "Våning {{floor}} av {{all}} · {{hp}} liv",
+    "skip": "Jag har spelat sådana här spel"
+  },
+  "sound": "Ljud",
+  "close": "Stäng",
+  "back": "Tillbaka",
+  "end": "Avsluta turen",
+  "endSure": "Tryck igen för att avsluta",
+  "you": "Du",
+  "nameless": "Någon",
+  "cut": "Servern går inte att nå. Försöker igen.",
+  "waiting": "Väntar på servern.",
+  "lost_one": "{{count}} drag härifrån togs tillbaka: du spelade vidare någon annanstans.",
+  "lost_other": "{{count}} drag härifrån togs tillbaka: du spelade vidare någon annanstans.",
+  "changed": "Tornet har förändrats. Din klättring slutade på {{score}} poäng.",
+  "elsewhere": {
+    "title": "Du spelar någon annanstans",
+    "line": "Den här klättringen är öppen på en annan skärm.",
+    "here": "Spela här"
+  },
+  "rekindled": "Lyktan tar sig igen. Du reser dig med halva livet.",
+  "floor": {
+    "of": "{{n}}/{{all}}"
+  },
+  "color": {
+    "r": "rött",
+    "s": "blått",
+    "a": "guld",
+    "p": "vitt"
+  },
+  "press": "Dra kortet uppåt eller tryck på det igen för att spela det.",
+  "lamp": {
+    "r": "Röda lågor: {{n}} skada på alla fiender.",
+    "rWhole": "Flammar hela lyktan upp försvagas de: de slår en fjärdedel svagare.",
+    "s": "Blå lågor: {{n}} skydd.",
+    "sWhole": "Flammar hela lyktan upp får alla fiender också 22 skada.",
+    "a": "Gyllene lågor: {{n}} kort till.",
+    "aWhole": "Flammar hela lyktan upp kommer det också mer olja."
+  },
+  "oil_one": "{{count}} olja",
+  "oil_other": "{{count}} olja",
+  "pot": "Olja",
+  "pile": {
+    "draw": "Kort att dra",
+    "spent": "Använda kort"
+  },
+  "deck": {
+    "title_one": "Din kortlek · {{count}} kort",
+    "title_other": "Din kortlek · {{count}} kort",
+    "see_one": "Visa din kortlek ({{count}} kort)",
+    "see_other": "Visa din kortlek ({{count}} kort)",
+    "line": "Tryck på ett kort för att läsa det."
+  },
+  "hint": {
+    "drag": "Dra ett kort till odjuret.",
+    "guard": "Det tänker ge {{n}} skada. Blå kort skyddar.",
+    "lantern": "Varje kort blir en låga. Vid fyra flammar lyktan upp!",
+    "charge": "Det drar djupt efter andan. Snart ett tungt slag.",
+    "oil": "Kort kostar olja. Du får tre droppar per tur.",
+    "end": "Slut på olja? Avsluta turen. Nya kort kommer.",
+    "join": "Samma färg i rad brinner mycket starkare.",
+    "two": "Ett kort som kostar två tänder två lågor.",
+    "gold": "Ett gyllene kort. Guld kostar lite och drar fler.",
+    "white": "En vit låga tar färgen bredvid.",
+    "shade": "En skugglåga gör inget och skiljer färgerna.",
+    "half": "Det slukade dina lågor! Nu kommer dess största slag.",
+    "thorns": "Törnen: när ditt kort slår skadas även du.",
+    "dimmed": "Svaghet: du slår en fjärdedel svagare.",
+    "foeguard": "Den blå skölden tar dina träffar först.",
+    "might": "Det samlar kraft. Varje slag blir tyngre.",
+    "wound": "En sårad fiende skadas mer av träffar.",
+    "vial": "Tryck på flaskan. Den kostar ingen olja.",
+    "dark": "Mörkret djupnar. Fienden växer sig starkare."
+  },
+  "sign": {
+    "guard": "Skydd tar träffar först. Ditt försvinner när din nästa tur börjar.",
+    "oil": "Olja betalar för kort. Du får tre droppar varje tur; det som blir över går förlorat.",
+    "might": "Kraft läggs till varje träff.",
+    "wound": "Sår läggs till varje träff mot den här fienden. En tredjedel läker varje tur.",
+    "dim": "Svaghet: träffar är en fjärdedel svagare i så här många turer.",
+    "thorns": "Törnen: varje träff med ett kort skadar dig så här mycket.",
+    "sun": "Varje gång lyktan flammar upp skadas alla fiender också så här mycket.",
+    "halo": "Varje gång lyktan flammar upp får du också så här mycket skydd.",
+    "eye": "Så här många extra kort drar du varje tur.",
+    "white": "En vit låga tar färgen från lågan bredvid.",
+    "shade": "En skugglåga fyller en plats och skiljer färgerna åt.",
+    "charge": "Djupt andetag: ett mycket tungt slag kommer nästa tur."
+  },
+  "plan": {
+    "is": "Vad det tänker göra",
+    "hit": "Det tänker ge {{n}} skada.",
+    "hits": "Det tänker ge {{n}} skada, {{times}} gånger.",
+    "guard": "Det tänker skydda sig.",
+    "might": "Det tänker samla kraft.",
+    "dim": "Det tänker försvaga dig.",
+    "thorns": "Det tänker resa törnen.",
+    "shade": "Det tänker sätta en skugglåga i din lykta.",
+    "charge": "Det drar djupt efter andan: sedan kommer ett mycket tungt slag.",
+    "call": "Det tänker kalla på sina ungar.",
+    "none": "Det sover."
+  },
+  "do": {
+    "hit": "Ge {{n}} skada.",
+    "hitTimes": "Ge {{n}} skada, {{times}} gånger.",
+    "hitAll": "Ge alla fiender {{n}} skada.",
+    "hitAllTimes": "Ge alla fiender {{n}} skada, {{times}} gånger.",
+    "again": "Om lyktan har flammat upp den här turen, ge {{n}} skada till.",
+    "hitwounds": "Ge {{n}} skada, och {{a}} till för varje sår.",
+    "hitlights": "Ge {{n}} skada, och {{a}} till för varje låga i {{color}}.",
+    "guard": "Få {{n}} skydd.",
+    "guardlights": "Få {{n}} skydd, och {{a}} till för varje låga i {{color}}.",
+    "snuff": "Släck den sista lågan.",
+    "white": "Den sista lågan blir vit och tar färgen bredvid.",
+    "cleanse": "Skugglågor blir blå.",
+    "now": "Lyktan flammar upp nu.",
+    "draw_one": "Dra {{count}} kort.",
+    "draw_other": "Dra {{count}} kort.",
+    "oil": "Få {{n}} olja.",
+    "might": "Få {{n}} kraft.",
+    "heal": "Läk {{n}}.",
+    "wound": "Sår {{n}}.",
+    "woundAll": "Ge alla fiender sår {{n}}.",
+    "dim": "Svaghet {{count}}.",
+    "dimAll": "Ge alla fiender svaghet {{count}}.",
+    "add": "Tänd en låga till i {{color}}.",
+    "copy": "Tänd en låga till, likadan som den sista.",
+    "fill": "Fyll lyktan med gyllene lågor.",
+    "mightAlways": "Hela striden: {{n}} kraft till.",
+    "sunAlways": "Hela striden: varje gång lyktan flammar upp får alla fiender också {{n}} skada.",
+    "haloAlways": "Hela striden: varje gång lyktan flammar upp får du också {{n}} skydd.",
+    "eyeAlways_one": "Hela striden: dra {{count}} kort till varje tur.",
+    "eyeAlways_other": "Hela striden: dra {{count}} kort till varje tur."
+  },
+  "card": {
+    "lights_one": "Tänder {{count}} låga.",
+    "lights_other": "Tänder {{count}} lågor.",
+    "once": "En gång per strid.",
+    "slash": "Hugg",
+    "ward": "Värn",
+    "notch": "Skåra",
+    "breath": "Andetag",
+    "sweep": "Svep",
+    "flurry": "Hugghagel",
+    "heavyblow": "Tungt slag",
+    "spark": "Gnista",
+    "longflame": "Lång låga",
+    "afterglow": "Efterglöd",
+    "reddawn": "Röd gryning",
+    "backdraft": "Bakeld",
+    "reopen": "Gammalt sår",
+    "kindle": "Tända",
+    "emberrain": "Glödregn",
+    "fallingstar": "Stjärnfall",
+    "quickguard": "Snabbt skydd",
+    "irondoor": "Järnport",
+    "mist": "Kall dimma",
+    "deepwell": "Djup brunn",
+    "bluehour": "Blå timme",
+    "pinchout": "Nyp veken",
+    "shadowfeast": "Drick mörkret",
+    "rime": "Rimfrost",
+    "moonwater": "Månvatten",
+    "hightide": "Högvatten",
+    "oildrop": "Sista droppen",
+    "bleach": "Bleka",
+    "mark": "Märke",
+    "whiteflame": "Vit låga",
+    "echo": "Eko",
+    "wardrum": "Stridstrumma",
+    "clearsight": "Klar blick",
+    "halo": "Gloria",
+    "sunfire": "Solbrand",
+    "highnoon": "Middagssol"
+  },
+  "vial": {
+    "drink": "Använd",
+    "aim": "Tryck på en fiende.",
+    "fire": "Eld på flaska",
+    "fireText": "Ge en fiende 18 skada.",
+    "stone": "Stendamm",
+    "stoneText": "Få 14 skydd.",
+    "oil": "Lampolja",
+    "oilText": "Få 2 olja.",
+    "sight": "Skarp blick",
+    "sightText": "Dra 3 kort.",
+    "mend": "Ny hud",
+    "mendText": "Läk 12.",
+    "white": "Vit ande",
+    "whiteText": "Tänd två vita lågor. De tar färgen bredvid."
+  },
+  "keeps": "Minnessaker",
+  "keep": {
+    "title": "Ta en minnessak",
+    "whetstone": {
+      "name": "Bryne",
+      "text": "Börja varje strid med 1 kraft."
+    },
+    "bluecloak": {
+      "name": "Blå mantel",
+      "text": "Börja varje strid med 8 skydd."
+    },
+    "longwick": {
+      "name": "Lång veke",
+      "text": "Under stridens första tur får du 1 olja och 1 kort till."
+    },
+    "smalllantern": {
+      "name": "Liten lykta",
+      "text": "Lyktan rymmer tre lågor. Tre i rad brinner som fyra."
+    },
+    "greatlantern": {
+      "name": "Stor lykta",
+      "text": "Lyktan rymmer fem lågor och börjar varje strid med två vita."
+    },
+    "ruby": {
+      "name": "Rött glas",
+      "text": "Två eller fler röda lågor i rad brinner som om de vore en fler."
+    },
+    "sapphire": {
+      "name": "Blått glas",
+      "text": "Två eller fler blå lågor i rad brinner som om de vore en fler."
+    },
+    "amber": {
+      "name": "Gyllene glas",
+      "text": "Två eller fler gyllene lågor i rad brinner som om de vore en fler."
+    },
+    "bread": {
+      "name": "Mörkt bröd",
+      "text": "Läk 5 efter varje strid."
+    },
+    "needle": {
+      "name": "Het nål",
+      "text": "När rött flammar upp får alla fiender sår 2. En sårad fiende skadas mer av varje träff."
+    },
+    "bell": {
+      "name": "Sprucken klocka",
+      "text": "Första gången lyktan flammar upp varje tur får du 4 skydd."
+    },
+    "whitewax": {
+      "name": "Vitt vax",
+      "text": "Börja varje strid med en vit låga. Den tar färgen bredvid."
+    }
+  },
+  "place": {
+    "fight": "Strid",
+    "elite": "Stark fiende",
+    "event": "Något märkligt",
+    "shop": "Bod",
+    "chest": "Skatt",
+    "rest": "Viloplats",
+    "boss": "Natten"
+  },
+  "map": {
+    "first": "Välj vart du ska gå.",
+    "next": "Vart nu?",
+    "only": "Uppåt."
+  },
+  "cards": {
+    "title": "Ta ett kort",
+    "line": "Tryck på ett kort för att läsa det.",
+    "take": "Ta det",
+    "none": "Ta inget",
+    "have_one": "Du har {{count}} kort i {{color}}.",
+    "have_other": "Du har {{count}} kort i {{color}}."
+  },
+  "choose": {
+    "polish": "Putsa",
+    "polishLine": "Ett putsat kort är starkare för gott.",
+    "cut": "Ta bort",
+    "cutLine": "Med färre kort kommer de bra tillbaka fortare.",
+    "copy": "Kopiera",
+    "copyLine": "Du får ett likadant kort till."
+  },
+  "rest": {
+    "title": "En stilla vrå",
+    "heal": "Vila",
+    "healText": "Läk {{n}}. Du har {{hp}} av {{most}}.",
+    "polish": "Putsa ett kort",
+    "polishText": "Gör ett kort starkare för gott.",
+    "bank": "Täck glöden",
+    "bankText": "Läk {{n}} och börja nästa strid med två vita lågor."
+  },
+  "shop": {
+    "title": "Ljusförsäljaren",
+    "line": "Tryck på ett kort för att läsa det.",
+    "buy": "Köp för {{n}}",
+    "cut": "Ta bort ett kort",
+    "cutText": "Ta ut ett kort ur din kortlek.",
+    "leave": "Gå vidare"
+  },
+  "event": {
+    "well": {
+      "name": "Brunnen",
+      "line": "Något glimmar långt där nere.",
+      "0": "Klättra ner",
+      "0Text": "Förlora 9 liv. Välj en av tre minnessaker.",
+      "1": "Drick",
+      "1Text": "Läk 14.",
+      "2": "Gå förbi",
+      "2Text": "Ingenting händer."
+    },
+    "statue": {
+      "name": "Den blinda statyn",
+      "line": "Dess händer är öppna.",
+      "0": "Lägg ett kort i dess händer",
+      "0Text": "Ta bort ett kort ur din kortlek.",
+      "1": "Ta mynten vid dess fötter",
+      "1Text": "Få 30 mynt."
+    },
+    "forge": {
+      "name": "Den kalla smedjan",
+      "line": "Ett kol glöder ännu.",
+      "0": "Arbeta med omsorg",
+      "0Text": "Välj ett kort att putsa.",
+      "1": "Blås upp elden",
+      "1Text": "Förlora 8 liv. Två slumpvisa kort putsas."
+    },
+    "peddler": {
+      "name": "Gårdfarihandlaren",
+      "line": "Masker hänger från packningen.",
+      "0": "Byt bort ett år",
+      "0Text": "Ditt fulla liv minskar med 6. Välj ett av tre sällsynta kort.",
+      "1": "Bär packningen en stund",
+      "1Text": "Få 25 mynt."
+    },
+    "travellers": {
+      "name": "Resande vid en eld",
+      "line": "De gör plats åt dig.",
+      "0": "Dela deras måltid",
+      "0Text": "Ditt fulla liv ökar med 6.",
+      "1": "Be om medicin",
+      "1Text": "Få 2 flaskor."
+    },
+    "mirror": {
+      "name": "Den spruckna spegeln",
+      "line": "Din lykta ser tillbaka.",
+      "0": "Håll upp ett kort",
+      "0Text": "Kopiera ett kort ur din kortlek.",
+      "1": "Se dig själv i ögonen",
+      "1Text": "Läk 8."
+    }
+  },
+  "twist": {
+    "title": "Hur vill du klättra?",
+    "line": "Välj en sak. Den gäller hela klättringen.",
+    "gift": {
+      "name": "En gåva",
+      "text": "Börja med en minnessak."
+    },
+    "small": {
+      "name": "Liten lykta",
+      "text": "Den rymmer tre lågor, och tre i rad brinner som fyra."
+    },
+    "great": {
+      "name": "Stor lykta",
+      "text": "Den rymmer fem lågor och börjar med två vita."
+    },
+    "shaded": {
+      "name": "Sot",
+      "text": "Varje strid börjar med en skugglåga. Fiender har en tiondel mindre liv."
+    },
+    "thin": {
+      "name": "Skört liv",
+      "text": "Du har högst 42 liv och läker 8 efter varje strid."
+    },
+    "bright": {
+      "name": "Ljus natt",
+      "text": "Rött och blått flammar upp hälften starkare. Fiender ger 2 mer skada."
+    },
+    "mixed": {
+      "name": "Främmande hand",
+      "text": "Fyra av dina första kort är andra. Du har högst 46 liv."
+    },
+    "cold": {
+      "name": "Kalla härdar",
+      "text": "Det finns ingen vila. Där ligger en minnessak i stället."
+    }
+  },
+  "night": {
+    "0": "Första natten",
+    "1": "Andra natten",
+    "2": "Tredje natten",
+    "3": "Fjärde natten",
+    "0Text": "Den mildaste klättringen.",
+    "1Text": "Starkare fiender. Skugglågor från våning 6. Poäng ×1,3",
+    "2Text": "Fiender börjar med skydd och slår hårdare. Poäng ×1,65",
+    "3Text": "Mörkret djupnar tidigare. Poäng ×2"
+  },
+  "foe": {
+    "gnawer": "Gnagare",
+    "shellback": "Skalrygg",
+    "ragwing": "Trasvinge",
+    "mirejaw": "Dygap",
+    "briar": "Törnsnår",
+    "veil": "Slöja",
+    "antlered": "Hornbärare",
+    "coil": "Kedjeorm",
+    "sleeper": "Gnagare",
+    "youngjaw": "Dygap",
+    "brood": "Yngel",
+    "pup": "Gnagare",
+    "flit": "Trasvinge",
+    "nighteater": "Natten Slukaren",
+    "nightbrood": "Natten Modern",
+    "nightveil": "Natten Slöjan"
+  },
+  "got": {
+    "polish": "Kortet har putsats: {{name}}.",
+    "coins_one": "{{count}} mynt",
+    "coins_other": "{{count}} mynt",
+    "vial": "Du hittade en flaska: {{name}}"
+  },
+  "over": {
+    "first": "Det första ljuset är tänt",
+    "firstLine": "Men tornet är mycket högre.",
+    "second": "Högre och ljusare",
+    "secondLine": "Nu väljer du din egen väg upp. Varje klättring börjar med nya kort.",
+    "third": "Du kan vägen",
+    "thirdLine": "Natten väntar allra högst upp.",
+    "higher": "Gå högre",
+    "title": "Startskärm",
+    "again": "Klättra igen",
+    "won": "Den stora lampan brinner",
+    "wonLine": "Gryningen sprider sig nerför tornet.",
+    "lost": "Lyktan slocknar",
+    "by": "{{foe}} fällde dig: {{n}} skada, {{held}} avvärjt.",
+    "floors": "Våningar upp: {{n}}",
+    "light": "Starkaste uppflamning: {{n}}",
+    "top": "Nådde toppen",
+    "life": "Liv kvar: {{n}}",
+    "quick_one": "På {{count}} tur",
+    "quick_other": "På {{count}} turer",
+    "newBest": "Din bästa klättring hittills!",
+    "toBest": "{{n}} poäng kvar till ditt rekord."
+  },
+  "day": {
+    "title": "Dagens torn",
+    "once": "Ett försök om dagen",
+    "climb": "Bestig dagens torn",
+    "done": "I dag nådde du {{score}} poäng.",
+    "yesterday": "Etta i går: {{name}}, {{score}}"
+  },
+  "week": {
+    "title": "Den här veckan",
+    "fresh": "Börjar om varje måndag",
+    "together_one": "Tillsammans klättrade ni {{count}} våning den här veckan.",
+    "together_other": "Tillsammans klättrade ni {{count}} våningar den här veckan."
+  },
+  "records": {
+    "title": "Dina klättringar",
+    "best": "Rekord",
+    "runs": "Klättringar",
+    "wins": "Nått toppen",
+    "more": "Namn och rekord",
+    "nameless": "Visa inte mitt namn i topplistorna",
+    "clear": "Radera mina rekord",
+    "clearSure": "Tryck igen för att radera alla"
+  },
+  "menu": {
+    "title": "Meny",
+    "sure": "Fråga innan en tur avslutas med spelbara kort",
+    "leave": "Till startskärmen",
+    "give": "Ge upp klättringen",
+    "giveLine": "Klättringen slutar här. Dina poäng hittills sparas.",
+    "giveUp": "Ge upp"
+  },
+  "help": {
+    "title": "Så fungerar det",
+    "lantern": "Varje kort du spelar tänder en låga i sin färg. När alla platser är tända flammar lyktan upp: rött bränner alla fiender, blått skyddar dig, guld drar kort och ger olja. Ju längre rad av samma färg, desto starkare."
+  }
+}

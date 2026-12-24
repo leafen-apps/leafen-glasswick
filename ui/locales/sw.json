@@ -1,0 +1,476 @@
+{
+  "name": "Glasswick",
+  "tagline": "Panda mnara uliomeza mwanga.",
+  "title": {
+    "climb": "Panda",
+    "go": "Endelea kupanda",
+    "where": "Ghorofa {{floor}} kati ya {{all}} · Uhai {{hp}}",
+    "skip": "Nimewahi kucheza michezo kama hii"
+  },
+  "sound": "Sauti",
+  "close": "Funga",
+  "back": "Rudi",
+  "end": "Maliza zamu",
+  "endSure": "Bonyeza tena kumaliza",
+  "you": "Wewe",
+  "nameless": "Mtu fulani",
+  "cut": "Seva haipatikani. Tunajaribu tena.",
+  "waiting": "Tunasubiri seva.",
+  "lost_one": "Hatua {{count}} ya hapa imetenguliwa: uliendelea kucheza kwingine.",
+  "lost_other": "Hatua {{count}} za hapa zimetenguliwa: uliendelea kucheza kwingine.",
+  "changed": "Mnara umebadilika. Safari yako imeisha kwa pointi {{score}}.",
+  "elsewhere": {
+    "title": "Unacheza kwingine",
+    "line": "Safari hii imefunguliwa kwenye skrini nyingine.",
+    "here": "Cheza hapa"
+  },
+  "rekindled": "Kandili inawaka tena. Unainuka na nusu ya uhai wako.",
+  "floor": {
+    "of": "{{n}}/{{all}}"
+  },
+  "color": {
+    "r": "nyekundu",
+    "s": "buluu",
+    "a": "dhahabu",
+    "p": "nyeupe"
+  },
+  "press": "Iburute juu au ibonyeze tena ili kuicheza.",
+  "lamp": {
+    "r": "Miali miekundu: madhara {{n}} kwa maadui wote.",
+    "rWhole": "Mwako kamili huwadhoofisha: mapigo yao hupungua kwa robo.",
+    "s": "Miali ya buluu: kinga {{n}}.",
+    "sWhole": "Mwako kamili pia huwapa maadui wote madhara 22.",
+    "a": "Miali ya dhahabu: kadi {{n}} zaidi.",
+    "aWhole": "Mwako kamili pia huleta mafuta zaidi."
+  },
+  "oil_one": "Mafuta {{count}}",
+  "oil_other": "Mafuta {{count}}",
+  "pot": "Mafuta",
+  "pile": {
+    "draw": "Kadi za kuvuta",
+    "spent": "Kadi zilizotumika"
+  },
+  "deck": {
+    "title_one": "Kasha lako · Kadi {{count}}",
+    "title_other": "Kasha lako · Kadi {{count}}",
+    "see_one": "Tazama kasha lako (kadi {{count}})",
+    "see_other": "Tazama kasha lako (kadi {{count}})",
+    "line": "Gusa kadi ili kuisoma."
+  },
+  "hint": {
+    "drag": "Buruta kadi hadi kwa mnyama.",
+    "guard": "Yuko karibu kupiga {{n}}. Kadi za buluu huzuia.",
+    "lantern": "Kila kadi huwa mwali. Ikifika minne, kandili huwaka yote!",
+    "charge": "Anavuta pumzi ndefu. Pigo zito linakuja zamu ijayo.",
+    "oil": "Kadi hutumia mafuta. Unapata matone matatu kila zamu.",
+    "end": "Mafuta yameisha? Maliza zamu. Kadi mpya zitakuja.",
+    "join": "Rangi sawa zikiungana huwaka kwa nguvu zaidi.",
+    "two": "Kadi ya mafuta mawili huwasha miali miwili.",
+    "gold": "Kadi ya dhahabu imekuja. Ni nafuu na huvuta zaidi.",
+    "white": "Mwali mweupe huchukua rangi ya kando yake.",
+    "shade": "Mwali wa kivuli haufanyi kitu, hutenga rangi zako.",
+    "half": "Amemeza miali yako! Pigo lake kubwa linakuja.",
+    "thorns": "Miiba: kila pigo la kadi hukuumiza nawe.",
+    "dimmed": "Umefifia: mapigo yako yamepungua kwa robo.",
+    "foeguard": "Kinga ya buluu hupokea mapigo yako kwanza.",
+    "might": "Anakusanya nguvu. Kila pigo lake litakua.",
+    "wound": "Adui mwenye jeraha huumia zaidi kila pigo.",
+    "vial": "Gusa kichupa ukitumie. Hakitumii mafuta.",
+    "dark": "Giza linazidi. Maadui hupata nguvu kila zamu."
+  },
+  "sign": {
+    "guard": "Kinga hupokea mapigo kwanza. Yako huisha zamu yako ijayo inapoanza.",
+    "oil": "Mafuta hulipia kadi. Unapata matone matatu kila zamu; yanayobaki hupotea.",
+    "might": "Nguvu huongezwa kwa kila pigo.",
+    "wound": "Jeraha huongezwa kwa kila pigo analopata adui huyu. Theluthi moja hupona kila zamu.",
+    "dim": "Kufifia: mapigo hupungua kwa robo kwa idadi hii ya zamu.",
+    "thorns": "Miiba: kila pigo la kadi hukuumiza kwa kiasi hiki.",
+    "sun": "Kila mwako pia huwachoma maadui wote kwa kiasi hiki.",
+    "halo": "Kila mwako pia hutoa kinga ya kiasi hiki.",
+    "eye": "Unavuta kadi zaidi za idadi hii kila zamu.",
+    "white": "Mwali mweupe huchukua rangi ya mwali ulio kando yake.",
+    "shade": "Mwali wa kivuli hujaza nafasi na kutenga rangi.",
+    "charge": "Pumzi ndefu: pigo zito sana linakuja zamu ijayo."
+  },
+  "plan": {
+    "is": "Atakachofanya",
+    "hit": "Atapiga {{n}}.",
+    "hits": "Atapiga {{n}}, mara {{times}}.",
+    "guard": "Atajikinga.",
+    "might": "Atakusanya nguvu.",
+    "dim": "Atakufifisha.",
+    "thorns": "Ataota miiba.",
+    "shade": "Ataweka mwali wa kivuli kwenye kandili yako.",
+    "charge": "Anavuta pumzi ndefu: pigo zito sana litafuata.",
+    "call": "Atawaita watoto wake.",
+    "none": "Amelala."
+  },
+  "do": {
+    "hit": "Piga {{n}}.",
+    "hitTimes": "Piga {{n}}, mara {{times}}.",
+    "hitAll": "Piga maadui wote {{n}}.",
+    "hitAllTimes": "Piga maadui wote {{n}}, mara {{times}}.",
+    "again": "Ikiwa kandili imewaka yote zamu hii, piga {{n}} zaidi.",
+    "hitwounds": "Piga {{n}}, na {{a}} zaidi kwa kila jeraha.",
+    "hitlights": "Piga {{n}}, na {{a}} zaidi kwa kila mwali wa rangi ya {{color}}.",
+    "guard": "Kinga {{n}}.",
+    "guardlights": "Kinga {{n}}, na {{a}} zaidi kwa kila mwali wa rangi ya {{color}}.",
+    "snuff": "Zima mwali wa mwisho.",
+    "white": "Mwali wa mwisho huwa mweupe na kuchukua rangi iliyo kando yake.",
+    "cleanse": "Miali ya kivuli huwa ya buluu.",
+    "now": "Kandili inawaka yote sasa.",
+    "draw_one": "Vuta kadi {{count}}.",
+    "draw_other": "Vuta kadi {{count}}.",
+    "oil": "Pata mafuta {{n}}.",
+    "might": "Pata nguvu {{n}}.",
+    "heal": "Ponya {{n}}.",
+    "wound": "Jeraha {{n}}.",
+    "woundAll": "Jeraha {{n}} kwa maadui wote.",
+    "dim": "Fifisha kwa zamu {{count}}.",
+    "dimAll": "Fifisha maadui wote kwa zamu {{count}}.",
+    "add": "Washa mwali mmoja zaidi wa rangi ya {{color}}.",
+    "copy": "Washa mwali mmoja zaidi kama wa mwisho.",
+    "fill": "Jaza kandili kwa miali ya dhahabu.",
+    "mightAlways": "Pambano lote, nguvu {{n}} zaidi.",
+    "sunAlways": "Pambano lote, kila mwako pia hupiga maadui wote {{n}}.",
+    "haloAlways": "Pambano lote, kila mwako pia hutoa kinga {{n}}.",
+    "eyeAlways_one": "Pambano lote, vuta kadi {{count}} zaidi kila zamu.",
+    "eyeAlways_other": "Pambano lote, vuta kadi {{count}} zaidi kila zamu."
+  },
+  "card": {
+    "lights_one": "Huwasha mwali {{count}}.",
+    "lights_other": "Huwasha miali {{count}}.",
+    "once": "Mara moja kwa pambano.",
+    "slash": "Mkato",
+    "ward": "Kinga",
+    "notch": "Pengo",
+    "breath": "Pumzi",
+    "sweep": "Fagio",
+    "flurry": "Mvua ya pigo",
+    "heavyblow": "Pigo zito",
+    "spark": "Cheche",
+    "longflame": "Mwali mrefu",
+    "afterglow": "Mng’ao baki",
+    "reddawn": "Macheo mekundu",
+    "backdraft": "Moto rejea",
+    "reopen": "Donda la kale",
+    "kindle": "Washa",
+    "emberrain": "Mvua ya makaa",
+    "fallingstar": "Kimondo",
+    "quickguard": "Kinga haraka",
+    "irondoor": "Lango la chuma",
+    "mist": "Ukungu baridi",
+    "deepwell": "Kisima kirefu",
+    "bluehour": "Saa ya buluu",
+    "pinchout": "Bana utambi",
+    "shadowfeast": "Kunywa giza",
+    "rime": "Sakitu",
+    "moonwater": "Maji ya mwezi",
+    "hightide": "Maji kujaa",
+    "oildrop": "Tone la mwisho",
+    "bleach": "Pausha",
+    "mark": "Alama",
+    "whiteflame": "Mwali mweupe",
+    "echo": "Mwangwi",
+    "wardrum": "Ngoma ya vita",
+    "clearsight": "Jicho safi",
+    "halo": "Duara la nuru",
+    "sunfire": "Moto wa jua",
+    "highnoon": "Adhuhuri"
+  },
+  "vial": {
+    "drink": "Tumia",
+    "aim": "Gusa adui.",
+    "fire": "Moto wa chupa",
+    "fireText": "Piga adui mmoja 18.",
+    "stone": "Vumbi la jiwe",
+    "stoneText": "Kinga 14.",
+    "oil": "Mafuta ya taa",
+    "oilText": "Pata mafuta 2.",
+    "sight": "Jicho kali",
+    "sightText": "Vuta kadi 3.",
+    "mend": "Ngozi mpya",
+    "mendText": "Ponya 12.",
+    "white": "Roho nyeupe",
+    "whiteText": "Washa miali miwili myeupe. Huchukua rangi iliyo kando yake."
+  },
+  "keeps": "Kumbukumbu",
+  "keep": {
+    "title": "Chukua kumbukumbu moja",
+    "whetstone": {
+      "name": "Kinoo",
+      "text": "Anza kila pambano na nguvu 1."
+    },
+    "bluecloak": {
+      "name": "Joho la buluu",
+      "text": "Anza kila pambano na kinga 8."
+    },
+    "longwick": {
+      "name": "Utambi mrefu",
+      "text": "Zamu ya kwanza ya pambano, mafuta 1 zaidi na kadi 1 zaidi."
+    },
+    "smalllantern": {
+      "name": "Kandili ndogo",
+      "text": "Kandili hubeba miali mitatu. Mitatu iliyoungana huwaka kama minne."
+    },
+    "greatlantern": {
+      "name": "Kandili kubwa",
+      "text": "Kandili hubeba miali mitano, na huanza kila pambano na miwili myeupe."
+    },
+    "ruby": {
+      "name": "Kioo chekundu",
+      "text": "Miali miwili au zaidi miekundu iliyoungana huwaka kana kwamba imeongezwa mmoja."
+    },
+    "sapphire": {
+      "name": "Kioo cha buluu",
+      "text": "Miali miwili au zaidi ya buluu iliyoungana huwaka kana kwamba imeongezwa mmoja."
+    },
+    "amber": {
+      "name": "Kioo cha dhahabu",
+      "text": "Miali miwili au zaidi ya dhahabu iliyoungana huwaka kana kwamba imeongezwa mmoja."
+    },
+    "bread": {
+      "name": "Mkate mweusi",
+      "text": "Ponya 5 baada ya kila pambano."
+    },
+    "needle": {
+      "name": "Sindano ya moto",
+      "text": "Nyekundu ikiwaka yote, jeraha 2 kwa maadui wote. Adui mwenye jeraha huumia zaidi kwa kila pigo."
+    },
+    "bell": {
+      "name": "Kengele yenye ufa",
+      "text": "Mwako wa kwanza wa kila zamu hutoa kinga 4."
+    },
+    "whitewax": {
+      "name": "Nta nyeupe",
+      "text": "Anza kila pambano na mwali mmoja mweupe. Huchukua rangi iliyo kando yake."
+    }
+  },
+  "place": {
+    "fight": "Pambano",
+    "elite": "Adui mwenye nguvu",
+    "event": "Jambo la ajabu",
+    "shop": "Duka",
+    "chest": "Hazina",
+    "rest": "Mahali pa kupumzika",
+    "boss": "Usiku"
+  },
+  "map": {
+    "first": "Chagua pa kwenda.",
+    "next": "Wapi sasa?",
+    "only": "Panda juu."
+  },
+  "cards": {
+    "title": "Chukua kadi moja",
+    "line": "Gusa kadi ili kuisoma.",
+    "take": "Ichukue",
+    "none": "Usichukue",
+    "have_one": "Una kadi {{count}} ya rangi ya {{color}}.",
+    "have_other": "Una kadi {{count}} za rangi ya {{color}}."
+  },
+  "choose": {
+    "polish": "Ng’arisha",
+    "polishLine": "Kadi iliyong’arishwa huwa na nguvu zaidi daima.",
+    "cut": "Ondoa",
+    "cutLine": "Kadi zikiwa chache, zile nzuri hurudi mapema.",
+    "copy": "Nakili",
+    "copyLine": "Unapata kadi moja zaidi iliyo sawa na hiyo."
+  },
+  "rest": {
+    "title": "Pembe tulivu",
+    "heal": "Pumzika",
+    "healText": "Ponya {{n}}. Una {{hp}} kati ya {{most}}.",
+    "polish": "Ng’arisha kadi",
+    "polishText": "Ipe kadi moja nguvu zaidi daima.",
+    "bank": "Fukia makaa",
+    "bankText": "Ponya {{n}}, na uanze pambano lijalo na miali miwili myeupe."
+  },
+  "shop": {
+    "title": "Muuza mishumaa",
+    "line": "Gusa kadi ili kuisoma.",
+    "buy": "Nunua kwa {{n}}",
+    "cut": "Ondoa kadi",
+    "cutText": "Toa kadi moja kwenye kasha lako.",
+    "leave": "Endelea mbele"
+  },
+  "event": {
+    "well": {
+      "name": "Kisima",
+      "line": "Kitu kinametameta chini kabisa.",
+      "0": "Shuka chini",
+      "0Text": "Poteza uhai 9. Chagua kumbukumbu moja kati ya tatu.",
+      "1": "Kunywa",
+      "1Text": "Ponya 14.",
+      "2": "Pita tu",
+      "2Text": "Hakuna kinachotokea."
+    },
+    "statue": {
+      "name": "Sanamu kipofu",
+      "line": "Mikono yake iko wazi.",
+      "0": "Weka kadi mikononi mwake",
+      "0Text": "Ondoa kadi moja kwenye kasha lako.",
+      "1": "Chukua sarafu miguuni pake",
+      "1Text": "Pata sarafu 30."
+    },
+    "forge": {
+      "name": "Kiwanda baridi cha mhunzi",
+      "line": "Kaa moja bado linang’aa.",
+      "0": "Fanya kazi kwa makini",
+      "0Text": "Chagua kadi moja ya kung’arisha.",
+      "1": "Chochea moto",
+      "1Text": "Poteza uhai 8. Kadi mbili, kwa bahati, zinang’arishwa."
+    },
+    "peddler": {
+      "name": "Mchuuzi",
+      "line": "Barakoa zinaning’inia kwenye mzigo.",
+      "0": "Toa mwaka mmoja",
+      "0Text": "Uhai wako kamili unapungua kwa 6. Chagua kadi moja adimu kati ya tatu.",
+      "1": "Mbebee mzigo kidogo",
+      "1Text": "Pata sarafu 25."
+    },
+    "travellers": {
+      "name": "Wasafiri kando ya moto",
+      "line": "Wanakupa nafasi.",
+      "0": "Kula pamoja nao",
+      "0Text": "Uhai wako kamili unaongezeka kwa 6.",
+      "1": "Omba dawa",
+      "1Text": "Pata vichupa 2."
+    },
+    "mirror": {
+      "name": "Kioo kilichovunjika",
+      "line": "Kandili yako inakutazama.",
+      "0": "Inua kadi mbele yake",
+      "0Text": "Nakili kadi moja ya kasha lako.",
+      "1": "Jitazame machoni",
+      "1Text": "Ponya 8."
+    }
+  },
+  "twist": {
+    "title": "Utapanda vipi?",
+    "line": "Chagua moja. Itadumu safari nzima.",
+    "gift": {
+      "name": "Zawadi",
+      "text": "Anza na kumbukumbu moja."
+    },
+    "small": {
+      "name": "Kandili ndogo",
+      "text": "Hubeba miali mitatu, na mitatu iliyoungana huwaka kama minne."
+    },
+    "great": {
+      "name": "Kandili kubwa",
+      "text": "Hubeba miali mitano, na huanza na miwili myeupe."
+    },
+    "shaded": {
+      "name": "Masizi",
+      "text": "Kila pambano huanza na mwali wa kivuli. Uhai wa maadui umepungua kwa sehemu moja ya kumi."
+    },
+    "thin": {
+      "name": "Uhai mwembamba",
+      "text": "Uhai wako ni 42 kwa wingi, na unaponya 8 baada ya kila pambano."
+    },
+    "bright": {
+      "name": "Usiku mwangavu",
+      "text": "Nyekundu na buluu huwaka mara moja na nusu. Maadui hupiga 2 zaidi."
+    },
+    "mixed": {
+      "name": "Kadi ngeni",
+      "text": "Kadi zako nne za mwanzo ni nyingine. Uhai wako ni 46 kwa wingi."
+    },
+    "cold": {
+      "name": "Meko baridi",
+      "text": "Hakuna mapumziko. Mahali pake kuna kumbukumbu."
+    }
+  },
+  "night": {
+    "0": "Usiku wa 1",
+    "1": "Usiku wa 2",
+    "2": "Usiku wa 3",
+    "3": "Usiku wa 4",
+    "0Text": "Safari ya upole kuliko zote.",
+    "1Text": "Maadui wenye nguvu zaidi. Miali ya kivuli kuanzia ghorofa ya 6. Pointi ×1.3",
+    "2Text": "Maadui huanza na kinga na hupiga kwa nguvu zaidi. Pointi ×1.65",
+    "3Text": "Giza huzidi mapema. Pointi ×2"
+  },
+  "foe": {
+    "gnawer": "Mguguni",
+    "shellback": "Mwenye Gamba",
+    "ragwing": "Bawa Bovu",
+    "mirejaw": "Taya la Tope",
+    "briar": "Mbigili",
+    "veil": "Mwenye Shela",
+    "antlered": "Mwenye Pembe",
+    "coil": "Pindo la Mnyororo",
+    "sleeper": "Mguguni",
+    "youngjaw": "Taya la Tope",
+    "brood": "Watoto",
+    "pup": "Mguguni",
+    "flit": "Bawa Bovu",
+    "nighteater": "Usiku Mlaji",
+    "nightbrood": "Usiku Mama",
+    "nightveil": "Usiku wa Shela"
+  },
+  "got": {
+    "polish": "Kadi imeng’arishwa: {{name}}",
+    "coins_one": "Sarafu {{count}}",
+    "coins_other": "Sarafu {{count}}",
+    "vial": "Umepata kichupa: {{name}}"
+  },
+  "over": {
+    "first": "Taa ya kwanza imewashwa",
+    "firstLine": "Lakini mnara ni mrefu zaidi ya hapo.",
+    "second": "Juu zaidi, na angavu zaidi",
+    "secondLine": "Sasa unachagua njia yako mwenyewe. Kila safari huanza na kadi mpya.",
+    "third": "Unaijua njia",
+    "thirdLine": "Usiku unasubiri kileleni kabisa.",
+    "higher": "Panda juu zaidi",
+    "title": "Skrini ya kwanza",
+    "again": "Panda tena",
+    "won": "Taa kuu inawaka",
+    "wonLine": "Mapambazuko yanashuka mnarani.",
+    "lost": "Kandili inazimika",
+    "by": "{{foe}} amekuangusha: madhara {{n}}, yaliyozuiwa {{held}}.",
+    "floors": "Ghorofa ulizopanda: {{n}}",
+    "light": "Mwako mkubwa zaidi: {{n}}",
+    "top": "Umefika kileleni",
+    "life": "Uhai uliobaki: {{n}}",
+    "quick_one": "Kwa zamu {{count}}",
+    "quick_other": "Kwa zamu {{count}}",
+    "newBest": "Safari yako bora hadi sasa!",
+    "toBest": "Pointi {{n}} kufikia rekodi yako."
+  },
+  "day": {
+    "title": "Mnara wa leo",
+    "once": "Jaribio moja kwa siku",
+    "climb": "Panda mnara wa leo",
+    "done": "Leo umefikia pointi {{score}}.",
+    "yesterday": "Wa kwanza jana: {{name}}, {{score}}"
+  },
+  "week": {
+    "title": "Wiki hii",
+    "fresh": "Huanza upya Jumatatu",
+    "together_one": "Kwa pamoja mmepanda ghorofa {{count}} wiki hii.",
+    "together_other": "Kwa pamoja mmepanda ghorofa {{count}} wiki hii."
+  },
+  "records": {
+    "title": "Safari zako",
+    "best": "Bora",
+    "runs": "Safari",
+    "wins": "Kufika kilele",
+    "more": "Jina na rekodi",
+    "nameless": "Usiweke jina langu kwenye orodha",
+    "clear": "Futa rekodi zangu",
+    "clearSure": "Bonyeza tena kuzifuta zote"
+  },
+  "menu": {
+    "title": "Menyu",
+    "sure": "Uliza kabla ya kumaliza zamu yenye kadi zinazochezeka",
+    "leave": "Nenda skrini ya kwanza",
+    "give": "Acha safari hii",
+    "giveLine": "Safari inaishia hapa. Pointi zako hadi sasa zinahifadhiwa.",
+    "giveUp": "Acha"
+  },
+  "help": {
+    "title": "Jinsi ya kucheza",
+    "lantern": "Kila kadi unayocheza huwasha mwali wa rangi yake. Nafasi zote zikiwaka, kandili huwaka yote: nyekundu huchoma maadui wote, buluu hukukinga, dhahabu huvuta kadi na kutoa mafuta. Mfululizo wa rangi moja ukiwa mrefu zaidi, nguvu huwa kubwa zaidi."
+  }
+}

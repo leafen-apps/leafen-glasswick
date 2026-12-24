@@ -1,0 +1,465 @@
+{
+  "name": "Glasswick",
+  "tagline": "Daki menara yang menelan cahaya.",
+  "title": {
+    "climb": "Daki",
+    "go": "Sambung mendaki",
+    "where": "Tingkat {{floor}} daripada {{all}} · {{hp}} nyawa",
+    "skip": "Saya biasa main permainan begini"
+  },
+  "sound": "Bunyi",
+  "close": "Tutup",
+  "back": "Kembali",
+  "end": "Tamat giliran",
+  "endSure": "Tekan lagi untuk tamat",
+  "you": "Anda",
+  "nameless": "Seseorang",
+  "cut": "Pelayan tidak dapat dihubungi. Sedang mencuba lagi.",
+  "waiting": "Menunggu pelayan.",
+  "lost_other": "{{count}} langkah di sini dibatalkan: anda sudah bermain di tempat lain.",
+  "changed": "Menara telah berubah. Pendakian anda tamat dengan {{score}} mata.",
+  "elsewhere": {
+    "title": "Anda bermain di tempat lain",
+    "line": "Pendakian ini dibuka pada skrin lain.",
+    "here": "Main di sini"
+  },
+  "rekindled": "Pelita menyala semula. Anda bangkit dengan separuh nyawa.",
+  "floor": {
+    "of": "{{n}}/{{all}}"
+  },
+  "color": {
+    "r": "merah",
+    "s": "biru",
+    "a": "emas",
+    "p": "putih"
+  },
+  "press": "Seret ke atas atau tekan lagi untuk memainkannya.",
+  "lamp": {
+    "r": "Api merah: {{n}} kerosakan kepada semua musuh.",
+    "rWhole": "Marak penuh melemahkan mereka: serangan mereka kurang satu perempat.",
+    "s": "Api biru: perisai {{n}}.",
+    "sWhole": "Marak penuh juga memberi 22 kerosakan kepada semua musuh.",
+    "a": "Api emas: {{n}} kad lagi.",
+    "aWhole": "Marak penuh juga membawa lebih minyak."
+  },
+  "oil_other": "{{count}} minyak",
+  "pot": "Minyak",
+  "pile": {
+    "draw": "Kad untuk dicabut",
+    "spent": "Kad terpakai"
+  },
+  "deck": {
+    "title_other": "Dek anda · {{count}} kad",
+    "see_other": "Lihat dek anda ({{count}} kad)",
+    "line": "Ketik kad untuk membacanya."
+  },
+  "hint": {
+    "drag": "Seret kad ke makhluk itu.",
+    "guard": "Serangan {{n}} bakal tiba. Kad biru menahannya.",
+    "lantern": "Setiap kad yang dimainkan menjadi api. Cukup empat, pelita marak!",
+    "charge": "Ia menarik nafas dalam. Giliran depan, hentaman berat.",
+    "oil": "Kad perlu minyak. Setiap giliran ada tiga titis.",
+    "end": "Minyak habis? Tamatkan giliran. Kad baharu akan tiba.",
+    "join": "Warna sama bersebelahan jauh lebih kuat.",
+    "two": "Kad berharga dua menyalakan dua api.",
+    "gold": "Kad emas sudah tiba. Emas murah dan mencabut lagi kad.",
+    "white": "Api putih mengambil warna di sebelahnya.",
+    "shade": "Api bayang tidak berguna dan memisahkan warna anda.",
+    "half": "Ia menelan api anda! Hentaman terbesarnya bakal tiba.",
+    "thorns": "Duri: setiap serangan kad menyakiti anda semula.",
+    "dimmed": "Anda malap: serangan anda lemah satu perempat.",
+    "foeguard": "Perisai biru menahan serangan dahulu.",
+    "might": "Ia menghimpun tenaga. Serangannya makin kuat.",
+    "wound": "Musuh yang luka lebih sakit diserang.",
+    "vial": "Ketik botol untuk guna. Tanpa minyak.",
+    "dark": "Gelap makin pekat. Musuh makin kuat setiap giliran."
+  },
+  "sign": {
+    "guard": "Perisai menahan serangan dahulu. Perisai anda hilang pada awal giliran anda berikutnya.",
+    "oil": "Minyak membayar untuk kad. Anda dapat tiga titis setiap giliran; bakinya hilang.",
+    "might": "Tenaga ditambah pada setiap serangan.",
+    "wound": "Luka ditambah pada setiap serangan terhadap musuh ini. Satu pertiga pulih setiap giliran.",
+    "dim": "Malap: serangan lemah satu perempat selama sekian giliran.",
+    "thorns": "Duri: setiap serangan daripada kad menyakiti anda sebanyak ini.",
+    "sun": "Setiap marak juga membakar semua musuh sebanyak ini.",
+    "halo": "Setiap marak juga memberi perisai sebanyak ini.",
+    "eye": "Anda mencabut kad tambahan sebanyak ini setiap giliran.",
+    "white": "Api putih mengambil warna api di sebelahnya.",
+    "shade": "Api bayang mengisi satu tempat dan memisahkan warna.",
+    "charge": "Nafas dalam: hentaman yang amat berat tiba giliran depan."
+  },
+  "plan": {
+    "is": "Tindakan seterusnya",
+    "hit": "Ia akan memberi {{n}} kerosakan.",
+    "hits": "Ia akan memberi {{n}} kerosakan, {{times}} kali.",
+    "guard": "Ia akan melindungi dirinya.",
+    "might": "Ia akan menghimpun tenaga.",
+    "dim": "Anda akan dimalapkan.",
+    "thorns": "Ia akan menumbuhkan duri.",
+    "shade": "Ia akan meletakkan api bayang dalam pelita anda.",
+    "charge": "Ia menarik nafas dalam: selepas ini hentaman yang amat berat.",
+    "call": "Ia akan memanggil anak-anaknya.",
+    "none": "Ia sedang tidur."
+  },
+  "do": {
+    "hit": "Beri {{n}} kerosakan.",
+    "hitTimes": "Beri {{n}} kerosakan, {{times}} kali.",
+    "hitAll": "Semua musuh: {{n}} kerosakan.",
+    "hitAllTimes": "Semua musuh: {{n}} kerosakan, {{times}} kali.",
+    "again": "Jika pelita sudah marak pada giliran ini, beri {{n}} kerosakan lagi.",
+    "hitwounds": "Beri {{n}} kerosakan, dan {{a}} lagi bagi setiap luka.",
+    "hitlights": "Beri {{n}} kerosakan, dan {{a}} lagi bagi setiap api {{color}}.",
+    "guard": "Perisai {{n}}.",
+    "guardlights": "Perisai {{n}}, dan {{a}} lagi bagi setiap api {{color}}.",
+    "snuff": "Padamkan api terakhir.",
+    "white": "Api terakhir menjadi putih dan mengambil warna di sebelahnya.",
+    "cleanse": "Api bayang menjadi biru.",
+    "now": "Pelita marak sekarang.",
+    "draw_other": "Cabut {{count}} kad.",
+    "oil": "Dapat {{n}} minyak.",
+    "might": "Dapat {{n}} tenaga.",
+    "heal": "Pulihkan {{n}} nyawa.",
+    "wound": "Beri {{n}} luka.",
+    "woundAll": "Semua musuh: {{n}} luka.",
+    "dim": "Malap {{count}} giliran.",
+    "dimAll": "Semua musuh malap {{count}} giliran.",
+    "add": "Nyalakan satu lagi api {{color}}.",
+    "copy": "Nyalakan satu lagi api seperti yang terakhir.",
+    "fill": "Penuhkan pelita dengan api emas.",
+    "mightAlways": "Sepanjang pertarungan, tenaga +{{n}}.",
+    "sunAlways": "Sepanjang pertarungan, setiap marak juga memberi {{n}} kerosakan kepada semua musuh.",
+    "haloAlways": "Sepanjang pertarungan, setiap marak juga memberi {{n}} perisai.",
+    "eyeAlways_other": "Sepanjang pertarungan, cabut {{count}} kad lagi setiap giliran."
+  },
+  "card": {
+    "lights_other": "Menyalakan {{count}} api.",
+    "once": "Sekali setiap pertarungan.",
+    "slash": "Tetak",
+    "ward": "Lindung",
+    "notch": "Takuk",
+    "breath": "Nafas",
+    "sweep": "Libasan",
+    "flurry": "Tetak Bertubi",
+    "heavyblow": "Hentam Berat",
+    "spark": "Percikan",
+    "longflame": "Api Panjang",
+    "afterglow": "Sisa Cahaya",
+    "reddawn": "Fajar Merah",
+    "backdraft": "Api Balik",
+    "reopen": "Luka Lama",
+    "kindle": "Nyalakan",
+    "emberrain": "Hujan Bara",
+    "fallingstar": "Bintang Jatuh",
+    "quickguard": "Tahan Pantas",
+    "irondoor": "Pintu Besi",
+    "mist": "Kabus Dingin",
+    "deepwell": "Perigi Dalam",
+    "bluehour": "Waktu Biru",
+    "pinchout": "Picit Sumbu",
+    "shadowfeast": "Teguk Gelap",
+    "rime": "Embun Beku",
+    "moonwater": "Air Bulan",
+    "hightide": "Air Pasang",
+    "oildrop": "Titis Akhir",
+    "bleach": "Luntur",
+    "mark": "Tanda",
+    "whiteflame": "Api Putih",
+    "echo": "Gema",
+    "wardrum": "Gendang Perang",
+    "clearsight": "Mata Jernih",
+    "halo": "Lingkar Sinar",
+    "sunfire": "Api Suria",
+    "highnoon": "Tengah Hari"
+  },
+  "vial": {
+    "drink": "Guna",
+    "aim": "Ketik satu musuh.",
+    "fire": "Api dalam Botol",
+    "fireText": "Satu musuh: 18 kerosakan.",
+    "stone": "Debu Batu",
+    "stoneText": "Perisai 14.",
+    "oil": "Minyak Pelita",
+    "oilText": "Dapat 2 minyak.",
+    "sight": "Mata Tajam",
+    "sightText": "Cabut 3 kad.",
+    "mend": "Kulit Baharu",
+    "mendText": "Pulihkan 12 nyawa.",
+    "white": "Semangat Putih",
+    "whiteText": "Nyalakan dua api putih. Kedua-duanya mengambil warna di sebelahnya."
+  },
+  "keeps": "Azimat",
+  "keep": {
+    "title": "Ambil satu azimat",
+    "whetstone": {
+      "name": "Batu Asah",
+      "text": "Mula setiap pertarungan dengan 1 tenaga."
+    },
+    "bluecloak": {
+      "name": "Jubah Biru",
+      "text": "Mula setiap pertarungan dengan 8 perisai."
+    },
+    "longwick": {
+      "name": "Sumbu Panjang",
+      "text": "Pada giliran pertama pertarungan, 1 lagi minyak dan 1 lagi kad."
+    },
+    "smalllantern": {
+      "name": "Pelita Kecil",
+      "text": "Pelita memuatkan tiga api. Tiga yang bersambung marak seperti empat."
+    },
+    "greatlantern": {
+      "name": "Pelita Besar",
+      "text": "Pelita memuatkan lima api, dan memulakan setiap pertarungan dengan dua api putih."
+    },
+    "ruby": {
+      "name": "Kaca Merah",
+      "text": "Dua atau lebih api merah yang bersambung marak seolah-olah lebih satu."
+    },
+    "sapphire": {
+      "name": "Kaca Biru",
+      "text": "Dua atau lebih api biru yang bersambung marak seolah-olah lebih satu."
+    },
+    "amber": {
+      "name": "Kaca Emas",
+      "text": "Dua atau lebih api emas yang bersambung marak seolah-olah lebih satu."
+    },
+    "bread": {
+      "name": "Roti Hitam",
+      "text": "Pulih 5 nyawa setiap kali selesai bertarung."
+    },
+    "needle": {
+      "name": "Jarum Panas",
+      "text": "Apabila api merah marak, beri semua musuh 2 luka. Musuh yang luka lebih sakit setiap kali diserang."
+    },
+    "bell": {
+      "name": "Loceng Retak",
+      "text": "Marak pertama setiap giliran memberi 4 perisai."
+    },
+    "whitewax": {
+      "name": "Lilin Putih",
+      "text": "Mulakan setiap pertarungan dengan satu api putih. Ia mengambil warna di sebelahnya."
+    }
+  },
+  "place": {
+    "fight": "Pertarungan",
+    "elite": "Musuh kuat",
+    "event": "Sesuatu yang aneh",
+    "shop": "Kedai",
+    "chest": "Harta",
+    "rest": "Tempat rehat",
+    "boss": "Sang malam"
+  },
+  "map": {
+    "first": "Pilih arah tujuan.",
+    "next": "Ke mana lagi?",
+    "only": "Mari naik."
+  },
+  "cards": {
+    "title": "Ambil satu kad",
+    "line": "Ketik kad untuk membacanya.",
+    "take": "Ambil",
+    "none": "Tidak mahu",
+    "have_other": "Anda ada {{count}} kad {{color}}."
+  },
+  "choose": {
+    "polish": "Gilap",
+    "polishLine": "Kad yang digilap lebih kuat selama-lamanya.",
+    "cut": "Buang",
+    "cutLine": "Lebih sedikit kad, lebih cepat yang bagus kembali.",
+    "copy": "Salin",
+    "copyLine": "Anda dapat satu lagi kad yang sama."
+  },
+  "rest": {
+    "title": "Sudut yang sunyi",
+    "heal": "Rehat",
+    "healText": "Pulihkan {{n}} nyawa. Kini {{hp}} daripada {{most}}.",
+    "polish": "Gilap satu kad",
+    "polishText": "Jadikan satu kad lebih kuat selama-lamanya.",
+    "bank": "Kambus bara",
+    "bankText": "Pulihkan {{n}} nyawa, dan mulakan pertarungan berikutnya dengan dua api putih."
+  },
+  "shop": {
+    "title": "Penjual lilin",
+    "line": "Ketik kad untuk membacanya.",
+    "buy": "Beli dengan {{n}}",
+    "cut": "Buang satu kad",
+    "cutText": "Keluarkan satu kad daripada dek anda.",
+    "leave": "Teruskan jalan"
+  },
+  "event": {
+    "well": {
+      "name": "Perigi",
+      "line": "Ada sesuatu berkilau jauh di bawah.",
+      "0": "Turun ke dalam",
+      "0Text": "Hilang 9 nyawa. Pilih satu daripada tiga azimat.",
+      "1": "Minum",
+      "1Text": "Pulihkan 14 nyawa.",
+      "2": "Lalu sahaja",
+      "2Text": "Tiada apa-apa berlaku."
+    },
+    "statue": {
+      "name": "Patung buta",
+      "line": "Tangannya terbuka.",
+      "0": "Letak kad di tangannya",
+      "0Text": "Buang satu kad daripada dek anda.",
+      "1": "Ambil syiling di kakinya",
+      "1Text": "Dapat 30 syiling."
+    },
+    "forge": {
+      "name": "Bengkel besi yang sejuk",
+      "line": "Seketul arang masih membara.",
+      "0": "Bekerja dengan teliti",
+      "0Text": "Pilih satu kad untuk digilap.",
+      "1": "Tiup api tinggi-tinggi",
+      "1Text": "Hilang 8 nyawa. Dua kad digilap secara rawak."
+    },
+    "peddler": {
+      "name": "Penjaja",
+      "line": "Topeng bergantungan pada galasnya.",
+      "0": "Tukar setahun usia",
+      "0Text": "Nyawa penuh anda turun 6. Pilih satu daripada tiga kad jarang jumpa.",
+      "1": "Tolong galas sebentar",
+      "1Text": "Dapat 25 syiling."
+    },
+    "travellers": {
+      "name": "Pengembara di unggun api",
+      "line": "Mereka memberi anda ruang.",
+      "0": "Makan bersama mereka",
+      "0Text": "Nyawa penuh anda naik 6.",
+      "1": "Minta ubat",
+      "1Text": "Dapat 2 botol."
+    },
+    "mirror": {
+      "name": "Cermin pecah",
+      "line": "Pelita anda merenung kembali.",
+      "0": "Angkat satu kad",
+      "0Text": "Salin satu kad daripada dek anda.",
+      "1": "Renung mata sendiri",
+      "1Text": "Pulihkan 8 nyawa."
+    }
+  },
+  "twist": {
+    "title": "Bagaimana anda mendaki?",
+    "line": "Pilih satu. Ia kekal sepanjang pendakian.",
+    "gift": {
+      "name": "Hadiah",
+      "text": "Mula dengan satu azimat."
+    },
+    "small": {
+      "name": "Pelita kecil",
+      "text": "Memuatkan tiga api, dan tiga yang bersambung marak seperti empat."
+    },
+    "great": {
+      "name": "Pelita besar",
+      "text": "Memuatkan lima api, dan mula dengan dua api putih."
+    },
+    "shaded": {
+      "name": "Jelaga",
+      "text": "Setiap pertarungan bermula dengan satu api bayang. Nyawa musuh kurang satu persepuluh."
+    },
+    "thin": {
+      "name": "Nyawa nipis",
+      "text": "Nyawa anda paling banyak 42, dan pulih 8 selepas setiap pertarungan."
+    },
+    "bright": {
+      "name": "Malam terang",
+      "text": "Merah dan biru marak separuh lagi lebih kuat. Serangan musuh lebih kuat 2."
+    },
+    "mixed": {
+      "name": "Kad asing",
+      "text": "Empat daripada kad pertama anda ialah kad lain. Nyawa anda paling banyak 46."
+    },
+    "cold": {
+      "name": "Pendiang sejuk",
+      "text": "Tiada tempat rehat. Sebagai ganti, ada azimat di situ."
+    }
+  },
+  "night": {
+    "0": "Malam pertama",
+    "1": "Malam kedua",
+    "2": "Malam ketiga",
+    "3": "Malam keempat",
+    "0Text": "Pendakian paling lembut.",
+    "1Text": "Musuh lebih kuat. Api bayang dari tingkat 6. Markah ×1.3",
+    "2Text": "Musuh bermula dengan perisai dan menyerang lebih kuat. Markah ×1.65",
+    "3Text": "Gelap memekat lebih awal. Markah ×2"
+  },
+  "foe": {
+    "gnawer": "Penggerit",
+    "shellback": "Si Cangkerang",
+    "ragwing": "Sayap Carik",
+    "mirejaw": "Rahang Paya",
+    "briar": "Si Onak",
+    "veil": "Si Kelubung",
+    "antlered": "Tanduk Lilin",
+    "coil": "Lingkaran Rantai",
+    "sleeper": "Penggerit",
+    "youngjaw": "Rahang Paya",
+    "brood": "Anak Kecil",
+    "pup": "Penggerit",
+    "flit": "Sayap Carik",
+    "nighteater": "Malam Sang Pemakan",
+    "nightbrood": "Malam Sang Ibu",
+    "nightveil": "Malam Sang Kelubung"
+  },
+  "got": {
+    "polish": "Sudah digilap: {{name}}",
+    "coins_other": "{{count}} syiling",
+    "vial": "Anda menjumpai botol: {{name}}"
+  },
+  "over": {
+    "first": "Cahaya pertama menyala",
+    "firstLine": "Tetapi menara ini jauh lebih tinggi.",
+    "second": "Lebih tinggi, lebih terang",
+    "secondLine": "Kini anda memilih jalan sendiri. Setiap pendakian bermula dengan kad baharu.",
+    "third": "Anda kenal jalannya",
+    "thirdLine": "Sang malam menunggu di puncak.",
+    "higher": "Naik lebih tinggi",
+    "title": "Skrin utama",
+    "again": "Daki lagi",
+    "won": "Pelita agung menyala",
+    "wonLine": "Fajar merebak menuruni menara.",
+    "lost": "Pelita terpadam",
+    "by": "{{foe}} menumbangkan anda: {{n}} kerosakan, {{held}} ditahan.",
+    "floors": "Tingkat didaki: {{n}}",
+    "light": "Marak terbesar: {{n}}",
+    "top": "Sampai ke puncak",
+    "life": "Baki nyawa: {{n}}",
+    "quick_other": "Dalam {{count}} giliran",
+    "newBest": "Pendakian terbaik anda!",
+    "toBest": "{{n}} mata lagi ke rekod anda."
+  },
+  "day": {
+    "title": "Menara hari ini",
+    "once": "Sekali sehari",
+    "climb": "Daki hari ini",
+    "done": "Hari ini anda mencapai {{score}} mata.",
+    "yesterday": "Juara semalam: {{name}}, {{score}}"
+  },
+  "week": {
+    "title": "Minggu ini",
+    "fresh": "Bermula semula setiap Isnin",
+    "together_other": "Minggu ini semua orang bersama-sama mendaki {{count}} tingkat."
+  },
+  "records": {
+    "title": "Pendakian anda",
+    "best": "Terbaik",
+    "runs": "Pendakian",
+    "wins": "Ke puncak",
+    "more": "Nama dan rekod",
+    "nameless": "Jangan papar nama saya dalam kedudukan",
+    "clear": "Padam rekod saya",
+    "clearSure": "Tekan lagi untuk memadam semuanya"
+  },
+  "menu": {
+    "title": "Menu",
+    "sure": "Tanya sebelum tamat giliran jika ada kad boleh dimainkan",
+    "leave": "Ke skrin utama",
+    "give": "Hentikan pendakian ini",
+    "giveLine": "Pendakian tamat di sini. Markah anda setakat ini disimpan.",
+    "giveUp": "Mengalah"
+  },
+  "help": {
+    "title": "Cara bermain",
+    "lantern": "Setiap kad yang anda mainkan menyalakan api mengikut warnanya. Apabila semua tempat menyala, pelita marak: merah membakar semua musuh, biru melindungi anda, emas mencabut kad dan memberi minyak. Lebih panjang deretan satu warna, lebih kuat."
+  }
+}

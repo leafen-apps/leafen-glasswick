@@ -1,0 +1,487 @@
+{
+  "name": "Glasswick",
+  "tagline": "Gravis la tour qui a avalé la lumière.",
+  "title": {
+    "climb": "Gravir",
+    "go": "Continuer",
+    "where": "Étage {{floor}} sur {{all}} · {{hp}} de vie",
+    "skip": "Je connais ce genre de jeu"
+  },
+  "sound": "Son",
+  "close": "Fermer",
+  "back": "Retour",
+  "end": "Fin du tour",
+  "endSure": "Appuie encore pour finir",
+  "you": "Toi",
+  "nameless": "Quelqu’un",
+  "cut": "Serveur hors d’atteinte. Nouvel essai en cours.",
+  "waiting": "En attente du serveur.",
+  "lost_one": "{{count}} coup joué ici a été annulé : tu as continué ailleurs.",
+  "lost_many": "{{count}} de coups joués ici ont été annulés : tu as continué ailleurs.",
+  "lost_other": "{{count}} coups joués ici ont été annulés : tu as continué ailleurs.",
+  "changed": "La tour a changé. Ton ascension s’est achevée avec {{score}} points.",
+  "elsewhere": {
+    "title": "Tu joues ailleurs",
+    "line": "Cette ascension est ouverte sur un autre écran.",
+    "here": "Jouer ici"
+  },
+  "rekindled": "La lanterne reprend. Tu te relèves avec la moitié de ta vie.",
+  "floor": {
+    "of": "{{n}}/{{all}}"
+  },
+  "color": {
+    "r": "rouge",
+    "s": "bleue",
+    "a": "dorée",
+    "p": "blanche"
+  },
+  "press": "Glisse-la vers le haut ou appuie encore pour la jouer.",
+  "lamp": {
+    "r": "Flammes rouges : {{n}} dégâts à tous les ennemis.",
+    "rWhole": "Un embrasement complet les affaiblit : ils frappent un quart moins fort.",
+    "s": "Flammes bleues : {{n}} de garde.",
+    "sWhole": "Un embrasement complet inflige aussi 22 dégâts à tous les ennemis.",
+    "a": "Flammes dorées : {{n}} cartes de plus.",
+    "aWhole": "Un embrasement complet apporte aussi de l’huile."
+  },
+  "oil_one": "{{count}} d’huile",
+  "oil_many": "{{count}} d’huile",
+  "oil_other": "{{count}} d’huile",
+  "pot": "Huile",
+  "pile": {
+    "draw": "Cartes à piocher",
+    "spent": "Cartes jouées"
+  },
+  "deck": {
+    "title_one": "Ton paquet · {{count}} carte",
+    "title_many": "Ton paquet · {{count}} de cartes",
+    "title_other": "Ton paquet · {{count}} cartes",
+    "see_one": "Voir ton paquet ({{count}} carte)",
+    "see_many": "Voir ton paquet ({{count}} de cartes)",
+    "see_other": "Voir ton paquet ({{count}} cartes)",
+    "line": "Touche une carte pour la lire."
+  },
+  "hint": {
+    "drag": "Pose une carte sur la bête.",
+    "guard": "Elle va infliger {{n}} dégâts. Le bleu les pare.",
+    "lantern": "Chaque carte est une flamme. À quatre, la lanterne s’embrase !",
+    "charge": "Elle inspire à fond. Un coup terrible suivra.",
+    "oil": "L’huile paie les cartes. Trois gouttes par tour.",
+    "end": "Plus d’huile ? Finis ton tour et pioche encore.",
+    "join": "Réunie, une même couleur brûle bien plus.",
+    "two": "Carte à deux gouttes, deux flammes.",
+    "gold": "Une carte dorée. Elle coûte peu et fait piocher.",
+    "white": "Le blanc prend la couleur voisine.",
+    "shade": "Une flamme d’ombre sépare tes couleurs.",
+    "half": "Elle a avalé tes flammes ! Son pire coup arrive.",
+    "thorns": "Épines : tes cartes te blessent aussi.",
+    "dimmed": "Faiblesse : tes coups perdent un quart de force.",
+    "foeguard": "Le bouclier bleu pare tes coups.",
+    "might": "Elle amasse de la force. Ses coups vont grandir.",
+    "wound": "Un ennemi blessé souffre plus des coups.",
+    "vial": "Touche une fiole : pas besoin d’huile.",
+    "dark": "Le noir s’épaissit. L’ennemi se renforce."
+  },
+  "sign": {
+    "guard": "La garde prend les coups d’abord. La tienne disparaît au début de ton prochain tour.",
+    "oil": "L’huile paie les cartes. Tu en reçois trois gouttes par tour ; le reste est perdu.",
+    "might": "La force s’ajoute à chaque coup.",
+    "wound": "La blessure s’ajoute à chaque coup que cet ennemi reçoit. Un tiers s’efface à chaque tour.",
+    "dim": "Faiblesse : les coups perdent un quart de leur force pendant ce nombre de tours.",
+    "thorns": "Épines : chaque coup d’une carte te blesse d’autant.",
+    "sun": "Chaque embrasement brûle aussi tous les ennemis d’autant.",
+    "halo": "Chaque embrasement donne aussi autant de garde.",
+    "eye": "Tu pioches autant de cartes en plus à chaque tour.",
+    "white": "Une flamme blanche prend la couleur de la flamme voisine.",
+    "shade": "Une flamme d’ombre occupe une place et sépare les couleurs.",
+    "charge": "Souffle profond : un coup terrible vient au prochain tour."
+  },
+  "plan": {
+    "is": "Ce qui se prépare",
+    "hit": "Va infliger {{n}} dégâts.",
+    "hits": "Va infliger {{n}} dégâts, {{times}} fois.",
+    "guard": "Va se mettre en garde.",
+    "might": "Va amasser de la force.",
+    "dim": "Va t’affaiblir.",
+    "thorns": "Va se couvrir d’épines.",
+    "shade": "Va mettre une flamme d’ombre dans ta lanterne.",
+    "charge": "Inspire à fond : un coup terrible vient ensuite.",
+    "call": "Va appeler ses petits.",
+    "none": "Dort."
+  },
+  "do": {
+    "hit": "Inflige {{n}} dégâts.",
+    "hitTimes": "Inflige {{n}} dégâts, {{times}} fois.",
+    "hitAll": "Inflige {{n}} dégâts à tous les ennemis.",
+    "hitAllTimes": "Inflige {{n}} dégâts à tous les ennemis, {{times}} fois.",
+    "again": "Si la lanterne s’est embrasée ce tour-ci, inflige {{n}} dégâts de plus.",
+    "hitwounds": "Inflige {{n}} dégâts, et {{a}} de plus par blessure.",
+    "hitlights": "Inflige {{n}} dégâts, et {{a}} de plus par flamme {{color}}.",
+    "guard": "{{n}} de garde.",
+    "guardlights": "{{n}} de garde, et {{a}} de plus par flamme {{color}}.",
+    "snuff": "Éteins la dernière flamme.",
+    "white": "La dernière flamme devient blanche et prend la couleur voisine.",
+    "cleanse": "Les flammes d’ombre deviennent bleues.",
+    "now": "La lanterne s’embrase aussitôt.",
+    "draw_one": "Pioche {{count}} carte.",
+    "draw_many": "Pioche {{count}} de cartes.",
+    "draw_other": "Pioche {{count}} cartes.",
+    "oil": "Gagne {{n}} d’huile.",
+    "might": "Gagne {{n}} de force.",
+    "heal": "Soigne {{n}}.",
+    "wound": "Blessure {{n}}.",
+    "woundAll": "Blessure {{n}} à tous les ennemis.",
+    "dim": "Faiblesse {{count}}.",
+    "dimAll": "Faiblesse {{count}} à tous les ennemis.",
+    "add": "Allume une flamme {{color}} de plus.",
+    "copy": "Allume une flamme de plus, pareille à la dernière.",
+    "fill": "Remplis la lanterne de flammes dorées.",
+    "mightAlways": "Pendant tout le combat, {{n}} de force en plus.",
+    "sunAlways": "Pendant tout le combat, chaque embrasement inflige aussi {{n}} dégâts à tous les ennemis.",
+    "haloAlways": "Pendant tout le combat, chaque embrasement donne aussi {{n}} de garde.",
+    "eyeAlways_one": "Pendant tout le combat, pioche {{count}} carte de plus par tour.",
+    "eyeAlways_many": "Pendant tout le combat, pioche {{count}} de cartes de plus par tour.",
+    "eyeAlways_other": "Pendant tout le combat, pioche {{count}} cartes de plus par tour."
+  },
+  "card": {
+    "lights_one": "Allume {{count}} flamme.",
+    "lights_many": "Allume {{count}} de flammes.",
+    "lights_other": "Allume {{count}} flammes.",
+    "once": "Une fois par combat.",
+    "slash": "Taillade",
+    "ward": "Parade",
+    "notch": "Entaille",
+    "breath": "Souffle",
+    "sweep": "Balayage",
+    "flurry": "Rafale",
+    "heavyblow": "Coup lourd",
+    "spark": "Étincelle",
+    "longflame": "Longue flamme",
+    "afterglow": "Lueur",
+    "reddawn": "Aube rouge",
+    "backdraft": "Contre-feu",
+    "reopen": "Vieille plaie",
+    "kindle": "Attiser",
+    "emberrain": "Pluie ardente",
+    "fallingstar": "Étoile filante",
+    "quickguard": "Garde vive",
+    "irondoor": "Porte de fer",
+    "mist": "Brume froide",
+    "deepwell": "Puits profond",
+    "bluehour": "Heure bleue",
+    "pinchout": "Moucher",
+    "shadowfeast": "Boire l’ombre",
+    "rime": "Givre",
+    "moonwater": "Eau de lune",
+    "hightide": "Marée haute",
+    "oildrop": "Ultime goutte",
+    "bleach": "Pâlir",
+    "mark": "Marque",
+    "whiteflame": "Flamme blanche",
+    "echo": "Écho",
+    "wardrum": "Tambour",
+    "clearsight": "Œil clair",
+    "halo": "Halo",
+    "sunfire": "Feu solaire",
+    "highnoon": "Plein midi"
+  },
+  "vial": {
+    "drink": "Utiliser",
+    "aim": "Touche un ennemi.",
+    "fire": "Feu en fiole",
+    "fireText": "Inflige 18 dégâts à un ennemi.",
+    "stone": "Poudre de pierre",
+    "stoneText": "14 de garde.",
+    "oil": "Huile de lampe",
+    "oilText": "Gagne 2 d’huile.",
+    "sight": "Œil perçant",
+    "sightText": "Pioche 3 cartes.",
+    "mend": "Peau neuve",
+    "mendText": "Soigne 12.",
+    "white": "Esprit blanc",
+    "whiteText": "Allume deux flammes blanches. Elles prennent la couleur voisine."
+  },
+  "keeps": "Souvenirs",
+  "keep": {
+    "title": "Prends un souvenir",
+    "whetstone": {
+      "name": "Pierre à aiguiser",
+      "text": "Commence chaque combat avec 1 de force."
+    },
+    "bluecloak": {
+      "name": "Cape bleue",
+      "text": "Commence chaque combat avec 8 de garde."
+    },
+    "longwick": {
+      "name": "Longue mèche",
+      "text": "Au premier tour d’un combat, 1 d’huile et 1 carte de plus."
+    },
+    "smalllantern": {
+      "name": "Petite lanterne",
+      "text": "La lanterne porte trois flammes. Trois réunies brûlent comme quatre."
+    },
+    "greatlantern": {
+      "name": "Grande lanterne",
+      "text": "La lanterne porte cinq flammes et commence chaque combat avec deux blanches."
+    },
+    "ruby": {
+      "name": "Verre rouge",
+      "text": "Deux flammes rouges réunies ou plus brûlent comme s’il y en avait une de plus."
+    },
+    "sapphire": {
+      "name": "Verre bleu",
+      "text": "Deux flammes bleues réunies ou plus brûlent comme s’il y en avait une de plus."
+    },
+    "amber": {
+      "name": "Verre doré",
+      "text": "Deux flammes dorées réunies ou plus brûlent comme s’il y en avait une de plus."
+    },
+    "bread": {
+      "name": "Pain noir",
+      "text": "Soigne 5 après chaque combat."
+    },
+    "needle": {
+      "name": "Aiguille ardente",
+      "text": "Quand le rouge s’embrase, blessure 2 à tous les ennemis. Un ennemi blessé souffre plus à chaque coup."
+    },
+    "bell": {
+      "name": "Cloche fêlée",
+      "text": "Le premier embrasement de chaque tour donne 4 de garde."
+    },
+    "whitewax": {
+      "name": "Cire blanche",
+      "text": "Commence chaque combat avec une flamme blanche. Elle prend la couleur voisine."
+    }
+  },
+  "place": {
+    "fight": "Combat",
+    "elite": "Ennemi redoutable",
+    "event": "Chose étrange",
+    "shop": "Boutique",
+    "chest": "Trésor",
+    "rest": "Lieu de repos",
+    "boss": "La nuit"
+  },
+  "map": {
+    "first": "Choisis où aller.",
+    "next": "Où aller ensuite ?",
+    "only": "Plus haut."
+  },
+  "cards": {
+    "title": "Prends une carte",
+    "line": "Touche une carte pour la lire.",
+    "take": "La prendre",
+    "none": "Ne rien prendre",
+    "have_one": "Tu as {{count}} carte {{color}}.",
+    "have_many": "Tu as {{count}} de cartes de couleur {{color}}.",
+    "have_other": "Tu as {{count}} cartes de couleur {{color}}."
+  },
+  "choose": {
+    "polish": "Polir",
+    "polishLine": "Une carte polie est plus forte pour de bon.",
+    "cut": "Retirer",
+    "cutLine": "Avec moins de cartes, les bonnes reviennent plus tôt.",
+    "copy": "Copier",
+    "copyLine": "Tu reçois une autre carte identique."
+  },
+  "rest": {
+    "title": "Un coin tranquille",
+    "heal": "Se reposer",
+    "healText": "Soigne {{n}}. Tu as {{hp}} sur {{most}}.",
+    "polish": "Polir une carte",
+    "polishText": "Rends une carte plus forte pour de bon.",
+    "bank": "Couvrir les braises",
+    "bankText": "Soigne {{n}}, et commence le prochain combat avec deux flammes blanches."
+  },
+  "shop": {
+    "title": "L’étal aux bougies",
+    "line": "Touche une carte pour la lire.",
+    "buy": "Acheter pour {{n}}",
+    "cut": "Retirer une carte",
+    "cutText": "Enlève une carte de ton paquet.",
+    "leave": "Continuer"
+  },
+  "event": {
+    "well": {
+      "name": "Le puits",
+      "line": "Quelque chose luit tout au fond.",
+      "0": "Descendre",
+      "0Text": "Perds 9 de vie. Choisis un souvenir parmi trois.",
+      "1": "Boire",
+      "1Text": "Soigne 14.",
+      "2": "Passer ton chemin",
+      "2Text": "Il ne se passe rien."
+    },
+    "statue": {
+      "name": "La statue aveugle",
+      "line": "Ses mains sont ouvertes.",
+      "0": "Poser une carte dans ses mains",
+      "0Text": "Retire une carte de ton paquet.",
+      "1": "Prendre les pièces à ses pieds",
+      "1Text": "Gagne 30 pièces."
+    },
+    "forge": {
+      "name": "La forge froide",
+      "line": "Un charbon rougeoie encore.",
+      "0": "Travailler avec soin",
+      "0Text": "Choisis une carte à polir.",
+      "1": "Attiser le feu",
+      "1Text": "Perds 8 de vie. Deux cartes, au hasard, sont polies."
+    },
+    "peddler": {
+      "name": "Le colporteur",
+      "line": "Des masques pendent à son sac.",
+      "0": "Céder une année",
+      "0Text": "Ta vie maximale baisse de 6. Choisis une carte rare parmi trois.",
+      "1": "Porter le sac un moment",
+      "1Text": "Gagne 25 pièces."
+    },
+    "travellers": {
+      "name": "Des voyageurs près d’un feu",
+      "line": "Ils te font une place.",
+      "0": "Partager leur repas",
+      "0Text": "Ta vie maximale augmente de 6.",
+      "1": "Demander un remède",
+      "1Text": "Gagne 2 fioles."
+    },
+    "mirror": {
+      "name": "Le miroir brisé",
+      "line": "Ta lanterne te regarde.",
+      "0": "Lui présenter une carte",
+      "0Text": "Copie une carte de ton paquet.",
+      "1": "Te regarder dans les yeux",
+      "1Text": "Soigne 8."
+    }
+  },
+  "twist": {
+    "title": "Comment vas-tu monter ?",
+    "line": "Choisis une voie. Elle dure toute l’ascension.",
+    "gift": {
+      "name": "Un cadeau",
+      "text": "Commence avec un souvenir."
+    },
+    "small": {
+      "name": "Petite lanterne",
+      "text": "Elle porte trois flammes, et trois réunies brûlent comme quatre."
+    },
+    "great": {
+      "name": "Grande lanterne",
+      "text": "Elle porte cinq flammes et commence avec deux blanches."
+    },
+    "shaded": {
+      "name": "Suie",
+      "text": "Chaque combat commence avec une flamme d’ombre. Les ennemis ont un dixième de vie en moins."
+    },
+    "thin": {
+      "name": "Vie fragile",
+      "text": "Tu as 42 de vie au plus, et tu en regagnes 8 après chaque combat."
+    },
+    "bright": {
+      "name": "Nuit claire",
+      "text": "Le rouge et le bleu s’embrasent 50 % plus fort. Les ennemis infligent 2 dégâts de plus."
+    },
+    "mixed": {
+      "name": "Main étrange",
+      "text": "Quatre de tes premières cartes sont différentes. Tu as 46 de vie au plus."
+    },
+    "cold": {
+      "name": "Foyers froids",
+      "text": "Aucun repos. Un souvenir t’attend à la place."
+    }
+  },
+  "night": {
+    "0": "Première nuit",
+    "1": "Deuxième nuit",
+    "2": "Troisième nuit",
+    "3": "Quatrième nuit",
+    "0Text": "L’ascension la plus douce.",
+    "1Text": "Ennemis plus forts. Flammes d’ombre dès l’étage 6. Score ×1,3",
+    "2Text": "Les ennemis débutent avec de la garde et frappent plus fort. Score ×1,65",
+    "3Text": "Le noir s’épaissit plus tôt. Score ×2"
+  },
+  "foe": {
+    "gnawer": "Rongeur",
+    "shellback": "Carapace",
+    "ragwing": "Loquaile",
+    "mirejaw": "Gueule de vase",
+    "briar": "Roncier",
+    "veil": "Voile",
+    "antlered": "Porte-bois",
+    "coil": "Chaîne lovée",
+    "sleeper": "Rongeur",
+    "youngjaw": "Gueule de vase",
+    "brood": "Petit",
+    "pup": "Rongeur",
+    "flit": "Loquaile",
+    "nighteater": "Nuit la Dévoreuse",
+    "nightbrood": "Nuit la Mère",
+    "nightveil": "Nuit le Voile"
+  },
+  "got": {
+    "polish": "Carte polie : {{name}}.",
+    "coins_one": "{{count}} pièce",
+    "coins_many": "{{count}} de pièces",
+    "coins_other": "{{count}} pièces",
+    "vial": "Tu as trouvé une fiole : {{name}}"
+  },
+  "over": {
+    "first": "La première lumière est allumée",
+    "firstLine": "Mais la tour monte bien plus haut.",
+    "second": "Plus haut, plus clair",
+    "secondLine": "Tu choisis maintenant ton chemin. Chaque ascension commence avec des cartes neuves.",
+    "third": "Tu connais le chemin",
+    "thirdLine": "La nuit attend tout en haut.",
+    "higher": "Aller plus haut",
+    "title": "Premier écran",
+    "again": "Gravir encore",
+    "won": "La grande lampe brûle",
+    "wonLine": "L’aube se répand le long de la tour.",
+    "lost": "La lanterne s’éteint",
+    "by": "Ta chute : {{foe}}. {{n}} dégâts, {{held}} parés.",
+    "floors": "Étages gravis : {{n}}",
+    "light": "Plus grand embrasement : {{n}}",
+    "top": "Sommet atteint",
+    "life": "Vie restante : {{n}}",
+    "quick_one": "En {{count}} tour",
+    "quick_many": "En {{count}} de tours",
+    "quick_other": "En {{count}} tours",
+    "newBest": "Ta meilleure ascension !",
+    "toBest": "À {{n}} points de ton record."
+  },
+  "day": {
+    "title": "La tour du jour",
+    "once": "Un essai par jour",
+    "climb": "Gravir la tour",
+    "done": "Aujourd’hui, tu as atteint {{score}} points.",
+    "yesterday": "En tête hier : {{name}}, {{score}}"
+  },
+  "week": {
+    "title": "Cette semaine",
+    "fresh": "Repart de zéro chaque lundi",
+    "together_one": "Ensemble, vous avez gravi {{count}} étage cette semaine.",
+    "together_many": "Ensemble, vous avez gravi {{count}} d’étages cette semaine.",
+    "together_other": "Ensemble, vous avez gravi {{count}} étages cette semaine."
+  },
+  "records": {
+    "title": "Tes ascensions",
+    "best": "Record",
+    "runs": "Ascensions",
+    "wins": "Au sommet",
+    "more": "Nom et records",
+    "nameless": "Ne pas montrer mon nom dans les classements",
+    "clear": "Effacer mes records",
+    "clearSure": "Appuie encore pour tout effacer"
+  },
+  "menu": {
+    "title": "Menu",
+    "sure": "Demander avant de finir un tour s’il reste des cartes jouables",
+    "leave": "Aller au premier écran",
+    "give": "Abandonner cette ascension",
+    "giveLine": "L’ascension s’arrête ici. Ton score est conservé.",
+    "giveUp": "Abandonner"
+  },
+  "help": {
+    "title": "Comment ça marche",
+    "lantern": "Chaque carte jouée allume une flamme de sa couleur. Quand toutes les places sont allumées, la lanterne s’embrase : le rouge brûle tous les ennemis, le bleu te protège, le doré fait piocher et donne de l’huile. Plus une suite d’une même couleur est longue, plus elle est forte."
+  }
+}

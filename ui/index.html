@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Glasswick</title>
+<link rel="stylesheet" href="./style.css">
+<body class="at-start no-oil no-end no-piles no-coins no-vials">
+<canvas id="stage" aria-hidden="true"></canvas>
+<main id="title" hidden></main>
+<section id="fight" hidden>
+  <div id="gives" aria-live="off"></div>
+  <div id="fighters"></div>
+  <div id="numbers" aria-hidden="true"></div>
+  <p id="hint" role="status"></p>
+  <div id="controls">
+    <button type="button" id="pot"><i></i><b id="oil-n">3</b></button>
+    <button type="button" id="draw" class="pile"><b id="draw-n">0</b></button>
+    <button type="button" id="spent" class="pile"><b id="spent-n">0</b></button>
+    <button type="button" id="end"><span></span></button>
+  </div>
+  <div id="strip" hidden></div>
+  <div id="hand"></div>
+  <i id="finger" hidden aria-hidden="true"></i>
+</section>
+<section id="panel" hidden></section>
+<header id="top" hidden>
+  <b id="floor"></b>
+  <span id="life"></span>
+  <span id="coins"><i></i><b>0</b></span>
+  <button type="button" id="keeps" hidden></button>
+  <span id="space"></span>
+  <span id="cut" hidden></span>
+  <span id="vials"></span>
+  <button type="button" id="menu"></button>
+</header>
+<div id="sheet" hidden></div>
+<p id="toast" role="status"></p>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

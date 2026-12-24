@@ -1,0 +1,476 @@
+{
+  "name": "Glasswick",
+  "tagline": "Beklim de toren die het licht verzwolg.",
+  "title": {
+    "climb": "Klimmen",
+    "go": "Verder klimmen",
+    "where": "Verdieping {{floor}} van {{all}} · {{hp}} leven",
+    "skip": "Ik ken dit soort spellen"
+  },
+  "sound": "Geluid",
+  "close": "Sluiten",
+  "back": "Terug",
+  "end": "Beurt klaar",
+  "endSure": "Druk nog eens om te beëindigen",
+  "you": "Jij",
+  "nameless": "Iemand",
+  "cut": "De server is niet bereikbaar. We proberen het opnieuw.",
+  "waiting": "Wachten op de server.",
+  "lost_one": "{{count}} zet van hier is teruggedraaid: je speelde elders verder.",
+  "lost_other": "{{count}} zetten van hier zijn teruggedraaid: je speelde elders verder.",
+  "changed": "De toren is veranderd. Je klim eindigde met {{score}} punten.",
+  "elsewhere": {
+    "title": "Je speelt elders",
+    "line": "Deze klim staat open op een ander scherm.",
+    "here": "Hier spelen"
+  },
+  "rekindled": "De lantaarn vat weer vlam. Je staat op met de helft van je leven.",
+  "floor": {
+    "of": "{{n}}/{{all}}"
+  },
+  "color": {
+    "r": "rode",
+    "s": "blauwe",
+    "a": "gouden",
+    "p": "witte"
+  },
+  "press": "Sleep de kaart omhoog of druk nog eens om die te spelen.",
+  "lamp": {
+    "r": "Rode vlammen: {{n}} schade aan alle vijanden.",
+    "rWhole": "Laait alles op, dan verzwakt het hen: ze slaan een kwart zachter.",
+    "s": "Blauwe vlammen: {{n}} dekking.",
+    "sWhole": "Laait alles op, dan krijgen alle vijanden ook 22 schade.",
+    "a": "Gouden vlammen: {{n}} kaarten extra.",
+    "aWhole": "Laait alles op, dan brengt het ook meer olie."
+  },
+  "oil_one": "{{count}} olie",
+  "oil_other": "{{count}} olie",
+  "pot": "Olie",
+  "pile": {
+    "draw": "Trekstapel",
+    "spent": "Gebruikte kaarten"
+  },
+  "deck": {
+    "title_one": "Je stapel · {{count}} kaart",
+    "title_other": "Je stapel · {{count}} kaarten",
+    "see_one": "Bekijk je stapel ({{count}} kaart)",
+    "see_other": "Bekijk je stapel ({{count}} kaarten)",
+    "line": "Tik op een kaart om die te lezen."
+  },
+  "hint": {
+    "drag": "Sleep een kaart op het beest.",
+    "guard": "Het gaat {{n}} schade doen. Blauw weert dat af.",
+    "lantern": "Elke kaart wordt een vlam. Bij vier laait de lantaarn op!",
+    "charge": "Het haalt diep adem. Straks komt een zware slag.",
+    "oil": "Kaarten kosten olie. Elke beurt drie druppels.",
+    "end": "Olie op? Beëindig je beurt. Er komen nieuwe kaarten.",
+    "join": "Gelijke kleuren bijeen branden veel feller.",
+    "two": "Kaarten van twee ontsteken twee vlammen.",
+    "gold": "Een gouden kaart. Goud kost weinig en trekt meer.",
+    "white": "Wit neemt de kleur ernaast aan.",
+    "shade": "Een schaduwvlam doet niets en scheidt je kleuren.",
+    "half": "Het slokte je vlammen op! Nu komt zijn zwaarste slag.",
+    "thorns": "Doornen: je treffers doen ook jou pijn.",
+    "dimmed": "Zwakte: je slaat een kwart zachter.",
+    "foeguard": "Het blauwe schild vangt je slagen op.",
+    "might": "Het verzamelt kracht. Elke slag wordt zwaarder.",
+    "wound": "Gewonde vijanden lijden meer per treffer.",
+    "vial": "Tik op een flesje. Het kost geen olie.",
+    "dark": "Het donker verdiept. Vijanden worden sterker."
+  },
+  "sign": {
+    "guard": "Dekking vangt slagen eerst op. Die van jou verdwijnt als je volgende beurt begint.",
+    "oil": "Met olie betaal je kaarten. Je krijgt drie druppels per beurt; wat overblijft, gaat verloren.",
+    "might": "Kracht komt bij elke treffer.",
+    "wound": "Wond komt bij elke treffer op deze vijand. Elke beurt geneest een derde.",
+    "dim": "Zwakte: treffers zijn zoveel beurten lang een kwart zwakker.",
+    "thorns": "Doornen: elke treffer met een kaart doet jou zoveel schade.",
+    "sun": "Telkens als de lantaarn oplaait, lijden alle vijanden ook zoveel schade.",
+    "halo": "Telkens als de lantaarn oplaait, krijg je ook zoveel dekking.",
+    "eye": "Zoveel kaarten trek je elke beurt extra.",
+    "white": "Een witte vlam neemt de kleur aan van de vlam ernaast.",
+    "shade": "Een schaduwvlam vult een plek en scheidt de kleuren.",
+    "charge": "Diepe adem: volgende beurt komt een heel zware slag."
+  },
+  "plan": {
+    "is": "Wat het gaat doen",
+    "hit": "Het gaat {{n}} schade doen.",
+    "hits": "Het gaat {{n}} schade doen, {{times}} keer.",
+    "guard": "Het gaat zich dekken.",
+    "might": "Het gaat kracht verzamelen.",
+    "dim": "Het gaat jou verzwakken.",
+    "thorns": "Het krijgt doornen.",
+    "shade": "Het zet een schaduwvlam in je lantaarn.",
+    "charge": "Het haalt diep adem: daarna komt een heel zware slag.",
+    "call": "Het roept zijn jongen.",
+    "none": "Het slaapt."
+  },
+  "do": {
+    "hit": "Doe {{n}} schade.",
+    "hitTimes": "Doe {{n}} schade, {{times}} keer.",
+    "hitAll": "Doe {{n}} schade aan alle vijanden.",
+    "hitAllTimes": "Doe {{n}} schade aan alle vijanden, {{times}} keer.",
+    "again": "Als de lantaarn deze beurt oplaaide, doe {{n}} schade extra.",
+    "hitwounds": "Doe {{n}} schade, en {{a}} extra voor elke wond.",
+    "hitlights": "Doe {{n}} schade, en {{a}} extra voor elke {{color}} vlam.",
+    "guard": "{{n}} dekking.",
+    "guardlights": "{{n}} dekking, en {{a}} extra voor elke {{color}} vlam.",
+    "snuff": "Doof de laatste vlam.",
+    "white": "De laatste vlam wordt wit en neemt de kleur ernaast aan.",
+    "cleanse": "Schaduwvlammen worden blauw.",
+    "now": "De lantaarn laait nu op.",
+    "draw_one": "Trek {{count}} kaart.",
+    "draw_other": "Trek {{count}} kaarten.",
+    "oil": "Krijg {{n}} olie.",
+    "might": "Krijg {{n}} kracht.",
+    "heal": "Genees {{n}}.",
+    "wound": "Wond {{n}}.",
+    "woundAll": "Wond {{n}} voor alle vijanden.",
+    "dim": "Zwakte {{count}}.",
+    "dimAll": "Zwakte {{count}} voor alle vijanden.",
+    "add": "Ontsteek nog een {{color}} vlam.",
+    "copy": "Ontsteek nog een vlam zoals de laatste.",
+    "fill": "Vul de lantaarn met gouden vlammen.",
+    "mightAlways": "Het hele gevecht lang {{n}} kracht extra.",
+    "sunAlways": "Het hele gevecht lang: laait de lantaarn op, dan ook {{n}} schade aan alle vijanden.",
+    "haloAlways": "Het hele gevecht lang: laait de lantaarn op, dan ook {{n}} dekking.",
+    "eyeAlways_one": "Trek het hele gevecht lang elke beurt {{count}} kaart extra.",
+    "eyeAlways_other": "Trek het hele gevecht lang elke beurt {{count}} kaarten extra."
+  },
+  "card": {
+    "lights_one": "Ontsteekt {{count}} vlam.",
+    "lights_other": "Ontsteekt {{count}} vlammen.",
+    "once": "Eén keer per gevecht.",
+    "slash": "Houw",
+    "ward": "Afweer",
+    "notch": "Kerf",
+    "breath": "Adem",
+    "sweep": "Zwaai",
+    "flurry": "Vlaag",
+    "heavyblow": "Zware slag",
+    "spark": "Vonk",
+    "longflame": "Lange vlam",
+    "afterglow": "Nagloed",
+    "reddawn": "Rode dageraad",
+    "backdraft": "Steekvlam",
+    "reopen": "Oude wond",
+    "kindle": "Aansteken",
+    "emberrain": "Vonkenregen",
+    "fallingstar": "Vallende ster",
+    "quickguard": "Snelle dekking",
+    "irondoor": "IJzeren deur",
+    "mist": "Koude mist",
+    "deepwell": "Diepe put",
+    "bluehour": "Blauw uur",
+    "pinchout": "Lont doven",
+    "shadowfeast": "Drink donker",
+    "rime": "Rijp",
+    "moonwater": "Maanwater",
+    "hightide": "Hoog water",
+    "oildrop": "Laatste drup",
+    "bleach": "Bleken",
+    "mark": "Merkteken",
+    "whiteflame": "Witte vlam",
+    "echo": "Echo",
+    "wardrum": "Krijgstrom",
+    "clearsight": "Heldere blik",
+    "halo": "Halo",
+    "sunfire": "Zonnevuur",
+    "highnoon": "Volle middag"
+  },
+  "vial": {
+    "drink": "Gebruiken",
+    "aim": "Tik op een vijand.",
+    "fire": "Vuur in een fles",
+    "fireText": "Doe 18 schade aan één vijand.",
+    "stone": "Steenstof",
+    "stoneText": "14 dekking.",
+    "oil": "Lampolie",
+    "oilText": "Krijg 2 olie.",
+    "sight": "Scherp oog",
+    "sightText": "Trek 3 kaarten.",
+    "mend": "Nieuwe huid",
+    "mendText": "Genees 12.",
+    "white": "Witte geest",
+    "whiteText": "Ontsteek twee witte vlammen. Ze nemen de kleur ernaast aan."
+  },
+  "keeps": "Aandenkens",
+  "keep": {
+    "title": "Neem één aandenken",
+    "whetstone": {
+      "name": "Wetsteen",
+      "text": "Begin elk gevecht met 1 kracht."
+    },
+    "bluecloak": {
+      "name": "Blauwe mantel",
+      "text": "Begin elk gevecht met 8 dekking."
+    },
+    "longwick": {
+      "name": "Lange lont",
+      "text": "In de eerste beurt van een gevecht 1 olie en 1 kaart extra."
+    },
+    "smalllantern": {
+      "name": "Kleine lantaarn",
+      "text": "De lantaarn draagt drie vlammen. Drie aaneen branden als vier."
+    },
+    "greatlantern": {
+      "name": "Grote lantaarn",
+      "text": "De lantaarn draagt vijf vlammen en begint elk gevecht met twee witte."
+    },
+    "ruby": {
+      "name": "Rood glas",
+      "text": "Twee of meer rode vlammen aaneen branden alsof er één meer is."
+    },
+    "sapphire": {
+      "name": "Blauw glas",
+      "text": "Twee of meer blauwe vlammen aaneen branden alsof er één meer is."
+    },
+    "amber": {
+      "name": "Gouden glas",
+      "text": "Twee of meer gouden vlammen aaneen branden alsof er één meer is."
+    },
+    "bread": {
+      "name": "Donker brood",
+      "text": "Genees 5 na elk gevecht."
+    },
+    "needle": {
+      "name": "Hete naald",
+      "text": "Als rood oplaait, wond 2 voor alle vijanden. Een gewonde vijand lijdt meer bij elke treffer."
+    },
+    "bell": {
+      "name": "Gebarsten klok",
+      "text": "De eerste keer oplaaien in elke beurt geeft 4 dekking."
+    },
+    "whitewax": {
+      "name": "Witte was",
+      "text": "Begin elk gevecht met één witte vlam. Die neemt de kleur ernaast aan."
+    }
+  },
+  "place": {
+    "fight": "Gevecht",
+    "elite": "Sterke vijand",
+    "event": "Iets vreemds",
+    "shop": "Winkel",
+    "chest": "Schat",
+    "rest": "Rustplaats",
+    "boss": "De nacht"
+  },
+  "map": {
+    "first": "Kies waar je heen gaat.",
+    "next": "Waarheen nu?",
+    "only": "Naar boven."
+  },
+  "cards": {
+    "title": "Neem één kaart",
+    "line": "Tik op een kaart om die te lezen.",
+    "take": "Nemen",
+    "none": "Geen nemen",
+    "have_one": "Je hebt {{count}} {{color}} kaart.",
+    "have_other": "Je hebt {{count}} {{color}} kaarten."
+  },
+  "choose": {
+    "polish": "Polijsten",
+    "polishLine": "Een gepolijste kaart blijft voorgoed sterker.",
+    "cut": "Verwijderen",
+    "cutLine": "Met minder kaarten komen de goede eerder terug.",
+    "copy": "Kopiëren",
+    "copyLine": "Je krijgt nog zo’n kaart."
+  },
+  "rest": {
+    "title": "Een stille hoek",
+    "heal": "Rusten",
+    "healText": "Genees {{n}}. Je hebt {{hp}} van {{most}}.",
+    "polish": "Kaart polijsten",
+    "polishText": "Maak één kaart voorgoed sterker.",
+    "bank": "Gloed bewaren",
+    "bankText": "Genees {{n}} en begin het volgende gevecht met twee witte vlammen."
+  },
+  "shop": {
+    "title": "De kaarsenkraam",
+    "line": "Tik op een kaart om die te lezen.",
+    "buy": "Koop voor {{n}}",
+    "cut": "Kaart verwijderen",
+    "cutText": "Haal één kaart uit je stapel.",
+    "leave": "Verder gaan"
+  },
+  "event": {
+    "well": {
+      "name": "De put",
+      "line": "Ver beneden glinstert iets.",
+      "0": "Afdalen",
+      "0Text": "Verlies 9 leven. Kies één van drie aandenkens.",
+      "1": "Drinken",
+      "1Text": "Genees 14.",
+      "2": "Voorbijlopen",
+      "2Text": "Er gebeurt niets."
+    },
+    "statue": {
+      "name": "Het blinde beeld",
+      "line": "De handen zijn open.",
+      "0": "Leg een kaart in de handen",
+      "0Text": "Verwijder één kaart uit je stapel.",
+      "1": "Neem de munten aan de voeten",
+      "1Text": "Krijg 30 munten."
+    },
+    "forge": {
+      "name": "De koude smidse",
+      "line": "Eén kool gloeit nog.",
+      "0": "Werk met zorg",
+      "0Text": "Kies één kaart om te polijsten.",
+      "1": "Blaas het vuur hoog op",
+      "1Text": "Verlies 8 leven. Twee willekeurige kaarten worden gepolijst."
+    },
+    "peddler": {
+      "name": "De marskramer",
+      "line": "Er hangen maskers aan het pak.",
+      "0": "Geef een jaar weg",
+      "0Text": "Je volle leven daalt met 6. Kies één van drie zeldzame kaarten.",
+      "1": "Draag het pak een eindje",
+      "1Text": "Krijg 25 munten."
+    },
+    "travellers": {
+      "name": "Reizigers bij een vuur",
+      "line": "Ze maken plaats voor je.",
+      "0": "Eet met hen mee",
+      "0Text": "Je volle leven stijgt met 6.",
+      "1": "Vraag om medicijn",
+      "1Text": "Krijg 2 flesjes."
+    },
+    "mirror": {
+      "name": "De gebroken spiegel",
+      "line": "Je lantaarn kijkt terug.",
+      "0": "Houd een kaart omhoog",
+      "0Text": "Kopieer één kaart uit je stapel.",
+      "1": "Kijk in je eigen ogen",
+      "1Text": "Genees 8."
+    }
+  },
+  "twist": {
+    "title": "Hoe ga je klimmen?",
+    "line": "Kies er één. Het geldt de hele klim.",
+    "gift": {
+      "name": "Een geschenk",
+      "text": "Begin met een aandenken."
+    },
+    "small": {
+      "name": "Kleine lantaarn",
+      "text": "Deze draagt drie vlammen, en drie aaneen branden als vier."
+    },
+    "great": {
+      "name": "Grote lantaarn",
+      "text": "Deze draagt vijf vlammen en begint met twee witte."
+    },
+    "shaded": {
+      "name": "Roet",
+      "text": "Elk gevecht begint met een schaduwvlam. Vijanden hebben een tiende minder leven."
+    },
+    "thin": {
+      "name": "Dun leven",
+      "text": "Je hebt hoogstens 42 leven en geneest 8 na elk gevecht."
+    },
+    "bright": {
+      "name": "Heldere nacht",
+      "text": "Rood en blauw laaien anderhalf keer zo sterk op. Vijanden doen 2 schade meer."
+    },
+    "mixed": {
+      "name": "Vreemde hand",
+      "text": "Vier van je eerste kaarten zijn andere. Je hebt hoogstens 46 leven."
+    },
+    "cold": {
+      "name": "Koude haarden",
+      "text": "Er is geen rust. In plaats daarvan ligt er een aandenken."
+    }
+  },
+  "night": {
+    "0": "Eerste nacht",
+    "1": "Tweede nacht",
+    "2": "Derde nacht",
+    "3": "Vierde nacht",
+    "0Text": "De zachtste klim.",
+    "1Text": "Sterkere vijanden. Schaduwvlammen vanaf verdieping 6. Score ×1,3",
+    "2Text": "Vijanden beginnen met dekking en slaan harder. Score ×1,65",
+    "3Text": "Het donker verdiept eerder. Score ×2"
+  },
+  "foe": {
+    "gnawer": "Knager",
+    "shellback": "Schildrug",
+    "ragwing": "Lompenvleugel",
+    "mirejaw": "Moerasmuil",
+    "briar": "Doornstruik",
+    "veil": "Sluier",
+    "antlered": "Geweidrager",
+    "coil": "Kettingkluwen",
+    "sleeper": "Knager",
+    "youngjaw": "Moerasmuil",
+    "brood": "Broedsel",
+    "pup": "Knager",
+    "flit": "Lompenvleugel",
+    "nighteater": "Nacht de Verslinder",
+    "nightbrood": "Nacht de Moeder",
+    "nightveil": "Nacht de Sluier"
+  },
+  "got": {
+    "polish": "Kaart gepolijst: {{name}}.",
+    "coins_one": "{{count}} munt",
+    "coins_other": "{{count}} munten",
+    "vial": "Je vond een flesje: {{name}}"
+  },
+  "over": {
+    "first": "Het eerste licht brandt",
+    "firstLine": "Maar de toren reikt veel hoger.",
+    "second": "Hoger en helderder",
+    "secondLine": "Nu kies je je eigen weg omhoog. Elke klim begint met nieuwe kaarten.",
+    "third": "Je kent de weg",
+    "thirdLine": "Helemaal boven wacht de nacht.",
+    "higher": "Hoger klimmen",
+    "title": "Eerste scherm",
+    "again": "Opnieuw klimmen",
+    "won": "De grote lamp brandt",
+    "wonLine": "De dageraad daalt langs de toren neer.",
+    "lost": "De lantaarn dooft",
+    "by": "{{foe}} velde je: {{n}} schade, {{held}} afgeweerd.",
+    "floors": "Verdiepingen beklommen: {{n}}",
+    "light": "Felst opgelaaid: {{n}}",
+    "top": "De top bereikt",
+    "life": "Leven over: {{n}}",
+    "quick_one": "In {{count}} beurt",
+    "quick_other": "In {{count}} beurten",
+    "newBest": "Je beste klim tot nu toe!",
+    "toBest": "Nog {{n}} punten tot je record."
+  },
+  "day": {
+    "title": "Toren van de dag",
+    "once": "Eén poging per dag",
+    "climb": "Toren beklimmen",
+    "done": "Vandaag haalde je {{score}} punten.",
+    "yesterday": "Gisteren bovenaan: {{name}}, {{score}}"
+  },
+  "week": {
+    "title": "Deze week",
+    "fresh": "Begint elke maandag opnieuw",
+    "together_one": "Samen beklommen jullie deze week {{count}} verdieping.",
+    "together_other": "Samen beklommen jullie deze week {{count}} verdiepingen."
+  },
+  "records": {
+    "title": "Jouw beklimmingen",
+    "best": "Record",
+    "runs": "Beklimmingen",
+    "wins": "Top bereikt",
+    "more": "Naam en records",
+    "nameless": "Laat mijn naam weg uit de ranglijsten",
+    "clear": "Mijn records wissen",
+    "clearSure": "Druk nog eens om ze allemaal te wissen"
+  },
+  "menu": {
+    "title": "Menu",
+    "sure": "Vraag het eerst als ik een beurt beëindig met speelbare kaarten",
+    "leave": "Naar het eerste scherm",
+    "give": "Deze klim opgeven",
+    "giveLine": "De klim eindigt hier. Je score tot nu toe blijft bewaard.",
+    "giveUp": "Opgeven"
+  },
+  "help": {
+    "title": "Hoe het werkt",
+    "lantern": "Elke kaart die je speelt, ontsteekt een vlam in de eigen kleur. Branden alle plekken, dan laait de lantaarn op: rood verbrandt alle vijanden, blauw dekt je, goud trekt kaarten en geeft olie. Hoe langer een rij van één kleur, hoe sterker."
+  }
+}

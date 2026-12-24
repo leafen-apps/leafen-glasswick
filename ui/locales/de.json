@@ -1,0 +1,476 @@
+{
+  "name": "Glasswick",
+  "tagline": "Steig auf den Turm, der das Licht verschlang.",
+  "title": {
+    "climb": "Aufsteigen",
+    "go": "Weitersteigen",
+    "where": "Stockwerk {{floor}} von {{all}} · {{hp}} Leben",
+    "skip": "Ich kenne solche Spiele"
+  },
+  "sound": "Ton",
+  "close": "Schließen",
+  "back": "Zurück",
+  "end": "Zug beenden",
+  "endSure": "Zum Beenden noch einmal drücken",
+  "you": "Du",
+  "nameless": "Jemand",
+  "cut": "Der Server ist nicht erreichbar. Neuer Versuch läuft.",
+  "waiting": "Warten auf den Server.",
+  "lost_one": "{{count}} Zug von hier wurde zurückgenommen: Du hast anderswo weitergespielt.",
+  "lost_other": "{{count}} Züge von hier wurden zurückgenommen: Du hast anderswo weitergespielt.",
+  "changed": "Der Turm hat sich verändert. Dein Aufstieg endete mit {{score}} Punkten.",
+  "elsewhere": {
+    "title": "Du spielst gerade anderswo",
+    "line": "Dieser Aufstieg ist auf einem anderen Bildschirm offen.",
+    "here": "Hier spielen"
+  },
+  "rekindled": "Die Laterne fängt wieder Feuer. Du stehst mit halbem Leben auf.",
+  "floor": {
+    "of": "{{n}}/{{all}}"
+  },
+  "color": {
+    "r": "Rot",
+    "s": "Blau",
+    "a": "Gold",
+    "p": "Weiß"
+  },
+  "press": "Zieh sie nach oben oder drück sie noch einmal, um sie zu spielen.",
+  "lamp": {
+    "r": "Rote Flammen: {{n}} Schaden an allen Feinden.",
+    "rWhole": "Volles Auflodern schwächt sie: Sie treffen ein Viertel schwächer.",
+    "s": "Blaue Flammen: {{n}} Schutz.",
+    "sWhole": "Volles Auflodern macht auch 22 Schaden an allen Feinden.",
+    "a": "Goldene Flammen: {{n}} Karten mehr.",
+    "aWhole": "Volles Auflodern bringt auch mehr Öl."
+  },
+  "oil_one": "{{count}} Öl",
+  "oil_other": "{{count}} Öl",
+  "pot": "Öl",
+  "pile": {
+    "draw": "Nachziehstapel",
+    "spent": "Gespielte Karten"
+  },
+  "deck": {
+    "title_one": "Dein Deck · {{count}} Karte",
+    "title_other": "Dein Deck · {{count}} Karten",
+    "see_one": "Dein Deck ansehen ({{count}} Karte)",
+    "see_other": "Dein Deck ansehen ({{count}} Karten)",
+    "line": "Tippe auf eine Karte, um sie zu lesen."
+  },
+  "hint": {
+    "drag": "Zieh eine Karte aufs Biest.",
+    "guard": "Gleich {{n}} Schaden. Blaue Karten schützen.",
+    "lantern": "Jede Karte wird zur Flamme. Bei vier lodert die Laterne auf!",
+    "charge": "Es holt tief Luft. Bald folgt ein schwerer Hieb.",
+    "oil": "Karten kosten Öl. Du hast drei Tropfen pro Zug.",
+    "end": "Kein Öl mehr? Beende den Zug. Dann ziehst du neu.",
+    "join": "Gleiche Farben vereint brennen viel stärker.",
+    "two": "Karten für zwei Öl geben zwei Flammen.",
+    "gold": "Gold ist da. Es kostet wenig und zieht Karten.",
+    "white": "Weiß nimmt die Farbe daneben an.",
+    "shade": "Schattenflammen tun nichts und trennen Farben.",
+    "half": "Es fraß deine Flammen! Nun kommt sein größter Hieb.",
+    "thorns": "Dornen: Deine Treffer verletzen auch dich.",
+    "dimmed": "Schwäche: Du triffst ein Viertel schwächer.",
+    "foeguard": "Der blaue Schild fängt Treffer ab.",
+    "might": "Es sammelt Kraft. Jeder Treffer wird stärker.",
+    "wound": "Verwundete Feinde trifft alles härter.",
+    "vial": "Fläschchen antippen. Kostet kein Öl.",
+    "dark": "Das Dunkel wird tiefer. Feinde werden stärker."
+  },
+  "sign": {
+    "guard": "Schutz fängt Treffer zuerst ab. Deiner vergeht, wenn dein nächster Zug beginnt.",
+    "oil": "Mit Öl bezahlst du Karten. Du bekommst drei Tropfen pro Zug; was übrig bleibt, ist verloren.",
+    "might": "Kraft kommt zu jedem Treffer hinzu.",
+    "wound": "Wunde kommt zu jedem Treffer gegen diesen Feind hinzu. Ein Drittel heilt pro Zug.",
+    "dim": "Schwäche: So viele Züge lang sind Treffer ein Viertel schwächer.",
+    "thorns": "Dornen: Jeder Kartentreffer verletzt dich um so viel.",
+    "sun": "Jedes Auflodern verbrennt auch alle Feinde um so viel.",
+    "halo": "Jedes Auflodern gibt auch so viel Schutz.",
+    "eye": "So viele Karten ziehst du pro Zug mehr.",
+    "white": "Eine weiße Flamme nimmt die Farbe der Flamme daneben an.",
+    "shade": "Eine Schattenflamme füllt einen Platz und trennt die Farben.",
+    "charge": "Tiefer Atemzug: Nächsten Zug kommt ein sehr schwerer Hieb."
+  },
+  "plan": {
+    "is": "Was es vorhat",
+    "hit": "Es macht {{n}} Schaden.",
+    "hits": "Es macht {{n}} Schaden, {{times}}-mal.",
+    "guard": "Es schützt sich.",
+    "might": "Es sammelt Kraft.",
+    "dim": "Es schwächt dich.",
+    "thorns": "Ihm wachsen Dornen.",
+    "shade": "Es setzt eine Schattenflamme in deine Laterne.",
+    "charge": "Es holt tief Luft: Danach kommt ein sehr schwerer Hieb.",
+    "call": "Es ruft seine Jungen.",
+    "none": "Es schläft."
+  },
+  "do": {
+    "hit": "{{n}} Schaden.",
+    "hitTimes": "{{n}} Schaden, {{times}}-mal.",
+    "hitAll": "{{n}} Schaden an allen Feinden.",
+    "hitAllTimes": "{{n}} Schaden an allen Feinden, {{times}}-mal.",
+    "again": "Ist die Laterne in diesem Zug aufgelodert, {{n}} Schaden mehr.",
+    "hitwounds": "{{n}} Schaden und {{a}} mehr für jede Wunde.",
+    "hitlights": "{{n}} Schaden und {{a}} mehr für jede Flamme in {{color}}.",
+    "guard": "{{n}} Schutz.",
+    "guardlights": "{{n}} Schutz und {{a}} mehr für jede Flamme in {{color}}.",
+    "snuff": "Lösche die letzte Flamme.",
+    "white": "Die letzte Flamme wird weiß und nimmt die Farbe daneben an.",
+    "cleanse": "Schattenflammen werden blau.",
+    "now": "Die Laterne lodert sofort auf.",
+    "draw_one": "Zieh {{count}} Karte.",
+    "draw_other": "Zieh {{count}} Karten.",
+    "oil": "{{n}} Öl dazu.",
+    "might": "{{n}} Kraft dazu.",
+    "heal": "Heile {{n}}.",
+    "wound": "Wunde {{n}}.",
+    "woundAll": "Wunde {{n}} für alle Feinde.",
+    "dim": "Schwäche {{count}}.",
+    "dimAll": "Schwäche {{count}} für alle Feinde.",
+    "add": "Entzünde noch eine Flamme in {{color}}.",
+    "copy": "Entzünde noch eine Flamme wie die letzte.",
+    "fill": "Fülle die Laterne mit goldenen Flammen.",
+    "mightAlways": "Den ganzen Kampf lang {{n}} Kraft mehr.",
+    "sunAlways": "Den ganzen Kampf lang macht jedes Auflodern auch {{n}} Schaden an allen Feinden.",
+    "haloAlways": "Den ganzen Kampf lang gibt jedes Auflodern auch {{n}} Schutz.",
+    "eyeAlways_one": "Den ganzen Kampf lang ziehst du pro Zug {{count}} Karte mehr.",
+    "eyeAlways_other": "Den ganzen Kampf lang ziehst du pro Zug {{count}} Karten mehr."
+  },
+  "card": {
+    "lights_one": "Entzündet {{count}} Flamme.",
+    "lights_other": "Entzündet {{count}} Flammen.",
+    "once": "Einmal pro Kampf.",
+    "slash": "Hieb",
+    "ward": "Abwehr",
+    "notch": "Kerbe",
+    "breath": "Atemzug",
+    "sweep": "Rundhieb",
+    "flurry": "Klingenwirbel",
+    "heavyblow": "Wuchthieb",
+    "spark": "Funke",
+    "longflame": "Lange Flamme",
+    "afterglow": "Nachglühen",
+    "reddawn": "Morgenrot",
+    "backdraft": "Stichflamme",
+    "reopen": "Alte Wunde",
+    "kindle": "Entfachen",
+    "emberrain": "Glutregen",
+    "fallingstar": "Sternschnuppe",
+    "quickguard": "Rascher Schutz",
+    "irondoor": "Eisentor",
+    "mist": "Kalter Nebel",
+    "deepwell": "Tiefer Brunnen",
+    "bluehour": "Blaue Stunde",
+    "pinchout": "Docht löschen",
+    "shadowfeast": "Dunkeltrunk",
+    "rime": "Raureif",
+    "moonwater": "Mondwasser",
+    "hightide": "Flut",
+    "oildrop": "Letzter Rest",
+    "bleach": "Bleichen",
+    "mark": "Mal",
+    "whiteflame": "Weiße Flamme",
+    "echo": "Echo",
+    "wardrum": "Kriegstrommel",
+    "clearsight": "Klarer Blick",
+    "halo": "Lichthof",
+    "sunfire": "Sonnenfeuer",
+    "highnoon": "Hoher Mittag"
+  },
+  "vial": {
+    "drink": "Benutzen",
+    "aim": "Tippe auf einen Feind.",
+    "fire": "Feuer im Glas",
+    "fireText": "18 Schaden an einem Feind.",
+    "stone": "Steinstaub",
+    "stoneText": "14 Schutz.",
+    "oil": "Lampenöl",
+    "oilText": "2 Öl dazu.",
+    "sight": "Scharfes Auge",
+    "sightText": "Zieh 3 Karten.",
+    "mend": "Neue Haut",
+    "mendText": "Heile 12.",
+    "white": "Weißer Geist",
+    "whiteText": "Entzünde zwei weiße Flammen. Sie nehmen die Farbe daneben an."
+  },
+  "keeps": "Andenken",
+  "keep": {
+    "title": "Nimm ein Andenken",
+    "whetstone": {
+      "name": "Wetzstein",
+      "text": "Beginne jeden Kampf mit 1 Kraft."
+    },
+    "bluecloak": {
+      "name": "Blauer Umhang",
+      "text": "Beginne jeden Kampf mit 8 Schutz."
+    },
+    "longwick": {
+      "name": "Langer Docht",
+      "text": "Im ersten Zug eines Kampfes 1 Öl und 1 Karte mehr."
+    },
+    "smalllantern": {
+      "name": "Kleine Laterne",
+      "text": "Die Laterne fasst drei Flammen. Drei verbundene brennen wie vier."
+    },
+    "greatlantern": {
+      "name": "Große Laterne",
+      "text": "Die Laterne fasst fünf Flammen und beginnt jeden Kampf mit zwei weißen."
+    },
+    "ruby": {
+      "name": "Rotes Glas",
+      "text": "Zwei oder mehr verbundene rote Flammen brennen, als wäre es eine mehr."
+    },
+    "sapphire": {
+      "name": "Blaues Glas",
+      "text": "Zwei oder mehr verbundene blaue Flammen brennen, als wäre es eine mehr."
+    },
+    "amber": {
+      "name": "Goldenes Glas",
+      "text": "Zwei oder mehr verbundene goldene Flammen brennen, als wäre es eine mehr."
+    },
+    "bread": {
+      "name": "Dunkles Brot",
+      "text": "Heile 5 nach jedem Kampf."
+    },
+    "needle": {
+      "name": "Heiße Nadel",
+      "text": "Wenn Rot auflodert, Wunde 2 für alle Feinde. Ein verwundeter Feind leidet mehr bei jedem Treffer."
+    },
+    "bell": {
+      "name": "Gesprungene Glocke",
+      "text": "Das erste Auflodern jedes Zuges gibt 4 Schutz."
+    },
+    "whitewax": {
+      "name": "Weißes Wachs",
+      "text": "Beginne jeden Kampf mit einer weißen Flamme. Sie nimmt die Farbe daneben an."
+    }
+  },
+  "place": {
+    "fight": "Kampf",
+    "elite": "Starker Feind",
+    "event": "Etwas Seltsames",
+    "shop": "Laden",
+    "chest": "Schatz",
+    "rest": "Rastplatz",
+    "boss": "Die Nacht"
+  },
+  "map": {
+    "first": "Wähle deinen Weg.",
+    "next": "Wohin als Nächstes?",
+    "only": "Weiter hinauf."
+  },
+  "cards": {
+    "title": "Nimm eine Karte",
+    "line": "Tippe auf eine Karte, um sie zu lesen.",
+    "take": "Nehmen",
+    "none": "Keine nehmen",
+    "have_one": "Du hast {{count}} Karte in {{color}}.",
+    "have_other": "Du hast {{count}} Karten in {{color}}."
+  },
+  "choose": {
+    "polish": "Polieren",
+    "polishLine": "Eine polierte Karte bleibt für immer stärker.",
+    "cut": "Entfernen",
+    "cutLine": "Mit weniger Karten kommen die guten früher wieder.",
+    "copy": "Kopieren",
+    "copyLine": "Du bekommst die gleiche Karte noch einmal."
+  },
+  "rest": {
+    "title": "Eine stille Ecke",
+    "heal": "Ausruhen",
+    "healText": "Heile {{n}}. Du hast {{hp}} von {{most}}.",
+    "polish": "Karte polieren",
+    "polishText": "Mach eine Karte für immer stärker.",
+    "bank": "Glut bewahren",
+    "bankText": "Heile {{n}} und beginne den nächsten Kampf mit zwei weißen Flammen."
+  },
+  "shop": {
+    "title": "Die Kerzenbude",
+    "line": "Tippe auf eine Karte, um sie zu lesen.",
+    "buy": "Für {{n}} kaufen",
+    "cut": "Karte entfernen",
+    "cutText": "Nimm eine Karte aus deinem Deck.",
+    "leave": "Weitergehen"
+  },
+  "event": {
+    "well": {
+      "name": "Der Brunnen",
+      "line": "Tief unten glitzert etwas.",
+      "0": "Hinabsteigen",
+      "0Text": "Verliere 9 Leben. Wähle eines von drei Andenken.",
+      "1": "Trinken",
+      "1Text": "Heile 14.",
+      "2": "Vorbeigehen",
+      "2Text": "Nichts geschieht."
+    },
+    "statue": {
+      "name": "Die blinde Statue",
+      "line": "Ihre Hände sind offen.",
+      "0": "Eine Karte in ihre Hände legen",
+      "0Text": "Entferne eine Karte aus deinem Deck.",
+      "1": "Die Münzen zu ihren Füßen nehmen",
+      "1Text": "Du bekommst 30 Münzen."
+    },
+    "forge": {
+      "name": "Die kalte Schmiede",
+      "line": "Eine Kohle glüht noch.",
+      "0": "Mit Sorgfalt arbeiten",
+      "0Text": "Wähle eine Karte zum Polieren.",
+      "1": "Das Feuer hoch anfachen",
+      "1Text": "Verliere 8 Leben. Zwei zufällige Karten werden poliert."
+    },
+    "peddler": {
+      "name": "Der Hausierer",
+      "line": "Masken hängen an seinem Bündel.",
+      "0": "Ein Jahr hergeben",
+      "0Text": "Dein volles Leben sinkt um 6. Wähle eine von drei seltenen Karten.",
+      "1": "Das Bündel ein Stück tragen",
+      "1Text": "Du bekommst 25 Münzen."
+    },
+    "travellers": {
+      "name": "Reisende am Feuer",
+      "line": "Sie rücken für dich zusammen.",
+      "0": "Mit ihnen essen",
+      "0Text": "Dein volles Leben steigt um 6.",
+      "1": "Um Arznei bitten",
+      "1Text": "Du bekommst 2 Fläschchen."
+    },
+    "mirror": {
+      "name": "Der zerbrochene Spiegel",
+      "line": "Deine Laterne blickt zurück.",
+      "0": "Eine Karte hochhalten",
+      "0Text": "Kopiere eine Karte aus deinem Deck.",
+      "1": "Dir selbst in die Augen sehen",
+      "1Text": "Heile 8."
+    }
+  },
+  "twist": {
+    "title": "Wie willst du aufsteigen?",
+    "line": "Wähle eines. Es gilt für den ganzen Aufstieg.",
+    "gift": {
+      "name": "Ein Geschenk",
+      "text": "Beginne mit einem Andenken."
+    },
+    "small": {
+      "name": "Kleine Laterne",
+      "text": "Sie fasst drei Flammen, und drei verbundene brennen wie vier."
+    },
+    "great": {
+      "name": "Große Laterne",
+      "text": "Sie fasst fünf Flammen und beginnt mit zwei weißen."
+    },
+    "shaded": {
+      "name": "Ruß",
+      "text": "Jeder Kampf beginnt mit einer Schattenflamme. Feinde haben ein Zehntel weniger Leben."
+    },
+    "thin": {
+      "name": "Dünnes Leben",
+      "text": "Du hast höchstens 42 Leben und heilst 8 nach jedem Kampf."
+    },
+    "bright": {
+      "name": "Helle Nacht",
+      "text": "Rot und Blau lodern um die Hälfte stärker auf. Feinde treffen um 2 härter."
+    },
+    "mixed": {
+      "name": "Fremdes Blatt",
+      "text": "Vier deiner ersten Karten sind andere. Du hast höchstens 46 Leben."
+    },
+    "cold": {
+      "name": "Kalte Herde",
+      "text": "Es gibt keine Rast. Stattdessen liegt dort ein Andenken."
+    }
+  },
+  "night": {
+    "0": "Erste Nacht",
+    "1": "Zweite Nacht",
+    "2": "Dritte Nacht",
+    "3": "Vierte Nacht",
+    "0Text": "Der sanfteste Aufstieg.",
+    "1Text": "Stärkere Feinde. Schattenflammen ab Stockwerk 6. Punkte ×1,3",
+    "2Text": "Feinde beginnen mit Schutz und treffen härter. Punkte ×1,65",
+    "3Text": "Das Dunkel wird früher tiefer. Punkte ×2"
+  },
+  "foe": {
+    "gnawer": "Nager",
+    "shellback": "Panzerrücken",
+    "ragwing": "Lumpenflügel",
+    "mirejaw": "Schlammmaul",
+    "briar": "Dornicht",
+    "veil": "Schleier",
+    "antlered": "Geweihträger",
+    "coil": "Kettenknäuel",
+    "sleeper": "Nager",
+    "youngjaw": "Schlammmaul",
+    "brood": "Brut",
+    "pup": "Nager",
+    "flit": "Lumpenflügel",
+    "nighteater": "Nacht, die Fresserin",
+    "nightbrood": "Nacht, die Mutter",
+    "nightveil": "Nacht, der Schleier"
+  },
+  "got": {
+    "polish": "Karte poliert: {{name}}.",
+    "coins_one": "{{count}} Münze",
+    "coins_other": "{{count}} Münzen",
+    "vial": "Du hast ein Fläschchen gefunden: {{name}}"
+  },
+  "over": {
+    "first": "Das erste Licht brennt",
+    "firstLine": "Doch der Turm ragt viel höher.",
+    "second": "Höher und heller",
+    "secondLine": "Nun wählst du deinen eigenen Weg. Jeder Aufstieg beginnt mit neuen Karten.",
+    "third": "Du kennst den Weg",
+    "thirdLine": "Ganz oben wartet die Nacht.",
+    "higher": "Höher hinauf",
+    "title": "Startbildschirm",
+    "again": "Neuer Aufstieg",
+    "won": "Die große Lampe brennt",
+    "wonLine": "Das Morgenlicht wandert den Turm hinab.",
+    "lost": "Die Laterne erlischt",
+    "by": "Bezwungen von: {{foe}}. {{n}} Schaden, {{held}} abgewehrt.",
+    "floors": "Erstiegene Stockwerke: {{n}}",
+    "light": "Größtes Auflodern: {{n}}",
+    "top": "Die Spitze erreicht",
+    "life": "Leben übrig: {{n}}",
+    "quick_one": "In {{count}} Zug",
+    "quick_other": "In {{count}} Zügen",
+    "newBest": "Dein bester Aufstieg bisher!",
+    "toBest": "Noch {{n}} Punkte bis zu deinem Rekord."
+  },
+  "day": {
+    "title": "Turm des Tages",
+    "once": "Ein Versuch am Tag",
+    "climb": "Turm besteigen",
+    "done": "Heute hast du {{score}} Punkte erreicht.",
+    "yesterday": "Gestern vorn: {{name}}, {{score}}"
+  },
+  "week": {
+    "title": "Diese Woche",
+    "fresh": "Beginnt jeden Montag neu",
+    "together_one": "Zusammen habt ihr diese Woche {{count}} Stockwerk erstiegen.",
+    "together_other": "Zusammen habt ihr diese Woche {{count}} Stockwerke erstiegen."
+  },
+  "records": {
+    "title": "Deine Aufstiege",
+    "best": "Rekord",
+    "runs": "Aufstiege",
+    "wins": "Ganz oben",
+    "more": "Name und Rekorde",
+    "nameless": "Meinen Namen nicht in den Ranglisten zeigen",
+    "clear": "Meine Rekorde löschen",
+    "clearSure": "Noch einmal drücken, um alle zu löschen"
+  },
+  "menu": {
+    "title": "Menü",
+    "sure": "Vor dem Zugende fragen, wenn noch Karten spielbar sind",
+    "leave": "Zum Startbildschirm",
+    "give": "Diesen Aufstieg aufgeben",
+    "giveLine": "Der Aufstieg endet hier. Deine Punkte bis jetzt bleiben.",
+    "giveUp": "Aufgeben"
+  },
+  "help": {
+    "title": "So geht es",
+    "lantern": "Jede gespielte Karte entzündet eine Flamme in ihrer Farbe. Brennen alle Plätze, lodert die Laterne auf: Rot verbrennt alle Feinde, Blau schützt dich, Gold zieht Karten und gibt Öl. Je mehr Flammen einer Farbe in einer Reihe, desto stärker."
+  }
+}

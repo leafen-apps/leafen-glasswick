@@ -1,0 +1,487 @@
+{
+  "name": "Glasswick",
+  "tagline": "Suba a torre que engoliu a luz.",
+  "title": {
+    "climb": "Subir",
+    "go": "Continuar subindo",
+    "where": "Andar {{floor}} de {{all}} · {{hp}} de vida",
+    "skip": "Já joguei jogos assim"
+  },
+  "sound": "Som",
+  "close": "Fechar",
+  "back": "Voltar",
+  "end": "Encerrar turno",
+  "endSure": "Toque de novo para encerrar",
+  "you": "Você",
+  "nameless": "Alguém",
+  "cut": "Sem contato com o servidor. Tentando de novo.",
+  "waiting": "Esperando o servidor.",
+  "lost_one": "{{count}} jogada feita aqui foi desfeita: você continuou em outro lugar.",
+  "lost_many": "{{count}} de jogadas feitas aqui foram desfeitas: você continuou em outro lugar.",
+  "lost_other": "{{count}} jogadas feitas aqui foram desfeitas: você continuou em outro lugar.",
+  "changed": "A torre mudou. Sua subida terminou com {{score}} pontos.",
+  "elsewhere": {
+    "title": "Você está jogando em outro lugar",
+    "line": "Esta subida está aberta em outra tela.",
+    "here": "Jogar aqui"
+  },
+  "rekindled": "A lanterna se reacende. Você se levanta com metade da vida.",
+  "floor": {
+    "of": "{{n}}/{{all}}"
+  },
+  "color": {
+    "r": "vermelha",
+    "s": "azul",
+    "a": "dourada",
+    "p": "branca"
+  },
+  "press": "Arraste para cima ou toque de novo para jogar.",
+  "lamp": {
+    "r": "Chamas vermelhas: {{n}} de dano em todos os inimigos.",
+    "rWhole": "Uma labareda completa os enfraquece: batem um quarto mais fraco.",
+    "s": "Chamas azuis: {{n}} de guarda.",
+    "sWhole": "Uma labareda completa também causa 22 de dano em todos os inimigos.",
+    "a": "Chamas douradas: mais {{n}} cartas.",
+    "aWhole": "Uma labareda completa também traz mais óleo."
+  },
+  "oil_one": "{{count}} de óleo",
+  "oil_many": "{{count}} de óleo",
+  "oil_other": "{{count}} de óleo",
+  "pot": "Óleo",
+  "pile": {
+    "draw": "Cartas para comprar",
+    "spent": "Cartas usadas"
+  },
+  "deck": {
+    "title_one": "Seu baralho · {{count}} carta",
+    "title_many": "Seu baralho · {{count}} de cartas",
+    "title_other": "Seu baralho · {{count}} cartas",
+    "see_one": "Ver seu baralho ({{count}} carta)",
+    "see_many": "Ver seu baralho ({{count}} de cartas)",
+    "see_other": "Ver seu baralho ({{count}} cartas)",
+    "line": "Toque em uma carta para ler."
+  },
+  "hint": {
+    "drag": "Leve uma carta até a fera.",
+    "guard": "Ela vai causar {{n}} de dano. O azul bloqueia.",
+    "lantern": "Cada carta é uma chama. Com quatro, vem a labareda!",
+    "charge": "Ela respira fundo. Logo vem um golpe pesado.",
+    "oil": "Cartas custam óleo. São três gotas por turno.",
+    "end": "Sem óleo? Encerre o turno. Virão novas cartas.",
+    "join": "Cores iguais lado a lado queimam bem mais.",
+    "two": "Carta que custa dois acende duas chamas.",
+    "gold": "Veio uma carta dourada. Custa pouco e compra mais.",
+    "white": "Uma chama branca toma a cor ao lado.",
+    "shade": "Uma chama de sombra só separa as suas cores.",
+    "half": "Ela engoliu suas chamas! O maior golpe vem aí.",
+    "thorns": "Espinhos: seus golpes de carta ferem você.",
+    "dimmed": "Fraqueza: seus golpes perdem um quarto.",
+    "foeguard": "O escudo azul apara os seus golpes.",
+    "might": "Ela junta força. Cada golpe dela vai crescer.",
+    "wound": "Inimigo ferido sofre mais a cada golpe.",
+    "vial": "Toque em um frasco. Não gasta óleo.",
+    "dark": "A escuridão cresce. O inimigo se fortalece."
+  },
+  "sign": {
+    "guard": "A guarda recebe os golpes primeiro. A sua some quando começa seu próximo turno.",
+    "oil": "O óleo paga as cartas. Você recebe três gotas por turno; o que sobra se perde.",
+    "might": "A força se soma a cada golpe.",
+    "wound": "A ferida se soma a cada golpe que este inimigo recebe. Um terço some a cada turno.",
+    "dim": "Fraqueza: os golpes ficam um quarto mais fracos por este número de turnos.",
+    "thorns": "Espinhos: cada golpe de carta fere você neste valor.",
+    "sun": "Cada labareda também queima todos os inimigos neste valor.",
+    "halo": "Cada labareda também dá esta guarda.",
+    "eye": "Você compra estas cartas a mais por turno.",
+    "white": "Uma chama branca toma a cor da chama ao lado.",
+    "shade": "Uma chama de sombra ocupa um lugar e separa as cores.",
+    "charge": "Respiração funda: um golpe muito pesado vem no próximo turno."
+  },
+  "plan": {
+    "is": "O que vai fazer",
+    "hit": "Vai causar {{n}} de dano.",
+    "hits": "Vai causar {{n}} de dano, {{times}} vezes.",
+    "guard": "Vai se proteger.",
+    "might": "Vai juntar força.",
+    "dim": "Vai enfraquecer você.",
+    "thorns": "Vai criar espinhos.",
+    "shade": "Vai pôr uma chama de sombra na sua lanterna.",
+    "charge": "Respira fundo: depois vem um golpe muito pesado.",
+    "call": "Vai chamar os filhotes.",
+    "none": "Está dormindo."
+  },
+  "do": {
+    "hit": "Cause {{n}} de dano.",
+    "hitTimes": "Cause {{n}} de dano, {{times}} vezes.",
+    "hitAll": "Cause {{n}} de dano em todos os inimigos.",
+    "hitAllTimes": "Cause {{n}} de dano em todos os inimigos, {{times}} vezes.",
+    "again": "Se houve labareda neste turno, cause mais {{n}} de dano.",
+    "hitwounds": "Cause {{n}} de dano, e mais {{a}} por ferida.",
+    "hitlights": "Cause {{n}} de dano, e mais {{a}} por chama {{color}}.",
+    "guard": "{{n}} de guarda.",
+    "guardlights": "{{n}} de guarda, e mais {{a}} por chama {{color}}.",
+    "snuff": "Apague a última chama.",
+    "white": "A última chama fica branca e toma a cor ao lado.",
+    "cleanse": "As chamas de sombra ficam azuis.",
+    "now": "A labareda vem agora.",
+    "draw_one": "Compre {{count}} carta.",
+    "draw_many": "Compre {{count}} de cartas.",
+    "draw_other": "Compre {{count}} cartas.",
+    "oil": "Ganhe {{n}} de óleo.",
+    "might": "Ganhe {{n}} de força.",
+    "heal": "Cure {{n}}.",
+    "wound": "Ferida {{n}}.",
+    "woundAll": "Ferida {{n}} em todos os inimigos.",
+    "dim": "Fraqueza {{count}}.",
+    "dimAll": "Fraqueza {{count}} em todos os inimigos.",
+    "add": "Acenda mais uma chama {{color}}.",
+    "copy": "Acenda mais uma chama igual à última.",
+    "fill": "Encha a lanterna de chamas douradas.",
+    "mightAlways": "Durante toda a luta, mais {{n}} de força.",
+    "sunAlways": "Durante toda a luta, cada labareda também causa {{n}} de dano em todos os inimigos.",
+    "haloAlways": "Durante toda a luta, cada labareda também dá {{n}} de guarda.",
+    "eyeAlways_one": "Durante toda a luta, compre mais {{count}} carta por turno.",
+    "eyeAlways_many": "Durante toda a luta, compre mais {{count}} de cartas por turno.",
+    "eyeAlways_other": "Durante toda a luta, compre mais {{count}} cartas por turno."
+  },
+  "card": {
+    "lights_one": "Acende {{count}} chama.",
+    "lights_many": "Acende {{count}} de chamas.",
+    "lights_other": "Acende {{count}} chamas.",
+    "once": "Uma vez por luta.",
+    "slash": "Corte",
+    "ward": "Proteção",
+    "notch": "Entalhe",
+    "breath": "Fôlego",
+    "sweep": "Varredura",
+    "flurry": "Rajada",
+    "heavyblow": "Golpe pesado",
+    "spark": "Faísca",
+    "longflame": "Chama longa",
+    "afterglow": "Resto de luz",
+    "reddawn": "Aurora rubra",
+    "backdraft": "Contrafogo",
+    "reopen": "Velha ferida",
+    "kindle": "Atiçar",
+    "emberrain": "Chuva de brasa",
+    "fallingstar": "Estrela caída",
+    "quickguard": "Guarda veloz",
+    "irondoor": "Porta de ferro",
+    "mist": "Névoa fria",
+    "deepwell": "Poço fundo",
+    "bluehour": "Hora azul",
+    "pinchout": "Apagar pavio",
+    "shadowfeast": "Beber o breu",
+    "rime": "Geada",
+    "moonwater": "Água da lua",
+    "hightide": "Maré alta",
+    "oildrop": "Última gota",
+    "bleach": "Desbotar",
+    "mark": "Marca",
+    "whiteflame": "Chama branca",
+    "echo": "Eco",
+    "wardrum": "Tambor",
+    "clearsight": "Visão clara",
+    "halo": "Halo",
+    "sunfire": "Fogo do sol",
+    "highnoon": "Meio-dia"
+  },
+  "vial": {
+    "drink": "Usar",
+    "aim": "Toque em um inimigo.",
+    "fire": "Fogo no frasco",
+    "fireText": "Cause 18 de dano em um inimigo.",
+    "stone": "Pó de pedra",
+    "stoneText": "14 de guarda.",
+    "oil": "Óleo de lampião",
+    "oilText": "Ganhe 2 de óleo.",
+    "sight": "Olho atento",
+    "sightText": "Compre 3 cartas.",
+    "mend": "Pele nova",
+    "mendText": "Cure 12.",
+    "white": "Espírito branco",
+    "whiteText": "Acenda duas chamas brancas. Elas tomam a cor ao lado."
+  },
+  "keeps": "Lembranças",
+  "keep": {
+    "title": "Pegue uma lembrança",
+    "whetstone": {
+      "name": "Pedra de amolar",
+      "text": "Comece cada luta com 1 de força."
+    },
+    "bluecloak": {
+      "name": "Manto azul",
+      "text": "Comece cada luta com 8 de guarda."
+    },
+    "longwick": {
+      "name": "Pavio longo",
+      "text": "No primeiro turno de uma luta, mais 1 de óleo e mais 1 carta."
+    },
+    "smalllantern": {
+      "name": "Lanterna pequena",
+      "text": "A lanterna leva três chamas. Três juntas queimam como quatro."
+    },
+    "greatlantern": {
+      "name": "Lanterna grande",
+      "text": "A lanterna leva cinco chamas e começa cada luta com duas brancas."
+    },
+    "ruby": {
+      "name": "Vidro vermelho",
+      "text": "Duas ou mais chamas vermelhas juntas queimam como se houvesse mais uma."
+    },
+    "sapphire": {
+      "name": "Vidro azul",
+      "text": "Duas ou mais chamas azuis juntas queimam como se houvesse mais uma."
+    },
+    "amber": {
+      "name": "Vidro dourado",
+      "text": "Duas ou mais chamas douradas juntas queimam como se houvesse mais uma."
+    },
+    "bread": {
+      "name": "Pão preto",
+      "text": "Cure 5 depois de cada luta."
+    },
+    "needle": {
+      "name": "Agulha quente",
+      "text": "Quando há labareda vermelha, ferida 2 em todos os inimigos. Um inimigo ferido sofre mais a cada golpe."
+    },
+    "bell": {
+      "name": "Sino rachado",
+      "text": "A primeira labareda de cada turno dá 4 de guarda."
+    },
+    "whitewax": {
+      "name": "Cera branca",
+      "text": "Comece cada luta com uma chama branca. Ela toma a cor ao lado."
+    }
+  },
+  "place": {
+    "fight": "Luta",
+    "elite": "Inimigo forte",
+    "event": "Algo estranho",
+    "shop": "Loja",
+    "chest": "Tesouro",
+    "rest": "Lugar de descanso",
+    "boss": "A noite"
+  },
+  "map": {
+    "first": "Escolha aonde ir.",
+    "next": "Para onde agora?",
+    "only": "Para cima."
+  },
+  "cards": {
+    "title": "Pegue uma carta",
+    "line": "Toque em uma carta para ler.",
+    "take": "Pegar",
+    "none": "Não pegar nenhuma",
+    "have_one": "Você tem {{count}} carta de cor {{color}}.",
+    "have_many": "Você tem {{count}} de cartas de cor {{color}}.",
+    "have_other": "Você tem {{count}} cartas de cor {{color}}."
+  },
+  "choose": {
+    "polish": "Polir",
+    "polishLine": "Uma carta polida fica mais forte para sempre.",
+    "cut": "Remover",
+    "cutLine": "Com menos cartas, as boas voltam mais cedo.",
+    "copy": "Copiar",
+    "copyLine": "Você ganha mais uma carta igual."
+  },
+  "rest": {
+    "title": "Um canto quieto",
+    "heal": "Descansar",
+    "healText": "Cure {{n}}. Você tem {{hp}} de {{most}}.",
+    "polish": "Polir uma carta",
+    "polishText": "Deixe uma carta mais forte para sempre.",
+    "bank": "Guardar as brasas",
+    "bankText": "Cure {{n}} e comece a próxima luta com duas chamas brancas."
+  },
+  "shop": {
+    "title": "A banca de velas",
+    "line": "Toque em uma carta para ler.",
+    "buy": "Comprar por {{n}}",
+    "cut": "Remover uma carta",
+    "cutText": "Tire uma carta do seu baralho.",
+    "leave": "Seguir"
+  },
+  "event": {
+    "well": {
+      "name": "O poço",
+      "line": "Algo brilha lá no fundo.",
+      "0": "Descer",
+      "0Text": "Perca 9 de vida. Escolha uma de três lembranças.",
+      "1": "Beber",
+      "1Text": "Cure 14.",
+      "2": "Passar direto",
+      "2Text": "Nada acontece."
+    },
+    "statue": {
+      "name": "A estátua cega",
+      "line": "As mãos dela estão abertas.",
+      "0": "Pôr uma carta nas mãos dela",
+      "0Text": "Remova uma carta do seu baralho.",
+      "1": "Pegar as moedas aos pés dela",
+      "1Text": "Ganhe 30 moedas."
+    },
+    "forge": {
+      "name": "A forja fria",
+      "line": "Um carvão ainda brilha.",
+      "0": "Trabalhar com cuidado",
+      "0Text": "Escolha uma carta para polir.",
+      "1": "Soprar o fogo bem alto",
+      "1Text": "Perca 8 de vida. Duas cartas, ao acaso, são polidas."
+    },
+    "peddler": {
+      "name": "O mascate",
+      "line": "Máscaras pendem do fardo.",
+      "0": "Entregar um ano",
+      "0Text": "Sua vida máxima cai 6. Escolha uma de três cartas raras.",
+      "1": "Carregar o fardo um pouco",
+      "1Text": "Ganhe 25 moedas."
+    },
+    "travellers": {
+      "name": "Viajantes junto ao fogo",
+      "line": "Eles abrem um lugar para você.",
+      "0": "Dividir a refeição",
+      "0Text": "Sua vida máxima sobe 6.",
+      "1": "Pedir remédio",
+      "1Text": "Ganhe 2 frascos."
+    },
+    "mirror": {
+      "name": "O espelho quebrado",
+      "line": "Sua lanterna olha de volta.",
+      "0": "Mostrar uma carta",
+      "0Text": "Copie uma carta do seu baralho.",
+      "1": "Olhar nos próprios olhos",
+      "1Text": "Cure 8."
+    }
+  },
+  "twist": {
+    "title": "Como você vai subir?",
+    "line": "Escolha uma opção. Ela vale por toda a subida.",
+    "gift": {
+      "name": "Um presente",
+      "text": "Comece com uma lembrança."
+    },
+    "small": {
+      "name": "Lanterna pequena",
+      "text": "Leva três chamas, e três juntas queimam como quatro."
+    },
+    "great": {
+      "name": "Lanterna grande",
+      "text": "Leva cinco chamas e começa com duas brancas."
+    },
+    "shaded": {
+      "name": "Fuligem",
+      "text": "Cada luta começa com uma chama de sombra. Os inimigos têm um décimo a menos de vida."
+    },
+    "thin": {
+      "name": "Vida frágil",
+      "text": "Você tem no máximo 42 de vida e recupera 8 depois de cada luta."
+    },
+    "bright": {
+      "name": "Noite clara",
+      "text": "As labaredas vermelhas e azuis são 50% mais fortes. Os inimigos causam mais 2 de dano."
+    },
+    "mixed": {
+      "name": "Mão estranha",
+      "text": "Quatro das suas primeiras cartas são outras. Você tem no máximo 46 de vida."
+    },
+    "cold": {
+      "name": "Lareiras frias",
+      "text": "Não há descanso. No lugar dele há uma lembrança."
+    }
+  },
+  "night": {
+    "0": "Primeira noite",
+    "1": "Segunda noite",
+    "2": "Terceira noite",
+    "3": "Quarta noite",
+    "0Text": "A subida mais branda.",
+    "1Text": "Inimigos mais fortes. Chamas de sombra a partir do andar 6. Pontos ×1,3",
+    "2Text": "Os inimigos começam com guarda e batem mais forte. Pontos ×1,65",
+    "3Text": "A escuridão cresce mais cedo. Pontos ×2"
+  },
+  "foe": {
+    "gnawer": "Roedor",
+    "shellback": "Casco",
+    "ragwing": "Asa-de-trapo",
+    "mirejaw": "Boca-de-lama",
+    "briar": "Espinheiro",
+    "veil": "Véu",
+    "antlered": "Galhudo",
+    "coil": "Corrente",
+    "sleeper": "Roedor",
+    "youngjaw": "Boca-de-lama",
+    "brood": "Cria",
+    "pup": "Roedor",
+    "flit": "Asa-de-trapo",
+    "nighteater": "Noite, a Devoradora",
+    "nightbrood": "Noite, a Mãe",
+    "nightveil": "Noite, o Véu"
+  },
+  "got": {
+    "polish": "Carta polida: {{name}}.",
+    "coins_one": "{{count}} moeda",
+    "coins_many": "{{count}} de moedas",
+    "coins_other": "{{count}} moedas",
+    "vial": "Você achou um frasco: {{name}}"
+  },
+  "over": {
+    "first": "A primeira luz está acesa",
+    "firstLine": "Mas a torre vai muito mais alto.",
+    "second": "Mais alto e mais claro",
+    "secondLine": "Agora você escolhe seu caminho. Cada subida começa com cartas novas.",
+    "third": "Você conhece o caminho",
+    "thirdLine": "A noite espera bem no topo.",
+    "higher": "Ir mais alto",
+    "title": "Tela inicial",
+    "again": "Subir de novo",
+    "won": "A grande lâmpada arde",
+    "wonLine": "A aurora se espalha torre abaixo.",
+    "lost": "A lanterna se apaga",
+    "by": "Quem venceu você: {{foe}}. {{n}} de dano, {{held}} bloqueado.",
+    "floors": "Andares subidos: {{n}}",
+    "light": "Maior labareda: {{n}}",
+    "top": "Chegou ao topo",
+    "life": "Vida restante: {{n}}",
+    "quick_one": "Em {{count}} turno",
+    "quick_many": "Em {{count}} de turnos",
+    "quick_other": "Em {{count}} turnos",
+    "newBest": "Sua melhor subida até agora!",
+    "toBest": "Faltam {{n}} pontos para seu recorde."
+  },
+  "day": {
+    "title": "Torre do dia",
+    "once": "Uma tentativa por dia",
+    "climb": "Subir a de hoje",
+    "done": "Hoje você chegou a {{score}} pontos.",
+    "yesterday": "Na frente ontem: {{name}}, {{score}}"
+  },
+  "week": {
+    "title": "Esta semana",
+    "fresh": "Recomeça toda segunda-feira",
+    "together_one": "Juntos, vocês subiram {{count}} andar nesta semana.",
+    "together_many": "Juntos, vocês subiram {{count}} de andares nesta semana.",
+    "together_other": "Juntos, vocês subiram {{count}} andares nesta semana."
+  },
+  "records": {
+    "title": "Suas subidas",
+    "best": "Recorde",
+    "runs": "Subidas",
+    "wins": "No topo",
+    "more": "Nome e recordes",
+    "nameless": "Não mostrar meu nome nas classificações",
+    "clear": "Apagar meus recordes",
+    "clearSure": "Toque de novo para apagar todos"
+  },
+  "menu": {
+    "title": "Menu",
+    "sure": "Perguntar antes de encerrar um turno com cartas jogáveis",
+    "leave": "Ir para a tela inicial",
+    "give": "Desistir desta subida",
+    "giveLine": "A subida termina aqui. Seus pontos até agora ficam guardados.",
+    "giveUp": "Desistir"
+  },
+  "help": {
+    "title": "Como funciona",
+    "lantern": "Cada carta jogada acende uma chama da sua cor. Quando todos os lugares estão acesos, vem a labareda: o vermelho queima todos os inimigos, o azul protege você, o dourado compra cartas e dá óleo. Quanto mais chamas seguidas de uma cor, mais forte."
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "name": "Glasswick",
+  "tagline": "Yorugʻlikni yutgan minoraga koʻtariling.",
+  "title": {
+    "climb": "Koʻtarilish",
+    "go": "Davom etish",
+    "where": "Qavat {{floor}}/{{all}} · Jon {{hp}}",
+    "skip": "Bunday oʻyinlarni oʻynaganman"
+  },
+  "sound": "Ovoz",
+  "close": "Yopish",
+  "back": "Orqaga",
+  "end": "Navbat tamom",
+  "endSure": "Tugatish uchun yana bosing",
+  "you": "Siz",
+  "nameless": "Kimdir",
+  "cut": "Serverga ulanib boʻlmadi. Qayta urinilmoqda.",
+  "waiting": "Server kutilmoqda.",
+  "lost_one": "Bu yerdagi {{count}} ta yurish bekor qilindi: siz boshqa joyda davom ettirgansiz.",
+  "lost_other": "Bu yerdagi {{count}} ta yurish bekor qilindi: siz boshqa joyda davom ettirgansiz.",
+  "changed": "Minora oʻzgardi. Yoʻlingiz {{score}} ochko bilan tugadi.",
+  "elsewhere": {
+    "title": "Siz boshqa joyda oʻynayapsiz",
+    "line": "Bu koʻtarilish boshqa ekranda ochiq.",
+    "here": "Shu yerda oʻynash"
+  },
+  "rekindled": "Fonus yana yondi. Joningizning yarmi bilan turasiz.",
+  "floor": {
+    "of": "{{n}}/{{all}}"
+  },
+  "color": {
+    "r": "qizil",
+    "s": "koʻk",
+    "a": "oltin",
+    "p": "oq"
+  },
+  "press": "Oʻynash uchun yuqoriga torting yoki yana bosing.",
+  "lamp": {
+    "r": "Qizil alangalar: barcha dushmanlarga {{n}} zarar.",
+    "rWhole": "Toʻliq lovullash ularni zaiflashtiradi: zarbalari chorakka yengillashadi.",
+    "s": "Koʻk alangalar: {{n}} qalqon.",
+    "sWhole": "Toʻliq lovullash barcha dushmanlarga 22 zarar ham yetkazadi.",
+    "a": "Oltin alangalar: yana {{n}} ta karta.",
+    "aWhole": "Toʻliq lovullash qoʻshimcha moy ham keltiradi."
+  },
+  "oil_one": "{{count}} moy",
+  "oil_other": "{{count}} moy",
+  "pot": "Moy",
+  "pile": {
+    "draw": "Olinadigan kartalar",
+    "spent": "Ishlatilgan kartalar"
+  },
+  "deck": {
+    "title_one": "Toʻplamingiz · {{count}} ta karta",
+    "title_other": "Toʻplamingiz · {{count}} ta karta",
+    "see_one": "Toʻplamni koʻrish ({{count}} ta karta)",
+    "see_other": "Toʻplamni koʻrish ({{count}} ta karta)",
+    "line": "Oʻqish uchun kartaga teging."
+  },
+  "hint": {
+    "drag": "Kartani maxluq ustiga torting.",
+    "guard": "U {{n}} zarar bermoqchi. Koʻk karta toʻsadi.",
+    "lantern": "Har karta alangaga aylanadi. Toʻrttada fonus lovullaydi!",
+    "charge": "U chuqur nafas oldi. Keyin ogʻir zarba keladi.",
+    "oil": "Karta moy oladi. Har navbatda uch tomchi bor.",
+    "end": "Moy tugadimi? Navbatni tugating. Yangi kartalar keladi.",
+    "join": "Yonma-yon bir xil ranglar ancha kuchli yonadi.",
+    "two": "Ikki moyli karta ikkita alanga yoqadi.",
+    "gold": "Oltin karta keldi. U arzon va yana karta oladi.",
+    "white": "Oq alanga yonidagi rangni oladi.",
+    "shade": "Soya alangasi bekor turadi va ranglarni ajratadi.",
+    "half": "U alangalaringizni yutdi! Eng katta zarbasi keladi.",
+    "thorns": "Tikan: kartaning har zarbasi sizga ham tegadi.",
+    "dimmed": "Xiralashdingiz: zarbangiz chorakka kuchsiz.",
+    "foeguard": "Zarbani avval koʻk qalqon oladi.",
+    "might": "U kuch yigʻmoqda. Har zarbasi kuchayadi.",
+    "wound": "Yarador dushman zarbadan koʻproq zarar koʻradi.",
+    "vial": "Shishachaga teging. Moy ketmaydi.",
+    "dark": "Zulmat quyuqlashdi. Dushman har navbat kuchayadi."
+  },
+  "sign": {
+    "guard": "Zarbani avval qalqon oladi. Keyingi navbatingiz boshlanganda qalqoningiz yoʻqoladi.",
+    "oil": "Kartalar haqi moy bilan toʻlanadi. Har navbatda uch tomchi keladi, qolgani yoʻqoladi.",
+    "might": "Kuch har zarbaga qoʻshiladi.",
+    "wound": "Yara bu dushman olgan har zarbaga qoʻshiladi. Har navbatda uchdan biri bitadi.",
+    "dim": "Xiralik: shuncha navbat davomida zarbalar chorakka kuchsiz.",
+    "thorns": "Tikanlar: kartaning har zarbasi sizga shuncha zarar yetkazadi.",
+    "sun": "Har lovullash barcha dushmanlarni shuncha kuydiradi ham.",
+    "halo": "Har lovullash shuncha qalqon ham beradi.",
+    "eye": "Har navbatda shuncha ortiq karta olasiz.",
+    "white": "Oq alanga yonidagi alanganing rangini oladi.",
+    "shade": "Soya alangasi bitta joyni egallaydi va ranglarni ajratadi.",
+    "charge": "Chuqur nafas: keyingi navbatda juda ogʻir zarba keladi."
+  },
+  "plan": {
+    "is": "U nima qilmoqchi",
+    "hit": "U {{n}} zarar yetkazadi.",
+    "hits": "U {{times}} marta {{n}} zarar yetkazadi.",
+    "guard": "U oʻzini himoya qiladi.",
+    "might": "U kuch yigʻadi.",
+    "dim": "U sizni xiralashtiradi.",
+    "thorns": "U tikan chiqaradi.",
+    "shade": "U fonusingizga soya alangasini qoʻyadi.",
+    "charge": "U chuqur nafas oldi: ortidan juda ogʻir zarba keladi.",
+    "call": "U bolalarini chaqiradi.",
+    "none": "U uxlayapti."
+  },
+  "do": {
+    "hit": "{{n}} zarar yetkaz.",
+    "hitTimes": "{{times}} marta {{n}} zarar yetkaz.",
+    "hitAll": "Barcha dushmanlarga {{n}} zarar yetkaz.",
+    "hitAllTimes": "Barcha dushmanlarga {{times}} marta {{n}} zarar yetkaz.",
+    "again": "Shu navbatda fonus lovullagan boʻlsa, yana {{n}} zarar yetkaz.",
+    "hitwounds": "{{n}} zarar yetkaz, har yara uchun yana {{a}}.",
+    "hitlights": "{{n}} zarar yetkaz, har {{color}} alanga uchun yana {{a}}.",
+    "guard": "{{n}} qalqon.",
+    "guardlights": "{{n}} qalqon, har {{color}} alanga uchun yana {{a}}.",
+    "snuff": "Oxirgi alangani oʻchir.",
+    "white": "Oxirgi alanga oqaradi va yonidagi rangni oladi.",
+    "cleanse": "Soya alangalari koʻk boʻladi.",
+    "now": "Fonus hozir lovullaydi.",
+    "draw_one": "{{count}} ta karta ol.",
+    "draw_other": "{{count}} ta karta ol.",
+    "oil": "{{n}} moy ol.",
+    "might": "{{n}} kuch ol.",
+    "heal": "{{n}} jon tikla.",
+    "wound": "{{n}} yara.",
+    "woundAll": "Barcha dushmanlarga {{n}} yara.",
+    "dim": "{{count}} navbat xiralik.",
+    "dimAll": "Barcha dushmanlarga {{count}} navbat xiralik.",
+    "add": "Yana bitta {{color}} alanga yoq.",
+    "copy": "Oxirgisidek yana bitta alanga yoq.",
+    "fill": "Fonusni oltin alangalarga toʻldir.",
+    "mightAlways": "Jang boʻyi yana {{n}} kuch.",
+    "sunAlways": "Jang boʻyi har lovullash barcha dushmanlarga {{n}} zarar ham yetkazadi.",
+    "haloAlways": "Jang boʻyi har lovullash {{n}} qalqon ham beradi.",
+    "eyeAlways_one": "Jang boʻyi har navbatda yana {{count}} ta karta ol.",
+    "eyeAlways_other": "Jang boʻyi har navbatda yana {{count}} ta karta ol."
+  },
+  "card": {
+    "lights_one": "{{count}} ta alanga yoqadi.",
+    "lights_other": "{{count}} ta alanga yoqadi.",
+    "once": "Jangda bir marta.",
+    "slash": "Tilish",
+    "ward": "Toʻsiq",
+    "notch": "Kertik",
+    "breath": "Nafas",
+    "sweep": "Supurish",
+    "flurry": "Zarba yogʻini",
+    "heavyblow": "Ogʻir zarba",
+    "spark": "Uchqun",
+    "longflame": "Uzun alanga",
+    "afterglow": "Soʻnggi nur",
+    "reddawn": "Qizil tong",
+    "backdraft": "Qaytgan oʻt",
+    "reopen": "Eski yara",
+    "kindle": "Tutatish",
+    "emberrain": "Qoʻr yomgʻiri",
+    "fallingstar": "Uchar yulduz",
+    "quickguard": "Tez qalqon",
+    "irondoor": "Temir eshik",
+    "mist": "Sovuq tuman",
+    "deepwell": "Teran quduq",
+    "bluehour": "Koʻk soat",
+    "pinchout": "Pilik oʻchir",
+    "shadowfeast": "Zulmat ichish",
+    "rime": "Qirov",
+    "moonwater": "Oy suvi",
+    "hightide": "Suv koʻtarish",
+    "oildrop": "Oxirgi tomchi",
+    "bleach": "Oqartirish",
+    "mark": "Nishon",
+    "whiteflame": "Oq alanga",
+    "echo": "Aks sado",
+    "wardrum": "Nogʻora",
+    "clearsight": "Tiniq nigoh",
+    "halo": "Nur halqa",
+    "sunfire": "Quyosh oʻti",
+    "highnoon": "Tikka peshin"
+  },
+  "vial": {
+    "drink": "Ishlatish",
+    "aim": "Dushmanga teging.",
+    "fire": "Shishadagi olov",
+    "fireText": "Bitta dushmanga 18 zarar yetkaz.",
+    "stone": "Tosh kukuni",
+    "stoneText": "14 qalqon.",
+    "oil": "Chiroq moyi",
+    "oilText": "2 moy ol.",
+    "sight": "Oʻtkir koʻz",
+    "sightText": "3 ta karta ol.",
+    "mend": "Yangi teri",
+    "mendText": "12 jon tikla.",
+    "white": "Oq ruh",
+    "whiteText": "Ikkita oq alanga yoq. Ular yonidagi rangni oladi."
+  },
+  "keeps": "Esdaliklar",
+  "keep": {
+    "title": "Bitta esdalik oling",
+    "whetstone": {
+      "name": "Charx toshi",
+      "text": "Har jangni 1 kuch bilan boshlaysiz."
+    },
+    "bluecloak": {
+      "name": "Koʻk yopinchiq",
+      "text": "Har jangni 8 qalqon bilan boshlaysiz."
+    },
+    "longwick": {
+      "name": "Uzun pilik",
+      "text": "Jangning birinchi navbatida 1 moy va 1 ta karta ortiq."
+    },
+    "smalllantern": {
+      "name": "Kichik fonus",
+      "text": "Fonusga uchta alanga sigʻadi. Tutash uchtasi toʻrttadek yonadi."
+    },
+    "greatlantern": {
+      "name": "Katta fonus",
+      "text": "Fonusga beshta alanga sigʻadi, har jang ikkita oq alanga bilan boshlanadi."
+    },
+    "ruby": {
+      "name": "Qizil shisha",
+      "text": "Tutash ikki yoki undan koʻp qizil alanga yana bittasi bordek yonadi."
+    },
+    "sapphire": {
+      "name": "Koʻk shisha",
+      "text": "Tutash ikki yoki undan koʻp koʻk alanga yana bittasi bordek yonadi."
+    },
+    "amber": {
+      "name": "Oltin shisha",
+      "text": "Tutash ikki yoki undan koʻp oltin alanga yana bittasi bordek yonadi."
+    },
+    "bread": {
+      "name": "Qora non",
+      "text": "Har jangdan keyin 5 jon tiklanadi."
+    },
+    "needle": {
+      "name": "Qizigan igna",
+      "text": "Qizil lovullaganda barcha dushmanlarga 2 yara. Yarador dushman har zarbadan koʻproq zarar koʻradi."
+    },
+    "bell": {
+      "name": "Darz qoʻngʻiroq",
+      "text": "Har navbatning birinchi lovullashi 4 qalqon beradi."
+    },
+    "whitewax": {
+      "name": "Oq mum",
+      "text": "Har jangni bitta oq alanga bilan boshlaysiz. U yonidagi rangni oladi."
+    }
+  },
+  "place": {
+    "fight": "Jang",
+    "elite": "Kuchli dushman",
+    "event": "Gʻalati narsa",
+    "shop": "Doʻkon",
+    "chest": "Xazina",
+    "rest": "Dam olish joyi",
+    "boss": "Tun"
+  },
+  "map": {
+    "first": "Qayerga borishni tanlang.",
+    "next": "Endi qayerga?",
+    "only": "Yuqoriga."
+  },
+  "cards": {
+    "title": "Bitta karta oling",
+    "line": "Oʻqish uchun kartaga teging.",
+    "take": "Olish",
+    "none": "Olmaslik",
+    "have_one": "Sizda {{count}} ta {{color}} karta bor.",
+    "have_other": "Sizda {{count}} ta {{color}} karta bor."
+  },
+  "choose": {
+    "polish": "Sayqallash",
+    "polishLine": "Sayqallangan karta butunlay kuchliroq boʻladi.",
+    "cut": "Olib tashlash",
+    "cutLine": "Karta kam boʻlsa, yaxshilari tezroq qaytadi.",
+    "copy": "Nusxalash",
+    "copyLine": "Xuddi shunday yana bitta karta olasiz."
+  },
+  "rest": {
+    "title": "Sokin burchak",
+    "heal": "Dam olish",
+    "healText": "{{n}} jon tiklanadi. Joningiz: {{hp}}/{{most}}.",
+    "polish": "Karta sayqallash",
+    "polishText": "Bitta kartani butunlay kuchaytirasiz.",
+    "bank": "Choʻgʻni koʻmish",
+    "bankText": "{{n}} jon tiklanadi, keyingi jang ikkita oq alanga bilan boshlanadi."
+  },
+  "shop": {
+    "title": "Sham sotuvchi",
+    "line": "Oʻqish uchun kartaga teging.",
+    "buy": "Sotib olish: {{n}}",
+    "cut": "Kartani olib tashlash",
+    "cutText": "Toʻplamingizdan bitta kartani chiqarasiz.",
+    "leave": "Yoʻlga tushish"
+  },
+  "event": {
+    "well": {
+      "name": "Quduq",
+      "line": "Juda chuqurda nimadir yaltiraydi.",
+      "0": "Pastga tushish",
+      "0Text": "9 jon yoʻqotasiz. Uchta esdalikdan birini tanlaysiz.",
+      "1": "Suv ichish",
+      "1Text": "14 jon tiklanadi.",
+      "2": "Oʻtib ketish",
+      "2Text": "Hech narsa boʻlmaydi."
+    },
+    "statue": {
+      "name": "Koʻr haykal",
+      "line": "Qoʻllari ochiq turibdi.",
+      "0": "Qoʻliga karta qoʻyish",
+      "0Text": "Toʻplamingizdan bitta kartani chiqarasiz.",
+      "1": "Oyogʻi ostidagi tangalarni olish",
+      "1Text": "30 ta tanga olasiz."
+    },
+    "forge": {
+      "name": "Sovuq temirxona",
+      "line": "Bitta choʻgʻ hali yonyapti.",
+      "0": "Shoshmay ishlash",
+      "0Text": "Sayqallash uchun bitta karta tanlaysiz.",
+      "1": "Olovni baland puflash",
+      "1Text": "8 jon yoʻqotasiz. Tasodifiy ikkita karta sayqallanadi."
+    },
+    "peddler": {
+      "name": "Daydi savdogar",
+      "line": "Yukida niqoblar osilib turibdi.",
+      "0": "Umrdan bir yil berish",
+      "0Text": "Toʻliq joningiz 6 ga kamayadi. Uchta noyob kartadan birini tanlaysiz.",
+      "1": "Yukini biroz koʻtarishish",
+      "1Text": "25 ta tanga olasiz."
+    },
+    "travellers": {
+      "name": "Gulxan yonidagi yoʻlovchilar",
+      "line": "Ular sizga joy beradi.",
+      "0": "Taomiga sherik boʻlish",
+      "0Text": "Toʻliq joningiz 6 ga oshadi.",
+      "1": "Dori soʻrash",
+      "1Text": "2 ta shishacha olasiz."
+    },
+    "mirror": {
+      "name": "Siniq koʻzgu",
+      "line": "Fonusingiz sizga qarab turibdi.",
+      "0": "Kartani koʻzguga tutish",
+      "0Text": "Toʻplamingizdagi bitta kartadan nusxa olasiz.",
+      "1": "Oʻz koʻzingizga qarash",
+      "1Text": "8 jon tiklanadi."
+    }
+  },
+  "twist": {
+    "title": "Qanday koʻtarilasiz?",
+    "line": "Bittasini tanlang. U butun yoʻl davomida qoladi.",
+    "gift": {
+      "name": "Sovgʻa",
+      "text": "Bitta esdalik bilan boshlaysiz."
+    },
+    "small": {
+      "name": "Kichik fonus",
+      "text": "Uchta alanga sigʻadi, tutash uchtasi toʻrttadek yonadi."
+    },
+    "great": {
+      "name": "Katta fonus",
+      "text": "Beshta alanga sigʻadi, ikkita oq alanga bilan boshlanadi."
+    },
+    "shaded": {
+      "name": "Qurum",
+      "text": "Har jang soya alangasi bilan boshlanadi. Dushmanlarning joni oʻndan birga kam."
+    },
+    "thin": {
+      "name": "Nozik jon",
+      "text": "Joningiz koʻpi bilan 42, har jangdan keyin 8 jon tiklanadi."
+    },
+    "bright": {
+      "name": "Yorugʻ tun",
+      "text": "Qizil va koʻk bir yarim barobar kuchli lovullaydi. Dushmanlar 2 zarar ortiq yetkazadi."
+    },
+    "mixed": {
+      "name": "Begona qoʻl",
+      "text": "Dastlabki kartalaringizdan toʻrttasi boshqa. Joningiz koʻpi bilan 46."
+    },
+    "cold": {
+      "name": "Sovuq oʻchoqlar",
+      "text": "Dam olish yoʻq. Oʻrnida esdalik yotibdi."
+    }
+  },
+  "night": {
+    "0": "Birinchi tun",
+    "1": "Ikkinchi tun",
+    "2": "Uchinchi tun",
+    "3": "Toʻrtinchi tun",
+    "0Text": "Eng mayin koʻtarilish.",
+    "1Text": "Kuchliroq dushmanlar. 6-qavatdan soya alangalari. Ochko ×1.3",
+    "2Text": "Dushmanlar qalqon bilan boshlaydi va qattiqroq uradi. Ochko ×1.65",
+    "3Text": "Zulmat ertaroq quyuqlashadi. Ochko ×2"
+  },
+  "foe": {
+    "gnawer": "Kemiruvchi",
+    "shellback": "Kosali",
+    "ragwing": "Juldur Qanot",
+    "mirejaw": "Botqoq Jagʻ",
+    "briar": "Chakalak",
+    "veil": "Yopinchiqli",
+    "antlered": "Shoxdor",
+    "coil": "Zanjir Oʻram",
+    "sleeper": "Kemiruvchi",
+    "youngjaw": "Botqoq Jagʻ",
+    "brood": "Bolalar",
+    "pup": "Kemiruvchi",
+    "flit": "Juldur Qanot",
+    "nighteater": "Yutuvchi Tun",
+    "nightbrood": "Ona Tun",
+    "nightveil": "Yopuvchi Tun"
+  },
+  "got": {
+    "polish": "Karta sayqallandi: {{name}}",
+    "coins_one": "{{count}} ta tanga",
+    "coins_other": "{{count}} ta tanga",
+    "vial": "Shishacha topdingiz: {{name}}"
+  },
+  "over": {
+    "first": "Birinchi chiroq yondi",
+    "firstLine": "Ammo minora bundan ancha baland.",
+    "second": "Balandroq va yorqinroq",
+    "secondLine": "Endi yoʻlingizni oʻzingiz tanlaysiz. Har koʻtarilish yangi kartalar bilan boshlanadi.",
+    "third": "Siz yoʻlni bilasiz",
+    "thirdLine": "Tun eng tepada kutmoqda.",
+    "higher": "Balandroqqa",
+    "title": "Birinchi ekran",
+    "again": "Yana koʻtarilish",
+    "won": "Buyuk chiroq yonmoqda",
+    "wonLine": "Tong nuri minoradan pastga yoyiladi.",
+    "lost": "Fonus oʻchdi",
+    "by": "{{foe}} sizni yiqitdi: {{n}} zarar, {{held}} toʻsildi.",
+    "floors": "Bosib oʻtilgan qavatlar: {{n}}",
+    "light": "Eng katta lovullash: {{n}}",
+    "top": "Choʻqqiga yetdingiz",
+    "life": "Qolgan jon: {{n}}",
+    "quick_one": "{{count}} navbatda",
+    "quick_other": "{{count}} navbatda",
+    "newBest": "Eng yaxshi koʻtarilishingiz!",
+    "toBest": "Eng yaxshi natijangizgacha {{n}} ochko."
+  },
+  "day": {
+    "title": "Kun minorasi",
+    "once": "Kuniga bir marta",
+    "climb": "Bugungi minora",
+    "done": "Bugun {{score}} ochko toʻpladingiz.",
+    "yesterday": "Kechagi birinchi: {{name}}, {{score}}"
+  },
+  "week": {
+    "title": "Shu hafta",
+    "fresh": "Dushanba kuni yangidan boshlanadi",
+    "together_one": "Shu hafta birgalikda {{count}} qavat koʻtarildingiz.",
+    "together_other": "Shu hafta birgalikda {{count}} qavat koʻtarildingiz."
+  },
+  "records": {
+    "title": "Koʻtarilishlaringiz",
+    "best": "Eng yaxshi",
+    "runs": "Urinishlar",
+    "wins": "Choʻqqiga",
+    "more": "Ism va natijalar",
+    "nameless": "Ismimni reytingda koʻrsatmaslik",
+    "clear": "Natijalarimni oʻchirish",
+    "clearSure": "Hammasini oʻchirish uchun yana bosing"
+  },
+  "menu": {
+    "title": "Menyu",
+    "sure": "Oʻynasa boʻladigan karta qolsa, navbat tugashidan oldin soʻrash",
+    "leave": "Birinchi ekranga oʻtish",
+    "give": "Bu yoʻldan voz kechish",
+    "giveLine": "Yoʻl shu yerda tugaydi. Toʻplangan ochko saqlanadi.",
+    "giveUp": "Voz kechish"
+  },
+  "help": {
+    "title": "Qanday oʻynaladi",
+    "lantern": "Oʻynalgan har karta oʻz rangida alanga yoqadi. Hamma joy yonganda fonus lovullaydi: qizil barcha dushmanlarni kuydiradi, koʻk sizni himoya qiladi, oltin karta oladi va moy beradi. Bir rangning qatori qancha uzun boʻlsa, shuncha kuchli."
+  }
+}

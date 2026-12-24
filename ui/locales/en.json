@@ -1,0 +1,476 @@
+{
+  "name": "Glasswick",
+  "tagline": "Climb the tower that swallowed the light.",
+  "title": {
+    "climb": "Climb",
+    "go": "Keep climbing",
+    "where": "Floor {{floor}} of {{all}} · {{hp}} life",
+    "skip": "I've played games like this"
+  },
+  "sound": "Sound",
+  "close": "Close",
+  "back": "Back",
+  "end": "End turn",
+  "endSure": "Press again to end",
+  "you": "You",
+  "nameless": "Someone",
+  "cut": "Can't reach the server. Trying again.",
+  "waiting": "Waiting for the server.",
+  "lost_one": "{{count}} move made here was undone: you played on elsewhere.",
+  "lost_other": "{{count}} moves made here were undone: you played on elsewhere.",
+  "changed": "The tower has changed. Your climb ended with {{score}} points.",
+  "elsewhere": {
+    "title": "You're playing elsewhere",
+    "line": "This climb is open on another screen.",
+    "here": "Play here"
+  },
+  "rekindled": "The lantern catches again. You rise with half your life.",
+  "floor": {
+    "of": "{{n}}/{{all}}"
+  },
+  "color": {
+    "r": "red",
+    "s": "blue",
+    "a": "gold",
+    "p": "white"
+  },
+  "press": "Drag it up or press it again to play it.",
+  "lamp": {
+    "r": "Red flames: hit all foes for {{n}}.",
+    "rWhole": "A full blaze weakens them: they hit a quarter softer.",
+    "s": "Blue flames: guard {{n}}.",
+    "sWhole": "A full blaze also hits all foes for 22.",
+    "a": "Gold flames: {{n}} more cards.",
+    "aWhole": "A full blaze also brings more oil."
+  },
+  "oil_one": "{{count}} oil",
+  "oil_other": "{{count}} oil",
+  "pot": "Oil",
+  "pile": {
+    "draw": "Cards to draw",
+    "spent": "Used cards"
+  },
+  "deck": {
+    "title_one": "Your deck · {{count}} card",
+    "title_other": "Your deck · {{count}} cards",
+    "see_one": "See your deck ({{count}} card)",
+    "see_other": "See your deck ({{count}} cards)",
+    "line": "Tap a card to read it."
+  },
+  "hint": {
+    "drag": "Drag a card onto the beast.",
+    "guard": "It is about to hit for {{n}}. Blue cards block.",
+    "lantern": "Each card you play becomes a flame. At four, the lantern blazes!",
+    "charge": "It draws a deep breath. A heavy blow comes next turn.",
+    "oil": "Cards cost oil. You get three drops each turn.",
+    "end": "Out of oil? End your turn. New cards come next turn.",
+    "join": "Same colors side by side burn far stronger.",
+    "two": "A card that costs two lights two flames.",
+    "gold": "A gold card came. Gold costs little and draws more.",
+    "white": "A white flame takes the color beside it.",
+    "shade": "A shadow flame does nothing and parts your colors.",
+    "half": "It swallowed your flames! Its biggest blow is coming.",
+    "thorns": "Thorns: each hit from a card hurts you back.",
+    "dimmed": "You are dimmed: your hits are a quarter weaker.",
+    "foeguard": "The blue shield takes your hits first.",
+    "might": "It gathers might. Every hit it makes will grow.",
+    "wound": "A wounded foe takes more from every hit.",
+    "vial": "Tap a vial to use it. It costs no oil.",
+    "dark": "The dark deepens. Foes grow stronger every turn."
+  },
+  "sign": {
+    "guard": "Guard takes hits first. Yours is gone when your next turn begins.",
+    "oil": "Oil pays for cards. You get three drops each turn; what is left is lost.",
+    "might": "Might is added to every hit.",
+    "wound": "Wound is added to every hit this foe takes. A third fades each turn.",
+    "dim": "Dimmed: hits are a quarter weaker for this many turns.",
+    "thorns": "Thorns: every hit from a card hurts you by this much.",
+    "sun": "Every blaze also burns all foes by this much.",
+    "halo": "Every blaze also gives this much guard.",
+    "eye": "You draw this many more cards each turn.",
+    "white": "A white flame takes the color of the flame beside it.",
+    "shade": "A shadow flame fills a place and parts the colors.",
+    "charge": "A deep breath: a very heavy blow comes next turn."
+  },
+  "plan": {
+    "is": "What it will do",
+    "hit": "It will hit for {{n}}.",
+    "hits": "It will hit for {{n}}, {{times}} times.",
+    "guard": "It will guard itself.",
+    "might": "It will gather might.",
+    "dim": "It will dim you.",
+    "thorns": "It will grow thorns.",
+    "shade": "It will put a shadow flame in your lantern.",
+    "charge": "It draws a deep breath: a very heavy blow comes next.",
+    "call": "It will call its young.",
+    "none": "It is asleep."
+  },
+  "do": {
+    "hit": "Hit for {{n}}.",
+    "hitTimes": "Hit for {{n}}, {{times}} times.",
+    "hitAll": "Hit all foes for {{n}}.",
+    "hitAllTimes": "Hit all foes for {{n}}, {{times}} times.",
+    "again": "If the lantern blazed this turn, hit for {{n}} more.",
+    "hitwounds": "Hit for {{n}}, and {{a}} more for each wound.",
+    "hitlights": "Hit for {{n}}, and {{a}} more for each {{color}} flame.",
+    "guard": "Guard {{n}}.",
+    "guardlights": "Guard {{n}}, and {{a}} more for each {{color}} flame.",
+    "snuff": "Put out the last flame.",
+    "white": "The last flame turns white and takes the color beside it.",
+    "cleanse": "Shadow flames turn blue.",
+    "now": "The lantern blazes now.",
+    "draw_one": "Draw {{count}} card.",
+    "draw_other": "Draw {{count}} cards.",
+    "oil": "Gain {{n}} oil.",
+    "might": "Gain {{n}} might.",
+    "heal": "Heal {{n}}.",
+    "wound": "Wound {{n}}.",
+    "woundAll": "Wound all foes {{n}}.",
+    "dim": "Dim for {{count}}.",
+    "dimAll": "Dim all foes for {{count}}.",
+    "add": "Light one more {{color}} flame.",
+    "copy": "Light one more flame like the last one.",
+    "fill": "Fill the lantern with gold flames.",
+    "mightAlways": "All fight long, {{n}} more might.",
+    "sunAlways": "All fight long, every blaze also hits all foes for {{n}}.",
+    "haloAlways": "All fight long, every blaze also gives {{n}} guard.",
+    "eyeAlways_one": "All fight long, draw {{count}} more card each turn.",
+    "eyeAlways_other": "All fight long, draw {{count}} more cards each turn."
+  },
+  "card": {
+    "lights_one": "Lights {{count}} flame.",
+    "lights_other": "Lights {{count}} flames.",
+    "once": "Once a fight.",
+    "slash": "Slash",
+    "ward": "Ward",
+    "notch": "Notch",
+    "breath": "Breath",
+    "sweep": "Sweep",
+    "flurry": "Flurry",
+    "heavyblow": "Heavy Blow",
+    "spark": "Spark",
+    "longflame": "Long Flame",
+    "afterglow": "Afterglow",
+    "reddawn": "Red Dawn",
+    "backdraft": "Backdraft",
+    "reopen": "Old Wound",
+    "kindle": "Kindle",
+    "emberrain": "Rain of Embers",
+    "fallingstar": "Falling Star",
+    "quickguard": "Quick Guard",
+    "irondoor": "Iron Door",
+    "mist": "Cold Mist",
+    "deepwell": "Deep Well",
+    "bluehour": "Blue Hour",
+    "pinchout": "Pinch Out",
+    "shadowfeast": "Drink the Dark",
+    "rime": "Rime",
+    "moonwater": "Moon Water",
+    "hightide": "High Tide",
+    "oildrop": "Last Drop",
+    "bleach": "Bleach",
+    "mark": "Mark",
+    "whiteflame": "White Flame",
+    "echo": "Echo",
+    "wardrum": "War Drum",
+    "clearsight": "Clear Sight",
+    "halo": "Halo",
+    "sunfire": "Sunfire",
+    "highnoon": "High Noon"
+  },
+  "vial": {
+    "drink": "Use",
+    "aim": "Tap a foe.",
+    "fire": "Bottled Fire",
+    "fireText": "Hit one foe for 18.",
+    "stone": "Stone Dust",
+    "stoneText": "Guard 14.",
+    "oil": "Lamp Oil",
+    "oilText": "Gain 2 oil.",
+    "sight": "Sharp Eye",
+    "sightText": "Draw 3 cards.",
+    "mend": "New Skin",
+    "mendText": "Heal 12.",
+    "white": "White Spirit",
+    "whiteText": "Light two white flames. They take the color beside them."
+  },
+  "keeps": "Keepsakes",
+  "keep": {
+    "title": "Take one keepsake",
+    "whetstone": {
+      "name": "Whetstone",
+      "text": "Start each fight with 1 might."
+    },
+    "bluecloak": {
+      "name": "Blue Cloak",
+      "text": "Start each fight with 8 guard."
+    },
+    "longwick": {
+      "name": "Long Wick",
+      "text": "In the first turn of a fight, 1 more oil and 1 more card."
+    },
+    "smalllantern": {
+      "name": "Small Lantern",
+      "text": "The lantern holds three flames. Three joined burn like four."
+    },
+    "greatlantern": {
+      "name": "Great Lantern",
+      "text": "The lantern holds five flames, and starts each fight with two white ones."
+    },
+    "ruby": {
+      "name": "Red Glass",
+      "text": "Two or more joined red flames burn as if one longer."
+    },
+    "sapphire": {
+      "name": "Blue Glass",
+      "text": "Two or more joined blue flames burn as if one longer."
+    },
+    "amber": {
+      "name": "Gold Glass",
+      "text": "Two or more joined gold flames burn as if one longer."
+    },
+    "bread": {
+      "name": "Dark Bread",
+      "text": "Heal 5 after each fight."
+    },
+    "needle": {
+      "name": "Hot Needle",
+      "text": "When red blazes, wound all foes 2. A wounded foe takes more from every hit."
+    },
+    "bell": {
+      "name": "Cracked Bell",
+      "text": "The first blaze of each turn gives 4 guard."
+    },
+    "whitewax": {
+      "name": "White Wax",
+      "text": "Start each fight with one white flame. It takes the color beside it."
+    }
+  },
+  "place": {
+    "fight": "Fight",
+    "elite": "Strong foe",
+    "event": "Something strange",
+    "shop": "Shop",
+    "chest": "Treasure",
+    "rest": "Resting place",
+    "boss": "The night"
+  },
+  "map": {
+    "first": "Choose where to go.",
+    "next": "Where next?",
+    "only": "Up you go."
+  },
+  "cards": {
+    "title": "Take one card",
+    "line": "Tap a card to read it.",
+    "take": "Take it",
+    "none": "Take none",
+    "have_one": "You have {{count}} {{color}} card.",
+    "have_other": "You have {{count}} {{color}} cards."
+  },
+  "choose": {
+    "polish": "Polish",
+    "polishLine": "A polished card is stronger for good.",
+    "cut": "Remove",
+    "cutLine": "Fewer cards bring the good ones back sooner.",
+    "copy": "Copy",
+    "copyLine": "You get one more of the same card."
+  },
+  "rest": {
+    "title": "A quiet corner",
+    "heal": "Rest",
+    "healText": "Heal {{n}}. You have {{hp}} of {{most}}.",
+    "polish": "Polish a card",
+    "polishText": "Make one card stronger for good.",
+    "bank": "Bank the embers",
+    "bankText": "Heal {{n}}, and start the next fight with two white flames."
+  },
+  "shop": {
+    "title": "The candle seller",
+    "line": "Tap a card to read it.",
+    "buy": "Buy for {{n}}",
+    "cut": "Remove a card",
+    "cutText": "Take one card out of your deck.",
+    "leave": "Move on"
+  },
+  "event": {
+    "well": {
+      "name": "The well",
+      "line": "Something glints far below.",
+      "0": "Climb down",
+      "0Text": "Lose 9 life. Choose one of three keepsakes.",
+      "1": "Drink",
+      "1Text": "Heal 14.",
+      "2": "Walk past",
+      "2Text": "Nothing happens."
+    },
+    "statue": {
+      "name": "The blind statue",
+      "line": "Its hands are open.",
+      "0": "Lay a card in its hands",
+      "0Text": "Remove one card from your deck.",
+      "1": "Take the coins at its feet",
+      "1Text": "Gain 30 coins."
+    },
+    "forge": {
+      "name": "The cold forge",
+      "line": "One coal still glows.",
+      "0": "Work with care",
+      "0Text": "Choose one card to polish.",
+      "1": "Blow the fire high",
+      "1Text": "Lose 8 life. Two cards, by chance, are polished."
+    },
+    "peddler": {
+      "name": "The peddler",
+      "line": "Masks hang from the pack.",
+      "0": "Trade a year",
+      "0Text": "Your full life drops by 6. Choose one of three rare cards.",
+      "1": "Carry the pack a while",
+      "1Text": "Gain 25 coins."
+    },
+    "travellers": {
+      "name": "Travellers at a fire",
+      "line": "They make room for you.",
+      "0": "Share their meal",
+      "0Text": "Your full life grows by 6.",
+      "1": "Ask for medicine",
+      "1Text": "Gain 2 vials."
+    },
+    "mirror": {
+      "name": "The broken mirror",
+      "line": "Your lantern looks back.",
+      "0": "Hold up a card",
+      "0Text": "Copy one card of your deck.",
+      "1": "Look into your own eyes",
+      "1Text": "Heal 8."
+    }
+  },
+  "twist": {
+    "title": "How will you climb?",
+    "line": "Choose one. It lasts the whole climb.",
+    "gift": {
+      "name": "A gift",
+      "text": "Start with a keepsake."
+    },
+    "small": {
+      "name": "Small lantern",
+      "text": "It holds three flames, and three joined burn like four."
+    },
+    "great": {
+      "name": "Great lantern",
+      "text": "It holds five flames, and starts with two white ones."
+    },
+    "shaded": {
+      "name": "Soot",
+      "text": "Each fight starts with a shadow flame. Foes have a tenth less life."
+    },
+    "thin": {
+      "name": "Thin life",
+      "text": "You have 42 life at most, and heal 8 after each fight."
+    },
+    "bright": {
+      "name": "Bright night",
+      "text": "Red and blue blaze half again as strong. Foes hit 2 harder."
+    },
+    "mixed": {
+      "name": "Strange hand",
+      "text": "Four of your first cards are other ones. You have 46 life at most."
+    },
+    "cold": {
+      "name": "Cold hearths",
+      "text": "There is no rest. A keepsake lies there instead."
+    }
+  },
+  "night": {
+    "0": "First night",
+    "1": "Second night",
+    "2": "Third night",
+    "3": "Fourth night",
+    "0Text": "The gentlest climb.",
+    "1Text": "Stronger foes. Shadow flames from floor 6. Score ×1.3",
+    "2Text": "Foes start with guard and hit harder. Score ×1.65",
+    "3Text": "The dark deepens sooner. Score ×2"
+  },
+  "foe": {
+    "gnawer": "Gnawer",
+    "shellback": "Shellback",
+    "ragwing": "Ragwing",
+    "mirejaw": "Mirejaw",
+    "briar": "Briar",
+    "veil": "Veil",
+    "antlered": "Antlered One",
+    "coil": "Chain Coil",
+    "sleeper": "Gnawer",
+    "youngjaw": "Mirejaw",
+    "brood": "Brood",
+    "pup": "Gnawer",
+    "flit": "Ragwing",
+    "nighteater": "Night the Eater",
+    "nightbrood": "Night the Mother",
+    "nightveil": "Night the Veil"
+  },
+  "got": {
+    "polish": "{{name}} is polished.",
+    "coins_one": "{{count}} coin",
+    "coins_other": "{{count}} coins",
+    "vial": "You found a vial: {{name}}"
+  },
+  "over": {
+    "first": "The first light is lit",
+    "firstLine": "But the tower goes much higher.",
+    "second": "Higher, and brighter",
+    "secondLine": "Now you choose your own way up. Each climb begins with fresh cards.",
+    "third": "You know the way",
+    "thirdLine": "The night waits at the very top.",
+    "higher": "Go higher",
+    "title": "First screen",
+    "again": "Climb again",
+    "won": "The great lamp burns",
+    "wonLine": "Dawn spreads down the tower.",
+    "lost": "The lantern goes out",
+    "by": "{{foe}} brought you down: {{n}} damage, {{held}} blocked.",
+    "floors": "Floors climbed: {{n}}",
+    "light": "Greatest blaze: {{n}}",
+    "top": "Reached the top",
+    "life": "Life left: {{n}}",
+    "quick_one": "In {{count}} turn",
+    "quick_other": "In {{count}} turns",
+    "newBest": "Your best climb yet!",
+    "toBest": "{{n}} points to your best."
+  },
+  "day": {
+    "title": "Tower of the day",
+    "once": "One try a day",
+    "climb": "Climb today's tower",
+    "done": "Today you reached {{score}} points.",
+    "yesterday": "First yesterday: {{name}}, {{score}}"
+  },
+  "week": {
+    "title": "This week",
+    "fresh": "Starts anew on Monday",
+    "together_one": "Together you climbed {{count}} floor this week.",
+    "together_other": "Together you climbed {{count}} floors this week."
+  },
+  "records": {
+    "title": "Your climbs",
+    "best": "Best",
+    "runs": "Climbs",
+    "wins": "Reached the top",
+    "more": "Name and records",
+    "nameless": "Leave my name out of the rankings",
+    "clear": "Delete my records",
+    "clearSure": "Press again to delete them all"
+  },
+  "menu": {
+    "title": "Menu",
+    "sure": "Ask before ending a turn with playable cards",
+    "leave": "Go to the first screen",
+    "give": "Give up this climb",
+    "giveLine": "The climb ends here. Your score so far is kept.",
+    "giveUp": "Give up"
+  },
+  "help": {
+    "title": "How it works",
+    "lantern": "Every card you play lights a flame of its color. When all places are lit, the lantern blazes: red burns all foes, blue guards you, gold draws cards and gives oil. The longer a run of one color, the stronger."
+  }
+}

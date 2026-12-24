@@ -1,0 +1,487 @@
+{
+  "name": "Glasswick",
+  "tagline": "Popni se na toranj koji je progutao svjetlost.",
+  "title": {
+    "climb": "Uspon",
+    "go": "Nastavi uspon",
+    "where": "Kat {{floor}} od {{all}} · život {{hp}}",
+    "skip": "Već poznajem takve igre"
+  },
+  "sound": "Zvuk",
+  "close": "Zatvori",
+  "back": "Natrag",
+  "end": "Završi potez",
+  "endSure": "Pritisni opet za kraj",
+  "you": "Ti",
+  "nameless": "Netko",
+  "cut": "Poslužitelj nije dostupan. Pokušavam ponovno.",
+  "waiting": "Čekam poslužitelj.",
+  "lost_one": "Poništen je {{count}} potez odigran ovdje: igra je nastavljena drugdje.",
+  "lost_few": "Poništena su {{count}} poteza odigrana ovdje: igra je nastavljena drugdje.",
+  "lost_other": "Poništeno je {{count}} poteza odigranih ovdje: igra je nastavljena drugdje.",
+  "changed": "Toranj se promijenio. Tvoj je uspon završio. Bodovi: {{score}}.",
+  "elsewhere": {
+    "title": "Igraš na drugom mjestu",
+    "line": "Ovaj je uspon otvoren na drugom zaslonu.",
+    "here": "Igraj ovdje"
+  },
+  "rekindled": "Fenjer se opet pali. Ustaješ s pola života.",
+  "floor": {
+    "of": "{{n}}/{{all}}"
+  },
+  "color": {
+    "r": "crveni",
+    "s": "plavi",
+    "a": "zlatni",
+    "p": "bijeli"
+  },
+  "press": "Povuci je gore ili je pritisni još jednom da je odigraš.",
+  "lamp": {
+    "r": "Crveni plamenovi: udaraju sve neprijatelje za {{n}}.",
+    "rWhole": "Puni plamsaj ih slabi: udaraju za četvrtinu slabije.",
+    "s": "Plavi plamenovi: obrana {{n}}.",
+    "sWhole": "Puni plamsaj udara i sve neprijatelje za 22.",
+    "a": "Zlatni plamenovi: karte +{{n}}.",
+    "aWhole": "Puni plamsaj donosi i više ulja."
+  },
+  "oil_one": "{{count}} kap ulja",
+  "oil_few": "{{count}} kapi ulja",
+  "oil_other": "{{count}} kapi ulja",
+  "pot": "Ulje",
+  "pile": {
+    "draw": "Karte za vučenje",
+    "spent": "Iskorištene karte"
+  },
+  "deck": {
+    "title_one": "Tvoj špil · {{count}} karta",
+    "title_few": "Tvoj špil · {{count}} karte",
+    "title_other": "Tvoj špil · {{count}} karata",
+    "see_one": "Pogledaj špil ({{count}} karta)",
+    "see_few": "Pogledaj špil ({{count}} karte)",
+    "see_other": "Pogledaj špil ({{count}} karata)",
+    "line": "Dodirni kartu da je pročitaš."
+  },
+  "hint": {
+    "drag": "Povuci kartu na zvijer.",
+    "guard": "Sprema se udariti za {{n}}. Plave karte brane.",
+    "lantern": "Svaka odigrana karta postaje plamen. Uz četiri se fenjer rasplamsa!",
+    "charge": "Duboko udiše. Sljedeći potez stiže težak udarac.",
+    "oil": "Karte troše ulje. Svaki potez dobivaš tri kapi.",
+    "end": "Nema više ulja? Završi potez. Stižu nove karte.",
+    "join": "Iste boje jedna do druge gore mnogo jače.",
+    "two": "Karta od dvije kapi pali dva plamena.",
+    "gold": "Stigla je zlatna karta. Zlatne su jeftine i vuku još karata.",
+    "white": "Bijeli plamen poprima boju susjednog.",
+    "shade": "Plamen sjene ne čini ništa i razdvaja boje.",
+    "half": "Progutala je tvoje plamenove! Stiže njezin najveći udarac.",
+    "thorns": "Trnje: svaki udarac kartom boli i tebe.",
+    "dimmed": "Prigušenje: tvoji su udarci za četvrtinu slabiji.",
+    "foeguard": "Plavi štit prvi prima udarce.",
+    "might": "Skuplja snagu. Svaki njezin udarac bit će jači.",
+    "wound": "Ranjenog neprijatelja svaki udarac više boli.",
+    "vial": "Dodirni bočicu da je upotrijebiš. Ne troši ulje.",
+    "dark": "Tama se produbljuje. Neprijatelji jačaju svaki potez."
+  },
+  "sign": {
+    "guard": "Obrana prva prima udarce. Tvoja nestaje kad počne tvoj sljedeći potez.",
+    "oil": "Uljem plaćaš karte. Svaki potez dobivaš tri kapi; što ostane, propada.",
+    "might": "Snaga se dodaje svakom udarcu.",
+    "wound": "Rana se dodaje svakom udarcu koji ovaj neprijatelj primi. Svaki potez zacijeli trećina.",
+    "dim": "Prigušenje: toliko su poteza udarci za četvrtinu slabiji.",
+    "thorns": "Trnje: svaki te udarac kartom toliko ozlijedi.",
+    "sun": "Svaki plamsaj toliko opeče i sve neprijatelje.",
+    "halo": "Svaki plamsaj daje i toliko obrane.",
+    "eye": "Svaki potez vučeš toliko karata više.",
+    "white": "Bijeli plamen poprima boju plamena do sebe.",
+    "shade": "Plamen sjene zauzima mjesto i razdvaja boje.",
+    "charge": "Dubok udah: sljedeći potez stiže vrlo težak udarac."
+  },
+  "plan": {
+    "is": "Što će učiniti",
+    "hit": "Udarit će za {{n}}.",
+    "hits": "Udarit će za {{n}}, {{times}} puta.",
+    "guard": "Branit će se.",
+    "might": "Skupit će snagu.",
+    "dim": "Prigušit će te.",
+    "thorns": "Pustit će trnje.",
+    "shade": "Stavit će ti plamen sjene u fenjer.",
+    "charge": "Duboko udiše: zatim stiže vrlo težak udarac.",
+    "call": "Pozvat će svoje mlade.",
+    "none": "Spava."
+  },
+  "do": {
+    "hit": "Udari za {{n}}.",
+    "hitTimes": "Udari za {{n}}, {{times}} puta.",
+    "hitAll": "Udari sve neprijatelje za {{n}}.",
+    "hitAllTimes": "Udari sve neprijatelje za {{n}}, {{times}} puta.",
+    "again": "Ako se fenjer rasplamsao u ovom potezu, udari za još {{n}}.",
+    "hitwounds": "Udari za {{n}} i još {{a}} za svaki bod rane.",
+    "hitlights": "Udari za {{n}} i još {{a}} za svaki {{color}} plamen.",
+    "guard": "Obrana {{n}}.",
+    "guardlights": "Obrana {{n}} i još {{a}} za svaki {{color}} plamen.",
+    "snuff": "Ugasi posljednji plamen.",
+    "white": "Posljednji plamen postaje bijel i poprima boju susjednog.",
+    "cleanse": "Plamenovi sjene postaju plavi.",
+    "now": "Fenjer se odmah rasplamsa.",
+    "draw_one": "Vuci {{count}} kartu.",
+    "draw_few": "Vuci {{count}} karte.",
+    "draw_other": "Vuci {{count}} karata.",
+    "oil": "Ulje +{{n}}.",
+    "might": "Snaga +{{n}}.",
+    "heal": "Život +{{n}}.",
+    "wound": "Rana {{n}}.",
+    "woundAll": "Rana {{n}} svim neprijateljima.",
+    "dim": "Prigušenje {{count}}.",
+    "dimAll": "Prigušenje {{count}} svim neprijateljima.",
+    "add": "Upali još jedan {{color}} plamen.",
+    "copy": "Upali još jedan plamen jednak posljednjem.",
+    "fill": "Napuni fenjer zlatnim plamenovima.",
+    "mightAlways": "Do kraja borbe snaga +{{n}}.",
+    "sunAlways": "Do kraja borbe svaki plamsaj udara i sve neprijatelje za {{n}}.",
+    "haloAlways": "Do kraja borbe svaki plamsaj daje i obranu {{n}}.",
+    "eyeAlways_one": "Do kraja borbe vuci {{count}} kartu više svaki potez.",
+    "eyeAlways_few": "Do kraja borbe vuci {{count}} karte više svaki potez.",
+    "eyeAlways_other": "Do kraja borbe vuci {{count}} karata više svaki potez."
+  },
+  "card": {
+    "lights_one": "Pali {{count}} plamen.",
+    "lights_few": "Pali {{count}} plamena.",
+    "lights_other": "Pali {{count}} plamenova.",
+    "once": "Jednom u borbi.",
+    "slash": "Rez",
+    "ward": "Zaklon",
+    "notch": "Zarez",
+    "breath": "Dah",
+    "sweep": "Zamah",
+    "flurry": "Kiša rezova",
+    "heavyblow": "Težak udarac",
+    "spark": "Iskra",
+    "longflame": "Dugi plamen",
+    "afterglow": "Odsjaj",
+    "reddawn": "Crvena zora",
+    "backdraft": "Povratni plam",
+    "reopen": "Stara rana",
+    "kindle": "Potpala",
+    "emberrain": "Kiša žara",
+    "fallingstar": "Padalica",
+    "quickguard": "Brzi zaklon",
+    "irondoor": "Željezna vrata",
+    "mist": "Hladna magla",
+    "deepwell": "Duboki zdenac",
+    "bluehour": "Plavi suton",
+    "pinchout": "Utrni stijenj",
+    "shadowfeast": "Ispij tamu",
+    "rime": "Inje",
+    "moonwater": "Mjesečeva voda",
+    "hightide": "Plima",
+    "oildrop": "Zadnja kap",
+    "bleach": "Izbjeljivanje",
+    "mark": "Biljeg",
+    "whiteflame": "Bijeli plamen",
+    "echo": "Jeka",
+    "wardrum": "Ratni bubanj",
+    "clearsight": "Bistar pogled",
+    "halo": "Aureola",
+    "sunfire": "Sunčev oganj",
+    "highnoon": "Visoko podne"
+  },
+  "vial": {
+    "drink": "Upotrijebi",
+    "aim": "Dodirni neprijatelja.",
+    "fire": "Vatra u boci",
+    "fireText": "Udari jednog neprijatelja za 18.",
+    "stone": "Kamena prašina",
+    "stoneText": "Obrana 14.",
+    "oil": "Ulje za svjetiljku",
+    "oilText": "Ulje +2.",
+    "sight": "Oštro oko",
+    "sightText": "Vuci 3 karte.",
+    "mend": "Nova koža",
+    "mendText": "Život +12.",
+    "white": "Bijeli špirit",
+    "whiteText": "Upali dva bijela plamena. Poprimaju boju susjednog."
+  },
+  "keeps": "Talismani",
+  "keep": {
+    "title": "Uzmi jedan talisman",
+    "whetstone": {
+      "name": "Brus",
+      "text": "Svaku borbu počinješ sa snagom 1."
+    },
+    "bluecloak": {
+      "name": "Plavi plašt",
+      "text": "Svaku borbu počinješ s obranom 8."
+    },
+    "longwick": {
+      "name": "Dugi stijenj",
+      "text": "U prvom potezu borbe imaš 1 kap ulja i 1 kartu više."
+    },
+    "smalllantern": {
+      "name": "Mali fenjer",
+      "text": "U fenjer stanu tri plamena. Tri spojena gore kao četiri."
+    },
+    "greatlantern": {
+      "name": "Veliki fenjer",
+      "text": "U fenjer stane pet plamenova, a svaku borbu počinje s dva bijela."
+    },
+    "ruby": {
+      "name": "Crveno staklo",
+      "text": "Dva ili više spojenih crvenih plamenova gore kao da ih je jedan više."
+    },
+    "sapphire": {
+      "name": "Plavo staklo",
+      "text": "Dva ili više spojenih plavih plamenova gore kao da ih je jedan više."
+    },
+    "amber": {
+      "name": "Zlatno staklo",
+      "text": "Dva ili više spojenih zlatnih plamenova gore kao da ih je jedan više."
+    },
+    "bread": {
+      "name": "Crni kruh",
+      "text": "Život +5 nakon svake borbe."
+    },
+    "needle": {
+      "name": "Vrela igla",
+      "text": "Kad se crvena rasplamsa, svi neprijatelji dobivaju ranu 2. Ranjenog neprijatelja svaki udarac više boli."
+    },
+    "bell": {
+      "name": "Napuklo zvono",
+      "text": "Prvi plamsaj u svakom potezu daje obranu 4."
+    },
+    "whitewax": {
+      "name": "Bijeli vosak",
+      "text": "Svaku borbu počinješ s jednim bijelim plamenom. Poprima boju susjednog."
+    }
+  },
+  "place": {
+    "fight": "Borba",
+    "elite": "Jak neprijatelj",
+    "event": "Nešto čudno",
+    "shop": "Dućan",
+    "chest": "Blago",
+    "rest": "Počivalište",
+    "boss": "Noć"
+  },
+  "map": {
+    "first": "Odaberi kamo ćeš.",
+    "next": "Kamo sada?",
+    "only": "Samo gore."
+  },
+  "cards": {
+    "title": "Uzmi jednu kartu",
+    "line": "Dodirni kartu da je pročitaš.",
+    "take": "Uzmi",
+    "none": "Ne uzimaj nijednu",
+    "have_one": "Imaš {{count}} kartu za {{color}} plamen.",
+    "have_few": "Imaš {{count}} karte za {{color}} plamen.",
+    "have_other": "Imaš {{count}} karata za {{color}} plamen."
+  },
+  "choose": {
+    "polish": "Izbrusi",
+    "polishLine": "Izbrušena karta trajno je jača.",
+    "cut": "Ukloni",
+    "cutLine": "S manje karata dobre se prije vraćaju.",
+    "copy": "Kopiraj",
+    "copyLine": "Dobivaš još jednu istu kartu."
+  },
+  "rest": {
+    "title": "Miran kutak",
+    "heal": "Odmori se",
+    "healText": "Život +{{n}}. Imaš {{hp}} od {{most}}.",
+    "polish": "Izbrusi kartu",
+    "polishText": "Jedna karta trajno postaje jača.",
+    "bank": "Zapreći žar",
+    "bankText": "Život +{{n}}, a sljedeću borbu počinješ s dva bijela plamena."
+  },
+  "shop": {
+    "title": "Prodavač svijeća",
+    "line": "Dodirni kartu da je pročitaš.",
+    "buy": "Kupi za {{n}}",
+    "cut": "Ukloni kartu",
+    "cutText": "Izvadi jednu kartu iz špila.",
+    "leave": "Kreni dalje"
+  },
+  "event": {
+    "well": {
+      "name": "Zdenac",
+      "line": "Nešto svjetluca duboko dolje.",
+      "0": "Siđi dolje",
+      "0Text": "Gubiš 9 života. Odaberi jedan od tri talismana.",
+      "1": "Napij se",
+      "1Text": "Život +14.",
+      "2": "Prođi mimo",
+      "2Text": "Ništa se ne događa."
+    },
+    "statue": {
+      "name": "Slijepi kip",
+      "line": "Ruke su mu otvorene.",
+      "0": "Položi mu kartu u ruke",
+      "0Text": "Ukloni jednu kartu iz špila.",
+      "1": "Uzmi novčiće kraj njegovih nogu",
+      "1Text": "Dobivaš 30 novčića."
+    },
+    "forge": {
+      "name": "Hladna kovačnica",
+      "line": "Jedan ugljen još tinja.",
+      "0": "Radi pažljivo",
+      "0Text": "Odaberi jednu kartu za brušenje.",
+      "1": "Raspiri vatru",
+      "1Text": "Gubiš 8 života. Dvije nasumične karte bit će izbrušene."
+    },
+    "peddler": {
+      "name": "Putujući trgovac",
+      "line": "S naramka vise maske.",
+      "0": "Daj godinu života",
+      "0Text": "Tvoj puni život pada za 6. Odaberi jednu od tri rijetke karte.",
+      "1": "Ponesi malo naramak",
+      "1Text": "Dobivaš 25 novčića."
+    },
+    "travellers": {
+      "name": "Putnici uz vatru",
+      "line": "Prave ti mjesta.",
+      "0": "Jedi s njima",
+      "0Text": "Tvoj puni život raste za 6.",
+      "1": "Zatraži lijek",
+      "1Text": "Dobivaš 2 bočice."
+    },
+    "mirror": {
+      "name": "Razbijeno zrcalo",
+      "line": "Tvoj te fenjer gleda.",
+      "0": "Podigni kartu",
+      "0Text": "Kopiraj jednu kartu iz špila.",
+      "1": "Pogledaj se u oči",
+      "1Text": "Život +8."
+    }
+  },
+  "twist": {
+    "title": "Kako ćeš se penjati?",
+    "line": "Odaberi jedno. Traje cijeli uspon.",
+    "gift": {
+      "name": "Dar",
+      "text": "Počinješ s talismanom."
+    },
+    "small": {
+      "name": "Mali fenjer",
+      "text": "U njega stanu tri plamena, a tri spojena gore kao četiri."
+    },
+    "great": {
+      "name": "Veliki fenjer",
+      "text": "U njega stane pet plamenova, a počinje s dva bijela."
+    },
+    "shaded": {
+      "name": "Čađa",
+      "text": "Svaka borba počinje s plamenom sjene. Neprijatelji imaju desetinu manje života."
+    },
+    "thin": {
+      "name": "Tanak život",
+      "text": "Imaš najviše 42 života, a nakon svake borbe vraća ti se 8."
+    },
+    "bright": {
+      "name": "Svijetla noć",
+      "text": "Crvena i plava plamsaju za polovicu jače. Neprijatelji udaraju za 2 jače."
+    },
+    "mixed": {
+      "name": "Čudne karte",
+      "text": "Četiri od tvojih prvih karata su drukčije. Imaš najviše 46 života."
+    },
+    "cold": {
+      "name": "Hladna ognjišta",
+      "text": "Nema odmora. Umjesto njega čeka talisman."
+    }
+  },
+  "night": {
+    "0": "Prva noć",
+    "1": "Druga noć",
+    "2": "Treća noć",
+    "3": "Četvrta noć",
+    "0Text": "Najblaži uspon.",
+    "1Text": "Jači neprijatelji. Plamenovi sjene od 6. kata. Rezultat ×1,3",
+    "2Text": "Neprijatelji počinju s obranom i udaraju jače. Rezultat ×1,65",
+    "3Text": "Tama se produbljuje ranije. Rezultat ×2"
+  },
+  "foe": {
+    "gnawer": "Glodač",
+    "shellback": "Oklopnik",
+    "ragwing": "Dronjokrilac",
+    "mirejaw": "Močvarna Čeljust",
+    "briar": "Drač",
+    "veil": "Veo",
+    "antlered": "Rogati",
+    "coil": "Klupko Lanca",
+    "sleeper": "Glodač",
+    "youngjaw": "Močvarna Čeljust",
+    "brood": "Mladunče",
+    "pup": "Glodač",
+    "flit": "Dronjokrilac",
+    "nighteater": "Noć Proždrljivica",
+    "nightbrood": "Noć Majka",
+    "nightveil": "Noć Koprena"
+  },
+  "got": {
+    "polish": "Izbrušena karta: {{name}}",
+    "coins_one": "{{count}} novčić",
+    "coins_few": "{{count}} novčića",
+    "coins_other": "{{count}} novčića",
+    "vial": "Pronađena bočica: {{name}}"
+  },
+  "over": {
+    "first": "Prvo svjetlo gori",
+    "firstLine": "Ali toranj seže mnogo više.",
+    "second": "Više i svjetlije",
+    "secondLine": "Sada ti biraš svoj put. Svaki uspon počinje s novim kartama.",
+    "third": "Znaš put",
+    "thirdLine": "Noć čeka na samom vrhu.",
+    "higher": "Idi više",
+    "title": "Početni zaslon",
+    "again": "Popni se opet",
+    "won": "Velika svjetiljka gori",
+    "wonLine": "Zora se spušta niz toranj.",
+    "lost": "Fenjer se gasi",
+    "by": "Svladava te {{foe}}. Šteta: {{n}}, obranjeno: {{held}}.",
+    "floors": "Prijeđeni katovi: {{n}}",
+    "light": "Najveći plamsaj: {{n}}",
+    "top": "Vrh je dosegnut",
+    "life": "Preostali život: {{n}}",
+    "quick_one": "U {{count}} potezu",
+    "quick_few": "U {{count}} poteza",
+    "quick_other": "U {{count}} poteza",
+    "newBest": "Tvoj najbolji uspon dosad!",
+    "toBest": "Bodova do rekorda: {{n}}"
+  },
+  "day": {
+    "title": "Toranj dana",
+    "once": "Jedan pokušaj na dan",
+    "climb": "Današnji toranj",
+    "done": "Tvoj današnji rezultat: {{score}}",
+    "yesterday": "Prvo mjesto jučer: {{name}}, {{score}}"
+  },
+  "week": {
+    "title": "Ovaj tjedan",
+    "fresh": "Počinje iznova u ponedjeljak",
+    "together_one": "Ovaj ste tjedan zajedno prešli {{count}} kat.",
+    "together_few": "Ovaj ste tjedan zajedno prešli {{count}} kata.",
+    "together_other": "Ovaj ste tjedan zajedno prešli {{count}} katova."
+  },
+  "records": {
+    "title": "Tvoji usponi",
+    "best": "Rekord",
+    "runs": "Usponi",
+    "wins": "Do vrha",
+    "more": "Ime i rezultati",
+    "nameless": "Ne prikazuj moje ime na ljestvicama",
+    "clear": "Izbriši moje rezultate",
+    "clearSure": "Pritisni opet da izbrišeš sve"
+  },
+  "menu": {
+    "title": "Izbornik",
+    "sure": "Pitaj prije kraja poteza ako još mogu igrati kartu",
+    "leave": "Na početni zaslon",
+    "give": "Odustani od ovog uspona",
+    "giveLine": "Uspon završava ovdje. Dosadašnji rezultat ostaje.",
+    "giveUp": "Odustani"
+  },
+  "help": {
+    "title": "Kako se igra",
+    "lantern": "Svaka odigrana karta pali plamen svoje boje. Kad sva mjesta gore, fenjer se rasplamsa: crvena peče sve neprijatelje, plava te brani, zlatna vuče karte i daje ulje. Što je dulji niz iste boje, to je jači."
+  }
+}

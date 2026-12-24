@@ -1,0 +1,487 @@
+{
+  "name": "Glasswick",
+  "tagline": "Sali sulla torre che ha inghiottito la luce.",
+  "title": {
+    "climb": "Sali",
+    "go": "Continua a salire",
+    "where": "Piano {{floor}} di {{all}} · {{hp}} di vita",
+    "skip": "Conosco già giochi così"
+  },
+  "sound": "Audio",
+  "close": "Chiudi",
+  "back": "Indietro",
+  "end": "Fine turno",
+  "endSure": "Premi ancora per finire",
+  "you": "Tu",
+  "nameless": "Qualcuno",
+  "cut": "Server non raggiungibile. Nuovo tentativo in corso.",
+  "waiting": "In attesa del server.",
+  "lost_one": "{{count}} mossa fatta qui è stata annullata: hai continuato altrove.",
+  "lost_many": "{{count}} di mosse fatte qui sono state annullate: hai continuato altrove.",
+  "lost_other": "{{count}} mosse fatte qui sono state annullate: hai continuato altrove.",
+  "changed": "La torre è cambiata. La tua salita è finita con {{score}} punti.",
+  "elsewhere": {
+    "title": "Stai giocando altrove",
+    "line": "Questa salita è aperta su un altro schermo.",
+    "here": "Gioca qui"
+  },
+  "rekindled": "La lanterna si riaccende. Ti rialzi con metà della vita.",
+  "floor": {
+    "of": "{{n}}/{{all}}"
+  },
+  "color": {
+    "r": "rosso",
+    "s": "blu",
+    "a": "oro",
+    "p": "bianco"
+  },
+  "press": "Trascinala in alto o premila ancora per giocarla.",
+  "lamp": {
+    "r": "Fiamme rosse: {{n}} danni a tutti i nemici.",
+    "rWhole": "Una vampata piena li indebolisce: i loro colpi calano di un quarto.",
+    "s": "Fiamme blu: {{n}} di guardia.",
+    "sWhole": "Una vampata piena infligge anche 22 danni a tutti i nemici.",
+    "a": "Fiamme d’oro: {{n}} carte in più.",
+    "aWhole": "Una vampata piena porta anche altro olio."
+  },
+  "oil_one": "{{count}} di olio",
+  "oil_many": "{{count}} di olio",
+  "oil_other": "{{count}} di olio",
+  "pot": "Olio",
+  "pile": {
+    "draw": "Carte da pescare",
+    "spent": "Carte usate"
+  },
+  "deck": {
+    "title_one": "Il tuo mazzo · {{count}} carta",
+    "title_many": "Il tuo mazzo · {{count}} di carte",
+    "title_other": "Il tuo mazzo · {{count}} carte",
+    "see_one": "Guarda il tuo mazzo ({{count}} carta)",
+    "see_many": "Guarda il tuo mazzo ({{count}} di carte)",
+    "see_other": "Guarda il tuo mazzo ({{count}} carte)",
+    "line": "Tocca una carta per leggerla."
+  },
+  "hint": {
+    "drag": "Porta una carta alla bestia.",
+    "guard": "Sta per infliggere {{n}} danni. Il blu li para.",
+    "lantern": "Ogni carta è una fiamma. Con quattro, la lanterna divampa!",
+    "charge": "Trae un gran respiro. Poi verrà un colpo forte.",
+    "oil": "Le carte costano olio. Hai tre gocce a turno.",
+    "end": "Finito l’olio? Chiudi il turno e avrai altre carte.",
+    "join": "Colori uguali vicini bruciano molto di più.",
+    "two": "Una carta da due accende due fiamme.",
+    "gold": "Una carta d’oro. Costa poco e fa pescare.",
+    "white": "Il bianco prende il colore accanto.",
+    "shade": "Una fiamma d’ombra divide soltanto i colori.",
+    "half": "Ha inghiottito le tue fiamme! Ora il colpo più forte.",
+    "thorns": "Spine: ogni colpo di carta ferisce anche te.",
+    "dimmed": "Debolezza: i tuoi colpi calano di un quarto.",
+    "foeguard": "Lo scudo blu para prima i tuoi colpi.",
+    "might": "Raccoglie forza. Ogni suo colpo crescerà.",
+    "wound": "Un nemico ferito soffre di più i colpi.",
+    "vial": "Tocca una fiala. Usarla non costa olio.",
+    "dark": "Il buio s’infittisce. I nemici si rafforzano."
+  },
+  "sign": {
+    "guard": "La guardia prende i colpi per prima. La tua svanisce quando inizia il tuo prossimo turno.",
+    "oil": "L’olio paga le carte. Ricevi tre gocce a turno; quel che avanza va perso.",
+    "might": "La forza si aggiunge a ogni colpo.",
+    "wound": "La ferita si aggiunge a ogni colpo che questo nemico subisce. Un terzo guarisce a ogni turno.",
+    "dim": "Debolezza: i colpi calano di un quarto per questo numero di turni.",
+    "thorns": "Spine: ogni colpo di una carta ti ferisce di tanto.",
+    "sun": "Ogni vampata brucia anche tutti i nemici di tanto.",
+    "halo": "Ogni vampata dà anche questa guardia.",
+    "eye": "Peschi queste carte in più a ogni turno.",
+    "white": "Una fiamma bianca prende il colore della fiamma accanto.",
+    "shade": "Una fiamma d’ombra occupa un posto e divide i colori.",
+    "charge": "Respiro profondo: al prossimo turno arriva un colpo molto forte."
+  },
+  "plan": {
+    "is": "Che cosa farà",
+    "hit": "Infliggerà {{n}} danni.",
+    "hits": "Infliggerà {{n}} danni, {{times}} volte.",
+    "guard": "Si metterà in guardia.",
+    "might": "Raccoglierà forza.",
+    "dim": "Ti indebolirà.",
+    "thorns": "Metterà le spine.",
+    "shade": "Metterà una fiamma d’ombra nella tua lanterna.",
+    "charge": "Trae un respiro profondo: poi arriva un colpo molto forte.",
+    "call": "Chiamerà i suoi piccoli.",
+    "none": "Dorme."
+  },
+  "do": {
+    "hit": "Infliggi {{n}} danni.",
+    "hitTimes": "Infliggi {{n}} danni, {{times}} volte.",
+    "hitAll": "Infliggi {{n}} danni a tutti i nemici.",
+    "hitAllTimes": "Infliggi {{n}} danni a tutti i nemici, {{times}} volte.",
+    "again": "Se la lanterna è divampata in questo turno, infliggi altri {{n}} danni.",
+    "hitwounds": "Infliggi {{n}} danni, più {{a}} per ogni ferita.",
+    "hitlights": "Infliggi {{n}} danni, più {{a}} per ogni fiamma di colore {{color}}.",
+    "guard": "{{n}} di guardia.",
+    "guardlights": "{{n}} di guardia, più {{a}} per ogni fiamma di colore {{color}}.",
+    "snuff": "Spegni l’ultima fiamma.",
+    "white": "L’ultima fiamma diventa bianca e prende il colore accanto.",
+    "cleanse": "Le fiamme d’ombra diventano blu.",
+    "now": "La lanterna divampa subito.",
+    "draw_one": "Pesca {{count}} carta.",
+    "draw_many": "Pesca {{count}} di carte.",
+    "draw_other": "Pesca {{count}} carte.",
+    "oil": "Ottieni {{n}} di olio.",
+    "might": "Ottieni {{n}} di forza.",
+    "heal": "Cura {{n}}.",
+    "wound": "Ferita {{n}}.",
+    "woundAll": "Ferita {{n}} a tutti i nemici.",
+    "dim": "Debolezza {{count}}.",
+    "dimAll": "Debolezza {{count}} a tutti i nemici.",
+    "add": "Accendi un’altra fiamma di colore {{color}}.",
+    "copy": "Accendi un’altra fiamma uguale all’ultima.",
+    "fill": "Riempi la lanterna di fiamme d’oro.",
+    "mightAlways": "Per tutto lo scontro, {{n}} di forza in più.",
+    "sunAlways": "Per tutto lo scontro, ogni vampata infligge anche {{n}} danni a tutti i nemici.",
+    "haloAlways": "Per tutto lo scontro, ogni vampata dà anche {{n}} di guardia.",
+    "eyeAlways_one": "Per tutto lo scontro, pesca {{count}} carta in più a turno.",
+    "eyeAlways_many": "Per tutto lo scontro, pesca {{count}} di carte in più a turno.",
+    "eyeAlways_other": "Per tutto lo scontro, pesca {{count}} carte in più a turno."
+  },
+  "card": {
+    "lights_one": "Accende {{count}} fiamma.",
+    "lights_many": "Accende {{count}} di fiamme.",
+    "lights_other": "Accende {{count}} fiamme.",
+    "once": "Una volta per scontro.",
+    "slash": "Fendente",
+    "ward": "Riparo",
+    "notch": "Tacca",
+    "breath": "Respiro",
+    "sweep": "Spazzata",
+    "flurry": "Raffica",
+    "heavyblow": "Colpo greve",
+    "spark": "Scintilla",
+    "longflame": "Fiamma lunga",
+    "afterglow": "Bagliore",
+    "reddawn": "Alba rossa",
+    "backdraft": "Controfuoco",
+    "reopen": "Vecchia ferita",
+    "kindle": "Attizzare",
+    "emberrain": "Piovono braci",
+    "fallingstar": "Stella cadente",
+    "quickguard": "Guardia lesta",
+    "irondoor": "Porta di ferro",
+    "mist": "Nebbia fredda",
+    "deepwell": "Pozzo fondo",
+    "bluehour": "Ora blu",
+    "pinchout": "Smoccolare",
+    "shadowfeast": "Bere il buio",
+    "rime": "Brina",
+    "moonwater": "Acqua di luna",
+    "hightide": "Alta marea",
+    "oildrop": "Ultima goccia",
+    "bleach": "Sbiancare",
+    "mark": "Marchio",
+    "whiteflame": "Fiamma bianca",
+    "echo": "Eco",
+    "wardrum": "Tamburo",
+    "clearsight": "Vista chiara",
+    "halo": "Alone",
+    "sunfire": "Fuoco solare",
+    "highnoon": "Mezzogiorno"
+  },
+  "vial": {
+    "drink": "Usa",
+    "aim": "Tocca un nemico.",
+    "fire": "Fuoco in fiala",
+    "fireText": "Infliggi 18 danni a un nemico.",
+    "stone": "Polvere di pietra",
+    "stoneText": "14 di guardia.",
+    "oil": "Olio da lampada",
+    "oilText": "Ottieni 2 di olio.",
+    "sight": "Occhio acuto",
+    "sightText": "Pesca 3 carte.",
+    "mend": "Pelle nuova",
+    "mendText": "Cura 12.",
+    "white": "Spirito bianco",
+    "whiteText": "Accendi due fiamme bianche. Prendono il colore accanto."
+  },
+  "keeps": "Ricordi",
+  "keep": {
+    "title": "Prendi un ricordo",
+    "whetstone": {
+      "name": "Cote",
+      "text": "Inizi ogni scontro con 1 di forza."
+    },
+    "bluecloak": {
+      "name": "Mantello blu",
+      "text": "Inizi ogni scontro con 8 di guardia."
+    },
+    "longwick": {
+      "name": "Stoppino lungo",
+      "text": "Nel primo turno di uno scontro, 1 olio e 1 carta in più."
+    },
+    "smalllantern": {
+      "name": "Lanterna piccola",
+      "text": "La lanterna tiene tre fiamme. Tre unite bruciano come quattro."
+    },
+    "greatlantern": {
+      "name": "Lanterna grande",
+      "text": "La lanterna tiene cinque fiamme e inizia ogni scontro con due bianche."
+    },
+    "ruby": {
+      "name": "Vetro rosso",
+      "text": "Due o più fiamme rosse unite bruciano come se ce ne fosse una in più."
+    },
+    "sapphire": {
+      "name": "Vetro blu",
+      "text": "Due o più fiamme blu unite bruciano come se ce ne fosse una in più."
+    },
+    "amber": {
+      "name": "Vetro d’oro",
+      "text": "Due o più fiamme d’oro unite bruciano come se ce ne fosse una in più."
+    },
+    "bread": {
+      "name": "Pane nero",
+      "text": "Cura 5 dopo ogni scontro."
+    },
+    "needle": {
+      "name": "Ago rovente",
+      "text": "Quando il rosso divampa, ferita 2 a tutti i nemici. Un nemico ferito soffre di più a ogni colpo."
+    },
+    "bell": {
+      "name": "Campana crepata",
+      "text": "La prima vampata di ogni turno dà 4 di guardia."
+    },
+    "whitewax": {
+      "name": "Cera bianca",
+      "text": "Inizi ogni scontro con una fiamma bianca. Prende il colore accanto."
+    }
+  },
+  "place": {
+    "fight": "Scontro",
+    "elite": "Nemico forte",
+    "event": "Qualcosa di strano",
+    "shop": "Bottega",
+    "chest": "Tesoro",
+    "rest": "Luogo di riposo",
+    "boss": "La notte"
+  },
+  "map": {
+    "first": "Scegli dove andare.",
+    "next": "E ora, dove?",
+    "only": "Si sale."
+  },
+  "cards": {
+    "title": "Prendi una carta",
+    "line": "Tocca una carta per leggerla.",
+    "take": "Prendila",
+    "none": "Non prenderne",
+    "have_one": "Hai {{count}} carta di colore {{color}}.",
+    "have_many": "Hai {{count}} di carte di colore {{color}}.",
+    "have_other": "Hai {{count}} carte di colore {{color}}."
+  },
+  "choose": {
+    "polish": "Lucida",
+    "polishLine": "Una carta lucidata è più forte per sempre.",
+    "cut": "Togli",
+    "cutLine": "Con meno carte, quelle buone tornano prima.",
+    "copy": "Copia",
+    "copyLine": "Ricevi un’altra carta uguale."
+  },
+  "rest": {
+    "title": "Un angolo quieto",
+    "heal": "Riposa",
+    "healText": "Cura {{n}}. Hai {{hp}} su {{most}}.",
+    "polish": "Lucida una carta",
+    "polishText": "Rendi una carta più forte per sempre.",
+    "bank": "Copri le braci",
+    "bankText": "Cura {{n}} e inizia il prossimo scontro con due fiamme bianche."
+  },
+  "shop": {
+    "title": "Il banco delle candele",
+    "line": "Tocca una carta per leggerla.",
+    "buy": "Compra per {{n}}",
+    "cut": "Togli una carta",
+    "cutText": "Leva una carta dal tuo mazzo.",
+    "leave": "Prosegui"
+  },
+  "event": {
+    "well": {
+      "name": "Il pozzo",
+      "line": "Qualcosa luccica laggiù in fondo.",
+      "0": "Scendi",
+      "0Text": "Perdi 9 di vita. Scegli uno di tre ricordi.",
+      "1": "Bevi",
+      "1Text": "Cura 14.",
+      "2": "Passa oltre",
+      "2Text": "Non accade nulla."
+    },
+    "statue": {
+      "name": "La statua cieca",
+      "line": "Le sue mani sono aperte.",
+      "0": "Posa una carta nelle sue mani",
+      "0Text": "Togli una carta dal tuo mazzo.",
+      "1": "Prendi le monete ai suoi piedi",
+      "1Text": "Ottieni 30 monete."
+    },
+    "forge": {
+      "name": "La fucina fredda",
+      "line": "Un carbone arde ancora.",
+      "0": "Lavora con cura",
+      "0Text": "Scegli una carta da lucidare.",
+      "1": "Ravviva forte il fuoco",
+      "1Text": "Perdi 8 di vita. Due carte a caso vengono lucidate."
+    },
+    "peddler": {
+      "name": "Il merciaio",
+      "line": "Dal suo fardello pendono maschere.",
+      "0": "Cedi un anno",
+      "0Text": "La tua vita massima cala di 6. Scegli una di tre carte rare.",
+      "1": "Porta il fardello per un po’",
+      "1Text": "Ottieni 25 monete."
+    },
+    "travellers": {
+      "name": "Viandanti attorno a un fuoco",
+      "line": "Ti fanno posto.",
+      "0": "Mangia con loro",
+      "0Text": "La tua vita massima cresce di 6.",
+      "1": "Chiedi una medicina",
+      "1Text": "Ottieni 2 fiale."
+    },
+    "mirror": {
+      "name": "Lo specchio rotto",
+      "line": "La tua lanterna ti guarda.",
+      "0": "Mostragli una carta",
+      "0Text": "Copia una carta del tuo mazzo.",
+      "1": "Guardati negli occhi",
+      "1Text": "Cura 8."
+    }
+  },
+  "twist": {
+    "title": "Come salirai?",
+    "line": "Scegli una via. Vale per tutta la salita.",
+    "gift": {
+      "name": "Un dono",
+      "text": "Inizi con un ricordo."
+    },
+    "small": {
+      "name": "Lanterna piccola",
+      "text": "Tiene tre fiamme, e tre unite bruciano come quattro."
+    },
+    "great": {
+      "name": "Lanterna grande",
+      "text": "Tiene cinque fiamme e inizia con due bianche."
+    },
+    "shaded": {
+      "name": "Fuliggine",
+      "text": "Ogni scontro inizia con una fiamma d’ombra. I nemici hanno un decimo di vita in meno."
+    },
+    "thin": {
+      "name": "Vita sottile",
+      "text": "Hai al massimo 42 di vita e ne recuperi 8 dopo ogni scontro."
+    },
+    "bright": {
+      "name": "Notte chiara",
+      "text": "Il rosso e il blu divampano il 50% più forte. I nemici infliggono 2 danni in più."
+    },
+    "mixed": {
+      "name": "Mano insolita",
+      "text": "Quattro delle tue prime carte sono diverse. Hai al massimo 46 di vita."
+    },
+    "cold": {
+      "name": "Focolari freddi",
+      "text": "Non c’è riposo. Al suo posto c’è un ricordo."
+    }
+  },
+  "night": {
+    "0": "Prima notte",
+    "1": "Seconda notte",
+    "2": "Terza notte",
+    "3": "Quarta notte",
+    "0Text": "La salita più mite.",
+    "1Text": "Nemici più forti. Fiamme d’ombra dal piano 6. Punti ×1,3",
+    "2Text": "I nemici iniziano con guardia e colpiscono più forte. Punti ×1,65",
+    "3Text": "Il buio s’infittisce prima. Punti ×2"
+  },
+  "foe": {
+    "gnawer": "Roditore",
+    "shellback": "Guscio",
+    "ragwing": "Alastraccia",
+    "mirejaw": "Fauci di fango",
+    "briar": "Rovo",
+    "veil": "Velo",
+    "antlered": "Cornuto",
+    "coil": "Catena",
+    "sleeper": "Roditore",
+    "youngjaw": "Fauci di fango",
+    "brood": "Nidiata",
+    "pup": "Roditore",
+    "flit": "Alastraccia",
+    "nighteater": "Notte la Divoratrice",
+    "nightbrood": "Notte la Madre",
+    "nightveil": "Notte il Velo"
+  },
+  "got": {
+    "polish": "Carta lucidata: {{name}}.",
+    "coins_one": "{{count}} moneta",
+    "coins_many": "{{count}} di monete",
+    "coins_other": "{{count}} monete",
+    "vial": "Hai trovato una fiala: {{name}}"
+  },
+  "over": {
+    "first": "La prima luce è accesa",
+    "firstLine": "Ma la torre sale molto più in alto.",
+    "second": "Più in alto, più chiaro",
+    "secondLine": "Ora scegli tu la strada. Ogni salita inizia con carte nuove.",
+    "third": "Conosci la strada",
+    "thirdLine": "La notte attende proprio in cima.",
+    "higher": "Sali più in alto",
+    "title": "Prima schermata",
+    "again": "Sali ancora",
+    "won": "La grande lampada arde",
+    "wonLine": "L’alba si spande giù per la torre.",
+    "lost": "La lanterna si spegne",
+    "by": "La tua caduta: {{foe}}. {{n}} danni, {{held}} parati.",
+    "floors": "Piani saliti: {{n}}",
+    "light": "Vampata più grande: {{n}}",
+    "top": "Cima raggiunta",
+    "life": "Vita rimasta: {{n}}",
+    "quick_one": "In {{count}} turno",
+    "quick_many": "In {{count}} di turni",
+    "quick_other": "In {{count}} turni",
+    "newBest": "La tua salita migliore finora!",
+    "toBest": "A {{n}} punti dal tuo record."
+  },
+  "day": {
+    "title": "La torre del giorno",
+    "once": "Una prova al giorno",
+    "climb": "Sali oggi",
+    "done": "Oggi hai raggiunto {{score}} punti.",
+    "yesterday": "In testa ieri: {{name}}, {{score}}"
+  },
+  "week": {
+    "title": "Questa settimana",
+    "fresh": "Ricomincia ogni lunedì",
+    "together_one": "Insieme avete salito {{count}} piano questa settimana.",
+    "together_many": "Insieme avete salito {{count}} di piani questa settimana.",
+    "together_other": "Insieme avete salito {{count}} piani questa settimana."
+  },
+  "records": {
+    "title": "Le tue salite",
+    "best": "Record",
+    "runs": "Salite",
+    "wins": "In cima",
+    "more": "Nome e record",
+    "nameless": "Non mostrare il mio nome nelle classifiche",
+    "clear": "Cancella i miei record",
+    "clearSure": "Premi ancora per cancellarli tutti"
+  },
+  "menu": {
+    "title": "Menu",
+    "sure": "Chiedi prima di finire un turno con carte giocabili",
+    "leave": "Vai alla prima schermata",
+    "give": "Abbandona questa salita",
+    "giveLine": "La salita finisce qui. I punti fatti finora restano.",
+    "giveUp": "Abbandona"
+  },
+  "help": {
+    "title": "Come funziona",
+    "lantern": "Ogni carta giocata accende una fiamma del suo colore. Quando tutti i posti sono accesi, la lanterna divampa: il rosso brucia tutti i nemici, il blu ti protegge, l’oro fa pescare e dà olio. Più è lunga una fila dello stesso colore, più è forte."
+  }
+}

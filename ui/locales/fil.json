@@ -1,0 +1,476 @@
+{
+  "name": "Glasswick",
+  "tagline": "Akyatin ang toreng lumunok sa liwanag.",
+  "title": {
+    "climb": "Umakyat",
+    "go": "Ituloy ang akyat",
+    "where": "Palapag {{floor}} ng {{all}} · {{hp}} buhay",
+    "skip": "Nakalaro na ako ng ganito"
+  },
+  "sound": "Tunog",
+  "close": "Isara",
+  "back": "Bumalik",
+  "end": "Tapusin",
+  "endSure": "Pindutin ulit",
+  "you": "Ikaw",
+  "nameless": "Isang tao",
+  "cut": "Hindi maabot ang server. Sinusubukan ulit.",
+  "waiting": "Hinihintay ang server.",
+  "lost_one": "Binawi ang {{count}} galaw rito: nagpatuloy ka sa ibang lugar.",
+  "lost_other": "Binawi ang {{count}} galaw rito: nagpatuloy ka sa ibang lugar.",
+  "changed": "Nagbago ang tore. Nagtapos ang akyat mo sa {{score}} puntos.",
+  "elsewhere": {
+    "title": "Naglalaro ka sa ibang lugar",
+    "line": "Bukas ang akyat na ito sa ibang screen.",
+    "here": "Dito maglaro"
+  },
+  "rekindled": "Muling nagsindi ang lampara. Bumangon ka nang may kalahating buhay.",
+  "floor": {
+    "of": "{{n}}/{{all}}"
+  },
+  "color": {
+    "r": "pula",
+    "s": "asul",
+    "a": "ginto",
+    "p": "puti"
+  },
+  "press": "I-drag pataas o pindutin ulit para gamitin.",
+  "lamp": {
+    "r": "Pulang apoy: {{n}} pinsala sa lahat ng kalaban.",
+    "rWhole": "Sa buong lagablab, humihina sila: bawas ng sangkapat ang tama.",
+    "s": "Asul na apoy: {{n}} sangga.",
+    "sWhole": "Sa buong lagablab, 22 pinsala rin sa lahat ng kalaban.",
+    "a": "Gintong apoy: {{n}} pang baraha.",
+    "aWhole": "Sa buong lagablab, may dagdag ding langis."
+  },
+  "oil_one": "{{count}} langis",
+  "oil_other": "{{count}} langis",
+  "pot": "Langis",
+  "pile": {
+    "draw": "Mabubunot pa",
+    "spent": "Nagamit na"
+  },
+  "deck": {
+    "title_one": "Ang deck mo · {{count}} baraha",
+    "title_other": "Ang deck mo · {{count}} baraha",
+    "see_one": "Tingnan ang deck mo ({{count}} baraha)",
+    "see_other": "Tingnan ang deck mo ({{count}} baraha)",
+    "line": "I-tap ang baraha para basahin."
+  },
+  "hint": {
+    "drag": "I-drag ang baraha sa halimaw.",
+    "guard": "Titira ito ng {{n}}. Sumasangga ang asul na baraha.",
+    "lantern": "Nagiging apoy ang bawat baraha. Pag apat na, lalagablab ang lampara!",
+    "charge": "Huminga ito nang malalim. Mabigat ang susunod na tira.",
+    "oil": "Langis ang bayad sa baraha. Tatlong patak bawat turno.",
+    "end": "Ubos na ang langis? Tapusin ang turno. May bagong baraha.",
+    "join": "Mas malakas ang magkatabing magkakulay.",
+    "two": "Dalawang apoy ang sindi ng barahang 2 ang bayad.",
+    "gold": "May gintong baraha. Mura ito at bumubunot pa.",
+    "white": "Kinukuha ng puting apoy ang kulay ng katabi.",
+    "shade": "Walang silbi ang aninong apoy. Hinahati nito ang kulay.",
+    "half": "Nilunok nito ang apoy mo! Parating ang pinakamabigat.",
+    "thorns": "Tinik: nasasaktan ka sa bawat tama ng baraha mo.",
+    "dimmed": "Lumabo ka: bawas ng sangkapat ang tama mo.",
+    "foeguard": "Unang tatamaan ang asul na kalasag.",
+    "might": "Nag-iipon ito ng lakas. Bibigat ang bawat tira.",
+    "wound": "Mas masakit ang bawat tama sa may sugat.",
+    "vial": "I-tap ang bote para gamitin. Walang bayad.",
+    "dark": "Lumalalim ang dilim. Bawat turno, lumalakas ang kalaban."
+  },
+  "sign": {
+    "guard": "Unang tinatamaan ang sangga. Nawawala ang sa iyo sa simula ng susunod mong turno.",
+    "oil": "Langis ang bayad sa baraha. Tatlong patak bawat turno; nawawala ang matira.",
+    "might": "Idinaragdag ang lakas sa bawat tama.",
+    "wound": "Idinaragdag ang sugat sa bawat tama sa kalabang ito. Sangkatlo ang naghihilom bawat turno.",
+    "dim": "Labo: bawas ng sangkapat ang tama sa ganito karaming turno.",
+    "thorns": "Tinik: ganito ang sakit mo sa bawat tama ng baraha.",
+    "sun": "Ganito rin ang pinsala ng bawat lagablab sa lahat ng kalaban.",
+    "halo": "Ganito rin karami ang sangga sa bawat lagablab.",
+    "eye": "Ganito karami ang dagdag na bunot mo bawat turno.",
+    "white": "Kinukuha ng puting apoy ang kulay ng katabing apoy.",
+    "shade": "Kumukuha ng puwesto ang aninong apoy at hinahati ang mga kulay.",
+    "charge": "Malalim na hinga: napakabigat na tira sa susunod na turno."
+  },
+  "plan": {
+    "is": "Ang gagawin nito",
+    "hit": "Titira ito ng {{n}}.",
+    "hits": "Titira ito ng {{n}}, {{times}} beses.",
+    "guard": "Sasangga ito.",
+    "might": "Mag-iipon ito ng lakas.",
+    "dim": "Palalabuin ka nito.",
+    "thorns": "Tutubuan ito ng tinik.",
+    "shade": "Maglalagay ito ng aninong apoy sa lampara mo.",
+    "charge": "Huminga ito nang malalim: napakabigat ng susunod na tira.",
+    "call": "Tatawagin nito ang mga anak.",
+    "none": "Natutulog ito."
+  },
+  "do": {
+    "hit": "{{n}} pinsala.",
+    "hitTimes": "{{n}} pinsala, {{times}} beses.",
+    "hitAll": "Lahat ng kalaban: {{n}} pinsala.",
+    "hitAllTimes": "Lahat ng kalaban: {{n}} pinsala, {{times}} beses.",
+    "again": "Kung naglagablab ang lampara sa turnong ito, {{n}} pang pinsala.",
+    "hitwounds": "{{n}} pinsala, at {{a}} pa sa bawat sugat.",
+    "hitlights": "{{n}} pinsala, at {{a}} pa sa bawat apoy na {{color}}.",
+    "guard": "{{n}} sangga.",
+    "guardlights": "{{n}} sangga, at {{a}} pa sa bawat apoy na {{color}}.",
+    "snuff": "Patayin ang huling apoy.",
+    "white": "Pumuputi ang huling apoy at kinukuha ang kulay ng katabi.",
+    "cleanse": "Magiging asul ang aninong apoy.",
+    "now": "Lalagablab na ang lampara.",
+    "draw_one": "Bumunot ng {{count}} baraha.",
+    "draw_other": "Bumunot ng {{count}} baraha.",
+    "oil": "+{{n}} langis.",
+    "might": "+{{n}} lakas.",
+    "heal": "+{{n}} buhay.",
+    "wound": "{{n}} sugat.",
+    "woundAll": "Lahat ng kalaban: {{n}} sugat.",
+    "dim": "Labo: {{count}} turno.",
+    "dimAll": "Lahat ng kalaban: labo, {{count}} turno.",
+    "add": "Magsindi ng isa pang apoy na {{color}}.",
+    "copy": "Magsindi ng isa pang apoy na tulad ng huli.",
+    "fill": "Punuin ng gintong apoy ang lampara.",
+    "mightAlways": "Sa buong laban, +{{n}} lakas.",
+    "sunAlways": "Sa buong laban, may {{n}} pinsala rin sa lahat ng kalaban ang bawat lagablab.",
+    "haloAlways": "Sa buong laban, may {{n}} sangga rin ang bawat lagablab.",
+    "eyeAlways_one": "Sa buong laban, bumunot ng {{count}} pang baraha bawat turno.",
+    "eyeAlways_other": "Sa buong laban, bumunot ng {{count}} pang baraha bawat turno."
+  },
+  "card": {
+    "lights_one": "Nagsisindi ng {{count}} apoy.",
+    "lights_other": "Nagsisindi ng {{count}} apoy.",
+    "once": "Isang beses bawat laban.",
+    "slash": "Taga",
+    "ward": "Sangga",
+    "notch": "Gatla",
+    "breath": "Hinga",
+    "sweep": "Walis",
+    "flurry": "Sunod-sunod",
+    "heavyblow": "Matinding Bayo",
+    "spark": "Tilamsik",
+    "longflame": "Mahabang Apoy",
+    "afterglow": "Huling Ningas",
+    "reddawn": "Pulang Umaga",
+    "backdraft": "Balik-Apoy",
+    "reopen": "Lumang Sugat",
+    "kindle": "Magparikit",
+    "emberrain": "Ulan ng Baga",
+    "fallingstar": "Bulalakaw",
+    "quickguard": "Listong Sangga",
+    "irondoor": "Pintong Bakal",
+    "mist": "Hamog",
+    "deepwell": "Balong Malalim",
+    "bluehour": "Asul na Oras",
+    "pinchout": "Pisil sa Mitsa",
+    "shadowfeast": "Lagok ng Dilim",
+    "rime": "Andap",
+    "moonwater": "Tubig ng Buwan",
+    "hightide": "Taog",
+    "oildrop": "Huling Patak",
+    "bleach": "Kupas",
+    "mark": "Marka",
+    "whiteflame": "Puting Apoy",
+    "echo": "Alingawngaw",
+    "wardrum": "Tambol",
+    "clearsight": "Linaw ng Mata",
+    "halo": "Sinag",
+    "sunfire": "Apoy ng Araw",
+    "highnoon": "Katanghalian"
+  },
+  "vial": {
+    "drink": "Gamitin",
+    "aim": "I-tap ang isang kalaban.",
+    "fire": "Apoy sa Bote",
+    "fireText": "Isang kalaban: 18 pinsala.",
+    "stone": "Alikabok ng Bato",
+    "stoneText": "14 sangga.",
+    "oil": "Langis ng Lampara",
+    "oilText": "+2 langis.",
+    "sight": "Matalas na Mata",
+    "sightText": "Bumunot ng 3 baraha.",
+    "mend": "Bagong Balat",
+    "mendText": "+12 buhay.",
+    "white": "Puting Diwa",
+    "whiteText": "Magsindi ng dalawang puting apoy. Kinukuha nila ang kulay ng katabi."
+  },
+  "keeps": "Mga agimat",
+  "keep": {
+    "title": "Kumuha ng isang agimat",
+    "whetstone": {
+      "name": "Hasaan",
+      "text": "May 1 lakas sa simula ng bawat laban."
+    },
+    "bluecloak": {
+      "name": "Asul na Balabal",
+      "text": "May 8 sangga sa simula ng bawat laban."
+    },
+    "longwick": {
+      "name": "Mahabang Mitsa",
+      "text": "Sa unang turno ng laban, 1 pang langis at 1 pang baraha."
+    },
+    "smalllantern": {
+      "name": "Munting Lampara",
+      "text": "Tatlong apoy ang laman ng lampara. Ang tatlong magkadugtong ay parang apat."
+    },
+    "greatlantern": {
+      "name": "Malaking Lampara",
+      "text": "Limang apoy ang laman ng lampara, at may dalawang puti sa simula ng bawat laban."
+    },
+    "ruby": {
+      "name": "Pulang Salamin",
+      "text": "Parang may dagdag na isa ang dalawa o higit pang dugtong na pulang apoy."
+    },
+    "sapphire": {
+      "name": "Asul na Salamin",
+      "text": "Parang may dagdag na isa ang dalawa o higit pang dugtong na asul na apoy."
+    },
+    "amber": {
+      "name": "Gintong Salamin",
+      "text": "Parang may dagdag na isa ang dalawa o higit pang dugtong na gintong apoy."
+    },
+    "bread": {
+      "name": "Itim na Tinapay",
+      "text": "+5 buhay matapos ang bawat laban."
+    },
+    "needle": {
+      "name": "Mainit na Karayom",
+      "text": "Kapag lumagablab ang pula, 2 sugat sa lahat ng kalaban. Mas masakit ang bawat tama sa may sugat."
+    },
+    "bell": {
+      "name": "Basag na Kampana",
+      "text": "May 4 sangga ang unang lagablab ng bawat turno."
+    },
+    "whitewax": {
+      "name": "Puting Pagkit",
+      "text": "Simulan ang bawat laban nang may isang puting apoy. Kinukuha nito ang kulay ng katabi."
+    }
+  },
+  "place": {
+    "fight": "Laban",
+    "elite": "Malakas na kalaban",
+    "event": "Kakaibang bagay",
+    "shop": "Tindahan",
+    "chest": "Kayamanan",
+    "rest": "Pahingahan",
+    "boss": "Ang gabi"
+  },
+  "map": {
+    "first": "Piliin kung saan pupunta.",
+    "next": "Saan na susunod?",
+    "only": "Paakyat na."
+  },
+  "cards": {
+    "title": "Kumuha ng isang baraha",
+    "line": "I-tap ang baraha para basahin.",
+    "take": "Kunin",
+    "none": "Walang kukunin",
+    "have_one": "May {{count}} kang barahang {{color}}.",
+    "have_other": "May {{count}} kang barahang {{color}}."
+  },
+  "choose": {
+    "polish": "Pakinisin",
+    "polishLine": "Mas malakas na habambuhay ang pinakinis na baraha.",
+    "cut": "Alisin",
+    "cutLine": "Pag kaunti ang baraha, mas mabilis bumalik ang magaganda.",
+    "copy": "Kopyahin",
+    "copyLine": "Magkakaroon ka ng isa pang kaparehong baraha."
+  },
+  "rest": {
+    "title": "Isang tahimik na sulok",
+    "heal": "Magpahinga",
+    "healText": "+{{n}} buhay. May {{hp}} ka sa {{most}}.",
+    "polish": "Magpakinis ng baraha",
+    "polishText": "Palakasin ang isang baraha habambuhay.",
+    "bank": "Tabunan ang baga",
+    "bankText": "+{{n}} buhay, at may dalawang puting apoy sa simula ng susunod na laban."
+  },
+  "shop": {
+    "title": "Ang tindero ng kandila",
+    "line": "I-tap ang baraha para basahin.",
+    "buy": "Bilhin sa {{n}}",
+    "cut": "Mag-alis ng baraha",
+    "cutText": "Alisin ang isang baraha sa deck mo.",
+    "leave": "Magpatuloy"
+  },
+  "event": {
+    "well": {
+      "name": "Ang balon",
+      "line": "May kumikislap sa kailaliman.",
+      "0": "Bumaba",
+      "0Text": "Mawawalan ng 9 buhay. Pumili ng isa sa tatlong agimat.",
+      "1": "Uminom",
+      "1Text": "+14 buhay.",
+      "2": "Lampasan",
+      "2Text": "Walang mangyayari."
+    },
+    "statue": {
+      "name": "Ang bulag na rebulto",
+      "line": "Bukas ang mga palad nito.",
+      "0": "Ipatong ang baraha sa kamay",
+      "0Text": "Mag-alis ng isang baraha sa deck mo.",
+      "1": "Kunin ang barya sa paanan nito",
+      "1Text": "+30 barya."
+    },
+    "forge": {
+      "name": "Ang malamig na pandayan",
+      "line": "May isang uling pang nagbabaga.",
+      "0": "Gumawa nang maingat",
+      "0Text": "Pumili ng barahang pakikinisin.",
+      "1": "Palakihin ang apoy",
+      "1Text": "Mawawalan ng 8 buhay. Dalawang baraha ang kikinis nang sapalaran."
+    },
+    "peddler": {
+      "name": "Ang maglalako",
+      "line": "May mga maskarang nakasabit.",
+      "0": "Ipagpalit ang isang taon",
+      "0Text": "Bababa ng 6 ang buong buhay mo. Pumili ng isa sa tatlong bihirang baraha.",
+      "1": "Buhatin muna ang dala niya",
+      "1Text": "+25 barya."
+    },
+    "travellers": {
+      "name": "Mga manlalakbay sa siga",
+      "line": "Binigyan ka nila ng puwesto.",
+      "0": "Makisalo sa pagkain",
+      "0Text": "Tataas ng 6 ang buong buhay mo.",
+      "1": "Humingi ng gamot",
+      "1Text": "+2 bote."
+    },
+    "mirror": {
+      "name": "Ang basag na salamin",
+      "line": "Nakatitig sa iyo ang lampara mo.",
+      "0": "Magtaas ng isang baraha",
+      "0Text": "Kopyahin ang isang baraha sa deck mo.",
+      "1": "Tingnan ang sarili mong mata",
+      "1Text": "+8 buhay."
+    }
+  },
+  "twist": {
+    "title": "Paano ka aakyat?",
+    "line": "Pumili ng isa. Tatagal ito sa buong akyat.",
+    "gift": {
+      "name": "Isang regalo",
+      "text": "May agimat ka sa simula."
+    },
+    "small": {
+      "name": "Munting lampara",
+      "text": "Tatlong apoy ang laman, at ang tatlong magkadugtong ay parang apat."
+    },
+    "great": {
+      "name": "Malaking lampara",
+      "text": "Limang apoy ang laman, at may dalawang puti sa simula."
+    },
+    "shaded": {
+      "name": "Agiw",
+      "text": "May aninong apoy sa simula ng bawat laban. Bawas ng ikasampu ang buhay ng kalaban."
+    },
+    "thin": {
+      "name": "Manipis na buhay",
+      "text": "Hanggang 42 ang buhay mo, at 8 ang bumabalik matapos ang bawat laban."
+    },
+    "bright": {
+      "name": "Maliwanag na gabi",
+      "text": "Mas malakas nang kalahati ang lagablab ng pula at asul. +2 ang tira ng kalaban."
+    },
+    "mixed": {
+      "name": "Kakaibang baraha",
+      "text": "Iba ang apat sa mga unang baraha mo. Hanggang 46 ang buhay mo."
+    },
+    "cold": {
+      "name": "Malamig na apuyan",
+      "text": "Walang pahingahan. May agimat doon sa halip."
+    }
+  },
+  "night": {
+    "0": "Unang gabi",
+    "1": "Ika-2 gabi",
+    "2": "Ika-3 gabi",
+    "3": "Ika-4 gabi",
+    "0Text": "Pinakabanayad na akyat.",
+    "1Text": "Mas malakas ang kalaban. May aninong apoy mula palapag 6. Puntos ×1.3",
+    "2Text": "May sangga agad ang kalaban at mas mabigat tumira. Puntos ×1.65",
+    "3Text": "Mas maagang lumalalim ang dilim. Puntos ×2"
+  },
+  "foe": {
+    "gnawer": "Ngatngat",
+    "shellback": "Talukab",
+    "ragwing": "Gulanit-Pakpak",
+    "mirejaw": "Panga ng Putik",
+    "briar": "Dawag",
+    "veil": "Belo",
+    "antlered": "Sungay-Kandila",
+    "coil": "Pulupot-Kadena",
+    "sleeper": "Ngatngat",
+    "youngjaw": "Panga ng Putik",
+    "brood": "Inakay",
+    "pup": "Ngatngat",
+    "flit": "Gulanit-Pakpak",
+    "nighteater": "Gabing Lumalamon",
+    "nightbrood": "Gabing Ina",
+    "nightveil": "Gabing may Belo"
+  },
+  "got": {
+    "polish": "Kuminis na: {{name}}",
+    "coins_one": "{{count}} barya",
+    "coins_other": "{{count}} barya",
+    "vial": "May nakita kang bote: {{name}}"
+  },
+  "over": {
+    "first": "Nasindihan ang unang ilaw",
+    "firstLine": "Pero mas mataas pa ang tore.",
+    "second": "Mas mataas, mas maliwanag",
+    "secondLine": "Ikaw na ang pipili ng daan paakyat. Bagong mga baraha ang simula ng bawat akyat.",
+    "third": "Alam mo na ang daan",
+    "thirdLine": "Naghihintay ang gabi sa pinakatuktok.",
+    "higher": "Umakyat pa",
+    "title": "Unang screen",
+    "again": "Umakyat muli",
+    "won": "Maliwanag ang dakilang ilaw",
+    "wonLine": "Bumababa sa tore ang bukang-liwayway.",
+    "lost": "Namatay ang lampara",
+    "by": "Pinabagsak ka ng kalaban: {{foe}}. {{n}} pinsala, {{held}} nasangga.",
+    "floors": "Naakyat na palapag: {{n}}",
+    "light": "Pinakamalaking lagablab: {{n}}",
+    "top": "Narating ang tuktok",
+    "life": "Natirang buhay: {{n}}",
+    "quick_one": "Sa {{count}} turno",
+    "quick_other": "Sa {{count}} turno",
+    "newBest": "Pinakamahusay mong akyat!",
+    "toBest": "{{n}} puntos pa sa pinakamataas mo."
+  },
+  "day": {
+    "title": "Tore ng araw na ito",
+    "once": "Isang subok bawat araw",
+    "climb": "Akyatin ngayon",
+    "done": "Nakaabot ka ngayon ng {{score}} puntos.",
+    "yesterday": "Una kahapon: {{name}}, {{score}}"
+  },
+  "week": {
+    "title": "Ngayong linggo",
+    "fresh": "Bagong simula tuwing Lunes",
+    "together_one": "Sama-sama kayong umakyat ng {{count}} palapag ngayong linggo.",
+    "together_other": "Sama-sama kayong umakyat ng {{count}} palapag ngayong linggo."
+  },
+  "records": {
+    "title": "Mga akyat mo",
+    "best": "Pinakamataas",
+    "runs": "Mga akyat",
+    "wins": "Sa tuktok",
+    "more": "Pangalan at mga tala",
+    "nameless": "Huwag isama ang pangalan ko sa ranggo",
+    "clear": "Burahin ang mga tala ko",
+    "clearSure": "Pindutin ulit para burahin lahat"
+  },
+  "menu": {
+    "title": "Menu",
+    "sure": "Magtanong bago tapusin ang turno kung may magagamit pa",
+    "leave": "Pumunta sa unang screen",
+    "give": "Isuko ang akyat na ito",
+    "giveLine": "Dito magtatapos ang akyat. Mananatili ang puntos mo.",
+    "giveUp": "Sumuko"
+  },
+  "help": {
+    "title": "Paano ito laruin",
+    "lantern": "Nagsisindi ng apoy na kakulay nito ang bawat barahang gamit mo. Kapag may sindi na ang lahat ng puwesto, lalagablab ang lampara: sinusunog ng pula ang lahat ng kalaban, sinasanggahan ka ng asul, bumubunot ng baraha at nagbibigay ng langis ang ginto. Mas mahaba ang magkakulay, mas malakas."
+  }
+}

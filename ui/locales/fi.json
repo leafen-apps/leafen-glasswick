@@ -1,0 +1,476 @@
+{
+  "name": "Glasswick",
+  "tagline": "Kiipeä torniin, joka nielaisi valon.",
+  "title": {
+    "climb": "Kiipeä",
+    "go": "Jatka kiipeämistä",
+    "where": "Kerros {{floor}}/{{all}} · elämää {{hp}}",
+    "skip": "Olen pelannut tällaisia pelejä"
+  },
+  "sound": "Ääni",
+  "close": "Sulje",
+  "back": "Takaisin",
+  "end": "Päätä vuoro",
+  "endSure": "Päätä painamalla uudelleen",
+  "you": "Sinä",
+  "nameless": "Joku",
+  "cut": "Palvelimeen ei saada yhteyttä. Yritetään uudelleen.",
+  "waiting": "Odotetaan palvelinta.",
+  "lost_one": "{{count}} täällä tehty siirto peruttiin: jatkoit peliä muualla.",
+  "lost_other": "{{count}} täällä tehtyä siirtoa peruttiin: jatkoit peliä muualla.",
+  "changed": "Torni on muuttunut. Kiipeämisesi päättyi {{score}} pisteeseen.",
+  "elsewhere": {
+    "title": "Pelaat muualla",
+    "line": "Tämä kiipeäminen on auki toisella näytöllä.",
+    "here": "Pelaa täällä"
+  },
+  "rekindled": "Lyhty syttyy taas. Nouset puolella elämästäsi.",
+  "floor": {
+    "of": "{{n}}/{{all}}"
+  },
+  "color": {
+    "r": "punainen",
+    "s": "sininen",
+    "a": "kulta",
+    "p": "valkoinen"
+  },
+  "press": "Pelaa kortti vetämällä se ylös tai painamalla sitä uudelleen.",
+  "lamp": {
+    "r": "Punaiset liekit: {{n}} vahinkoa kaikille vihollisille.",
+    "rWhole": "Täysi roihahdus heikentää niitä: ne lyövät neljänneksen heikommin.",
+    "s": "Siniset liekit: {{n}} suojaa.",
+    "sWhole": "Täysi roihahdus tekee myös 22 vahinkoa kaikille vihollisille.",
+    "a": "Kultaiset liekit: {{n}} korttia lisää.",
+    "aWhole": "Täysi roihahdus tuo myös lisää öljyä."
+  },
+  "oil_one": "{{count}} öljyä",
+  "oil_other": "{{count}} öljyä",
+  "pot": "Öljy",
+  "pile": {
+    "draw": "Nostopakka",
+    "spent": "Käytetyt kortit"
+  },
+  "deck": {
+    "title_one": "Pakkasi · {{count}} kortti",
+    "title_other": "Pakkasi · {{count}} korttia",
+    "see_one": "Katso pakkaasi ({{count}} kortti)",
+    "see_other": "Katso pakkaasi ({{count}} korttia)",
+    "line": "Lue kortti napauttamalla sitä."
+  },
+  "hint": {
+    "drag": "Vedä kortti pedon päälle.",
+    "guard": "Se tekee pian {{n}} vahinkoa. Sininen torjuu.",
+    "lantern": "Jokainen kortti on liekki. Neljästä lyhty roihahtaa!",
+    "charge": "Se vetää syvään henkeä. Pian tulee raskas isku.",
+    "oil": "Öljy maksaa kortit. Joka vuoro kolme pisaraa.",
+    "end": "Öljy lopussa? Päätä vuoro. Saat uusia kortteja.",
+    "join": "Samat värit vierekkäin palavat kovemmin.",
+    "two": "Kahden öljyn kortti tuo kaksi liekkiä.",
+    "gold": "Kultainen kortti. Se maksaa vähän ja nostaa lisää.",
+    "white": "Valkoinen liekki saa viereisen värin.",
+    "shade": "Varjoliekki ei tee mitään ja erottaa värit.",
+    "half": "Se nielaisi liekkisi! Sen suurin isku on tulossa.",
+    "thorns": "Piikit: korttisi iskut satuttavat sinuakin.",
+    "dimmed": "Heikkous: iskusi ovat neljänneksen heikompia.",
+    "foeguard": "Sininen kilpi ottaa iskusi ensin.",
+    "might": "Se kerää voimaa. Sen iskut kovenevat.",
+    "wound": "Haavoitettu vihollinen kärsii enemmän.",
+    "vial": "Napauta pulloa. Se ei vie öljyä.",
+    "dark": "Pimeys syvenee. Viholliset vahvistuvat."
+  },
+  "sign": {
+    "guard": "Suoja ottaa iskut ensin. Omasi katoaa, kun seuraava vuorosi alkaa.",
+    "oil": "Öljyllä maksetaan kortit. Saat kolme pisaraa vuorossa; loput menevät hukkaan.",
+    "might": "Voima lisätään jokaiseen iskuun.",
+    "wound": "Haava lisätään jokaiseen iskuun, jonka tämä vihollinen saa. Kolmannes paranee joka vuoro.",
+    "dim": "Heikkous: iskut ovat neljänneksen heikompia näin monta vuoroa.",
+    "thorns": "Piikit: jokainen kortin isku tekee sinulle näin paljon vahinkoa.",
+    "sun": "Jokainen roihahdus polttaa myös kaikkia vihollisia näin paljon.",
+    "halo": "Jokainen roihahdus antaa myös näin paljon suojaa.",
+    "eye": "Nostat näin monta korttia lisää joka vuoro.",
+    "white": "Valkoinen liekki saa viereisen liekin värin.",
+    "shade": "Varjoliekki vie paikan ja erottaa värit.",
+    "charge": "Syvä hengenveto: ensi vuorolla tulee hyvin raskas isku."
+  },
+  "plan": {
+    "is": "Mitä se aikoo tehdä",
+    "hit": "Se tekee {{n}} vahinkoa.",
+    "hits": "Se tekee {{n}} vahinkoa, {{times}} kertaa.",
+    "guard": "Se suojautuu.",
+    "might": "Se kerää voimaa.",
+    "dim": "Se heikentää sinua.",
+    "thorns": "Se kasvattaa piikit.",
+    "shade": "Se panee varjoliekin lyhtyysi.",
+    "charge": "Se vetää syvään henkeä: sitten tulee hyvin raskas isku.",
+    "call": "Se kutsuu poikasensa.",
+    "none": "Se nukkuu."
+  },
+  "do": {
+    "hit": "Tee {{n}} vahinkoa.",
+    "hitTimes": "Tee {{n}} vahinkoa, {{times}} kertaa.",
+    "hitAll": "Tee {{n}} vahinkoa kaikille vihollisille.",
+    "hitAllTimes": "Tee {{n}} vahinkoa kaikille vihollisille, {{times}} kertaa.",
+    "again": "Jos lyhty on roihahtanut tällä vuorolla, tee {{n}} vahinkoa lisää.",
+    "hitwounds": "Tee {{n}} vahinkoa ja {{a}} lisää jokaisesta haavasta.",
+    "hitlights": "Tee {{n}} vahinkoa ja {{a}} lisää jokaisesta liekistä, jonka väri on {{color}}.",
+    "guard": "Saat {{n}} suojaa.",
+    "guardlights": "Saat {{n}} suojaa ja {{a}} lisää jokaisesta liekistä, jonka väri on {{color}}.",
+    "snuff": "Sammuta viimeinen liekki.",
+    "white": "Viimeinen liekki muuttuu valkoiseksi ja saa viereisen värin.",
+    "cleanse": "Varjoliekit muuttuvat sinisiksi.",
+    "now": "Lyhty roihahtaa heti.",
+    "draw_one": "Nosta {{count}} kortti.",
+    "draw_other": "Nosta {{count}} korttia.",
+    "oil": "Saat {{n}} öljyä.",
+    "might": "Saat {{n}} voimaa.",
+    "heal": "Paranna {{n}}.",
+    "wound": "Haava {{n}}.",
+    "woundAll": "Haava {{n}} kaikille vihollisille.",
+    "dim": "Heikkous {{count}}.",
+    "dimAll": "Heikkous {{count}} kaikille vihollisille.",
+    "add": "Sytytä vielä yksi liekki, jonka väri on {{color}}.",
+    "copy": "Sytytä vielä yksi samanlainen liekki kuin viimeinen.",
+    "fill": "Täytä lyhty kultaisilla liekeillä.",
+    "mightAlways": "Koko taistelun ajan {{n}} voimaa lisää.",
+    "sunAlways": "Koko taistelun ajan jokainen roihahdus tekee myös {{n}} vahinkoa kaikille vihollisille.",
+    "haloAlways": "Koko taistelun ajan jokainen roihahdus antaa myös {{n}} suojaa.",
+    "eyeAlways_one": "Koko taistelun ajan nosta joka vuoro {{count}} kortti lisää.",
+    "eyeAlways_other": "Koko taistelun ajan nosta joka vuoro {{count}} korttia lisää."
+  },
+  "card": {
+    "lights_one": "Sytyttää {{count}} liekin.",
+    "lights_other": "Sytyttää {{count}} liekkiä.",
+    "once": "Kerran taistelussa.",
+    "slash": "Viilto",
+    "ward": "Suojus",
+    "notch": "Lovi",
+    "breath": "Henkäys",
+    "sweep": "Pyyhkäisy",
+    "flurry": "Iskusarja",
+    "heavyblow": "Raskas isku",
+    "spark": "Kipinä",
+    "longflame": "Pitkä liekki",
+    "afterglow": "Jälkihehku",
+    "reddawn": "Punarusko",
+    "backdraft": "Takatuli",
+    "reopen": "Vanha haava",
+    "kindle": "Sytytys",
+    "emberrain": "Hiillossade",
+    "fallingstar": "Tähdenlento",
+    "quickguard": "Nopea suoja",
+    "irondoor": "Rautaovi",
+    "mist": "Kylmä usva",
+    "deepwell": "Syvä kaivo",
+    "bluehour": "Sininen hetki",
+    "pinchout": "Nipistys",
+    "shadowfeast": "Juo pimeä",
+    "rime": "Huurre",
+    "moonwater": "Kuuvesi",
+    "hightide": "Nousuvesi",
+    "oildrop": "Viime pisara",
+    "bleach": "Valkaisu",
+    "mark": "Merkki",
+    "whiteflame": "Valkoliekki",
+    "echo": "Kaiku",
+    "wardrum": "Sotarumpu",
+    "clearsight": "Kirkas katse",
+    "halo": "Kehä",
+    "sunfire": "Auringontuli",
+    "highnoon": "Keskipäivä"
+  },
+  "vial": {
+    "drink": "Käytä",
+    "aim": "Napauta vihollista.",
+    "fire": "Pullotettu tuli",
+    "fireText": "Tee 18 vahinkoa viholliselle.",
+    "stone": "Kivipöly",
+    "stoneText": "Saat 14 suojaa.",
+    "oil": "Lamppuöljy",
+    "oilText": "Saat 2 öljyä.",
+    "sight": "Tarkka silmä",
+    "sightText": "Nosta 3 korttia.",
+    "mend": "Uusi iho",
+    "mendText": "Paranna 12.",
+    "white": "Valkoinen henki",
+    "whiteText": "Sytytä kaksi valkoista liekkiä. Ne saavat viereisen värin."
+  },
+  "keeps": "Muistot",
+  "keep": {
+    "title": "Ota yksi muisto",
+    "whetstone": {
+      "name": "Kovasin",
+      "text": "Aloitat jokaisen taistelun 1 voimalla."
+    },
+    "bluecloak": {
+      "name": "Sininen viitta",
+      "text": "Aloitat jokaisen taistelun 8 suojalla."
+    },
+    "longwick": {
+      "name": "Pitkä sydänlanka",
+      "text": "Taistelun ensimmäisellä vuorolla 1 öljy ja 1 kortti lisää."
+    },
+    "smalllantern": {
+      "name": "Pieni lyhty",
+      "text": "Lyhtyyn mahtuu kolme liekkiä. Kolme peräkkäin palaa kuin neljä."
+    },
+    "greatlantern": {
+      "name": "Suuri lyhty",
+      "text": "Lyhtyyn mahtuu viisi liekkiä, ja jokainen taistelu alkaa kahdella valkoisella."
+    },
+    "ruby": {
+      "name": "Punainen lasi",
+      "text": "Kaksi tai useampi punainen liekki peräkkäin palaa kuin niitä olisi yksi enemmän."
+    },
+    "sapphire": {
+      "name": "Sininen lasi",
+      "text": "Kaksi tai useampi sininen liekki peräkkäin palaa kuin niitä olisi yksi enemmän."
+    },
+    "amber": {
+      "name": "Kultainen lasi",
+      "text": "Kaksi tai useampi kultainen liekki peräkkäin palaa kuin niitä olisi yksi enemmän."
+    },
+    "bread": {
+      "name": "Tumma leipä",
+      "text": "Paranna 5 jokaisen taistelun jälkeen."
+    },
+    "needle": {
+      "name": "Kuuma neula",
+      "text": "Kun punainen roihahtaa, haava 2 kaikille vihollisille. Haavoitettu vihollinen kärsii iskuista enemmän."
+    },
+    "bell": {
+      "name": "Haljennut kello",
+      "text": "Jokaisen vuoron ensimmäinen roihahdus antaa 4 suojaa."
+    },
+    "whitewax": {
+      "name": "Valkoinen vaha",
+      "text": "Aloitat jokaisen taistelun yhdellä valkoisella liekillä. Se saa viereisen värin."
+    }
+  },
+  "place": {
+    "fight": "Taistelu",
+    "elite": "Vahva vihollinen",
+    "event": "Jotain outoa",
+    "shop": "Kauppa",
+    "chest": "Aarre",
+    "rest": "Lepopaikka",
+    "boss": "Yö"
+  },
+  "map": {
+    "first": "Valitse, minne menet.",
+    "next": "Minne seuraavaksi?",
+    "only": "Ylöspäin."
+  },
+  "cards": {
+    "title": "Ota yksi kortti",
+    "line": "Lue kortti napauttamalla sitä.",
+    "take": "Ota se",
+    "none": "Älä ota mitään",
+    "have_one": "Sinulla on {{count}} kortti, jonka väri on {{color}}.",
+    "have_other": "Sinulla on {{count}} korttia, joiden väri on {{color}}."
+  },
+  "choose": {
+    "polish": "Kiillota",
+    "polishLine": "Kiillotettu kortti on pysyvästi vahvempi.",
+    "cut": "Poista",
+    "cutLine": "Kun kortteja on vähemmän, hyvät palaavat pian.",
+    "copy": "Kopioi",
+    "copyLine": "Saat toisen samanlaisen kortin."
+  },
+  "rest": {
+    "title": "Hiljainen nurkka",
+    "heal": "Lepää",
+    "healText": "Paranna {{n}}. Sinulla on {{hp}}/{{most}}.",
+    "polish": "Kiillota kortti",
+    "polishText": "Tee yhdestä kortista pysyvästi vahvempi.",
+    "bank": "Peitä hiillos",
+    "bankText": "Paranna {{n}} ja aloita seuraava taistelu kahdella valkoisella liekillä."
+  },
+  "shop": {
+    "title": "Kynttiläkauppias",
+    "line": "Lue kortti napauttamalla sitä.",
+    "buy": "Osta, hinta {{n}}",
+    "cut": "Poista kortti",
+    "cutText": "Ota yksi kortti pois pakastasi.",
+    "leave": "Jatka matkaa"
+  },
+  "event": {
+    "well": {
+      "name": "Kaivo",
+      "line": "Jokin kimaltaa kaukana alhaalla.",
+      "0": "Kiipeä alas",
+      "0Text": "Menetät 9 elämää. Valitse yksi kolmesta muistosta.",
+      "1": "Juo",
+      "1Text": "Paranna 14.",
+      "2": "Kävele ohi",
+      "2Text": "Mitään ei tapahdu."
+    },
+    "statue": {
+      "name": "Sokea patsas",
+      "line": "Sen kädet ovat auki.",
+      "0": "Laske kortti sen käsiin",
+      "0Text": "Poista yksi kortti pakastasi.",
+      "1": "Ota kolikot sen jalkojen juuresta",
+      "1Text": "Saat 30 kolikkoa."
+    },
+    "forge": {
+      "name": "Kylmä paja",
+      "line": "Yksi hiili hehkuu vielä.",
+      "0": "Työskentele huolella",
+      "0Text": "Valitse yksi kortti kiillotettavaksi.",
+      "1": "Lietso tuli korkeaksi",
+      "1Text": "Menetät 8 elämää. Kaksi satunnaista korttia kiillotetaan."
+    },
+    "peddler": {
+      "name": "Kulkukauppias",
+      "line": "Kantamuksesta roikkuu naamioita.",
+      "0": "Anna pois yksi vuosi",
+      "0Text": "Täysi elämäsi laskee 6. Valitse yksi kolmesta harvinaisesta kortista.",
+      "1": "Kanna taakkaa hetki",
+      "1Text": "Saat 25 kolikkoa."
+    },
+    "travellers": {
+      "name": "Matkalaiset nuotiolla",
+      "line": "He tekevät sinulle tilaa.",
+      "0": "Jaa heidän ateriansa",
+      "0Text": "Täysi elämäsi kasvaa 6.",
+      "1": "Pyydä lääkettä",
+      "1Text": "Saat 2 pulloa."
+    },
+    "mirror": {
+      "name": "Särkynyt peili",
+      "line": "Lyhtysi katsoo takaisin.",
+      "0": "Näytä sille kortti",
+      "0Text": "Kopioi yksi pakkasi kortti.",
+      "1": "Katso omiin silmiisi",
+      "1Text": "Paranna 8."
+    }
+  },
+  "twist": {
+    "title": "Miten kiipeät?",
+    "line": "Valitse yksi. Se kestää koko kiipeämisen.",
+    "gift": {
+      "name": "Lahja",
+      "text": "Aloitat yhdellä muistolla."
+    },
+    "small": {
+      "name": "Pieni lyhty",
+      "text": "Siihen mahtuu kolme liekkiä, ja kolme peräkkäin palaa kuin neljä."
+    },
+    "great": {
+      "name": "Suuri lyhty",
+      "text": "Siihen mahtuu viisi liekkiä, ja se alkaa kahdella valkoisella."
+    },
+    "shaded": {
+      "name": "Noki",
+      "text": "Jokainen taistelu alkaa varjoliekillä. Vihollisilla on kymmenesosa vähemmän elämää."
+    },
+    "thin": {
+      "name": "Ohut elämä",
+      "text": "Sinulla on enintään 42 elämää, ja parannat 8 jokaisen taistelun jälkeen."
+    },
+    "bright": {
+      "name": "Kirkas yö",
+      "text": "Punainen ja sininen roihahtavat puolet vahvemmin. Viholliset tekevät 2 vahinkoa enemmän."
+    },
+    "mixed": {
+      "name": "Outo käsi",
+      "text": "Neljä ensimmäisistä korteistasi on toisia. Sinulla on enintään 46 elämää."
+    },
+    "cold": {
+      "name": "Kylmät liedet",
+      "text": "Lepoa ei ole. Sen sijaan siellä on muisto."
+    }
+  },
+  "night": {
+    "0": "Ensimmäinen yö",
+    "1": "Toinen yö",
+    "2": "Kolmas yö",
+    "3": "Neljäs yö",
+    "0Text": "Lempein kiipeäminen.",
+    "1Text": "Vahvempia vihollisia. Varjoliekkejä kerroksesta 6 alkaen. Pisteet ×1,3",
+    "2Text": "Viholliset aloittavat suojan kanssa ja lyövät kovempaa. Pisteet ×1,65",
+    "3Text": "Pimeys syvenee aiemmin. Pisteet ×2"
+  },
+  "foe": {
+    "gnawer": "Kalvaja",
+    "shellback": "Kilpiselkä",
+    "ragwing": "Ryysysiipi",
+    "mirejaw": "Suokita",
+    "briar": "Orjantappura",
+    "veil": "Huntu",
+    "antlered": "Sarvipää",
+    "coil": "Kahlekerä",
+    "sleeper": "Kalvaja",
+    "youngjaw": "Suokita",
+    "brood": "Poikue",
+    "pup": "Kalvaja",
+    "flit": "Ryysysiipi",
+    "nighteater": "Yö, Ahmija",
+    "nightbrood": "Yö, Emo",
+    "nightveil": "Yö, Huntu"
+  },
+  "got": {
+    "polish": "Kortti kiillotettu: {{name}}.",
+    "coins_one": "{{count}} kolikko",
+    "coins_other": "{{count}} kolikkoa",
+    "vial": "Löysit pullon: {{name}}"
+  },
+  "over": {
+    "first": "Ensimmäinen valo on sytytetty",
+    "firstLine": "Mutta torni jatkuu paljon korkeammalle.",
+    "second": "Korkeammalle, kirkkaammin",
+    "secondLine": "Nyt valitset oman tiesi ylös. Jokainen kiipeäminen alkaa uusin kortein.",
+    "third": "Tunnet tien",
+    "thirdLine": "Yö odottaa aivan huipulla.",
+    "higher": "Korkeammalle",
+    "title": "Aloitusnäyttö",
+    "again": "Kiipeä uudelleen",
+    "won": "Suuri lamppu palaa",
+    "wonLine": "Aamunkoi leviää alas tornia pitkin.",
+    "lost": "Lyhty sammuu",
+    "by": "Sinut kaatoi {{foe}}: {{n}} vahinkoa, {{held}} torjuttu.",
+    "floors": "Kiivetyt kerrokset: {{n}}",
+    "light": "Suurin roihahdus: {{n}}",
+    "top": "Huippu saavutettu",
+    "life": "Elämää jäljellä: {{n}}",
+    "quick_one": "{{count}} vuorossa",
+    "quick_other": "{{count}} vuorossa",
+    "newBest": "Paras kiipeämisesi tähän asti!",
+    "toBest": "{{n}} pistettä ennätykseesi."
+  },
+  "day": {
+    "title": "Päivän torni",
+    "once": "Yksi yritys päivässä",
+    "climb": "Kiipeä torniin",
+    "done": "Tänään sait {{score}} pistettä.",
+    "yesterday": "Eilisen ykkönen: {{name}}, {{score}}"
+  },
+  "week": {
+    "title": "Tämä viikko",
+    "fresh": "Alkaa alusta joka maanantai",
+    "together_one": "Kiipesitte yhdessä {{count}} kerroksen tällä viikolla.",
+    "together_other": "Kiipesitte yhdessä {{count}} kerrosta tällä viikolla."
+  },
+  "records": {
+    "title": "Kiipeämisesi",
+    "best": "Ennätys",
+    "runs": "Kiipeämiset",
+    "wins": "Huipulla",
+    "more": "Nimi ja ennätykset",
+    "nameless": "Jätä nimeni pois tuloslistoilta",
+    "clear": "Poista ennätykseni",
+    "clearSure": "Poista kaikki painamalla uudelleen"
+  },
+  "menu": {
+    "title": "Valikko",
+    "sure": "Kysy ennen vuoron päättämistä, jos kortteja voi vielä pelata",
+    "leave": "Aloitusnäyttöön",
+    "give": "Luovuta tämä kiipeäminen",
+    "giveLine": "Kiipeäminen päättyy tähän. Tähänastiset pisteesi säilyvät.",
+    "giveUp": "Luovuta"
+  },
+  "help": {
+    "title": "Näin se toimii",
+    "lantern": "Jokainen pelaamasi kortti sytyttää värisensä liekin. Kun kaikki paikat palavat, lyhty roihahtaa: punainen polttaa kaikkia vihollisia, sininen suojaa sinua, kulta nostaa kortteja ja antaa öljyä. Mitä pidempi rivi samaa väriä, sitä vahvempi."
+  }
+}
