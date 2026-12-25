@@ -1,0 +1,242 @@
+{
+ "en": {
+  "card": {
+   "scald": "Scald",
+   "cloakfold": "Cloak Fold",
+   "opensleeve": "Open Sleeve",
+   "cuphand": "Cupped Hand",
+   "wingcut": "Wing Cut",
+   "ashsweep": "Ash Sweep",
+   "coalpoke": "Poke the Coal",
+   "cinderpinch": "Pinch of Cinders",
+   "doublewick": "Double Wick",
+   "shakelamp": "Shake the Lamp",
+   "brightedge": "Bright Edge",
+   "lowburn": "Low Burn",
+   "lampswing": "Swing the Lamp",
+   "downlining": "Down Lining",
+   "dustveil": "Dust Veil",
+   "wingwall": "Wall of Wings",
+   "stillhands": "Still Hands",
+   "heavycloak": "Heavy Cloak",
+   "shutters": "Shutters",
+   "eyedust": "Dust in the Eyes",
+   "sugarwater": "Sugar Water",
+   "lure": "Little Lure",
+   "porchlight": "Porch Light",
+   "sortthrough": "Sort Through",
+   "oilput": "Oil Put By",
+   "dampcloth": "Damp Cloth",
+   "unlitblade": "Unlit Blade",
+   "pinchwick": "Pinched Wick",
+   "gnawclean": "Gnaw Clean",
+   "fanembers": "Fan the Embers",
+   "wingedflame": "Winged Flame",
+   "tallflame": "Tall Flame",
+   "moltendrip": "Molten Drip",
+   "beforeburst": "Before It Bursts",
+   "singedhand": "Singed Hand",
+   "stirash": "Stir the Ash",
+   "singedwing": "Singed Wing",
+   "longburn": "Long Burn",
+   "sparkrain": "Rain of Sparks",
+   "tippedoil": "Tipped Oil",
+   "nestwall": "Nest in the Wall",
+   "cocoon": "Cocoon",
+   "chokedust": "Choking Dust",
+   "nightlight": "Small Hours",
+   "bareroom": "Bare Room",
+   "nightmilk": "Night Milk",
+   "steadyhand": "Steady Hand",
+   "manywings": "Many Wings",
+   "warmash": "Warm Ash",
+   "mothcharm": "Moth Charm",
+   "goldpollen": "Gold Pollen",
+   "readbylight": "Read by Lamplight",
+   "sweetsmoke": "Sweet Smoke",
+   "borrowoil": "Borrowed Oil",
+   "foundagain": "Found Again",
+   "comeback": "They Come Back",
+   "twinpale": "Twin Pale Flames",
+   "evenhand": "Even Hand",
+   "darkcall": "Call in the Dark",
+   "hoodlamp": "Hooded Lamp",
+   "wingstorm": "Wing Storm",
+   "wholeblaze": "One Great Blaze",
+   "ashgarden": "Ash Garden",
+   "burningwings": "Burning Wings",
+   "longnight": "Longest Night",
+   "intofire": "Into the Fire",
+   "mothmantle": "Moth Mantle",
+   "longsleep": "Long Sleep",
+   "moonfilm": "Film on the Moon",
+   "healdust": "Healing Dust",
+   "mothqueen": "Moth Queen",
+   "widerlamp": "Wider Lamp",
+   "wingbeat": "Wingbeat",
+   "twinshadow": "Twin Shadow",
+   "steadyoil": "Steady Oil",
+   "wholebite": "Lights Out",
+   "keptflame": "Kept Flame",
+   "moonrise": "Moonrise"
+  },
+  "keep": {
+   "gauzeshade": {
+    "name": "Gauze Shade"
+   },
+   "dustjar": {
+    "name": "Jar of Dust"
+   },
+   "feltring": {
+    "name": "Felt Ring"
+   },
+   "papermoth": {
+    "name": "Paper Moth"
+   },
+   "brasscomb": {
+    "name": "Brass Comb"
+   },
+   "lampglass": {
+    "name": "Cracked Lamp Glass"
+   },
+   "silverpin": {
+    "name": "Silver Pin"
+   },
+   "coalscoop": {
+    "name": "Coal Scoop"
+   },
+   "widecage": {
+    "name": "Wide Wire Cage"
+   },
+   "oldcloak": {
+    "name": "Moth-Eaten Cloak"
+   }
+  },
+  "hero": {
+   "mora": {
+    "name": "Mora",
+    "line": "The moth keeper. Keeps a small light burning, and her moths bite by it."
+   }
+  }
+ },
+ "ko": {
+  "card": {
+   "scald": "데이기",
+   "cloakfold": "망토 여미기",
+   "opensleeve": "소매 열기",
+   "cuphand": "손으로 감싸기",
+   "wingcut": "날개 베기",
+   "ashsweep": "재 쓸기",
+   "coalpoke": "숯 찌르기",
+   "cinderpinch": "잿불 한 줌",
+   "doublewick": "두 겹 심지",
+   "shakelamp": "등불 흔들기",
+   "brightedge": "밝은 날",
+   "lowburn": "낮은 불",
+   "lampswing": "등불 휘두르기",
+   "downlining": "솜털 안감",
+   "dustveil": "가루 장막",
+   "wingwall": "날개 벽",
+   "stillhands": "고요한 손",
+   "heavycloak": "무거운 망토",
+   "shutters": "덧문",
+   "eyedust": "눈에 뿌린 가루",
+   "sugarwater": "설탕물",
+   "lure": "작은 꾐",
+   "porchlight": "문간 등",
+   "sortthrough": "골라내기",
+   "oilput": "아껴 둔 기름",
+   "dampcloth": "젖은 천",
+   "unlitblade": "불 없는 칼",
+   "pinchwick": "집은 심지",
+   "gnawclean": "갉아 내기",
+   "fanembers": "잿불 부채질",
+   "wingedflame": "날개 달린 불",
+   "tallflame": "높은 불꽃",
+   "moltendrip": "녹은 촛농",
+   "beforeburst": "터지기 직전",
+   "singedhand": "그을린 손",
+   "stirash": "재 뒤적이기",
+   "singedwing": "그을린 날개",
+   "longburn": "오래 타기",
+   "sparkrain": "불똥 비",
+   "tippedoil": "엎지른 기름",
+   "nestwall": "벽 속 둥지",
+   "cocoon": "고치",
+   "chokedust": "숨 막는 가루",
+   "nightlight": "새벽 등불",
+   "bareroom": "빈 방",
+   "nightmilk": "밤 우유",
+   "steadyhand": "떨지 않는 손",
+   "manywings": "많은 날개",
+   "warmash": "따뜻한 재",
+   "mothcharm": "나방 부적",
+   "goldpollen": "금빛 꽃가루",
+   "readbylight": "등불 아래 읽기",
+   "sweetsmoke": "달콤한 연기",
+   "borrowoil": "빌린 기름",
+   "foundagain": "다시 찾은 것",
+   "comeback": "돌아오는 나방",
+   "twinpale": "흰 쌍불",
+   "evenhand": "고른 손길",
+   "darkcall": "어둠 속 부름",
+   "hoodlamp": "덮개 씌운 등",
+   "wingstorm": "날개 폭풍",
+   "wholeblaze": "단 한 번의 큰불",
+   "ashgarden": "재의 뜰",
+   "burningwings": "불붙은 날개",
+   "longnight": "가장 긴 밤",
+   "intofire": "불 속으로",
+   "mothmantle": "나방 망토",
+   "longsleep": "긴 잠",
+   "moonfilm": "달에 낀 막",
+   "healdust": "아무는 가루",
+   "mothqueen": "나방 여왕",
+   "widerlamp": "더 넓은 등",
+   "wingbeat": "날갯짓",
+   "twinshadow": "쌍그림자",
+   "steadyoil": "끊이지 않는 기름",
+   "wholebite": "불 끄기",
+   "keptflame": "지켜 낸 불꽃",
+   "moonrise": "달돋이"
+  },
+  "keep": {
+   "gauzeshade": {
+    "name": "얇은 갓"
+   },
+   "dustjar": {
+    "name": "가루 단지"
+   },
+   "feltring": {
+    "name": "펠트 받침"
+   },
+   "papermoth": {
+    "name": "종이 나방"
+   },
+   "brasscomb": {
+    "name": "놋빗"
+   },
+   "lampglass": {
+    "name": "금 간 등유리"
+   },
+   "silverpin": {
+    "name": "은 핀"
+   },
+   "coalscoop": {
+    "name": "숯 삽"
+   },
+   "widecage": {
+    "name": "넓은 철망"
+   },
+   "oldcloak": {
+    "name": "좀먹은 망토"
+   }
+  },
+  "hero": {
+   "mora": {
+    "name": "모라",
+    "line": "나방지기예요. 작은 불을 꺼지지 않게 지키면 나방들이 그 빛에 물어요."
+   }
+  }
+ }
+}

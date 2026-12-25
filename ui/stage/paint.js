@@ -115,8 +115,8 @@ export function openPaint(canvas) {
 
       const { place, lamp } = scene;
       use("place", screen);
-      set({ box: [0, 0, scene.w, scene.h], turn: 0, time: scene.time, pale: scene.pale, level: scene.level, dusk: scene.dusk, glow: scene.glow.much, fireAt: [scene.glow.x, scene.glow.y], fireTint: scene.glow.color, storm: scene.storm, lift_: scene.lift, bare: scene.bare, foot: scene.foot, end: scene.end, own: place.own ?? 0, crop: place.crop, lamp: lamp.color, lampAt: [lamp.x, lamp.y], pane: lamp.pane ?? [0, 0], tint: [1, 1, 1], hue: place.hue, mixed: place.mixed, ready: place.ready, alone: place.alone ?? 0, hasFire: place.fired && scene.glow.much > .002 ? 1 : 0 });
-      bind(0, "art", texture(place.art)); bind(1, "was", texture(place.was ?? place.art)); bind(2, "fired", texture(place.fired ?? place.art));
+      set({ box: [0, 0, scene.w, scene.h], turn: 0, time: scene.time, pale: scene.pale, level: scene.level, dusk: scene.dusk, glow: scene.glow.much, fireAt: [scene.glow.x, scene.glow.y], fireTint: scene.glow.color, storm: scene.storm, lift_: scene.lift, bare: scene.bare, filled: scene.filled ?? 1, dawn: scene.dawn ?? -1, dawnTo: scene.dawnTo ?? 1, foot: scene.foot, end: scene.end, own: place.own ?? 0, crop: place.crop, lamp: lamp.color, lampAt: [lamp.x, lamp.y], pane: lamp.pane ?? [0, 0], tint: [1, 1, 1], hue: place.hue, mixed: place.mixed, ready: place.ready, alone: place.alone ?? 0, ledgeIs: place.ledge ? place.ledge.is : [0, 0, 1], hasFire: place.fired && scene.glow.much > .002 ? 1 : 0 });
+      bind(0, "art", texture(place.art)); bind(1, "was", texture(place.was ?? place.art)); bind(2, "fired", texture(place.fired ?? place.art)); bind(3, "ledge", texture(place.ledge?.art ?? place.art));
       square();
 
       gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
@@ -178,7 +178,7 @@ export function openPaint(canvas) {
         use("flames", screen);
         set({ box: lantern.box, glass: lantern.glass, turn: lantern.turn, time: scene.time, gap: lantern.gap, base: lantern.base, first: lantern.first, unit: lantern.unit, pale: scene.pale, surge: lantern.surge, tintAll: lantern.burst });
         whole("count", lantern.fires.length); whole("slots", lantern.slots);
-        const fire = new Float32Array(24), tints = new Float32Array(18);
+        const fire = new Float32Array(28), tints = new Float32Array(21);
         lantern.fires.forEach((each, i) => { fire.set([each.kind, each.height, each.seed, each.joined], i * 4); tints.set(each.tint, i * 3); });
         gl.uniform4fv(now.places.fire, fire); gl.uniform3fv(now.places.tints, tints);
         square();

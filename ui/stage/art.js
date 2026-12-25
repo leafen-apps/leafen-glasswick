@@ -17,12 +17,35 @@ export function dress(el, name) {
 }
 /** The files these paintings lie in, each once. */
 export const filesOf = (names) => [...new Set(names.filter(painted).map((name) => grids[name]?.[0] ?? bodies[name]?.[0] ?? name))];
+/** A foe's painting for the page: it is cut from its sheet as it comes. */
+export function portrait(name) {
+  const one = document.createElement("canvas"), spot = bodies[name]; one.className = "portrait";
+  if (!spot) { one.classList.add("unpainted"); return one; }
+  const [sheet, x, y, w, h] = spot, wide = Math.min(w, 180); one.width = wide; one.height = Math.round(h * wide / w);
+  void sheetOf(sheet).then((all) => { if (all) one.getContext("2d").drawImage(all, x, y, w, h, 0, 0, one.width, one.height); });
+  return one;
+}
+const come = new Map();
+/* What a cut line kept from the page is asked for again: the letters and all that the page itself draws. */
+let mending = 0;
+function mend() {
+  clearTimeout(mending); mending = setTimeout(() => {
+    const was = document.querySelector('link[rel="stylesheet"]'), again = was.cloneNode(); again.onload = () => was.remove(); was.after(again);
+    for (const one of document.querySelectorAll('[style*="url("]')) { const pic = one.style.backgroundImage; one.style.backgroundImage = "none"; void one.offsetWidth; one.style.backgroundImage = pic; }
+  }, 300);
+}
+/** A picture's file. Where the line is cut it is asked for again, later and later, till it comes. */
+export const bring = (name) => new Promise((done) => {
+  let tries = 0;
+  const ask = () => { const img = new Image(); img.crossOrigin = "anonymous"; img.onload = () => { if (tries > 0) mend(); done(img); }; img.onerror = () => { if (++tries > 60) done(null); else setTimeout(ask, Math.min(6000, 400 * 2 ** tries)); }; img.src = at(name); };
+  ask();
+});
 function sheetOf(name) {
-  if (!sheets.has(name)) sheets.set(name, new Promise((done) => { const img = new Image(); img.crossOrigin = "anonymous"; img.onload = () => done(img); img.onerror = () => done(null); img.src = at(name); }));
+  if (!sheets.has(name)) sheets.set(name, bring(name).then((img) => { if (img) come.set(name, img); return img; }));
   return sheets.get(name);
 }
 
-function measure(img) {
+function measure(img, least = 60) {
   const wide = 96, high = Math.max(1, Math.round(wide * img.height / img.width));
   const flat = document.createElement("canvas"); flat.width = wide; flat.height = high;
   const pen = flat.getContext("2d", { willReadFrequently: true });
@@ -30,7 +53,7 @@ function measure(img) {
   let part = [wide, high, 0, 0];
   try {
     const { data } = pen.getImageData(0, 0, wide, high);
-    for (let y = 0; y < high; y++) for (let x = 0; x < wide; x++) if (data[(y * wide + x) * 4 + 3] > 60) part = [Math.min(part[0], x), Math.min(part[1], y), Math.max(part[2], x + 1), Math.max(part[3], y + 1)];
+    for (let y = 0; y < high; y++) for (let x = 0; x < wide; x++) if (data[(y * wide + x) * 4 + 3] > least) part = [Math.min(part[0], x), Math.min(part[1], y), Math.max(part[2], x + 1), Math.max(part[3], y + 1)];
   } catch { part = [0, 0, wide, high]; }
   return part[2] > part[0] ? [part[0] / wide, part[1] / high, part[2] / wide, part[3] / high] : [0, 0, 1, 1];
 }
@@ -43,21 +66,17 @@ export function art(name) {
     held.set(name, one);
     if (name in bodies) {
       const [sheet, x, y, w, h] = bodies[name];
-      one.came = sheetOf(sheet).then((all) => {
+      const cut = (all) => {
         if (!all) return one;
         const img = document.createElement("canvas"); img.width = w; img.height = h; img.getContext("2d").drawImage(all, x, y, w, h, 0, 0, w, h);
         return Object.assign(one, { img, w, h, part: measure(img), ready: true });
-      });
+      };
+      // From a sheet that is here already it is cut at once: a pose is never a moment late.
+      if (come.has(sheet)) { cut(come.get(sheet)); one.came = Promise.resolve(one); } else one.came = sheetOf(sheet).then(cut);
       return one;
     }
-    if (!alone.has(name)) { one.came = Promise.resolve(one); return one; }
-    const img = new Image();
-    img.crossOrigin = "anonymous";
-    one.came = new Promise((done) => {
-      img.onload = () => { Object.assign(one, { img, w: img.width, h: img.height, part: measure(img), ready: true }); done(one); };
-      img.onerror = () => done(one);
-    });
-    img.src = at(name);
+    if (!alone.has(name)) { one.came = name in grids ? sheetOf(grids[name][0]).then(() => one) : Promise.resolve(one); return one; }
+    one.came = bring(name).then((img) => img ? Object.assign(one, { img, w: img.width, h: img.height, part: measure(img, /^(smoke|wisp)/.test(name) ? 4 : 60), ready: true }) : one);
   }
   return one;
 }

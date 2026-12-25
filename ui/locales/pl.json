@@ -1,498 +1,2897 @@
 {
-  "name": "Glasswick",
-  "tagline": "Wejdź na wieżę, która połknęła światło.",
-  "title": {
-    "climb": "W górę",
-    "go": "Wspinaj się dalej",
-    "where": "Piętro {{floor}} z {{all}} · życie {{hp}}",
-    "skip": "Znam już takie gry"
-  },
-  "sound": "Dźwięk",
-  "close": "Zamknij",
-  "back": "Wstecz",
-  "end": "Zakończ turę",
-  "endSure": "Naciśnij znów, by zakończyć",
-  "you": "Ty",
-  "nameless": "Ktoś",
-  "cut": "Brak połączenia z serwerem. Próbuję ponownie.",
-  "waiting": "Czekam na serwer.",
-  "lost_one": "Cofnięto {{count}} ruch wykonany tutaj: gra toczyła się dalej gdzie indziej.",
-  "lost_few": "Cofnięto {{count}} ruchy wykonane tutaj: gra toczyła się dalej gdzie indziej.",
-  "lost_many": "Cofnięto {{count}} ruchów wykonanych tutaj: gra toczyła się dalej gdzie indziej.",
-  "lost_other": "Cofnięto {{count}} ruchu wykonanego tutaj: gra toczyła się dalej gdzie indziej.",
-  "changed": "Wieża się zmieniła. Twoja wspinaczka dobiegła końca. Punkty: {{score}}.",
-  "elsewhere": {
-    "title": "Grasz gdzie indziej",
-    "line": "Ta wspinaczka jest otwarta na innym ekranie.",
-    "here": "Graj tutaj"
-  },
-  "rekindled": "Latarnia znów się zapala. Wstajesz z połową życia.",
-  "floor": {
-    "of": "{{n}}/{{all}}"
-  },
-  "color": {
-    "r": "czerwony",
-    "s": "niebieski",
-    "a": "złoty",
-    "p": "biały"
-  },
-  "press": "Przeciągnij w górę lub naciśnij ponownie, by zagrać.",
-  "lamp": {
-    "r": "Czerwone płomienie: cios {{n}} we wszystkich wrogów.",
-    "rWhole": "Pełny rozbłysk osłabia wrogów: uderzają o ćwierć słabiej.",
-    "s": "Niebieskie płomienie: osłona {{n}}.",
-    "sWhole": "Pełny rozbłysk uderza też wszystkich wrogów za 22.",
-    "a": "Złote płomienie: karty +{{n}}.",
-    "aWhole": "Pełny rozbłysk daje też więcej oliwy."
-  },
-  "oil_one": "{{count}} kropla oliwy",
-  "oil_few": "{{count}} krople oliwy",
-  "oil_many": "{{count}} kropli oliwy",
-  "oil_other": "{{count}} kropli oliwy",
-  "pot": "Oliwa",
-  "pile": {
-    "draw": "Karty do dobrania",
-    "spent": "Zużyte karty"
-  },
-  "deck": {
-    "title_one": "Twoja talia · {{count}} karta",
-    "title_few": "Twoja talia · {{count}} karty",
-    "title_many": "Twoja talia · {{count}} kart",
-    "title_other": "Twoja talia · {{count}} karty",
-    "see_one": "Zobacz talię ({{count}} karta)",
-    "see_few": "Zobacz talię ({{count}} karty)",
-    "see_many": "Zobacz talię ({{count}} kart)",
-    "see_other": "Zobacz talię ({{count}} karty)",
-    "line": "Dotknij karty, by ją przeczytać."
-  },
-  "hint": {
-    "drag": "Przeciągnij kartę na bestię.",
-    "guard": "Zaraz uderzy za {{n}}. Niebieskie karty osłaniają.",
-    "lantern": "Każda zagrana karta to płomień. Przy czterech latarnia rozbłyska!",
-    "charge": "Bierze głęboki wdech. W następnej turze ciężki cios.",
-    "oil": "Karty kosztują oliwę. Co turę masz trzy krople.",
-    "end": "Brak oliwy? Zakończ turę. W następnej dostaniesz nowe karty.",
-    "join": "Te same kolory obok siebie płoną o wiele mocniej.",
-    "two": "Karta za dwie krople zapala dwa płomienie.",
-    "gold": "Oto złota karta. Złote kosztują mało i dobierają karty.",
-    "white": "Biały płomień przejmuje kolor sąsiada.",
-    "shade": "Płomień cienia nic nie robi i rozdziela kolory.",
-    "half": "Połyka twoje płomienie! Nadchodzi największy cios.",
-    "thorns": "Kolce: każde uderzenie kartą rani też ciebie.",
-    "dimmed": "Przygaszenie: twoje ciosy są o ćwierć słabsze.",
-    "foeguard": "Niebieska tarcza pierwsza przyjmuje ciosy.",
-    "might": "Zbiera siłę. Każdy jego cios będzie mocniejszy.",
-    "wound": "Zraniony wróg mocniej odczuwa każdy cios.",
-    "vial": "Dotknij fiolki, by użyć. Nie kosztuje oliwy.",
-    "dark": "Mrok gęstnieje. Wrogowie rosną w siłę co turę."
-  },
-  "sign": {
-    "guard": "Osłona pierwsza przyjmuje ciosy. Twoja znika na początku twojej następnej tury.",
-    "oil": "Oliwą płacisz za karty. Co turę masz trzy krople; reszta przepada.",
-    "might": "Siła dodaje się do każdego uderzenia.",
-    "wound": "Rana dodaje się do każdego ciosu w tego wroga. Co turę goi się jedna trzecia.",
-    "dim": "Przygaszenie: przez tyle tur uderzenia są o ćwierć słabsze.",
-    "thorns": "Kolce: każde uderzenie kartą rani cię o tyle.",
-    "sun": "Każdy rozbłysk parzy też o tyle wszystkich wrogów.",
-    "halo": "Każdy rozbłysk daje też tyle osłony.",
-    "eye": "Co turę dobierasz o tyle kart więcej.",
-    "white": "Biały płomień przejmuje kolor płomienia obok.",
-    "shade": "Płomień cienia zajmuje miejsce i rozdziela kolory.",
-    "charge": "Głęboki wdech: w następnej turze bardzo ciężki cios."
-  },
-  "plan": {
-    "is": "Co zrobi",
-    "hit": "Uderzy za {{n}}.",
-    "hits": "Uderzy za {{n}}, {{times}} razy.",
-    "guard": "Osłoni się.",
-    "might": "Zbierze siłę.",
-    "dim": "Przygasi cię.",
-    "thorns": "Wypuści kolce.",
-    "shade": "Włoży do twojej latarni płomień cienia.",
-    "charge": "Bierze głęboki wdech: potem bardzo ciężki cios.",
-    "call": "Wezwie swoje młode.",
-    "none": "Śpi."
-  },
-  "do": {
-    "hit": "Uderz za {{n}}.",
-    "hitTimes": "Uderz za {{n}}, {{times}} razy.",
-    "hitAll": "Uderz wszystkich wrogów za {{n}}.",
-    "hitAllTimes": "Uderz wszystkich wrogów za {{n}}, {{times}} razy.",
-    "again": "Jeśli latarnia rozbłysła w tej turze, uderz za {{n}} więcej.",
-    "hitwounds": "Uderz za {{n}} i o {{a}} więcej za każdy punkt rany.",
-    "hitlights": "Uderz za {{n}} i o {{a}} więcej za każdy {{color}} płomień.",
-    "guard": "Osłona {{n}}.",
-    "guardlights": "Osłona {{n}} i o {{a}} więcej za każdy {{color}} płomień.",
-    "snuff": "Zgaś ostatni płomień.",
-    "white": "Ostatni płomień staje się biały i przejmuje kolor sąsiada.",
-    "cleanse": "Płomienie cienia stają się niebieskie.",
-    "now": "Latarnia rozbłyska od razu.",
-    "draw_one": "Dobierz {{count}} kartę.",
-    "draw_few": "Dobierz {{count}} karty.",
-    "draw_many": "Dobierz {{count}} kart.",
-    "draw_other": "Dobierz {{count}} karty.",
-    "oil": "Oliwa +{{n}}.",
-    "might": "Siła +{{n}}.",
-    "heal": "Życie +{{n}}.",
-    "wound": "Rana {{n}}.",
-    "woundAll": "Wszyscy wrogowie: rana {{n}}.",
-    "dim": "Przygaszenie {{count}}.",
-    "dimAll": "Wszyscy wrogowie: przygaszenie {{count}}.",
-    "add": "Zapal jeszcze jeden {{color}} płomień.",
-    "copy": "Zapal jeszcze jeden płomień, taki jak ostatni.",
-    "fill": "Wypełnij latarnię złotymi płomieniami.",
-    "mightAlways": "Do końca walki siła +{{n}}.",
-    "sunAlways": "Do końca walki każdy rozbłysk uderza też wszystkich wrogów za {{n}}.",
-    "haloAlways": "Do końca walki każdy rozbłysk daje też osłonę {{n}}.",
-    "eyeAlways_one": "Do końca walki dobieraj co turę o {{count}} kartę więcej.",
-    "eyeAlways_few": "Do końca walki dobieraj co turę o {{count}} karty więcej.",
-    "eyeAlways_many": "Do końca walki dobieraj co turę o {{count}} kart więcej.",
-    "eyeAlways_other": "Do końca walki dobieraj co turę o {{count}} karty więcej."
-  },
-  "card": {
-    "lights_one": "Zapala {{count}} płomień.",
-    "lights_few": "Zapala {{count}} płomienie.",
-    "lights_many": "Zapala {{count}} płomieni.",
-    "lights_other": "Zapala {{count}} płomienia.",
-    "once": "Raz na walkę.",
-    "slash": "Cięcie",
-    "ward": "Garda",
-    "notch": "Nacięcie",
-    "breath": "Oddech",
-    "sweep": "Zamach",
-    "flurry": "Grad cięć",
-    "heavyblow": "Ciężki cios",
-    "spark": "Iskra",
-    "longflame": "Długi płomień",
-    "afterglow": "Poświata",
-    "reddawn": "Czerwony świt",
-    "backdraft": "Ciąg wsteczny",
-    "reopen": "Stara rana",
-    "kindle": "Rozniecenie",
-    "emberrain": "Deszcz żaru",
-    "fallingstar": "Gwiazda spada",
-    "quickguard": "Szybka garda",
-    "irondoor": "Żelazne drzwi",
-    "mist": "Zimna mgła",
-    "deepwell": "Głębia studni",
-    "bluehour": "Błękitna pora",
-    "pinchout": "Zgaś knot",
-    "shadowfeast": "Wypij mrok",
-    "rime": "Szron",
-    "moonwater": "Woda księżyca",
-    "hightide": "Przypływ",
-    "oildrop": "Ostatek oliwy",
-    "bleach": "Wybielenie",
-    "mark": "Znamię",
-    "whiteflame": "Biały płomień",
-    "echo": "Echo",
-    "wardrum": "Bęben wojenny",
-    "clearsight": "Jasny wzrok",
-    "halo": "Halo",
-    "sunfire": "Ogień słońca",
-    "highnoon": "Samo południe"
-  },
-  "vial": {
-    "drink": "Użyj",
-    "aim": "Dotknij wroga.",
-    "fire": "Ogień w butelce",
-    "fireText": "Uderz jednego wroga za 18.",
-    "stone": "Kamienny pył",
-    "stoneText": "Osłona 14.",
-    "oil": "Oliwa do lampy",
-    "oilText": "Oliwa +2.",
-    "sight": "Bystre oko",
-    "sightText": "Dobierz 3 karty.",
-    "mend": "Nowa skóra",
-    "mendText": "Życie +12.",
-    "white": "Biały spirytus",
-    "whiteText": "Zapal dwa białe płomienie. Przejmują kolor sąsiada."
-  },
-  "keeps": "Pamiątki",
-  "keep": {
-    "title": "Weź jedną pamiątkę",
-    "whetstone": {
-      "name": "Osełka",
-      "text": "Każdą walkę zaczynasz z siłą 1."
-    },
-    "bluecloak": {
-      "name": "Niebieski płaszcz",
-      "text": "Każdą walkę zaczynasz z osłoną 8."
-    },
-    "longwick": {
-      "name": "Długi knot",
-      "text": "W pierwszej turze walki masz o 1 kroplę oliwy i 1 kartę więcej."
-    },
-    "smalllantern": {
-      "name": "Mała latarnia",
-      "text": "Latarnia mieści trzy płomienie. Trzy złączone płoną jak cztery."
-    },
-    "greatlantern": {
-      "name": "Wielka latarnia",
-      "text": "Latarnia mieści pięć płomieni i zaczyna każdą walkę z dwoma białymi."
-    },
-    "ruby": {
-      "name": "Czerwone szkło",
-      "text": "Dwa lub więcej złączonych czerwonych płomieni płonie jak o jeden więcej."
-    },
-    "sapphire": {
-      "name": "Niebieskie szkło",
-      "text": "Dwa lub więcej złączonych niebieskich płomieni płonie jak o jeden więcej."
-    },
-    "amber": {
-      "name": "Złote szkło",
-      "text": "Dwa lub więcej złączonych złotych płomieni płonie jak o jeden więcej."
-    },
-    "bread": {
-      "name": "Ciemny chleb",
-      "text": "Po każdej walce życie +5."
-    },
-    "needle": {
-      "name": "Gorąca igła",
-      "text": "Gdy rozbłyska czerwień, wszyscy wrogowie dostają ranę 2. Zraniony wróg mocniej odczuwa każdy cios."
-    },
-    "bell": {
-      "name": "Pęknięty dzwon",
-      "text": "Pierwszy rozbłysk w każdej turze daje osłonę 4."
-    },
-    "whitewax": {
-      "name": "Biały wosk",
-      "text": "Każdą walkę zaczynasz z jednym białym płomieniem. Przejmuje kolor sąsiada."
-    }
-  },
-  "place": {
-    "fight": "Walka",
-    "elite": "Silny wróg",
-    "event": "Coś dziwnego",
-    "shop": "Sklep",
-    "chest": "Skarb",
-    "rest": "Miejsce spoczynku",
-    "boss": "Noc"
-  },
-  "map": {
-    "first": "Wybierz, dokąd pójść.",
-    "next": "Dokąd teraz?",
-    "only": "Dalej w górę."
-  },
-  "cards": {
-    "title": "Weź jedną kartę",
-    "line": "Dotknij karty, by ją przeczytać.",
-    "take": "Weź",
-    "none": "Nie bierz żadnej",
-    "have_one": "Kolor {{color}}: masz {{count}} kartę.",
-    "have_few": "Kolor {{color}}: masz {{count}} karty.",
-    "have_many": "Kolor {{color}}: masz {{count}} kart.",
-    "have_other": "Kolor {{color}}: masz {{count}} karty."
-  },
-  "choose": {
-    "polish": "Wypoleruj",
-    "polishLine": "Wypolerowana karta jest mocniejsza na stałe.",
-    "cut": "Usuń",
-    "cutLine": "Im mniej kart, tym szybciej wracają te dobre.",
-    "copy": "Skopiuj",
-    "copyLine": "Dostajesz jeszcze jedną taką samą kartę."
-  },
-  "rest": {
-    "title": "Cichy kąt",
-    "heal": "Odpocznij",
-    "healText": "Życie +{{n}}. Masz {{hp}} z {{most}}.",
-    "polish": "Wypoleruj kartę",
-    "polishText": "Wzmocnij jedną kartę na stałe.",
-    "bank": "Przysyp żar",
-    "bankText": "Życie +{{n}}, a następną walkę zaczynasz z dwoma białymi płomieniami."
-  },
-  "shop": {
-    "title": "Sprzedawca świec",
-    "line": "Dotknij karty, by ją przeczytać.",
-    "buy": "Kup za {{n}}",
-    "cut": "Usuń kartę",
-    "cutText": "Wyjmij jedną kartę z talii.",
-    "leave": "Idź dalej"
-  },
-  "event": {
-    "well": {
-      "name": "Studnia",
-      "line": "Coś lśni głęboko w dole.",
-      "0": "Zejdź na dół",
-      "0Text": "Tracisz 9 punktów życia. Wybierz jedną z trzech pamiątek.",
-      "1": "Napij się",
-      "1Text": "Życie +14.",
-      "2": "Przejdź obok",
-      "2Text": "Nic się nie dzieje."
-    },
-    "statue": {
-      "name": "Ślepy posąg",
-      "line": "Jego dłonie są otwarte.",
-      "0": "Połóż kartę na jego dłoniach",
-      "0Text": "Usuń jedną kartę z talii.",
-      "1": "Weź monety u jego stóp",
-      "1Text": "Dostajesz 30 monet."
-    },
-    "forge": {
-      "name": "Zimna kuźnia",
-      "line": "Jeden węgielek jeszcze się żarzy.",
-      "0": "Pracuj uważnie",
-      "0Text": "Wybierz jedną kartę do wypolerowania.",
-      "1": "Rozdmuchaj ogień",
-      "1Text": "Tracisz 8 punktów życia. Dwie losowe karty zostają wypolerowane."
-    },
-    "peddler": {
-      "name": "Wędrowny handlarz",
-      "line": "Z tobołka zwisają maski.",
-      "0": "Oddaj rok życia",
-      "0Text": "Twoje pełne życie maleje o 6. Wybierz jedną z trzech rzadkich kart.",
-      "1": "Ponieś chwilę tobołek",
-      "1Text": "Dostajesz 25 monet."
-    },
-    "travellers": {
-      "name": "Wędrowcy przy ogniu",
-      "line": "Robią ci miejsce.",
-      "0": "Zjedz z nimi",
-      "0Text": "Twoje pełne życie rośnie o 6.",
-      "1": "Poproś o lekarstwo",
-      "1Text": "Dostajesz 2 fiolki."
-    },
-    "mirror": {
-      "name": "Pęknięte lustro",
-      "line": "Twoja latarnia patrzy na ciebie.",
-      "0": "Unieś kartę",
-      "0Text": "Skopiuj jedną kartę z talii.",
-      "1": "Spójrz sobie w oczy",
-      "1Text": "Życie +8."
-    }
-  },
-  "twist": {
-    "title": "Jak chcesz się wspinać?",
-    "line": "Wybierz jedno. Potrwa przez całą wspinaczkę.",
-    "gift": {
-      "name": "Podarunek",
-      "text": "Zaczynasz z pamiątką."
-    },
-    "small": {
-      "name": "Mała latarnia",
-      "text": "Mieści trzy płomienie, a trzy złączone płoną jak cztery."
-    },
-    "great": {
-      "name": "Wielka latarnia",
-      "text": "Mieści pięć płomieni i zaczyna z dwoma białymi."
-    },
-    "shaded": {
-      "name": "Sadza",
-      "text": "Każda walka zaczyna się z płomieniem cienia. Wrogowie mają o jedną dziesiątą mniej życia."
-    },
-    "thin": {
-      "name": "Kruche życie",
-      "text": "Masz najwyżej 42 punkty życia, a po każdej walce odzyskujesz 8."
-    },
-    "bright": {
-      "name": "Jasna noc",
-      "text": "Czerwień i błękit rozbłyskują o połowę mocniej. Wrogowie uderzają o 2 mocniej."
-    },
-    "mixed": {
-      "name": "Obce karty",
-      "text": "Cztery z twoich pierwszych kart są inne. Masz najwyżej 46 punktów życia."
-    },
-    "cold": {
-      "name": "Zimne paleniska",
-      "text": "Nie ma odpoczynku. Zamiast niego czeka pamiątka."
-    }
-  },
-  "night": {
-    "0": "Pierwsza noc",
-    "1": "Druga noc",
-    "2": "Trzecia noc",
-    "3": "Czwarta noc",
-    "0Text": "Najłagodniejsza wspinaczka.",
-    "1Text": "Silniejsi wrogowie. Od piętra 6 płomienie cienia. Wynik ×1,3",
-    "2Text": "Wrogowie zaczynają z osłoną i biją mocniej. Wynik ×1,65",
-    "3Text": "Mrok gęstnieje wcześniej. Wynik ×2"
-  },
-  "foe": {
-    "gnawer": "Zgryzacz",
-    "shellback": "Skorupiec",
-    "ragwing": "Strzępopióry",
-    "mirejaw": "Bagienna Paszcza",
-    "briar": "Ciernisty",
-    "veil": "Zasłona",
-    "antlered": "Rogaty",
-    "coil": "Zwój Łańcucha",
-    "sleeper": "Zgryzacz",
-    "youngjaw": "Bagienna Paszcza",
-    "brood": "Młode",
-    "pup": "Zgryzacz",
-    "flit": "Strzępopióry",
-    "nighteater": "Noc Pożeraczka",
-    "nightbrood": "Noc Matka",
-    "nightveil": "Noc Zasłona"
-  },
-  "got": {
-    "polish": "Wypolerowano kartę: {{name}}",
-    "coins_one": "{{count}} moneta",
-    "coins_few": "{{count}} monety",
-    "coins_many": "{{count}} monet",
-    "coins_other": "{{count}} monety",
-    "vial": "Znaleziona fiolka: {{name}}"
-  },
-  "over": {
-    "first": "Pierwsze światło płonie",
-    "firstLine": "Ale wieża sięga o wiele wyżej.",
-    "second": "Wyżej i jaśniej",
-    "secondLine": "Teraz wybór drogi należy do ciebie. Każdą wspinaczkę zaczynasz z nowymi kartami.",
-    "third": "Znasz już drogę",
-    "thirdLine": "Na samym szczycie czeka noc.",
-    "higher": "Idź wyżej",
-    "title": "Ekran główny",
-    "again": "W górę raz jeszcze",
-    "won": "Wielka lampa płonie",
-    "wonLine": "Świt spływa w dół wieży.",
-    "lost": "Latarnia gaśnie",
-    "by": "Pokonuje cię {{foe}}. Obrażenia: {{n}}, zablokowane: {{held}}.",
-    "floors": "Zdobyte piętra: {{n}}",
-    "light": "Największy rozbłysk: {{n}}",
-    "top": "Szczyt zdobyty",
-    "life": "Pozostałe życie: {{n}}",
-    "quick_one": "W {{count}} turę",
-    "quick_few": "W {{count}} tury",
-    "quick_many": "W {{count}} tur",
-    "quick_other": "W {{count}} tury",
-    "newBest": "Twoja najlepsza wspinaczka!",
-    "toBest": "Punkty do rekordu: {{n}}"
-  },
-  "day": {
-    "title": "Wieża dnia",
-    "once": "Jedna próba dziennie",
-    "climb": "Wieża na dziś",
-    "done": "Twój dzisiejszy wynik: {{score}}",
-    "yesterday": "Wczoraj na czele: {{name}}, {{score}}"
-  },
-  "week": {
-    "title": "Ten tydzień",
-    "fresh": "Od nowa w każdy poniedziałek",
-    "together_one": "W tym tygodniu zdobyliście razem {{count}} piętro.",
-    "together_few": "W tym tygodniu zdobyliście razem {{count}} piętra.",
-    "together_many": "W tym tygodniu zdobyliście razem {{count}} pięter.",
-    "together_other": "W tym tygodniu zdobyliście razem {{count}} piętra."
-  },
-  "records": {
-    "title": "Twoje wspinaczki",
-    "best": "Rekord",
-    "runs": "Wspinaczki",
-    "wins": "Szczyty",
-    "more": "Imię i wyniki",
-    "nameless": "Nie pokazuj mojego imienia w rankingach",
-    "clear": "Usuń moje wyniki",
-    "clearSure": "Naciśnij jeszcze raz, by usunąć wszystko"
-  },
-  "menu": {
-    "title": "Menu",
-    "sure": "Pytaj, gdy kończę turę, a mogę jeszcze zagrać kartę",
-    "leave": "Przejdź do ekranu głównego",
-    "give": "Porzuć tę wspinaczkę",
-    "giveLine": "Wspinaczka kończy się tutaj. Dotychczasowy wynik zostaje.",
-    "giveUp": "Porzuć"
-  },
-  "help": {
-    "title": "Jak to działa",
-    "lantern": "Każda zagrana karta zapala płomień w swoim kolorze. Gdy wszystkie miejsca płoną, latarnia rozbłyska: czerwień parzy wszystkich wrogów, błękit cię osłania, złoto dobiera karty i daje oliwę. Im dłuższy ciąg jednego koloru, tym mocniej."
-  }
+"name":"Glasswick",
+"tagline":"Wejdź na wieżę, która połknęła światło.",
+"title":{
+"climb":"W górę",
+"go":"Wspinaj się dalej",
+"where":"Piętro {{floor}} z {{all}} · życie {{hp}}",
+"skip":"Znam już takie gry",
+"skipped":"To krótka wieża. Cała wieża i troje innych bohaterów czekają na ekranie głównym."
+},
+"sound":"Dźwięk",
+"close":"Zamknij",
+"back":"Wstecz",
+"end":"Zakończ turę",
+"endSure":"Naciśnij znów, by zakończyć",
+"you":"Ty",
+"nameless":"Ktoś",
+"cut":"Brak połączenia z serwerem. Próbuję ponownie.",
+"cannot":"Tej wspinaczki nie da się dokończyć tak, jak ją zostawiono, więc kończy się tam, gdzie stanęła.",
+"waiting":"Czekam na serwer.",
+"lost_few":"Cofnięto {{count}} ruchy wykonane tutaj: gra toczyła się dalej gdzie indziej.",
+"lost_many":"Cofnięto {{count}} ruchów wykonanych tutaj: gra toczyła się dalej gdzie indziej.",
+"lost_one":"Cofnięto {{count}} ruch wykonany tutaj: gra toczyła się dalej gdzie indziej.",
+"lost_other":"Cofnięto {{count}} ruchu wykonanego tutaj: gra toczyła się dalej gdzie indziej.",
+"changed":"Wieża się zmieniła. Twoja wspinaczka dobiegła końca. Punkty: {{score}}.",
+"changedDay":"Wieża się zmieniła. Możesz wejść na nią jeszcze raz od początku.",
+"elsewhere":{
+"title":"Grasz gdzie indziej",
+"line":"Ta wspinaczka jest otwarta na innym ekranie.",
+"here":"Graj tutaj"
+},
+"rekindled":"Latarnia znów się zapala. Wstajesz z połową życia.",
+"rekindledLast":"Zapaliła się raz jeszcze, ostatni. Kolejny upadek kończy wspinaczkę.",
+"floor":{
+"of":"{{n}}/{{all}}"
+},
+"color":{
+"r":"czerwony",
+"s":"niebieski",
+"a":"złoty",
+"p":"biały",
+"k":"cienisty",
+"n":"zgaszony"
+},
+"press":"Przeciągnij w górę lub naciśnij ponownie, by zagrać.",
+"lamp":{
+"r":"Czerwone płomienie: cios {{n}} we wszystkich wrogów.",
+"rWhole":"Pełny rozbłysk osłabia wrogów: uderzają o ćwierć słabiej.",
+"s":"Niebieskie płomienie: osłona {{n}}.",
+"sWhole":"Pełny rozbłysk uderza też wszystkich wrogów za {{n}}.",
+"a":"Złote płomienie: karty +{{n}}.",
+"aWhole":"Pełny rozbłysk daje też więcej oliwy."
+},
+"oil_few":"{{count}} krople oliwy",
+"oil_many":"{{count}} kropli oliwy",
+"oil_one":"{{count}} kropla oliwy",
+"oil_other":"{{count}} kropli oliwy",
+"pot":"Oliwa",
+"pile":{
+"draw":"Karty do dobrania",
+"spent":"Zużyte karty",
+"name":{
+"spent":"ze zużytych kart",
+"draw":"ze stosu dobierania",
+"burnt":"z popiołu",
+"hand":"z ręki"
+}
+},
+"deck":{
+"title_few":"Twoja talia · {{count}} karty",
+"title_many":"Twoja talia · {{count}} kart",
+"title_one":"Twoja talia · {{count}} karta",
+"title_other":"Twoja talia · {{count}} karty",
+"see_few":"Zobacz talię ({{count}} karty)",
+"see_many":"Zobacz talię ({{count}} kart)",
+"see_one":"Zobacz talię ({{count}} karta)",
+"see_other":"Zobacz talię ({{count}} karty)",
+"line":"Dotknij karty, by ją przeczytać."
+},
+"hint":{
+"drag":"Przeciągnij kartę na bestię.",
+"guard":"Zaraz uderzy za {{n}}. Niebieskie karty osłaniają.",
+"lantern":"Każda zagrana karta to płomień. Pełna latarnia rozbłyska!",
+"charge":"Bierze głęboki wdech. W następnej turze ciężki cios.",
+"oil":"Karty kosztują oliwę. Co turę bańka znów się napełnia.",
+"end":"Brak oliwy? Zakończ turę. W następnej dostaniesz nowe karty.",
+"join":"Te same kolory obok siebie płoną o wiele mocniej.",
+"two":"Karta za dwie krople zapala dwa płomienie.",
+"gold":"Oto złota karta. Złoto daje więcej kart albo oliwę.",
+"white":"Biały płomień przejmuje kolor sąsiada.",
+"shade":"Płomień cienia nic nie robi i rozdziela kolory.",
+"half":"Połyka twoje płomienie! Nadchodzi największy cios.",
+"thorns":"Kolce: każde uderzenie kartą rani też ciebie.",
+"dimmed":"Przygaszenie: twoje ciosy są o ćwierć słabsze.",
+"foeguard":"Niebieska tarcza pierwsza przyjmuje ciosy.",
+"might":"Zbiera siłę. Każdy jego cios będzie mocniejszy.",
+"wound":"Zraniony wróg mocniej odczuwa każdy cios.",
+"vial":"Dotknij fiolki, by użyć. Nie kosztuje oliwy.",
+"dark":"Mrok gęstnieje. Wrogowie rosną w siłę co turę.",
+"moths":"Zostaw płonące płomienie na koniec tury: każdy posyła wszystkie ćmy, by gryzły. Rozbłysk spala połowę ciem.",
+"tolls":"Za tyle tur odezwie się dzwon. Każdy rozbłysk to przybliża.",
+"glass":"Szkło przyjmuje ciosy po osłonie i nie znika. Rozbij je, by zadać potężny cios.",
+"burden":"Brzemię tylko zajmuje miejsce. Można je usunąć w sklepie.",
+"ask":"Wybierz kartę.",
+"spark":"Zakończ tę walkę rozbłyskiem, a żagiew będzie twoja. Trzy takie otwierają drogę w głąb nocy.",
+"foedim":"Jest przygaszony: przez jakiś czas uderza o ćwierć słabiej."
+},
+"sign":{
+"guard":"Osłona pierwsza przyjmuje ciosy. Twoja znika na początku twojej następnej tury.",
+"oil":"Oliwą płacisz za karty. Co turę bańka znów się napełnia; reszta przepada.",
+"might":"Siła dodaje się do każdego uderzenia.",
+"wound":"Rana dodaje się do każdego ciosu w tego wroga. Co turę goi się jedna trzecia.",
+"dim":"Przygaszenie: przez tyle tur uderzenia są o ćwierć słabsze.",
+"thorns":"Kolce: każde uderzenie kartą rani cię o tyle.",
+"sun":"Każdy rozbłysk parzy też o tyle wszystkich wrogów.",
+"halo":"Każdy rozbłysk daje też tyle osłony.",
+"eye":"Co turę dobierasz o tyle kart więcej.",
+"white":"Biały płomień przejmuje kolor płomienia obok.",
+"shade":"Płomień cienia zajmuje miejsce i rozdziela kolory.",
+"charge":"Głęboki wdech: w następnej turze bardzo ciężki cios.",
+"surge":"Siła tylko na tę turę: czerwone karty i czerwony rozbłysk uderzają mocniej.",
+"firm":"Twoje karty osłony dają o tyle więcej osłony.",
+"frail":"Kruchość: twoje karty dają o ćwierć mniej osłony.",
+"lamp":"O tyle więcej oliwy co turę.",
+"moths":"Ćmy. Gdy kończy się twoja tura, każdy płonący płomień posyła każdą ćmę, by raz ugryzła. Rozbłysk spala połowę ciem, a czerwień uderza wtedy mocniej.",
+"glass":"Szkło. Przyjmuje ciosy po osłonie i zostaje między turami. Ile szkła wróg stłucze, tyle go pokaleczy.",
+"tolls":"Dzwony i tury, po których się odezwą. Każdy rozbłysk przybliża je o jedną. Dwa lub więcej naraz oszałamia wszystkich wrogów.",
+"smoulder":"Tlenie: na początku swojej tury traci tyle życia, a potem tlenie słabnie o jeden.",
+"asleep":"Śpi, dopóki nie oberwie.",
+"always":"Co robią twoje karty do końca tej walki.",
+"count":"Zrobi coś, gdy zagrasz jeszcze tyle kart."
+},
+"plan":{
+"is":"Co zrobi",
+"hit":"Uderzy za {{n}}.",
+"hits":"Uderzy za {{n}}, {{times}} razy.",
+"guard":"Osłoni się.",
+"might":"Zbierze siłę.",
+"dim":"Przygasi cię.",
+"thorns":"Wypuści kolce.",
+"shade":"Włoży do twojej latarni płomień cienia.",
+"charge":"Bierze głęboki wdech: potem bardzo ciężki cios.",
+"call":"Wezwie swoje młode.",
+"guardall":"Osłoni wszystkich wrogów: {{n}}.",
+"mightall":"Wszyscy wrogowie zyskają siłę: {{n}}.",
+"heal":"Uleczy się o {{n}}.",
+"healall":"Uleczy wszystkich wrogów o {{n}}.",
+"foul_few":"Zamieni {{count}} twoje płomienie w cień.",
+"foul_many":"Zamieni {{count}} twoich płomieni w cień.",
+"foul_one":"Zamieni {{count}} twój płomień w cień.",
+"foul_other":"Zamieni {{count}} twojego płomienia w cień.",
+"snuff_few":"Zgasi twoje ostatnie {{count}} płomienie.",
+"snuff_many":"Zgasi twoje ostatnie {{count}} płomieni.",
+"snuff_one":"Zgasi twój ostatni płomień.",
+"snuff_other":"Zgasi twoje ostatnie {{count}} płomienia.",
+"snuffAll":"Zgasi całą twoją latarnię.",
+"give_few":"Doda do twoich kart: {{count}} × {{name}}.",
+"give_many":"Doda do twoich kart: {{count}} × {{name}}.",
+"give_one":"Doda do twoich kart: {{name}}.",
+"give_other":"Doda do twoich kart: {{count}} × {{name}}.",
+"steal":"Ukradnie monety, najwyżej {{n}}.",
+"frail":"Skruszy cię: twoje karty dadzą o ćwierć mniej osłony.",
+"chain_few":"W następnej turze dobierzesz o {{count}} karty mniej.",
+"chain_many":"W następnej turze dobierzesz o {{count}} kart mniej.",
+"chain_one":"W następnej turze dobierzesz o {{count}} kartę mniej.",
+"chain_other":"W następnej turze dobierzesz o {{count}} karty mniej.",
+"cleanse":"Otrząśnie się z ran.",
+"flee":"Ucieknie.",
+"die":"Rozpadnie się.",
+"sleep":"Śpi, dopóki nie oberwie.",
+"guardBy":"Osłoni się: {{n}}.",
+"mightBy":"Zbierze siłę: {{n}}.",
+"dimBy":"Przygasi cię: {{n}}.",
+"thornsBy":"Wypuści kolce: {{n}}.",
+"chargeBy":"Bierze głęboki wdech: potem uderzy za {{n}}."
+},
+"do":{
+"hit":"Uderz za {{n}}.",
+"hitTimes":"Uderz za {{n}}, {{times}} razy.",
+"hitAll":"Uderz wszystkich wrogów za {{n}}.",
+"hitAllTimes":"Uderz wszystkich wrogów za {{n}}, {{times}} razy.",
+"again":"Jeśli latarnia rozbłysła w tej turze, uderz za {{n}} więcej.",
+"hitwounds":"Uderz za {{n}} i o {{a}} więcej za każdy punkt rany.",
+"hitlights":"Uderz za {{n}} i o {{a}} więcej za każdy {{color}} płomień.",
+"guard":"Osłona {{n}}.",
+"guardlights":"Osłona {{n}} i o {{a}} więcej za każdy {{color}} płomień.",
+"snuff":"Zgaś ostatni płomień.",
+"white":"Ostatni zapalony płomień staje się biały i przejmuje kolor sąsiada.",
+"cleanse":"Płomienie cienia stają się niebieskie.",
+"now":"Latarnia rozbłyska od razu.",
+"draw_few":"Dobierz {{count}} karty.",
+"draw_many":"Dobierz {{count}} kart.",
+"draw_one":"Dobierz {{count}} kartę.",
+"draw_other":"Dobierz {{count}} karty.",
+"oil":"Oliwa +{{n}}.",
+"might":"Siła +{{n}}.",
+"heal":"Życie +{{n}}.",
+"wound":"Rana {{n}}.",
+"woundAll":"Wszyscy wrogowie: rana {{n}}.",
+"dim":"Przygaszenie {{count}}.",
+"dimAll":"Wszyscy wrogowie: przygaszenie {{count}}.",
+"add":"Zapal jeszcze jeden {{color}} płomień.",
+"copy":"Zapal jeszcze jeden płomień, taki jak ostatni.",
+"fill":"Wypełnij latarnię złotymi płomieniami.",
+"mightAlways":"Do końca walki siła +{{n}}.",
+"sunAlways":"Do końca walki każdy rozbłysk uderza też wszystkich wrogów za {{n}}.",
+"haloAlways":"Do końca walki każdy rozbłysk daje też osłonę {{n}}.",
+"eyeAlways_few":"Do końca walki dobieraj co turę o {{count}} karty więcej.",
+"eyeAlways_many":"Do końca walki dobieraj co turę o {{count}} kart więcej.",
+"eyeAlways_one":"Do końca walki dobieraj co turę o {{count}} kartę więcej.",
+"eyeAlways_other":"Do końca walki dobieraj co turę o {{count}} karty więcej.",
+"hitAny":"Uderz losowego wroga za {{n}}.",
+"hitAnyTimes":"Uderzaj losowych wrogów za {{n}}, {{times}} razy.",
+"hitLow":"Uderz najsłabszego wroga za {{n}}.",
+"hitLowTimes":"Uderz najsłabszego wroga za {{n}}, {{times}} razy.",
+"lose":"Tracisz życie: {{n}}.",
+"mightLess":"Siła −{{n}}.",
+"thorns":"Kolce +{{n}}.",
+"surge":"Siła +{{n}} w tej turze.",
+"firm":"Do końca walki karty osłony dają o {{n}} więcej.",
+"woundLow":"Najsłabszy wróg: rana {{n}}.",
+"woundAny":"Losowy wróg: rana {{n}}.",
+"dimLow":"Najsłabszy wróg: przygaszenie {{n}}.",
+"dimAny":"Losowy wróg: przygaszenie {{n}}.",
+"smoulder":"Tlenie {{n}}.",
+"smoulderAll":"Wszyscy wrogowie: tlenie {{n}}.",
+"smoulderAny":"Losowy wróg: tlenie {{n}}.",
+"smoulderLow":"Najsłabszy wróg: tlenie {{n}}.",
+"sap":"Odbierz mu siłę: {{n}}.",
+"sapAll":"Odbierz wszystkim wrogom siłę: {{n}}.",
+"strip":"Rozbij jego osłonę.",
+"stripAll":"Rozbij osłonę wszystkich wrogów.",
+"addMany":"Zapal więcej płomieni: {{n}} × {{color}}.",
+"fillWith":"Każde wolne miejsce zajmuje {{color}} płomień.",
+"snuffMany":"Zgaś ostatnie płomienie: {{n}}.",
+"snuffAll":"Zgaś wszystkie płomienie.",
+"tint":"Każdy {{from}} płomień staje się {{color}}.",
+"tintAll":"Każdy płomień staje się {{color}}.",
+"stay":"Następny rozbłysk nie gasi ostatniego płomienia.",
+"makeHand":"Weź do ręki: {{n}} × {{card}}.",
+"makeDraw":"Wtasuj do stosu dobierania: {{n}} × {{card}}.",
+"makeSpent":"Dodaj do zużytych kart: {{n}} × {{card}}.",
+"burn_few":"Spal {{count}} karty z ręki.",
+"burn_many":"Spal {{count}} kart z ręki.",
+"burn_one":"Spal {{count}} kartę z ręki.",
+"burn_other":"Spal {{count}} karty z ręki.",
+"burnAll":"Spal wszystkie karty z ręki.",
+"burnAny":"Spal losową kartę z ręki.",
+"burnColor":"Spal z ręki wszystkie karty w kolorze: {{color}}.",
+"throw_few":"Odrzuć {{count}} karty z ręki.",
+"throw_many":"Odrzuć {{count}} kart z ręki.",
+"throw_one":"Odrzuć {{count}} kartę z ręki.",
+"throw_other":"Odrzuć {{count}} karty z ręki.",
+"throwAll":"Odrzuć wszystkie karty z ręki.",
+"throwAny":"Odrzuć losową kartę z ręki.",
+"throwColor":"Odrzuć z ręki wszystkie karty w kolorze: {{color}}.",
+"pickHand":"Weź do ręki karty {{pile}}: {{n}}.",
+"pickTop":"Połóż na wierzchu stosu dobierania karty {{pile}}: {{n}}.",
+"pickCopy":"Skopiuj do ręki karty {{pile}}: {{n}}.",
+"shape":"Wypoleruj kartę z ręki na czas tej walki.",
+"shapeAll":"Wypoleruj wszystkie karty z ręki na czas tej walki.",
+"free_few":"Następne {{count}} karty w tej turze nic nie kosztują.",
+"free_many":"Następne {{count}} kart w tej turze nic nie kosztuje.",
+"free_one":"Następna karta w tej turze nic nie kosztuje.",
+"free_other":"Następne {{count}} karty w tej turze nic nie kosztują.",
+"freeColor_few":"Następne {{count}} karty w tej turze (kolor: {{color}}) nic nie kosztują.",
+"freeColor_many":"Następne {{count}} kart w tej turze (kolor: {{color}}) nic nie kosztuje.",
+"freeColor_one":"Następna karta w tej turze (kolor: {{color}}) nic nie kosztuje.",
+"freeColor_other":"Następne {{count}} karty w tej turze (kolor: {{color}}) nic nie kosztują.",
+"twice_few":"Następne {{count}} karty w tej turze działają dwa razy.",
+"twice_many":"Następne {{count}} kart w tej turze działa dwa razy.",
+"twice_one":"Następna karta w tej turze działa dwa razy.",
+"twice_other":"Następne {{count}} karty w tej turze działają dwa razy.",
+"lampAlways":"Do końca walki co turę oliwa +{{n}}.",
+"roomAlways":"Do końca walki latarnia mieści więcej płomieni: +{{n}}.",
+"endturn":"Twoja tura się kończy.",
+"coins":"Monety +{{n}}.",
+"most":"Twoje pełne życie rośnie o {{n}}.",
+"moth_few":"Przywołaj {{count}} ćmy.",
+"moth_many":"Przywołaj {{count}} ciem.",
+"moth_one":"Przywołaj {{count}} ćmę.",
+"moth_other":"Przywołaj {{count}} ćmy.",
+"glass":"Szkło +{{n}}.",
+"shatter":"Rozbij swoje szkło: uderz za tyle samo.",
+"shatterTimes":"Rozbij swoje szkło: uderz za tyle samo, {{times}} razy.",
+"shatterAll":"Rozbij swoje szkło: uderz wszystkich wrogów za tyle samo.",
+"shatterAllTimes":"Rozbij swoje szkło: uderz wszystkich wrogów za tyle samo, {{times}} razy.",
+"ring":"Przybliż każdy dzwon o {{n}}.",
+"bite":"Każda ćma gryzie.",
+"biteTimes":"Każda ćma gryzie, {{times}} razy.",
+"oilLess":"Oliwa −{{n}}.",
+"firmLess":"Do końca walki karty osłony dają o {{n}} mniej.",
+"drawSum":"Dobierz karty: {{n}}.",
+"mothSum":"Przywołane ćmy: {{n}}.",
+"coinsLess":"Monety −{{n}}.",
+"surgeThen":"Siła +{{n}} w tamtej turze.",
+"twiceThen_few":"Następne {{count}} karty w tamtej turze działają dwa razy.",
+"twiceThen_many":"Następne {{count}} kart w tamtej turze działa dwa razy.",
+"twiceThen_one":"Następna karta w tamtej turze działa dwa razy.",
+"twiceThen_other":"Następne {{count}} karty w tamtej turze działają dwa razy.",
+"freeThen_few":"Następne {{count}} karty w tamtej turze nic nie kosztują.",
+"freeThen_many":"Następne {{count}} kart w tamtej turze nic nie kosztuje.",
+"freeThen_one":"Następna karta w tamtej turze nic nie kosztuje.",
+"freeThen_other":"Następne {{count}} karty w tamtej turze nic nie kosztują."
+},
+"card":{
+"lights_few":"Ta karta zapala {{count}} płomienie.",
+"lights_many":"Ta karta zapala {{count}} płomieni.",
+"lights_one":"Ta karta zapala {{count}} płomień.",
+"lights_other":"Ta karta zapala {{count}} płomienia.",
+"once":"Raz na walkę.",
+"slash":"Cięcie",
+"ward":"Garda",
+"notch":"Nacięcie",
+"breath":"Oddech",
+"sweep":"Zamach",
+"flurry":"Grad cięć",
+"heavyblow":"Ciężki cios",
+"spark":"Iskra",
+"longflame":"Długi płomień",
+"afterglow":"Poświata",
+"reddawn":"Czerwony świt",
+"backdraft":"Ciąg wsteczny",
+"reopen":"Stara rana",
+"kindle":"Rozniecenie",
+"emberrain":"Deszcz żaru",
+"fallingstar":"Gwiazda spada",
+"quickguard":"Szybka garda",
+"irondoor":"Żelazne drzwi",
+"mist":"Zimna mgła",
+"deepwell":"Głębia studni",
+"bluehour":"Błękitna pora",
+"pinchout":"Zgaś knot",
+"shadowfeast":"Wypij mrok",
+"rime":"Szron",
+"moonwater":"Woda księżyca",
+"hightide":"Przypływ",
+"oildrop":"Ostatek oliwy",
+"bleach":"Wybielenie",
+"mark":"Znamię",
+"whiteflame":"Biały płomień",
+"echo":"Echo",
+"wardrum":"Bęben wojenny",
+"clearsight":"Jasny wzrok",
+"halo":"Halo",
+"sunfire":"Ogień słońca",
+"highnoon":"Samo południe",
+"lowcut":"Niskie cięcie",
+"sidestep":"Krok w bok",
+"rake":"Zgarnij węgle",
+"firstblow":"Pierwszy cios",
+"pry":"Podważenie",
+"hookhaul":"Hak i zaciąg",
+"stair":"Obrona schodów",
+"nightwatch":"Nocna warta",
+"crosslight":"Krzyż światła",
+"trim":"Przytnij knot",
+"pilot":"Płomyk",
+"fuse":"Wolny lont",
+"burngold":"Spal złoto",
+"countfires":"Policz ognie",
+"finecracks":"Drobne rysy",
+"pourout":"Wylej wszystko",
+"patchwork":"Łatanina",
+"lastword":"Ostatnie słowo",
+"coldfront":"Zimny front",
+"rebuff":"Odbicie",
+"stillwater":"Cicha woda",
+"thickcoat":"Gruby płaszcz",
+"redthread":"Czerwona nić",
+"cooldown":"Ochłonięcie",
+"bellows":"Miech",
+"quickmatch":"Szybka zapałka",
+"relay":"Podaj dalej",
+"setorder":"Zaprowadź ład",
+"opening":"Otwarcie",
+"redtide":"Wszystko w czerwieni",
+"turntide":"Odwróć nurt",
+"spreading":"Rosnąca rysa",
+"greatfire":"Wielki ogień",
+"deepwinter":"Głęboka zima",
+"unmoved":"Niewzruszenie",
+"wholeheart":"Całe serce",
+"wildfire":"Pożoga",
+"drinkfire":"Wypij ogień",
+"oldscars":"Dawne blizny",
+"openhand":"Otwarta dłoń",
+"goldneedles":"Złote igły",
+"eveningstar":"Gwiazda wieczorna",
+"fleeting":"Spala się, jeśli jej nie zagrasz.",
+"keeps":"Zostaje w ręce.",
+"first":"Zawsze w pierwszej ręce.",
+"stuck":"Nie można jej zagrać.",
+"unlit":"Nie zapala płomienia.",
+"x":"Zużywa całą oliwę.",
+"burden":"Brzemię",
+"sparehand":"Wolna ręka",
+"borrowedoil":"Oliwa na kredyt",
+"roadsalt":"Sól na drogę",
+"darkdeal":"Mroczny układ",
+"darkstairs":"W dół, w mrok",
+"whitewash":"Bielenie",
+"swapgoods":"Wymiana towaru",
+"sharedsoup":"Wspólna zupa",
+"longrope":"Długa lina",
+"secondlook":"Drugie spojrzenie",
+"loosechange":"Drobniaki",
+"snowball":"Kula śniegu",
+"tavernbrawl":"Bójka w karczmie",
+"travellight":"Lekki bagaż",
+"restawhile":"Chwila oddechu",
+"passcup":"Świeże ostrze",
+"holdcards":"Trzymaj wszystko",
+"ambush":"Zza drzwi",
+"walkingsong":"Pieśń marszowa",
+"wintercoat":"Zimowy płaszcz",
+"fullmoon":"Pełnia",
+"doitagain":"Po dwakroć",
+"hush":"Cisza",
+"smokesignals":"Znaki dymne",
+"biggerlamp":"Jeszcze jedna półka",
+"oilspring":"Źródło oliwy",
+"thickwalls":"Cegła po cegle",
+"throwall":"Rzuć wszystkim",
+"oldfriends":"Z popiołów",
+"shakeoff":"Otrząśnij się",
+"wholepurse":"Do ostatniej kropli",
+"laststand":"Plecami do ściany",
+"sleepinggiant":"Zbudź olbrzyma",
+"northernlights":"Zorza polarna",
+"emptyhands":"Puste ręce",
+"hedgemaze":"Cierniowy żywopłot",
+"peatfire":"Ogień z torfu",
+"freshair":"Świeże powietrze",
+"ashes":"Popiół",
+"leadweight":"Ołowiany ciężar",
+"deepsplinter":"Głęboka drzazga",
+"wetwick":"Mokry knot",
+"coldwhisper":"Zimny szept",
+"shakinghands":"Drżące ręce",
+"leakingcan":"Cieknąca bańka",
+"unpaidbill":"Stary dług",
+"baddream":"Zły sen",
+"deadweight":"Rozbity posąg",
+"oldgrief":"Dawny żal",
+"shadowstain":"Plama cienia",
+"hunger":"Głód",
+"creepingrot":"Pełzająca zgnilizna",
+"soot":"Sadza",
+"cobweb":"Pajęczyna",
+"cinder":"Gorący żużel",
+"matchhead":"Potarta zapałka",
+"dewdrop":"Kropla rosy",
+"goldleaf":"Płatek złota",
+"scald":"Oparzenie",
+"cloakfold":"Fałda płaszcza",
+"opensleeve":"Otwarty rękaw",
+"cuphand":"Dłoń w miseczkę",
+"wingcut":"Cięcie skrzydłem",
+"ashsweep":"Zamieć popiół",
+"coalpoke":"Trąć węgiel",
+"cinderpinch":"Szczypta żaru",
+"doublewick":"Podwójny knot",
+"shakelamp":"Potrząśnij lampą",
+"brightedge":"Jasne ostrze",
+"lowburn":"Mały płomień",
+"lampswing":"Zamach lampą",
+"downlining":"Puchowa podszewka",
+"dustveil":"Welon z pyłu",
+"wingwall":"Ściana skrzydeł",
+"stillhands":"Spokojne dłonie",
+"heavycloak":"Ciężki płaszcz",
+"shutters":"Okiennice",
+"eyedust":"Pył w oczy",
+"sugarwater":"Słodka woda",
+"lure":"Mała przynęta",
+"porchlight":"Światło na ganku",
+"sortthrough":"Przebierz karty",
+"oilput":"Oliwa na potem",
+"dampcloth":"Wilgotna szmatka",
+"unlitblade":"Ciemne ostrze",
+"pinchwick":"Ściśnięty knot",
+"gnawclean":"Ogryź do czysta",
+"fanembers":"Rozdmuchaj żar",
+"wingedflame":"Skrzydlaty płomień",
+"tallflame":"Wysoki płomień",
+"moltendrip":"Stopiona kropla",
+"beforeburst":"Nim pęknie",
+"singedhand":"Osmalona dłoń",
+"stirash":"Poruszony popiół",
+"singedwing":"Osmalone skrzydło",
+"longburn":"Długie płonięcie",
+"sparkrain":"Deszcz iskier",
+"tippedoil":"Rozlana oliwa",
+"nestwall":"Gniazdo w murze",
+"cocoon":"Kokon",
+"chokedust":"Duszący pył",
+"nightlight":"Przed świtem",
+"bareroom":"Pusta izba",
+"nightmilk":"Nocne mleko",
+"steadyhand":"Pewna ręka",
+"manywings":"Wiele skrzydeł",
+"warmash":"Ciepły popiół",
+"mothcharm":"Urok na ćmy",
+"goldpollen":"Złoty pyłek",
+"readbylight":"Lektura przy lampie",
+"sweetsmoke":"Słodki dym",
+"borrowoil":"Pożyczona oliwa",
+"foundagain":"Odnalezione",
+"comeback":"Wracają",
+"twinpale":"Dwa blade płomienie",
+"evenhand":"Równa ręka",
+"darkcall":"Zew w mroku",
+"hoodlamp":"Lampa pod kapturem",
+"wingstorm":"Burza skrzydeł",
+"wholeblaze":"Jeden wielki blask",
+"ashgarden":"Ogród popiołu",
+"burningwings":"Płonące skrzydła",
+"longnight":"Najdłuższa noc",
+"intofire":"Prosto w ogień",
+"mothmantle":"Płaszcz z ciem",
+"longsleep":"Długi sen",
+"moonfilm":"Mgiełka księżyca",
+"healdust":"Leczniczy pył",
+"mothqueen":"Królowa ciem",
+"widerlamp":"Szersza lampa",
+"wingbeat":"Trzepot skrzydeł",
+"twinshadow":"Bliźniaczy cień",
+"steadyoil":"Stała oliwa",
+"wholebite":"Gaśnie światło",
+"keptflame":"Strzeżony płomień",
+"moonrise":"Wschód księżyca",
+"swing":"Zamach młotem",
+"brace":"Zaprzyj się",
+"handbell":"Dzwonek ręczny",
+"tug":"Szarpnij sznur",
+"deepbell":"Głęboki dzwon",
+"crackedbell":"Rozdarty dzwon",
+"sheepbells":"Owcze dzwonki",
+"widearc":"Szeroki łuk",
+"ironhead":"Żelazny łeb",
+"backswing":"Cios z powrotu",
+"clapper":"Luźne serce",
+"slowstep":"Powolny krok",
+"waitingblow":"Cios na czas",
+"shoulderin":"Ramieniem naprzód",
+"muffledbell":"Stłumiony dzwon",
+"bronzewall":"Ściana z brązu",
+"widestance":"Pod jarzmem",
+"waxrag":"Wosk i szmata",
+"leanin":"Naprzyj ciałem",
+"lowhum":"Niski pomruk",
+"doorsill":"Próg",
+"tinbell":"Blaszany dzwonek",
+"windchime":"Dzwonki wietrzne",
+"handoverhand":"Ręka za ręką",
+"cuppedear":"Nadstaw ucha",
+"chalkmark":"Znak kredą",
+"thinbell":"Cienki dzwon",
+"barerope":"Goła lina",
+"struckbronze":"Uderzony brąz",
+"towerbell":"Dzwon z wieży",
+"twinbells":"Bliźniacze dzwony",
+"secondblow":"Póki się chwieją",
+"nailhail":"Grad gwoździ",
+"rustbell":"Rdzawy dzwon",
+"ropeburn":"Otarcie od liny",
+"pound":"Wal dalej",
+"splinterbell":"Lecące drzazgi",
+"heldhammer":"Jeszcze ciężej",
+"breakframe":"Rozbij ramę",
+"coldiron":"Hartowane żelazo",
+"eveningbell":"Dzwon wieczorny",
+"countstrokes":"Licz uderzenia",
+"underbell":"Schowaj się w dzwon",
+"bellskirt":"Kolczasty wieniec",
+"ringingears":"Dzwoni w uszach",
+"towerwalls":"Grube mury",
+"wetrope":"Mokra lina",
+"twohands":"Oburącz",
+"wearythem":"Zamęcz ich",
+"oldknees":"Stare kolana",
+"pullrope":"Zawiśnij na linie",
+"bellwatch":"Czuwanie przy dzwonie",
+"samehour":"Wybiło dwa razy",
+"slowoil":"Dzwon na oliwę",
+"middaybell":"Dzwon południa",
+"errand":"Mysz z dzwonnicy",
+"polishbronze":"Polerowany brąz",
+"lightyoke":"Zrzuć jarzmo",
+"moonbell":"Dzwon księżyca",
+"plumbweight":"Martwy ciężar",
+"greatbell":"Wielki Dzwon",
+"thirteenth":"Ostatnie uderzenie",
+"secondpeal":"Zęby dzwonu",
+"longpeal":"Długie bicie",
+"fullswing":"Pełny rozmach",
+"swayingyoke":"Rozkołysane jarzmo",
+"fallenbell":"Zrzuć dzwon",
+"bareyoke":"Pusta belka",
+"nightbell":"Nocny dzwon",
+"unhurried":"Bez pośpiechu",
+"outsideknock":"Pukanie z zewnątrz",
+"lullaby":"Powolna kołysanka",
+"stoppedhour":"Zatrzymana godzina",
+"alltogether":"Wszystkie naraz",
+"tirelesshand":"Niestrudzona ręka",
+"goldtongue":"Złote serce dzwonu",
+"castanew":"Odlej na nowo",
+"goldenhour":"Złota godzina",
+"pipejab":"Dźgnięcie piszczelą",
+"apron":"Skórzany fartuch",
+"firstbreath":"Pierwszy wdech",
+"glasstap":"Stuknij w szkło",
+"knockloose":"Obluzuj",
+"splinters":"Odpryski",
+"glowingend":"Żarzący się koniec",
+"barehands":"Gołe ręce",
+"swingpipe":"Zamach piszczelą",
+"cinderthrow":"Łopata żaru",
+"sparkspit":"Plujące iskry",
+"openstance":"Odsłonięta postawa",
+"setdown":"Ciężka chochla",
+"scorchmark":"Ślad przypalenia",
+"thinpane":"Cienka szybka",
+"gatherglass":"Nabierz szkła",
+"doublewall":"Podwójna ścianka",
+"startover":"Zacznij od nowa",
+"steamcloud":"Obłok pary",
+"lowstool":"Niski stołek",
+"slowcooling":"Powolne stygnięcie",
+"foldedcloth":"Złożona szmatka",
+"deepbreath":"Długi oddech",
+"burntfinger":"Sparzony palec",
+"feedfurnace":"Nakarm piec",
+"sweepup":"Zamiatanie",
+"handfulsand":"Garść piasku",
+"sparkseed":"Ziarno ognia",
+"quicktap":"Szybkie stuknięcie",
+"leanonglass":"Oprzyj się o szkło",
+"secondgather":"Drugie nabranie",
+"feverblow":"Cios w gorączce",
+"openfurnace":"Otwarty piec",
+"moltenpour":"Płynny strumień",
+"fancoals":"Rozdmuchaj węgle",
+"fulltoburst":"Zaraz pęknie",
+"jaggededge":"Poszarpany brzeg",
+"feverheat":"Żar gorączki",
+"whitehot":"Biały żar",
+"brightshards":"Jasne odłamki",
+"sharprim":"Ostry brzeg",
+"bigbubble":"Wielka bańka",
+"annealed":"Powolny piec",
+"safebehind":"Bezpiecznie za szkłem",
+"sealcrack":"Zalep rysę",
+"shelfrow":"Pełna półka",
+"quench":"Hartowanie",
+"bluntit":"Stęp pazur",
+"steadyhands":"Pewne dłonie",
+"sitdown":"Przesiedź to",
+"meltagain":"Przetop raz jeszcze",
+"fetchback":"Przynieś z powrotem",
+"wincing":"Grymas bólu",
+"savebreath":"Oszczędzaj oddech",
+"eyeforit":"Dobre oko",
+"scrapbucket":"Wiadro stłuczki",
+"goldrim":"Złoty brzeg",
+"heatcrack":"Pęknięcie od żaru",
+"leftglow":"Ostatnia poświata",
+"clearcast":"Czyste szkło",
+"greatcrash":"Wielki trzask",
+"lastheat":"Resztka żaru",
+"livingfurnace":"Żywy piec",
+"blowandbreak":"Dmuchnij i stłucz",
+"furnacemouth":"Paszcza pieca",
+"glassheart":"Szklane serce",
+"overblown":"Przedmuchane",
+"glasshouse":"Szklany dom",
+"stainedlight":"Barwne światło",
+"manylayers":"Warstwa na warstwie",
+"sistershell":"Bliźniacza skorupa",
+"glassscar":"Szklana blizna",
+"neverout":"Nigdy nie gaśnie",
+"finework":"Misterna robota",
+"allbreath":"Cały oddech",
+"widemouth":"Szeroka gardziel",
+"ringingshards":"Dźwięczne odłamki",
+"prismlight":"Rozszczepione światło"
+},
+"vial":{
+"drink":"Użyj",
+"aim":"Dotknij wroga.",
+"fire":{
+"name":"Ogień w butelce"
+},
+"stone":{
+"name":"Kamienny pył"
+},
+"oil":{
+"name":"Oliwa do lampy"
+},
+"sight":{
+"name":"Bystre oko"
+},
+"mend":{
+"name":"Nowa skóra"
+},
+"white":{
+"name":"Biały spirytus"
+},
+"auto":"Działa sama, gdy masz upaść: wstajesz i masz {{n}}% życia.",
+"pour":"Wylej",
+"full":"Nie masz miejsca na więcej fiolek.",
+"hail":{
+"name":"Grad w słoiku"
+},
+"fog":{
+"name":"Gęsta mgła"
+},
+"briarsap":{
+"name":"Sok z cierni"
+},
+"acid":{
+"name":"Kwas do trawienia"
+},
+"slowfire":{
+"name":"Powolny ogień"
+},
+"courage":{
+"name":"Czerwona odwaga"
+},
+"rustwater":{
+"name":"Rdzawa woda"
+},
+"bluewater":{
+"name":"Niebieska woda"
+},
+"redink":{
+"name":"Czerwony atrament"
+},
+"springwater":{
+"name":"Źródlana woda"
+},
+"matchjar":{
+"name":"Słoik zapałek"
+},
+"quicklime":{
+"name":"Wapno palone"
+},
+"runnerwax":{
+"name":"Wosk biegacza"
+},
+"mothdust":{
+"name":"Pył z ciem"
+},
+"bronzewater":{
+"name":"Woda brązu"
+},
+"meltedglass":{
+"name":"Stopione szkło"
+},
+"breather":{
+"name":"Skradziony oddech"
+},
+"doubledram":{
+"name":"Podwójny łyk"
+},
+"irontonic":{
+"name":"Żelazny tonik"
+},
+"silverpolish":{
+"name":"Pasta do srebra"
+},
+"mirrorwater":{
+"name":"Woda lustrzana"
+},
+"ashtea":{
+"name":"Herbata z popiołu"
+},
+"liquidgold":{
+"name":"Płynne złoto"
+},
+"midnightoil":{
+"name":"Oliwa północy"
+},
+"nectar":{
+"name":"Nocny nektar"
+},
+"echowater":{
+"name":"Woda echa"
+},
+"coolingsalt":{
+"name":"Sól krusząca"
+},
+"lastember":{
+"name":"Ostatni żar"
+},
+"everoil":{
+"name":"Oliwa bez dna"
+},
+"starwater":{
+"name":"Gwiezdna woda"
+},
+"sleepdraught":{
+"name":"Napar na sen"
+},
+"giantmilk":{
+"name":"Mleko olbrzyma"
+},
+"stormjar":{
+"name":"Burza w słoju"
+},
+"redbargain":{
+"name":"Czerwony układ"
+},
+"sunjar":{
+"name":"Słońce w słoju"
+},
+"sunset":{
+"name":"Zachód w butelce"
+},
+"none":"Miejsce na fiolkę. Może znajdziesz jakąś po drodze."
+},
+"keeps":"Pamiątki",
+"keep":{
+"title":"Weź jedną pamiątkę",
+"whetstone":{
+"name":"Kamień szlifierski"
+},
+"bluecloak":{
+"name":"Niebieski płaszcz"
+},
+"longwick":{
+"name":"Długi knot"
+},
+"smalllantern":{
+"name":"Mała latarnia"
+},
+"greatlantern":{
+"name":"Wielka latarnia"
+},
+"ruby":{
+"name":"Czerwone szkło"
+},
+"sapphire":{
+"name":"Niebieskie szkło"
+},
+"amber":{
+"name":"Złote szkło"
+},
+"bread":{
+"name":"Ciemny chleb"
+},
+"needle":{
+"name":"Gorąca igła"
+},
+"bell":{
+"name":"Pęknięty dzwon"
+},
+"whitewax":{
+"name":"Biały wosk"
+},
+"oilcan":{
+"name":"Mosiężna oliwiarka",
+"text":"Gdy pierwszy raz w walce rozbłysną cztery złączone płomienie: oliwa +1 i dobierz 1 kartę."
+},
+"poker":{
+"name":"Żelazny pogrzebacz",
+"text":"Gdy zagrasz czerwoną kartę, a płoną dwa złączone płomienie, uderz losowego wroga za 3."
+},
+"tongs":{
+"name":"Szczypce do żaru",
+"text":"Gdy rozbłysną cztery lub więcej złączone płomienie, zapal jeden biały. Przejmuje kolor sąsiada."
+},
+"frostkey":{
+"name":"Klucz mrozu",
+"text":"Pierwszy cios w turze, który osłona przyjmie w całości, uderza wszystkich wrogów za 6."
+},
+"cellardoor":{
+"name":"Drzwi do piwnicy",
+"text":"Na początku tury zostaje ci do 10 osłony."
+},
+"matchcase":{
+"name":"Puzderko na zapałki",
+"text":"Co czwarty rozbłysk daje oliwę +1 i 1 kartę."
+},
+"smokering":{
+"name":"Kółko z dymu",
+"text":"Drugi i każdy dalszy rozbłysk w turze uderza wszystkich wrogów za 8."
+},
+"rustnail":{
+"name":"Zardzewiały gwóźdź",
+"text":"Na początku walki wszyscy wrogowie dostają ranę 4."
+},
+"redawl":{
+"name":"Czerwone szydło",
+"text":"Gdy pierwszy raz w turze zranisz wroga, dobierz 1 kartę."
+},
+"twocord":{
+"name":"Dwubarwny sznur",
+"text":"Pierwsza niebieska karta zagrana po czerwonej w każdej turze daje siłę +3 na tę turę."
+},
+"none":"Zostaw je",
+"sandbag":{
+"name":"Woreczek piasku"
+},
+"candleend":{
+"name":"Ogarki"
+},
+"matchtin":{
+"name":"Puszka zapałek"
+},
+"eyedropper":{
+"name":"Zakraplacz"
+},
+"gatelatch":{
+"name":"Zasuwa od bramy"
+},
+"burninglens":{
+"name":"Paląca soczewka"
+},
+"honeycomb":{
+"name":"Plaster miodu"
+},
+"snailshell":{
+"name":"Muszla ślimaka"
+},
+"bluefeather":{
+"name":"Niebieskie pióro"
+},
+"saltpouch":{
+"name":"Woreczek soli"
+},
+"brassbutton":{
+"name":"Mosiężny guzik"
+},
+"copperkettle":{
+"name":"Miedziany czajnik"
+},
+"luckypenny":{
+"name":"Czysty grosz"
+},
+"sootbrush":{
+"name":"Kominiarska szczotka"
+},
+"tinwhistle":{
+"name":"Blaszany gwizdek"
+},
+"oilskin":{
+"name":"Kaptur z ceraty"
+},
+"fishhook":{
+"name":"Haczyk na ryby"
+},
+"walkingstick":{
+"name":"Laska wędrowca"
+},
+"teatin":{
+"name":"Puszka herbaty"
+},
+"wickerbasket":{
+"name":"Wiklinowy kosz"
+},
+"rustedkey":{
+"name":"Zardzewiały klucz"
+},
+"peddlertoken":{
+"name":"Żeton handlarza"
+},
+"chamois":{
+"name":"Miękka skóra"
+},
+"bedwarmer":{
+"name":"Szkandela"
+},
+"damprag":{
+"name":"Wilgotna szmata"
+},
+"gildedcomb":{
+"name":"Pozłacany grzebień"
+},
+"coalscuttle":{
+"name":"Wiaderko na węgiel"
+},
+"glassstopper":{
+"name":"Szlifowany korek"
+},
+"paperbird":{
+"name":"Papierowy ptak"
+},
+"nightlight":{
+"name":"Lampka nocna"
+},
+"lowcandle":{
+"name":"Dogasająca świeca"
+},
+"wornboots":{
+"name":"Znoszone buty"
+},
+"sewingpin":{
+"name":"Szpilki"
+},
+"shieldstrap":{
+"name":"Pas od tarczy"
+},
+"pepperpot":{
+"name":"Pieprzniczka"
+},
+"hailstone":{
+"name":"Wieczna gradzina"
+},
+"sandtimer":{
+"name":"Klepsydra"
+},
+"quiltlining":{
+"name":"Pikowana podszewka"
+},
+"tuningfork":{
+"name":"Kamerton"
+},
+"paintedeggs":{
+"name":"Malowane jajka"
+},
+"bramblecrown":{
+"name":"Korona z jeżyn"
+},
+"fogbottle":{
+"name":"Zaparowana szybka"
+},
+"drumstick":{
+"name":"Pałeczka do bębna"
+},
+"embernail":{
+"name":"Gwóźdź z żaru"
+},
+"herbpouch":{
+"name":"Pęk ziół"
+},
+"toppledcrown":{
+"name":"Obalona korona"
+},
+"snuffbox":{
+"name":"Tabakierka"
+},
+"polishingrag":{
+"name":"Tarcza polerska"
+},
+"pavingstone":{
+"name":"Kostka brukowa"
+},
+"keyring":{
+"name":"Kółko na klucze"
+},
+"rainhat":{
+"name":"Kapelusz na deszcz"
+},
+"tornpage":{
+"name":"Wyrwana kartka"
+},
+"waspjar":{
+"name":"Gniazdo os"
+},
+"emberpot":{
+"name":"Garniec żaru"
+},
+"ragshears":{
+"name":"Nożyce do szmat"
+},
+"carriedcoal":{
+"name":"Niesiony węgiel"
+},
+"glowingstub":{
+"name":"Żarzący się ogarek"
+},
+"echoshell":{
+"name":"Muszla echa"
+},
+"grindwheel":{
+"name":"Koło szlifierskie"
+},
+"standingstone":{
+"name":"Stojący kamień"
+},
+"chimney":{
+"name":"Wysoki komin"
+},
+"prism":{
+"name":"Pryzmat"
+},
+"ashurn":{
+"name":"Urna popiołu"
+},
+"unbrokenmug":{
+"name":"Kubek bez skazy"
+},
+"hiddencandle":{
+"name":"Ukryta świeca"
+},
+"runnermedal":{
+"name":"Medal biegacza"
+},
+"openedtrap":{
+"name":"Zatrzaśnięte sidła"
+},
+"redflint":{
+"name":"Czerwony krzemień"
+},
+"deepbowl":{
+"name":"Głęboka misa"
+},
+"goldbalance":{
+"name":"Złota waga"
+},
+"sunstone":{
+"name":"Kamień słońca"
+},
+"ramshorn":{
+"name":"Barani róg"
+},
+"coldiron":{
+"name":"Zimne żelazo"
+},
+"brokenmirror":{
+"name":"Pęknięte lustro"
+},
+"emptyframe":{
+"name":"Pusta rama"
+},
+"heavysatchel":{
+"name":"Ciężka torba"
+},
+"fallencomet":{
+"name":"Spadła kometa"
+},
+"falsebottom":{
+"name":"Podwójne dno"
+},
+"clockhand":{
+"name":"Wskazówka zegara"
+},
+"fireflyjar":{
+"name":"Słój świetlików"
+},
+"bleachpowder":{
+"name":"Bielące słońce"
+},
+"millwheel":{
+"name":"Koło młyńskie"
+},
+"strangemap":{
+"name":"Dziwna mapa"
+},
+"threestrand":{
+"name":"Knot z trzech nici"
+},
+"bankedstove":{
+"name":"Przysypany piec"
+},
+"weathercock":{
+"name":"Kurek na dachu"
+},
+"scarmap":{
+"name":"Pas z nacięciami"
+},
+"candleclock":{
+"name":"Świeca z podziałką"
+},
+"blackoil":{
+"name":"Czarna oliwa"
+},
+"crackedglobe":{
+"name":"Pęknięty klosz"
+},
+"hollowbook":{
+"name":"Wydrążona księga"
+},
+"stoneyoke":{
+"name":"Kamienne jarzmo"
+},
+"widebrazier":{
+"name":"Szeroki kosz ognia"
+},
+"keyholelamp":{
+"name":"Lampa z dziurką"
+},
+"frozenhearth":{
+"name":"Zamarznięte palenisko"
+},
+"sealedheart":{
+"name":"Zapieczętowane serce"
+},
+"judgescales":{
+"name":"Młotek sędziego"
+},
+"thirstysword":{
+"name":"Spragniony miecz"
+},
+"raggedsack":{
+"name":"Dziurawy worek"
+},
+"nailedcrate":{
+"name":"Zabita skrzynia"
+},
+"razor":{
+"name":"Brzytwa balwierza"
+},
+"twinmold":{
+"name":"Podwójna forma"
+},
+"dyevat":{
+"name":"Kadź z farbą"
+},
+"bannedseal":{
+"name":"Pieczęć banity"
+},
+"bareflame":{
+"name":"Nagi płomień"
+},
+"siegewall":{
+"name":"Wielka pawęż"
+},
+"whitelightning":{
+"name":"Zamarzła błyskawica"
+},
+"weepingcandle":{
+"name":"Płacząca świeca"
+},
+"gravedust":{
+"name":"Proch z grobu"
+},
+"twofacedmask":{
+"name":"Maska o dwóch twarzach"
+},
+"bottlebelt":{
+"name":"Pas na butelki"
+},
+"drinkinghorn":{
+"name":"Róg do picia"
+},
+"tallystick":{
+"name":"Kij z karbami"
+},
+"letterstack":{
+"name":"Plik listów"
+},
+"broom":{
+"name":"Brzozowa miotła"
+},
+"loupe":{
+"name":"Lupa jubilera"
+},
+"keymold":{
+"name":"Forma na klucz"
+},
+"coinpress":{
+"name":"Prasa do monet"
+},
+"windupsoldier":{
+"name":"Nakręcany żołnierz"
+},
+"foldingumbrella":{
+"name":"Składany parasol"
+},
+"rocketbox":{
+"name":"Pudło rac"
+},
+"oilcask":{
+"name":"Beczka oliwy"
+},
+"parcel":{
+"name":"Spóźniona paczka"
+},
+"featherbed":{
+"name":"Pierzyna"
+},
+"tweezers":{
+"name":"Srebrna pęseta"
+},
+"shadowcup":{
+"name":"Kubek cienia"
+},
+"blackegg":{
+"name":"Czarne jajo"
+},
+"whisperjar":{
+"name":"Szepczący słój"
+},
+"lastcoin":{
+"name":"Ostatni grosz króla"
+},
+"waxdouble":{
+"name":"Woskowy sobowtór"
+},
+"gianttooth":{
+"name":"Ząb olbrzyma"
+},
+"thornnest":{
+"name":"Gniazdo cierni"
+},
+"mirrorshard":{
+"name":"Odłamek lustra"
+},
+"dreamingstone":{
+"name":"Śniący kamień"
+},
+"stoppedwatch":{
+"name":"Zatrzymany zegarek"
+},
+"redeye":{
+"name":"Czerwone oko"
+},
+"tameshadow":{
+"name":"Oswojony cień"
+},
+"unsentletter":{
+"name":"Niewysłany list"
+},
+"thiefglove":{
+"name":"Rękawica złodzieja"
+},
+"frozentear":{
+"name":"Zamarzła łza"
+},
+"drownedlantern":{
+"name":"Zatopiona latarnia"
+},
+"gauzeshade":{
+"name":"Klosz z gazy"
+},
+"dustjar":{
+"name":"Słój pyłu"
+},
+"feltring":{
+"name":"Filcowy pierścień"
+},
+"papermoth":{
+"name":"Papierowa ćma"
+},
+"brasscomb":{
+"name":"Mosiężny grzebień"
+},
+"lampglass":{
+"name":"Pęknięte szkło lampy"
+},
+"silverpin":{
+"name":"Srebrna szpilka"
+},
+"coalscoop":{
+"name":"Szufelka do węgla"
+},
+"widecage":{
+"name":"Szeroka klatka"
+},
+"oldcloak":{
+"name":"Płaszcz zjedzony przez mole"
+},
+"yokebell":{
+"name":"Dębowe jarzmo"
+},
+"ropeglove":{
+"name":"Starta rękawica"
+},
+"beeswax":{
+"name":"Bryłka wosku"
+},
+"ropeend":{
+"name":"Koniec liny"
+},
+"bruisebell":{
+"name":"Wgnieciony dzwonek"
+},
+"leadclapper":{
+"name":"Ołowiane serce"
+},
+"smallgong":{
+"name":"Mały gong"
+},
+"deafcap":{
+"name":"Filcowa czapka"
+},
+"patientpurse":{
+"name":"Cierpliwa butla"
+},
+"stormtongue":{
+"name":"Język burzy"
+},
+"oldpipe":{
+"name":"Stara piszczel"
+},
+"scorchedglove":{
+"name":"Osmalona rękawica"
+},
+"glassbeads":{
+"name":"Sznur paciorków"
+},
+"bluemarble":{
+"name":"Niebieska kulka"
+},
+"waterpail":{
+"name":"Wiadro wody"
+},
+"windowlatch":{
+"name":"Haczyk od okna"
+},
+"cinderpan":{
+"name":"Popielnik"
+},
+"thickpane":{
+"name":"Gruba szyba"
+},
+"goldhammer":{
+"name":"Złoty młotek"
+},
+"furnacekey":{
+"name":"Klucz do pieca"
+}
+},
+"place":{
+"fight":"Walka",
+"elite":"Silny wróg",
+"event":"Coś dziwnego",
+"shop":"Sklep",
+"chest":"Skarb",
+"rest":"Miejsce spoczynku",
+"boss":"Noc"
+},
+"map":{
+"first":"Wybierz, dokąd pójść.",
+"next":"Dokąd teraz?",
+"only":"Dalej w górę."
+},
+"cards":{
+"title":"Weź jedną kartę",
+"line":"Wybierz jedną z nich.",
+"bring":"Zabierz jedną kartę",
+"trade":"Zamiast karty: {{card}}",
+"take":"Weź",
+"none":"Nie bierz żadnej",
+"have_few":"Kolor {{color}}: masz {{count}} karty.",
+"have_many":"Kolor {{color}}: masz {{count}} kart.",
+"have_one":"Kolor {{color}}: masz {{count}} kartę.",
+"have_other":"Kolor {{color}}: masz {{count}} karty."
+},
+"choose":{
+"not":"Tej karty nie można wybrać.",
+"polish":"Wypoleruj",
+"polishLine":"Wypolerowana karta jest mocniejsza na stałe.",
+"cut":"Usuń",
+"cutLine":"Im mniej kart, tym szybciej wracają te dobre.",
+"copy":"Skopiuj",
+"copyLine":"Dostajesz jeszcze jedną taką samą kartę.",
+"change":"Zmień",
+"changeLine":"Zamienia się w inną, losową kartę.",
+"left_few":"Zostały {{count}}.",
+"left_many":"Zostało {{count}}.",
+"left_one":"Została {{count}}.",
+"left_other":"Zostało {{count}}."
+},
+"rest":{
+"title":"Cichy kąt",
+"heal":"Odpocznij",
+"healText":"Życie +{{n}}. Masz {{hp}} z {{most}}.",
+"polish":"Wypoleruj kartę",
+"polishText":"Wzmocnij jedną kartę na stałe.",
+"bank":"Przysyp żar"
+},
+"shop":{
+"title":"Sprzedawca świec",
+"line":"Dotknij karty, by ją przeczytać.",
+"buy":"Kup za {{n}}",
+"cut":"Usuń kartę",
+"cutText":"Wyjmij jedną kartę z talii.",
+"leave":"Idź dalej"
+},
+"event":{
+"well":{
+"0":"Zejdź na dół",
+"1":"Napij się",
+"2":"Przejdź obok",
+"name":"Studnia",
+"line":"Coś lśni głęboko w dole."
+},
+"statue":{
+"0":"Połóż kartę na jego dłoniach",
+"1":"Weź monety u jego stóp",
+"name":"Ślepy posąg",
+"line":"Jego dłonie są otwarte."
+},
+"forge":{
+"0":"Pracuj uważnie",
+"1":"Rozdmuchaj ogień",
+"name":"Zimna kuźnia",
+"line":"Jeden węgielek jeszcze się żarzy."
+},
+"peddler":{
+"0":"Oddaj rok życia",
+"1":"Ponieś chwilę tobołek",
+"name":"Wędrowny handlarz",
+"line":"Z tobołka zwisają maski."
+},
+"travellers":{
+"0":"Zjedz z nimi",
+"1":"Poproś o lekarstwo",
+"name":"Wędrowcy przy ogniu",
+"line":"Robią ci miejsce."
+},
+"mirror":{
+"0":"Unieś kartę",
+"1":"Spójrz sobie w oczy",
+"name":"Pęknięte lustro",
+"line":"Twoja latarnia patrzy na ciebie."
+},
+"altar":{
+"0":"Sięgnij po samo ramię",
+"1":"Wrzuć swoje monety",
+"2":"Niech płonie dalej",
+"name":"Zatopiony ołtarz",
+"line":"Pod czarną wodą płonie światło."
+},
+"stillpool":{
+"0":"Łów na okruch światła",
+"1":"Wejdź z laską do wody",
+"2":"Obejdź dookoła",
+"name":"Nieruchoma toń",
+"line":"Coś długiego przewraca się w głębi."
+},
+"ferryman":{
+"0":"Zapłać za suche miejsce",
+"1":"Chwyć za wiosło",
+"2":"Przymierz jedną parę",
+"name":"Przewoźnik",
+"line":"Jego łódź jest pełna starych butów."
+},
+"candlemaker":{
+"0":"Pozuj do woskowej podobizny",
+"1":"Daj jej kartę do zwinięcia",
+"2":"Pomieszaj za nią w kotle",
+"name":"Wytwórczyni świec",
+"line":"Potrzebuje knota. Byle jakiego."
+},
+"sleepinggiant":{
+"0":"Wyrwij chwiejący się ząb",
+"1":"Przeszukaj mu kieszenie",
+"2":"Przejdź na palcach",
+"name":"Śpiący olbrzym",
+"line":"Jego kolano wyglądało jak schodek."
+},
+"wetlibrary":{
+"0":"Wysusz jedną dobrą stronę",
+"1":"Brnij do dalekich półek",
+"2":"Spal najsuchsze, by się ogrzać",
+"name":"Zatopiona biblioteka",
+"line":"Książki spuchły od wody."
+},
+"lostchild":{
+"0":"Odprowadź je do domu",
+"1":"Daj mu trochę swojego ognia",
+"2":"Pokręć głową",
+"name":"Dziecko na schodach",
+"line":"Nic nie mówi, tylko wyciąga rękę."
+},
+"smalldoor":{
+"0":"Usiądź i zjedz",
+"1":"Przyjmij, co ci daje",
+"name":"Małe drzwi",
+"line":"Za nimi stół nakryty dla dwojga."
+},
+"wetchest":{
+"0":"Rozbij ją",
+"1":"Otwieraj powoli",
+"2":"Zostaw ją",
+"name":"Spuchnięta skrzynia",
+"line":"Drewno samo się zatrzasnęło."
+},
+"leechbarrel":{
+"0":"Daj im się trochę napić",
+"1":"Przewróć ją",
+"2":"Stocz ją ze schodów",
+"name":"Beczka",
+"line":"Brzęczy i jest ciepła w dotyku."
+},
+"driftbottle":{
+"0":"Przeczytaj",
+"1":"Zatrzymaj butelkę",
+"2":"Napisz odpowiedź",
+"name":"Dryfująca butelka",
+"line":"Jest w niej list, a na nim żadnego imienia."
+},
+"sunkenbell":{
+"0":"Zanurkuj po latarnię w środku",
+"1":"Uderz w niego raz",
+"2":"Posłuchaj z brzegu",
+"name":"Zatopiony dzwon",
+"line":"Wpływają do niego i wypływają ryby."
+},
+"mossbed":{
+"0":"Śpij, aż się obudzisz",
+"1":"Zmruż oczy na chwilę",
+"2":"Zajrzyj pod spód",
+"name":"Posłanie z mchu",
+"line":"Ktoś spał tu bardzo długo."
+},
+"swingingcage":{
+"0":"Przekręć klucz",
+"1":"Weź tylko klucz",
+"2":"Podaj przez kraty swoją wodę",
+"name":"Kołysząca się klatka",
+"line":"Klucz tkwi w zamku. Coś siedzi tyłem do ciebie."
+},
+"chainclerk":{
+"0":"Podpisz, gdzie wskazuje",
+"1":"Uiść opłatę",
+"2":"Wyrwij stronę",
+"name":"Pisarz łańcuchów",
+"line":"Zapisuje twoje imię, zanim je podasz."
+},
+"furnacemouth":{
+"0":"Wrzuć kartę",
+"1":"Sięgnij w węgle",
+"2":"Nakarm ją pamiątką",
+"name":"Paszcza pieca",
+"line":"Otwiera się, gdy podchodzisz."
+},
+"crowcourt":{
+"0":"Usiądź na krześle",
+"1":"Przyznaj się do winy",
+"2":"Wstaw się za kimś innym",
+"name":"Sąd wron",
+"line":"Dwanaście wron i jedno puste krzesło."
+},
+"mutebell":{
+"0":"Użycz mu głosu",
+"1":"Uderz w niego pięścią",
+"2":"Zawieś na nim swoje brzemię",
+"3":"Niech milczy",
+"name":"Dzwon bez serca",
+"line":"Chciałby, żeby go usłyszano."
+},
+"chainbridge":{
+"0":"Biegnij",
+"1":"Czołgaj się",
+"2":"Odetnij go za sobą",
+"name":"Most z łańcuchów",
+"line":"Więcej w nim dziur niż łańcucha."
+},
+"coinhammer":{
+"0":"Połóż obok dłoń",
+"1":"Podłóż kartę",
+"2":"Naoliw mu stawy",
+"name":"Młot menniczy",
+"line":"Wciąż wybija wszystko, co się pod niego położy."
+},
+"deadletters":{
+"0":"Weź ten jeden",
+"1":"Przeczytaj cudzy",
+"2":"Ogrzej nad nimi ręce",
+"name":"Skrzynka martwych listów",
+"line":"Na jednym jest twoje pismo."
+},
+"stocks":{
+"0":"Uwolnij go",
+"1":"Spytaj, gdzie to ukrył",
+"2":"Zabierz mu buty",
+"name":"Złodziej w dybach",
+"line":"Uśmiecha się wszystkimi czterema zębami."
+},
+"loosestone":{
+"0":"Wyciągnij go",
+"1":"Weź, czego dosięgniesz",
+"name":"Obluzowany kamień",
+"line":"Coś za nim już przeżuwa."
+},
+"sootchoir":{
+"0":"Zaśpiewaj z nimi",
+"1":"Usiądź i słuchaj",
+"2":"Zdmuchnij im świece",
+"name":"Chór sadzy",
+"line":"Śpiewają, nie otwierając ust."
+},
+"scales":{
+"0":"Połóż pamiątkę",
+"1":"Połóż rok życia",
+"2":"Wyrównaj ręką",
+"name":"Cierpliwa waga",
+"line":"Jedna szala jest pusta."
+},
+"humjar":{
+"0":"Zabierz go ze sobą",
+"1":"Rozbij go",
+"2":"Nałóż z powrotem wieko",
+"name":"Szepczący słój",
+"line":"Wie, co chcesz usłyszeć."
+},
+"oilstore":{
+"0":"Napełnij każdą butelkę",
+"1":"Wetrzyj ją w swoją laskę",
+"2":"Wytrzyj i sprzedaj szmaty",
+"name":"Skład oliwy",
+"line":"Z każdej półki kapie."
+},
+"starcrumb":{
+"0":"Zjedz go",
+"1":"Zawiń i zabierz ze sobą",
+"2":"Prześpij się obok",
+"name":"Okruch gwiazdy",
+"line":"Wypalił dziurę przez cztery piętra."
+},
+"moonbowl":{
+"0":"Wypij księżyc",
+"1":"Zamieszaj",
+"2":"Obmyj w nim swoją laskę",
+"name":"Księżyc w misie",
+"line":"Nie ma nad nią żadnego okna."
+},
+"stoppedclock":{
+"0":"Zdejmij go ze ściany",
+"1":"Nakręć go",
+"2":"Przesiedź tę godzinę",
+"name":"Zatrzymany zegar",
+"line":"Obie wskazówki pokazują na ciebie."
+},
+"glassgarden":{
+"0":"Zerwij płaczący kwiat",
+"1":"Przejdź powoli pomiędzy",
+"2":"Zamachnij się laską",
+"name":"Szklany ogród",
+"line":"Nic się tu nigdy nie ugięło."
+},
+"smallking":{
+"0":"Otwórz mu dłoń",
+"1":"Wymień się z nim darami",
+"2":"Pokłoń się i zostaw kartę",
+"name":"Mały król",
+"line":"Korona jest na niego za duża. Dłoń wciąż ma zaciśniętą."
+},
+"thorncradle":{
+"0":"Wyjmij gniazdo",
+"1":"Pokołysz ją chwilę",
+"2":"Wytrząśnij monety",
+"name":"Kołyska z cierni",
+"line":"Kołysze się, gdy nikt nie patrzy."
+},
+"warmegg":{
+"0":"Weź jedno mniejsze",
+"1":"Oprzyj się o nie",
+"2":"Zapukaj",
+"name":"Ciepłe jajo",
+"line":"Jest twojego wzrostu i coś mu się śni."
+},
+"walleye":{
+"0":"Patrz mu prosto w źrenicę",
+"1":"Spytaj, co widzi",
+"2":"Zasłoń je szalikiem",
+"name":"Oko w ścianie",
+"line":"Nie mrugnęło, odkąd tu jesteś."
+},
+"whatitsees":{
+"0":"Postać, która się spieszyła",
+"1":"Postać, która się obejrzała",
+"2":"Postać, która puściła",
+"name":"Co ono widzi",
+"line":"Trzy razy ty, na trojgu schodów."
+},
+"followshadow":{
+"0":"Nakarm go",
+"1":"Odwróć się i stań z nim twarzą w twarz",
+"2":"Przyspiesz kroku",
+"name":"Cień, który idzie za tobą",
+"line":"Nie jest twój. Twój jest tutaj."
+},
+"lastlamplighter":{
+"0":"Przytrzymaj mu dłoń",
+"1":"Weź zapałkę",
+"2":"Stań za niego na warcie",
+"name":"Ostatni latarnik",
+"line":"Została jedna zapałka i drżące ręce."
+},
+"statueyard":{
+"0":"Wynieś jeden",
+"1":"Odkurz jeden",
+"2":"Stań między nimi",
+"name":"Dziedziniec posągów",
+"line":"Najnowszy wygląda na zdziwiony."
+},
+"blindwindow":{
+"0":"Wydłub kawałek",
+"1":"Czekaj, aż poruszy się pierwsze",
+"2":"Zaciągnij zasłonę",
+"name":"Okno, za którym nic nie ma",
+"line":"Coś w nim spóźnia się z naśladowaniem ciebie."
+},
+"washstone":{
+"0":"Zmyj to wszystko",
+"1":"Spierz jedną kartę do cna",
+"name":"Kamień do prania",
+"line":"Woda płynie tu w górę."
+},
+"collector":{
+"0":"Zapłać, ile mówi",
+"1":"Kłóć się o każdą pozycję",
+"2":"Zaproponuj w zamian krew",
+"name":"Poborca",
+"line":"Ma twoje nazwisko i mały worek."
+},
+"bonesetter":{
+"0":"Niech zrobi to porządnie",
+"1":"Niech uczeń poćwiczy",
+"2":"Potrzymaj im lampę",
+"name":"Nastawiacz kości",
+"line":"Stół jest czysty. Podłoga nie."
+},
+"oldsong":{
+"0":"Naucz się jej od nowa",
+"1":"Nuć razem z nim",
+"2":"Zaśpiewaj po swojemu",
+"name":"Ten, który zna pieśń",
+"line":"Druga zwrotka uleciała ci z pamięci."
+},
+"twodoors":{
+"0":"Te ciepłe",
+"1":"Te zimne",
+"2":"Żadne",
+"name":"Dwoje drzwi",
+"line":"Jedne są ciepłe. Drugie zimne."
+},
+"needleseller":{
+"0":"Kartonik igieł",
+"1":"Coś na ból",
+"2":"Nawlecz je za nią",
+"3":"Idź dalej",
+"name":"Sprzedawczyni igieł",
+"line":"Wszystkie jej igły wskazują w tę samą stronę."
+},
+"sleepersdream":{
+"0":"Wejdź do środka",
+"1":"Przestąp nad nim",
+"2":"Obudź łagodnie",
+"name":"Sen śpiącego",
+"line":"Rozlał się po całej podłodze."
+},
+"dreamshallow":{
+"0":"Idź głębiej",
+"1":"Obudź się",
+"name":"Po kostki",
+"line":"Tutejsze monety są z wieczoru."
+},
+"dreamdeep":{
+"0":"Wstrzymaj oddech",
+"1":"Obudź się",
+"name":"Ponad głowę",
+"line":"Ktoś to dla ciebie przechował."
+},
+"breathingstair":{
+"0":"Wchodź razem z oddechem",
+"1":"Biegnij między oddechami",
+"2":"Wsuń kartę pod luźny stopień",
+"name":"Oddychające schody",
+"line":"Wznoszą się i opadają pod tobą."
+}
+},
+"twist":{
+"title":"Jak chcesz się wspinać?",
+"line":"Wybierz jedno. Potrwa przez całą wspinaczkę.",
+"gift":{
+"name":"Podarunek"
+},
+"small":{
+"name":"Mała latarnia"
+},
+"great":{
+"name":"Wielka latarnia"
+},
+"shaded":{
+"name":"Sadza"
+},
+"thin":{
+"name":"Kruche życie"
+},
+"bright":{
+"name":"Jasna noc"
+},
+"mixed":{
+"name":"Obce karty"
+},
+"cold":{
+"name":"Zimne paleniska"
+},
+"strangers":{
+"name":"Obcy"
+},
+"wide":{
+"name":"Szeroki wybór"
+},
+"bargain":{
+"name":"Układ"
+},
+"hurried":{
+"name":"W pośpiechu"
+},
+"brittle":{
+"name":"Krucha noc"
+},
+"salve":{
+"name":"Powolna maść"
+},
+"sharp":{
+"name":"Naostrzone"
+},
+"purse":{
+"name":"Pełna sakiewka"
+},
+"twotops":{
+"name":"Dwóch na szczycie"
+},
+"hotblood":{
+"name":"Gorąca krew"
+},
+"cellar":{
+"name":"Piwniczka z fiolkami"
+},
+"market":{
+"name":"Dzień targowy"
+},
+"pack":{
+"name":"Ciężki tobołek"
+},
+"thrifty":{
+"name":"Oszczędny płomień"
+},
+"fullhands":{
+"name":"Pełne ręce"
+},
+"shutdoors":{
+"name":"Zamknięte drzwi"
+},
+"rednight":{
+"name":"Czerwona noc"
+},
+"bluenight":{
+"name":"Niebieska noc"
+},
+"narrow":{
+"name":"Wąski wybór"
+},
+"fellows":{
+"name":"Towarzysze podróży"
+},
+"shortwick":{
+"name":"Krótki knot"
+},
+"wings":{
+"name":"Skrzydła"
+},
+"strongcompany":{
+"name":"Silna kompania"
+},
+"threes":{
+"name":"Po trzy"
+},
+"hunt":{
+"name":"Polowanie na pamiątki"
+},
+"treasures":{
+"name":"Same skarby"
+},
+"drafted":{
+"name":"Wybrane własną ręką"
+},
+"heap":{
+"name":"Sterta"
+},
+"eggshell":{
+"name":"Skorupka jajka"
+},
+"endless":{
+"name":"Bez szczytu"
+}
+},
+"night":{
+"less":"Łatwiejsza noc",
+"more":"Trudniejsza noc",
+"pick":"Która noc",
+"name":"Noc {{n}}",
+"gentle":"Najłagodniejsza wspinaczka.",
+"all":"Obowiązuje też wszystko, co przyniosły wcześniejsze noce.",
+"adds":{
+"hp":"Wrogowie mają o {{n}}% więcej życia.",
+"elite":"Silni wrogowie mają jeszcze o {{n}}% więcej życia.",
+"boss":"Bossowie mają jeszcze o {{n}}% więcej życia.",
+"hit":"Wrogowie uderzają o {{n}} mocniej.",
+"weary":"Po każdym bossie leczysz się o ćwierć mniej.",
+"shade":"Od szóstego piętra każdej części walki zaczynają się z płomieniem cienia.",
+"poor":"Znajdujesz o {{n}}% mniej monet.",
+"hard1":"Wrogowie znają gorszą sztuczkę.",
+"hard2":"Silni wrogowie znają gorszą sztuczkę.",
+"hard3":"Bossowie znają gorszą sztuczkę.",
+"guard":"Wrogowie zaczynają z osłoną {{n}}.",
+"deepens":"Mrok gęstnieje wcześniej, liczba tur: {{n}}.",
+"wrath":"Gdy wróg pada, pozostali zyskują siłę {{n}}.",
+"cold":"Odpoczynek leczy o {{n}}% życia mniej.",
+"gust":"Co {{n}} tury wiatr zdmuchuje twój ostatni płomień.",
+"spill":"Czerwień i błękit latarni płoną o {{n}}% słabiej.",
+"soot":"Gdy w rozbłysku płonie płomień cienia, każdy wróg leczy się o {{n}}.",
+"damp":"W pierwszej turze walki masz mniej oliwy: −{{n}}.",
+"gloom":"Walkę z bossem twoja latarnia zaczyna z {{n}} płomieniami cienia."
+}
+},
+"foe":{
+"gnawer":"Zgryzacz",
+"shellback":"Skorupiec",
+"ragwing":"Strzępopióry",
+"mirejaw":"Bagienna Paszcza",
+"briar":"Ciernisty",
+"veil":"Zasłona",
+"antlered":"Rogaty",
+"coil":"Zwój Łańcucha",
+"sleeper":"Zgryzacz",
+"youngshell":"Skorupiec",
+"youngbox":"Żelazny kufer",
+"youngstoker":"Zimny palacz",
+"firemoth":"Rdzawa ćma",
+"youngstag":"Rogaty",
+"youngjaw":"Bagienna Paszcza",
+"brood":"Młode",
+"pup":"Zgryzacz",
+"flit":"Strzępopióry",
+"nighteater":"Noc Pożeraczka",
+"nightbrood":"Noc Matka",
+"nightveil":"Noc Zasłona",
+"leechling":"Świetlna pijawka",
+"snuffer":"Gasiciel",
+"coldeel":"Zimny węgorz",
+"wickthief":"Złodziej knotów",
+"siltcrab":"Mułowy krab",
+"turnkey":"Klucznik",
+"cagebird":"Ptak z klatki",
+"chainhound":"Łańcuchowy ogar",
+"rustmoth":"Rdzawa ćma",
+"strongbox":"Żelazny kufer",
+"tallier":"Rachmistrz",
+"hangsack":"Wiszący wór",
+"sackling":"Worczyk",
+"sootmonk":"Mnich z sadzy",
+"smokechild":"Dziecko dymu",
+"stoker":"Zimny palacz",
+"giltrat":"Złocony szczur",
+"warden":"Strażnik klatek",
+"inmate":"Uwięziony",
+"lefthand":"Lewa dłoń",
+"righthand":"Prawa dłoń",
+"chainloom":"Krosno łańcuchów",
+"greatcage":"Wielka Klatka",
+"houndmaster":"Pan Psiarni",
+"kennelhound":"Ogar z psiarni",
+"coldfurnace":"Zimny Piec",
+"frostmote":"Drobina mrozu",
+"redstork":"Czerwony bocian",
+"windkite":"Latawiec",
+"longeye":"Długie oko",
+"roofbeast":"Bestia z dachu",
+"emptyknight":"Pusty rycerz",
+"glassboar":"Szklany dzik",
+"moonmoth":"Księżycowa ćma",
+"bellhusk":"Łuska dzwonu",
+"mourner":"Żałobnik",
+"fallenstar":"Spadła gwiazda",
+"elderowl":"Stara sowa",
+"middleowl":"Senna sowa",
+"youngowl":"Młoda sowa",
+"starclock":"Gwiezdny zegar",
+"blindmoon":"Ślepy Księżyc",
+"duskkeeper":"Strażnik Zmierzchu",
+"dawnkeeper":"Strażnik Świtu",
+"glassqueen":"Szklana Królowa",
+"darklamp":"Mroczny Latarnik",
+"firstdark":"Pierwszy Mrok",
+"nightling":"Pomiot nocy",
+"ferryman":"Utopiony przewoźnik"
+},
+"got":{
+"polish":"Wypolerowano kartę: {{name}}",
+"coins_few":"{{count}} monety",
+"coins_many":"{{count}} monet",
+"coins_one":"{{count}} moneta",
+"coins_other":"{{count}} monety",
+"vial":"Znaleziona fiolka: {{name}}",
+"cut":"Z talii odchodzi: {{name}}.",
+"losekeep":"Utracona pamiątka: {{name}}."
+},
+"over":{
+"first":"Pierwsze światło płonie",
+"firstLine":"Ale wieża sięga o wiele wyżej.",
+"second":"Wyżej i jaśniej",
+"secondLine":"Teraz wybór drogi należy do ciebie. A jedna z twoich kart idzie z tobą.",
+"third":"Znasz już drogę",
+"thirdLine":"Na samym szczycie czeka noc.",
+"higher":"Idź wyżej",
+"title":"Ekran główny",
+"again":"W górę raz jeszcze",
+"won":"Wielka lampa płonie",
+"wonLine":"Świt spływa w dół wieży.",
+"lost":"Latarnia gaśnie",
+"lessonLost":"Droga w górę wciąż stoi otworem. Spróbuj jeszcze raz.",
+"fourthLost":"Czeka cała wieża.",
+"by":"Pokonuje cię {{foe}}. Obrażenia: {{n}}, zablokowane: {{held}}.",
+"floors":"Zdobyte piętra: {{n}}",
+"light":"Największy rozbłysk: {{n}}",
+"top":"Szczyt zdobyty",
+"life":"Pozostałe życie: {{n}}",
+"quick_few":"W {{count}} tury",
+"quick_many":"W {{count}} tur",
+"quick_one":"W {{count}} turę",
+"quick_other":"W {{count}} tury",
+"newBest":"Twoja najlepsza wspinaczka!",
+"toBest":"Punkty do rekordu: {{n}}",
+"sparks":"Wyniesione żagwie: {{n}}",
+"deeds":"Nowe czyny",
+"end":{
+"wick":"Wick odwiesza starą latarnię na hak. Tej nocy na każdej ulicy w dole pali się światło.",
+"mora":"Ćmy zrywają się wszystkie naraz i po raz pierwszy lecą ku porankowi.",
+"tobin":"Tobin uderza raz w wielki dzwon. Daleko w dole odpowiadają mu dzwony, jeden po drugim.",
+"isolde":"Isolde chucha na nowe szkło lampy, a słońce przechodzi przez nie wszystkimi barwami."
+}
+},
+"day":{
+"title":"Wieża dnia",
+"once":"Jedna próba dziennie",
+"of":"Rozpoczęta {{day}}",
+"climb":"Wieża na dziś",
+"done":"Twój dzisiejszy wynik: {{score}}",
+"yesterday":"Wczoraj na czele: {{name}}, {{score}}"
+},
+"week":{
+"none":"W tym tygodniu nikt się jeszcze nie wspinał. Możesz otworzyć listę.",
+"title":"Ten tydzień",
+"fresh":"Od nowa w każdy poniedziałek",
+"together_few":"W tym tygodniu zdobyliście razem {{count}} piętra.",
+"together_many":"W tym tygodniu zdobyliście razem {{count}} pięter.",
+"together_one":"W tym tygodniu zdobyliście razem {{count}} piętro.",
+"together_other":"W tym tygodniu zdobyliście razem {{count}} piętra."
+},
+"records":{
+"title":"Twoje wspinaczki",
+"best":"Rekord",
+"last":"Twoje ostatnie wyniki, także z wieży dnia.",
+"runs":"Wspinaczki",
+"wins":"Szczyty",
+"more":"Imię i wyniki",
+"nameless":"Nie pokazuj mojego imienia w rankingach",
+"clear":"Usuń moje wyniki",
+"clearSure":"Naciśnij znów, by usunąć wszystkie wyniki i trwającą wspinaczkę"
+},
+"menu":{
+"title":"Menu",
+"music":"Muzyka",
+"sure":"Pytaj, gdy kończę turę, a mogę jeszcze zagrać kartę",
+"fast":"Wszystko dzieje się szybciej",
+"leave":"Przejdź do ekranu głównego",
+"give":"Porzuć tę wspinaczkę",
+"giveLine":"Wspinaczka kończy się tutaj. Dotychczasowy wynik zostaje.",
+"giveLesson":"Wspinaczka kończy się tutaj. Nic nie przepada.",
+"giveUp":"Porzuć"
+},
+"help":{
+"title":"Jak to działa",
+"embers":"Komu czerwony wybuch zostawi {{n}} życia lub mniej, ten się dopala.",
+"lantern":"Każda zagrana karta zapala płomień w swoim kolorze. Gdy wszystkie miejsca płoną, latarnia rozbłyska: czerwień parzy wszystkich wrogów, błękit cię osłania, złoto dobiera karty i daje oliwę. Im dłuższy ciąg jednego koloru, tym mocniej, aż do pięciu."
+},
+"act":{
+"1":"Zatopione Piętra",
+"2":"Wiszące Klatki",
+"3":"Otwarta Korona",
+"4":"Wewnątrz Nocy",
+"floor":"{{name}} · piętro {{n}}",
+"n":"Część {{n}}"
+},
+"hero":{
+"wick":{
+"name":"Wick",
+"line":"Latarnik. Łączy płomienie jednego koloru w jeden wielki rozbłysk."
+},
+"mora":{
+"name":"Mora",
+"line":"Opiekunka ciem. Podtrzymuje małe światło, przy którym gryzą jej ćmy."
+},
+"tobin":{
+"name":"Tobin",
+"line":"Dzwonnik. Wiesza dzwony, by wszystkie spadły w jednej chwili."
+},
+"isolde":{
+"name":"Isolde",
+"line":"Szklarka. Jej szklana skorupa trwa i kaleczy każdego, kto ją stłucze. Czasem sama tłucze ją pierwsza."
+}
+},
+"say":{
+"plus":"{{n}} (+{{a}} za {{what}})",
+"per":"{{a}} za {{what}}",
+"if":"Jeśli {{if}}: {{do}}",
+"ifAlso":"Oprócz tego, jeśli {{if}}: {{do}}",
+"repeated":"{{n}} razy: {{do}}",
+"else":"Jeśli nie: {{do}}",
+"when":"Tylko jeśli {{if}}.",
+"on":"{{on}}: {{do}}",
+"every":"{{on}}, co {{n}}. raz: {{do}}",
+"onceTurn":"{{on}}, raz na turę: {{do}}",
+"always":"Do końca walki. {{do}}",
+"held":"Jeśli masz ją w ręce na koniec tury: {{do}}",
+"next":"Następna tura: {{do}}",
+"toll_few":"Za {{count}} tury bije dzwon: {{do}}",
+"toll_many":"Za {{count}} tur bije dzwon: {{do}}",
+"toll_one":"Za {{count}} turę bije dzwon: {{do}}",
+"toll_other":"Za {{count}} tury bije dzwon: {{do}}",
+"all":"wszystkie",
+"onceFight":"{{on}}, raz na walkę: {{do}}",
+"uses_few":"{{on}}, tylko {{count}} razy: {{do}}",
+"uses_many":"{{on}}, tylko {{count}} razy: {{do}}",
+"uses_one":"{{on}}, tylko {{count}} raz: {{do}}",
+"uses_other":"{{on}}, tylko {{count}} razu: {{do}}",
+"onIf":"{{on}}, jeśli {{if}}",
+"each":"Za {{what}}: {{do}}"
+},
+"count":{
+"r":"każdy czerwony płomień",
+"s":"każdy niebieski płomień",
+"a":"każdy złoty płomień",
+"p":"każdy biały płomień",
+"k":"każdy płomień cienia",
+"lit":"każdy zapalony płomień",
+"room":"każde wolne miejsce w latarni",
+"hand":"każdą kartę w ręce",
+"draw":"każdą kartę w stosie dobierania",
+"spent":"każdą zużytą kartę",
+"burnt":"każdą spaloną kartę",
+"x":"każdą wydaną kroplę oliwy",
+"wound":"każdy punkt jego rany",
+"dim":"każdą turę jego przygaszenia",
+"smoulder":"każdy punkt jego tlenia",
+"guard":"każdy punkt osłony",
+"might":"każdy punkt siły",
+"oil":"każdą pozostałą kroplę oliwy",
+"shone":"każdy rozbłysk w tej turze",
+"blazes":"każdy rozbłysk w tej walce",
+"played":"każdą kartę zagraną przed nią w tej turze",
+"red":"każdą czerwoną kartę zagraną w tej turze",
+"blue":"każdą niebieską kartę zagraną w tej turze",
+"gold":"każdą złotą kartę zagraną w tej turze",
+"foes":"każdego stojącego wroga",
+"hurt":"każdą utratę życia w tej walce",
+"gone":"każde 10 brakującego życia",
+"turn":"każdą turę tej walki",
+"deck":"każdą kartę w talii",
+"moths":"każdą ćmę",
+"glass":"każdy punkt szkła",
+"tolls":"każdy wiszący dzwon",
+"keeps":"każdą pamiątkę"
+},
+"cond":{
+"joined":"co najmniej {{n}} płomienie jednego koloru płoną obok siebie",
+"last":"ostatni płomień jest {{color}}",
+"will":"wróg zaraz uderzy",
+"half":"masz najwyżej połowę życia",
+"atleast":"{{what}}: {{n}} lub więcej",
+"below":"{{what}}: mniej niż {{n}}",
+"none":"brak: {{what}}",
+"blazed":"latarnia rozbłysła w tej turze",
+"few":{
+"r":"czerwonych płomieni jest mniej niż {{n}}",
+"s":"niebieskich płomieni jest mniej niż {{n}}",
+"a":"złotych płomieni jest mniej niż {{n}}",
+"p":"białych płomieni jest mniej niż {{n}}",
+"k":"płomieni cienia jest mniej niż {{n}}",
+"lit":"płomieni jest mniej niż {{n}}",
+"hand":"kart w ręce jest mniej niż {{n}}",
+"draw":"kart w stosie dobierania jest mniej niż {{n}}",
+"spent":"zużytych kart jest mniej niż {{n}}",
+"burnt":"spalonych kart jest mniej niż {{n}}",
+"wound":"rana wroga jest mniejsza niż {{n}}",
+"dim":"przygaszenie wroga jest mniejsze niż {{n}}",
+"smoulder":"tlenie wroga jest mniejsze niż {{n}}",
+"guard":"osłona jest mniejsza niż {{n}}",
+"might":"siła jest mniejsza niż {{n}}",
+"oil":"zostało mniej oliwy niż {{n}}",
+"shone":"rozbłysków w tej turze było mniej niż {{n}}",
+"blazes":"rozbłysków w tej walce było mniej niż {{n}}",
+"played":"kart zagranych przed nią w tej turze jest mniej niż {{n}}",
+"red":"czerwonych kart zagranych w tej turze jest mniej niż {{n}}",
+"blue":"niebieskich kart zagranych w tej turze jest mniej niż {{n}}",
+"gold":"złotych kart zagranych w tej turze jest mniej niż {{n}}",
+"foes":"został tylko jeden wróg",
+"hurt":"utrat życia w tej walce było mniej niż {{n}}",
+"turn":"nie zaczęła się jeszcze tura {{n}}",
+"deck":"kart w talii jest mniej niż {{n}}",
+"moths":"ciem jest mniej niż {{n}}",
+"glass":"szkła jest mniej niż {{n}}",
+"tolls":"wiszących dzwonów jest mniej niż {{n}}"
+},
+"no":{
+"r":"nie płonie żaden czerwony płomień",
+"s":"nie płonie żaden niebieski płomień",
+"a":"nie płonie żaden złoty płomień",
+"p":"nie płonie żaden biały płomień",
+"k":"nie płonie żaden płomień cienia",
+"lit":"nie płonie żaden płomień",
+"hand":"nie masz kart w ręce",
+"draw":"stos dobierania jest pusty",
+"spent":"nie masz zużytych kart",
+"burnt":"nie spłonęła żadna karta",
+"wound":"wróg nie ma rany",
+"dim":"wróg nie jest przygaszony",
+"smoulder":"wróg się nie tli",
+"guard":"nie masz osłony",
+"might":"nie masz siły",
+"oil":"nie masz już oliwy",
+"shone":"latarnia nie rozbłysła w tej turze",
+"blazes":"latarnia nie rozbłysła w tej walce",
+"played":"to pierwsza karta w tej turze",
+"red":"w tej turze nie zagrano czerwonej karty",
+"blue":"w tej turze nie zagrano niebieskiej karty",
+"gold":"w tej turze nie zagrano złotej karty",
+"foes":"nie stoi już żaden wróg",
+"hurt":"w tej walce nie tracisz życia",
+"turn":"walka się nie zaczęła",
+"deck":"talia jest pusta",
+"moths":"nie masz ciem",
+"glass":"nie masz szkła",
+"tolls":"nie wisi żaden dzwon"
+},
+"at":{
+"r":"czerwonych płomieni jest co najmniej {{count}}",
+"s":"niebieskich płomieni jest co najmniej {{count}}",
+"a":"złotych płomieni jest co najmniej {{count}}",
+"p":"białych płomieni jest co najmniej {{count}}",
+"k":"płomieni cienia jest co najmniej {{count}}",
+"lit":"płomieni jest co najmniej {{count}}",
+"hand":"kart w ręce jest wciąż co najmniej {{count}}",
+"draw":"kart w stosie dobierania jest co najmniej {{count}}",
+"spent":"zużytych kart jest co najmniej {{count}}",
+"burnt":"spalonych kart jest co najmniej {{count}}",
+"wound":"rana wroga wynosi co najmniej {{count}}",
+"dim":"przygaszenie wroga wynosi co najmniej {{count}}",
+"smoulder":"tlenie wroga wynosi co najmniej {{count}}",
+"guard":"osłona wynosi co najmniej {{count}}",
+"might":"siła wynosi co najmniej {{count}}",
+"oil":"zostało oliwy co najmniej {{count}}",
+"shone":"rozbłysków w tej turze było co najmniej {{count}}",
+"blazes":"rozbłysków w tej walce było co najmniej {{count}}",
+"played":"kart zagranych przed nią w tej turze jest co najmniej {{count}}",
+"red":"czerwonych kart zagranych w tej turze jest co najmniej {{count}}",
+"blue":"niebieskich kart zagranych w tej turze jest co najmniej {{count}}",
+"gold":"złotych kart zagranych w tej turze jest co najmniej {{count}}",
+"foes":"wrogów stoi co najmniej {{count}}",
+"hurt":"utrat życia w tej walce było co najmniej {{count}}",
+"turn":"trwa co najmniej {{count}}. tura",
+"deck":"kart w talii jest co najmniej {{count}}",
+"moths":"ciem jest co najmniej {{count}}",
+"glass":"szkła jest co najmniej {{count}}",
+"tolls":"wiszących dzwonów jest co najmniej {{count}}"
+},
+"one":{
+"r":"płonie czerwony płomień",
+"s":"płonie niebieski płomień",
+"a":"płonie złoty płomień",
+"p":"płonie biały płomień",
+"k":"płonie płomień cienia",
+"lit":"płonie jakiś płomień",
+"hand":"masz jeszcze kartę w ręce",
+"draw":"w stosie dobierania jest karta",
+"spent":"masz zużytą kartę",
+"burnt":"spłonęła jakaś karta",
+"wound":"wróg ma ranę",
+"dim":"wróg jest przygaszony",
+"smoulder":"wróg się tli",
+"guard":"masz osłonę",
+"might":"masz siłę",
+"oil":"masz jeszcze oliwę",
+"shone":"latarnia rozbłysła w tej turze",
+"blazes":"latarnia rozbłysła w tej walce",
+"played":"przed nią zagrano w tej turze inną kartę",
+"red":"w tej turze zagrano czerwoną kartę",
+"blue":"w tej turze zagrano niebieską kartę",
+"gold":"w tej turze zagrano złotą kartę",
+"foes":"stoi jakiś wróg",
+"hurt":"w tej walce tracisz życie choć raz",
+"turn":"walka się zaczęła",
+"deck":"w talii jest karta",
+"moths":"masz ćmę",
+"glass":"masz szkło",
+"tolls":"wisi dzwon"
+}
+},
+"on":{
+"fight":"Gdy zaczyna się walka",
+"turn":"Gdy zaczyna się twoja tura",
+"end":"Gdy kończy się twoja tura",
+"play":"Gdy zagrywasz kartę",
+"play_r":"Gdy zagrywasz czerwoną kartę",
+"play_s":"Gdy zagrywasz niebieską kartę",
+"play_a":"Gdy zagrywasz złotą kartę",
+"shine":"Gdy latarnia rozbłyska",
+"whole":"Gdy rozbłyskują cztery lub więcej złączone płomienie",
+"hurt":"Gdy tracisz życie",
+"held":"Gdy blokujesz cały cios",
+"kill":"Gdy pada wróg",
+"burnt":"Gdy spala się karta",
+"shuffle":"Gdy tasujesz zużyte karty",
+"wounded":"Gdy ranisz wroga",
+"guarded":"Gdy zyskujesz osłonę",
+"drink":"Gdy używasz fiolki",
+"ring":"Gdy bije dzwon",
+"shattered":"Gdy pęka twoje szkło",
+"won":"Gdy wygrywasz walkę",
+"shine_r":"Gdy rozbłyska czerwień",
+"shine_s":"Gdy rozbłyska błękit",
+"shine_a":"Gdy rozbłyska złoto",
+"take":"Gdy ją bierzesz",
+"floor":"Na każdym piętrze",
+"rest":"Gdy docierasz do miejsca spoczynku",
+"shop":"Gdy docierasz do sklepu",
+"event":"Gdy trafiasz na coś dziwnego",
+"chest":"Gdy otwierasz skrzynię",
+"polish":"Gdy polerujesz kartę",
+"card":"Gdy karta trafia do talii",
+"boss":"Gdy pada boss"
+},
+"climb":{
+"tower":"Cała wieża",
+"full":"Krótka wieża"
+},
+"own":{
+"title":"Po swojemu",
+"line":"Ustaw wspinaczkę, jak chcesz. Nie liczy się do rankingów.",
+"seed":"Numer wieży",
+"any":"dowolny",
+"go":"Po swojemu: piętro {{floor}} z {{all}}"
+},
+"more":{
+"oil_few":"Co turę o {{count}} krople oliwy więcej.",
+"oil_many":"Co turę o {{count}} kropli oliwy więcej.",
+"oil_one":"Co turę o {{count}} kroplę oliwy więcej.",
+"oil_other":"Co turę o {{count}} kropli oliwy więcej.",
+"oilLess":"Co turę mniej oliwy: −{{n}}.",
+"hand_few":"Co turę o {{count}} karty więcej.",
+"hand_many":"Co turę o {{count}} kart więcej.",
+"hand_one":"Co turę o {{count}} kartę więcej.",
+"hand_other":"Co turę o {{count}} karty więcej.",
+"handLess_few":"Co turę o {{count}} karty mniej.",
+"handLess_many":"Co turę o {{count}} kart mniej.",
+"handLess_one":"Co turę o {{count}} kartę mniej.",
+"handLess_other":"Co turę o {{count}} karty mniej.",
+"first_few":"W pierwszej turze walki o {{count}} karty więcej.",
+"first_many":"W pierwszej turze walki o {{count}} kart więcej.",
+"first_one":"W pierwszej turze walki o {{count}} kartę więcej.",
+"first_other":"W pierwszej turze walki o {{count}} karty więcej.",
+"size":"Miejsca w latarni: +{{n}}.",
+"sizeLess":"Miejsca w latarni: −{{n}}.",
+"long":"Dwa lub więcej złączone płomienie (kolor: {{color}}) płoną jak o jeden więcej.",
+"long3":"Trzy złączone płomienie płoną jak cztery.",
+"blaze":"Czerwień i błękit latarni płoną o {{n}}% mocniej.",
+"blazeLess":"Czerwień i błękit latarni płoną o {{n}}% słabiej.",
+"blazeOf":"Przy rozbłysku kolor {{color}} płonie o {{n}}% mocniej.",
+"blazeOfLess":"Przy rozbłysku kolor {{color}} płonie o {{n}}% słabiej.",
+"offer_few":"Po walce wybierasz z większej liczby kart: +{{count}}.",
+"offer_many":"Po walce wybierasz z większej liczby kart: +{{count}}.",
+"offer_one":"Po walce wybierasz z większej liczby kart: +{{count}}.",
+"offer_other":"Po walce wybierasz z większej liczby kart: +{{count}}.",
+"offerLess_few":"Po walce wybierasz z mniejszej liczby kart: −{{count}}.",
+"offerLess_many":"Po walce wybierasz z mniejszej liczby kart: −{{count}}.",
+"offerLess_one":"Po walce wybierasz z mniejszej liczby kart: −{{count}}.",
+"offerLess_other":"Po walce wybierasz z mniejszej liczby kart: −{{count}}.",
+"vials_few":"Miejsce na {{count}} fiolki więcej.",
+"vials_many":"Miejsce na {{count}} fiolek więcej.",
+"vials_one":"Miejsce na {{count}} fiolkę więcej.",
+"vials_other":"Miejsce na {{count}} fiolki więcej.",
+"vialsLess":"Miejsca na fiolki: −{{n}}.",
+"price":"W sklepach jest o {{n}}% drożej.",
+"priceLess":"W sklepach jest o {{n}}% taniej.",
+"rest":"Odpoczynek leczy o {{n}}% pełnego życia więcej.",
+"restLess":"Odpoczynek leczy o {{n}}% pełnego życia mniej.",
+"coins":"Znajdujesz o {{n}}% więcej monet.",
+"coinsLess":"Znajdujesz o {{n}}% mniej monet.",
+"keepguard":"Na początku tury zostaje ci do {{n}} osłony.",
+"keepoil":"Niezużyta oliwa zostaje.",
+"keephand":"Niezagrane karty zostają w ręce.",
+"glassmost":"Możesz mieć o {{n}} więcej szkła.",
+"nodraw":"W swojej turze nie możesz dobierać kart.",
+"norest":"W miejscu spoczynku nie możesz wybrać „Odpocznij”.",
+"noshop":"Sklepy są dla ciebie zamknięte.",
+"nopolish":"W miejscu spoczynku nie możesz polerować kart.",
+"nocoins":"Nie znajdujesz już monet.",
+"noheal":"Nie można cię uleczyć.",
+"foehp":"Wrogowie mają o {{n}}% więcej życia.",
+"foehpLess":"Wrogowie mają o {{n}}% mniej życia.",
+"foemight":"Wrogowie uderzają o {{n}} mocniej.",
+"foemightLess":"Wrogowie uderzają o {{n}} słabiej.",
+"revive":"Raz, gdy masz upaść, wstajesz i masz {{n}}% życia.",
+"shade":"Każda walka zaczyna się z płomieniem cienia.",
+"cold":"Nie ma odpoczynku. Zamiast niego leży tam pamiątka.",
+"strangers":"Możesz trafić na karty wszystkich bohaterów.",
+"glassmostLess":"Możesz mieć o {{n}} mniej szkła.",
+"two":"Na szczycie czekają dwaj bossowie.",
+"wings":"Możesz przejść w dowolne miejsce następnego piętra.",
+"strong":"Od szóstego piętra każdej części połowa walk toczy się z silnymi wrogami.",
+"threefold":"Każda wybrana karta trafia do talii trzy razy.",
+"hunt":"Zwykłe walki zamiast kart dają pamiątkę.",
+"rares":"Po walkach wybierasz tylko spośród rzadkich kart.",
+"endless":"Wieża nigdy się nie kończy. Jej trzy części wracają od nowa, a za każdym razem wszyscy wrogowie są silniejsi."
+},
+"way":{
+"nothing":"Nic się nie dzieje.",
+"hp":"Tracisz życie: {{n}}.",
+"heal":"Życie +{{n}}.",
+"healall":"Odzyskujesz całe życie.",
+"healpart":"Odzyskujesz {{n}}% pełnego życia.",
+"most":"Twoje pełne życie rośnie o {{n}}.",
+"mostLess":"Twoje pełne życie maleje o {{n}}.",
+"mostpart":"Twoje pełne życie spada do {{n}}%.",
+"coins_few":"Dostajesz {{count}} monety.",
+"coins_many":"Dostajesz {{count}} monet.",
+"coins_one":"Dostajesz {{count}} monetę.",
+"coins_other":"Dostajesz {{count}} monety.",
+"pay_few":"Płacisz {{count}} monety.",
+"pay_many":"Płacisz {{count}} monet.",
+"pay_one":"Płacisz {{count}} monetę.",
+"pay_other":"Płacisz {{count}} monety.",
+"vials_few":"Dostajesz {{count}} fiolki.",
+"vials_many":"Dostajesz {{count}} fiolek.",
+"vials_one":"Dostajesz {{count}} fiolkę.",
+"vials_other":"Dostajesz {{count}} fiolki.",
+"named":"Dostajesz: {{name}}.",
+"polish_few":"{{count}} losowe karty zostają wypolerowane.",
+"polish_many":"{{count}} losowych kart zostaje wypolerowanych.",
+"polish_one":"{{count}} losowa karta zostaje wypolerowana.",
+"polish_other":"{{count}} losowej karty zostaje wypolerowane.",
+"polishall":"Wszystkie twoje karty zostają wypolerowane.",
+"swap_few":"{{count}} z twoich pierwszych kart zamieniają się w inne.",
+"swap_many":"{{count}} z twoich pierwszych kart zamienia się w inne.",
+"swap_one":"{{count}} z twoich pierwszych kart zamienia się w inną.",
+"swap_other":"{{count}} z twoich pierwszych kart zamienia się w inne.",
+"rare":"Wybierz jedną z trzech rzadkich kart.",
+"cards":"Wybierz jedną z trzech kart.",
+"cards2":"Wybierz jedną z trzech niepospolitych kart.",
+"anycards":"Wybierz jedną z trzech niczyich kart.",
+"card":"Do talii trafia: {{name}}.",
+"keep":"Wybierz jedną z trzech pamiątek.",
+"keepBoss":"Wybierz jedną z trzech pamiątek bossa.",
+"gain_few":"Dostajesz {{count}} losowe pamiątki.",
+"gain_many":"Dostajesz {{count}} losowych pamiątek.",
+"gain_one":"Dostajesz {{count}} losową pamiątkę.",
+"gain_other":"Dostajesz {{count}} losowej pamiątki.",
+"gainBoss":"Dostajesz losową pamiątkę bossa.",
+"losekeep":"Tracisz losową pamiątkę.",
+"cut_few":"Usuń {{count}} karty z talii.",
+"cut_many":"Usuń {{count}} kart z talii.",
+"cut_one":"Usuń {{count}} kartę z talii.",
+"cut_other":"Usuń {{count}} karty z talii.",
+"choosePolish_few":"Wybierz {{count}} karty do wypolerowania.",
+"choosePolish_many":"Wybierz {{count}} kart do wypolerowania.",
+"choosePolish_one":"Wybierz {{count}} kartę do wypolerowania.",
+"choosePolish_other":"Wybierz {{count}} karty do wypolerowania.",
+"copy_few":"Skopiuj {{count}} karty z talii.",
+"copy_many":"Skopiuj {{count}} kart z talii.",
+"copy_one":"Skopiuj {{count}} kartę z talii.",
+"copy_other":"Skopiuj {{count}} karty z talii.",
+"change_few":"Zamień {{count}} karty z talii na inne.",
+"change_many":"Zamień {{count}} kart z talii na inne.",
+"change_one":"Zamień {{count}} kartę z talii na inną.",
+"change_other":"Zamień {{count}} karty z talii na inne.",
+"cutburdens":"Wszystkie brzemiona znikają z talii.",
+"fight":"Walka: {{names}}.",
+"odds":"Szansa {{n}} na 100: {{do}}",
+"oddsElse":"W innym razie: {{do}}",
+"embers_few":"Następna walka zaczyna się z {{count}} białymi płomieniami.",
+"embers_many":"Następna walka zaczyna się z {{count}} białymi płomieniami.",
+"embers_one":"Następna walka zaczyna się z {{count}} białym płomieniem.",
+"embers_other":"Następna walka zaczyna się z {{count}} białego płomienia.",
+"go":"Zobacz, co będzie.",
+"needCoins":"Potrzebne monety: {{n}}.",
+"needHp":"Potrzebne życie: {{n}}.",
+"needKeeps":"Potrzebna pamiątka.",
+"needBurdens":"Potrzebne brzemię.",
+"needVials":"Potrzebna fiolka.",
+"cardMany":"Do talii trafia: {{n}} × {{name}}.",
+"draft_one":"Twoja talia jest pusta: {{count}} raz wybierz jedną z trzech kart.",
+"draft_few":"Twoja talia jest pusta: {{count}} razy wybierz jedną z trzech kart.",
+"draft_many":"Twoja talia jest pusta: {{count}} razy wybierz jedną z trzech kart.",
+"draft_other":"Twoja talia jest pusta: {{count}} razu wybierz jedną z trzech kart.",
+"heap_one":"Twoja talia to {{count}} losowa karta.",
+"heap_few":"Twoja talia to {{count}} losowe karty.",
+"heap_many":"Twoja talia to {{count}} losowych kart.",
+"heap_other":"Twoja talia to {{count}} losowej karty."
+},
+"trait":{
+"rage":"Każdy rozbłysk daje mu siłę {{n}}.",
+"idle":"Jeśli twoja tura kończy się bez rozbłysku, zyskuje siłę {{n}}.",
+"hide":"W ciągu jednej twojej tury traci najwyżej {{n}} życia.",
+"shy":"Żaden cios nie zabiera mu więcej niż {{n}}.",
+"shell":"Jego osłona nie znika na początku jego tury.",
+"split":"Gdy pada, wychodzą z niego dwa mniejsze.",
+"wrath":"Gdy pada inny wróg, zyskuje siłę {{n}}.",
+"last":"Padając, robi coś jeszcze: {{do}}",
+"flameeater":"Gdy rozbłyska kolor {{color}}, leczy się o {{n}} za każdy płomień.",
+"count":"Po każdych {{n}} zagranych przez ciebie kartach: {{do}}"
+},
+"ask":{
+"burn_few":"Wybierz {{count}} karty do spalenia",
+"burn_many":"Wybierz {{count}} kart do spalenia",
+"burn_one":"Wybierz {{count}} kartę do spalenia",
+"burn_other":"Wybierz {{count}} karty do spalenia",
+"throw_few":"Wybierz {{count}} karty do odrzucenia",
+"throw_many":"Wybierz {{count}} kart do odrzucenia",
+"throw_one":"Wybierz {{count}} kartę do odrzucenia",
+"throw_other":"Wybierz {{count}} karty do odrzucenia",
+"shape":"Wybierz kartę do wypolerowania na tę walkę",
+"hand_few":"Weź {{count}} karty do ręki",
+"hand_many":"Weź {{count}} kart do ręki",
+"hand_one":"Weź {{count}} kartę do ręki",
+"hand_other":"Weź {{count}} karty do ręki",
+"top_few":"Połóż {{count}} karty na stosie dobierania",
+"top_many":"Połóż {{count}} kart na stosie dobierania",
+"top_one":"Połóż {{count}} kartę na stosie dobierania",
+"top_other":"Połóż {{count}} karty na stosie dobierania",
+"copy_few":"Skopiuj {{count}} karty do ręki",
+"copy_many":"Skopiuj {{count}} kart do ręki",
+"copy_one":"Skopiuj {{count}} kartę do ręki",
+"copy_other":"Skopiuj {{count}} karty do ręki",
+"do":"Ta"
+},
+"spark":{
+"have":"Żagwie: {{n}} z 3"
+},
+"deed":{
+"up-wick":{
+"name":"Droga latarnika",
+"text":"Dotrzyj na szczyt całej wieży jako Wick."
+},
+"up-mora":{
+"name":"Droga ćmy",
+"text":"Dotrzyj na szczyt całej wieży jako Mora."
+},
+"up-tobin":{
+"name":"Droga dzwonu",
+"text":"Dotrzyj na szczyt całej wieży jako Tobin."
+},
+"up-isolde":{
+"name":"Droga szkła",
+"text":"Dotrzyj na szczyt całej wieży jako Isolde."
+},
+"short-top":{
+"name":"Krótkimi schodami",
+"text":"Dotrzyj na szczyt krótkiej wieży."
+},
+"first-dark":{
+"name":"Światło u korzenia",
+"text":"Wynieś w górę wszystkie trzy żagwie i połóż kres Pierwszemu Mrokowi."
+},
+"night-5":{
+"name":"Pięć nocy",
+"text":"Dotrzyj na szczyt całej wieży w noc 5 lub trudniejszą."
+},
+"night-10":{
+"name":"Dziesięć nocy",
+"text":"Dotrzyj na szczyt całej wieży w noc 10 lub trudniejszą."
+},
+"night-15":{
+"name":"Piętnaście nocy",
+"text":"Dotrzyj na szczyt całej wieży w noc 15 lub trudniejszą."
+},
+"night-21":{
+"name":"Najdłuższa z nocy",
+"text":"Dotrzyj na szczyt całej wieży w noc 21."
+},
+"boss-1":{
+"name":"Z wody",
+"text":"Pokonaj bossa pierwszej części."
+},
+"boss-2":{
+"name":"Z łańcuchów",
+"text":"Pokonaj bossa drugiej części."
+},
+"boss-3":{
+"name":"Ponad chmurami",
+"text":"Pokonaj bossa trzeciej części."
+},
+"clean-elite":{
+"name":"Ani draśnięcia",
+"text":"Pokonaj silnego wroga, nie tracąc życia."
+},
+"clean-boss":{
+"name":"Bez szwanku",
+"text":"Pokonaj bossa, nie tracąc życia."
+},
+"one-turn":{
+"name":"Na jednym oddechu",
+"text":"Wygraj walkę w pierwszej turze."
+},
+"boss-quick":{
+"name":"Nim się zbudził",
+"text":"Pokonaj bossa w ciągu 4 tur."
+},
+"long-fight":{
+"name":"Do końca",
+"text":"Wygraj walkę, która trwała 15 tur."
+},
+"last-life":{
+"name":"O włos",
+"text":"Wygraj walkę, gdy zostało ci najwyżej 3 życia."
+},
+"light-150":{
+"name":"Widać z doliny",
+"text":"Niech jeden rozbłysk zaświeci za 150."
+},
+"light-400":{
+"name":"Drugie słońce",
+"text":"Niech jeden rozbłysk zaświeci za 400."
+},
+"three-blazes":{
+"name":"Trzy z rzędu",
+"text":"Niech latarnia rozbłyśnie 3 razy w jednej turze."
+},
+"blow-100":{
+"name":"Ciężka ręka",
+"text":"Zabierz wrogowi 100 życia jednym ruchem."
+},
+"blow-250":{
+"name":"Kamień na kamieniu",
+"text":"Zabierz wrogowi 250 życia jednym ruchem."
+},
+"guard-100":{
+"name":"Mur",
+"text":"Miej naraz 100 osłony."
+},
+"might-15":{
+"name":"Silny jak wół",
+"text":"Miej w walce siłę 15."
+},
+"thorns-12":{
+"name":"Nie dotykać",
+"text":"Miej w walce kolce 12."
+},
+"played-15":{
+"name":"Szybkie palce",
+"text":"Zagraj 15 kart w jednej turze."
+},
+"hand-10":{
+"name":"Pełne ręce",
+"text":"Miej naraz 9 kart w ręce."
+},
+"burnt-12":{
+"name":"Spal wszystko",
+"text":"Spal 12 kart w jednej walce."
+},
+"lit-6":{
+"name":"Dłuższy knot",
+"text":"Jako Wick miej naraz 6 płonących płomieni."
+},
+"moths-40":{
+"name":"Rój",
+"text":"Miej wokół światła 40 ciem."
+},
+"tolls-5":{
+"name":"Karylion",
+"text":"Miej naraz 5 wiszących dzwonów."
+},
+"glass-30":{
+"name":"Szklany dom",
+"text":"Stań za szkłem o wartości 30."
+},
+"smoulder-50":{
+"name":"Powolny ogień",
+"text":"Niech wróg tli się za 50."
+},
+"wound-30":{
+"name":"Jak sito",
+"text":"Zadaj jednemu wrogowi ranę 30."
+},
+"small-deck":{
+"name":"Cienki plik",
+"text":"Dotrzyj na szczyt z najwyżej 15 kartami."
+},
+"big-deck":{
+"name":"Cały mój dobytek",
+"text":"Dotrzyj na szczyt z co najmniej 40 kartami."
+},
+"all-polished":{
+"name":"Bez skazy",
+"text":"Dotrzyj na szczyt z samymi wypolerowanymi kartami."
+},
+"no-rare":{
+"name":"Zwykłe rzeczy",
+"text":"Dotrzyj na szczyt całej wieży bez rzadkiej karty."
+},
+"burdens-4":{
+"name":"Pod ciężarem",
+"text":"Dotrzyj na szczyt z 4 brzemionami w talii."
+},
+"full-life":{
+"name":"Rześko jak o poranku",
+"text":"Dotrzyj na szczyt z pełnym życiem."
+},
+"quick-top":{
+"name":"Jednym tchem na górę",
+"text":"Dotrzyj na szczyt całej wieży w najwyżej 60 tur."
+},
+"coins-600":{
+"name":"Ciężkie kieszenie",
+"text":"Miej przy sobie 600 monet."
+},
+"keeps-20":{
+"name":"Każdy haczyk zajęty",
+"text":"Miej przy sobie 20 pamiątek."
+},
+"runs-10":{
+"name":"Jeszcze raz",
+"text":"Ukończ 10 wspinaczek."
+},
+"runs-100":{
+"name":"I jeszcze raz",
+"text":"Ukończ 100 wspinaczek."
+},
+"days-7":{
+"name":"Co wieczór",
+"text":"Wspinaj się na wieżę dnia 7 dni z rzędu."
+},
+"found-250":{
+"name":"Ciekawe oko",
+"text":"Spotkaj w wieży 250 różnych rzeczy."
+},
+"found-600":{
+"name":"Nic ukrytego",
+"text":"Spotkaj w wieży 600 różnych rzeczy."
+},
+"keeps-few":{
+"name":"Puste haczyki",
+"text":"Dotrzyj na szczyt całej wieży z najwyżej 4 pamiątkami."
+},
+"coins-none":{
+"name":"Nic dla przewoźnika",
+"text":"Dotrzyj na szczyt z najwyżej 5 monetami."
+},
+"unpolished":{
+"name":"Tak jak przyszły",
+"text":"Dotrzyj na szczyt bez wypolerowanej karty."
+},
+"no-red":{
+"name":"Bez czerwonego płomienia",
+"text":"Dotrzyj na szczyt bez ani jednej czerwonej karty."
+},
+"rares-8":{
+"name":"Ręka pełna cudów",
+"text":"Dotrzyj na szczyt z 8 rzadkimi kartami."
+},
+"fell-3":{
+"name":"Wszyscy naraz",
+"text":"Powal 3 wrogów jednym ruchem."
+},
+"oil-8":{
+"name":"Po brzegi",
+"text":"Miej naraz 8 kropli oliwy."
+},
+"dim-8":{
+"name":"Ledwie cień",
+"text":"Nałóż na jednego wroga przygaszenie 8."
+},
+"vials-4":{
+"name":"Brzęk szkła",
+"text":"Miej przy sobie naraz 4 fiolki."
+},
+"most-100":{
+"name":"Gruba świeca",
+"text":"Miej 100 pełnego życia."
+}
+},
+"book":{
+"title":"Księga",
+"of":"{{n}} z {{all}}",
+"any":"Niczyje",
+"burden":"Brzemiona i inne",
+"did":"Dokonane",
+"again":"Wejdź tędy raz jeszcze",
+"tabs":{
+"cards":"Karty",
+"keeps":"Pamiątki",
+"vials":"Fiolki",
+"foes":"Wrogowie",
+"deeds":"Czyny",
+"past":"Dawne wspinaczki"
+},
+"none":{
+"cards":"Nie znasz jeszcze żadnej z nich.",
+"keeps":"Nie masz jeszcze żadnej odnalezionej pamiątki.",
+"vials":"Nie masz jeszcze żadnej odnalezionej fiolki.",
+"foes":"Nie znasz jeszcze żadnego wroga.",
+"past":"Nie masz jeszcze za sobą żadnej wspinaczki."
+},
+"life":"Życie {{n}}."
+}
 }

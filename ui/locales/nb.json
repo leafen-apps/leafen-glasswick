@@ -1,476 +1,2795 @@
 {
-  "name": "Glasswick",
-  "tagline": "Klatre opp i tårnet som slukte lyset.",
-  "title": {
-    "climb": "Klatre",
-    "go": "Klatre videre",
-    "where": "Etasje {{floor}} av {{all}} · {{hp}} liv",
-    "skip": "Jeg har spilt slike spill før"
-  },
-  "sound": "Lyd",
-  "close": "Lukk",
-  "back": "Tilbake",
-  "end": "Avslutt turen",
-  "endSure": "Trykk igjen for å avslutte",
-  "you": "Deg",
-  "nameless": "Noen",
-  "cut": "Får ikke kontakt med serveren. Prøver igjen.",
-  "waiting": "Venter på serveren.",
-  "lost_one": "{{count}} trekk herfra ble angret: Du spilte videre et annet sted.",
-  "lost_other": "{{count}} trekk herfra ble angret: Du spilte videre et annet sted.",
-  "changed": "Tårnet har forandret seg. Klatringen din endte med {{score}} poeng.",
-  "elsewhere": {
-    "title": "Du spiller et annet sted",
-    "line": "Denne klatringen er åpen på en annen skjerm.",
-    "here": "Spill her"
-  },
-  "rekindled": "Lykten tar fyr igjen. Du reiser deg med halve livet.",
-  "floor": {
-    "of": "{{n}}/{{all}}"
-  },
-  "color": {
-    "r": "rødt",
-    "s": "blått",
-    "a": "gull",
-    "p": "hvitt"
-  },
-  "press": "Dra det opp eller trykk på det igjen for å spille det.",
-  "lamp": {
-    "r": "Røde flammer: {{n}} skade på alle fiender.",
-    "rWhole": "Blusser hele lykten opp, svekkes de: De slår en firedel svakere.",
-    "s": "Blå flammer: {{n}} vern.",
-    "sWhole": "Blusser hele lykten opp, får alle fiender også 22 skade.",
-    "a": "Gylne flammer: {{n}} kort til.",
-    "aWhole": "Blusser hele lykten opp, kommer det også mer olje."
-  },
-  "oil_one": "{{count}} olje",
-  "oil_other": "{{count}} olje",
-  "pot": "Olje",
-  "pile": {
-    "draw": "Kort å trekke",
-    "spent": "Brukte kort"
-  },
-  "deck": {
-    "title_one": "Kortstokken din · {{count}} kort",
-    "title_other": "Kortstokken din · {{count}} kort",
-    "see_one": "Se kortstokken din ({{count}} kort)",
-    "see_other": "Se kortstokken din ({{count}} kort)",
-    "line": "Trykk på et kort for å lese det."
-  },
-  "hint": {
-    "drag": "Dra et kort til udyret.",
-    "guard": "Det vil gi {{n}} skade. Blå kort verner.",
-    "lantern": "Hvert kort blir en flamme. Ved fire blusser lykten opp!",
-    "charge": "Det trekker pusten dypt. Snart kommer et tungt slag.",
-    "oil": "Kort koster olje. Du får tre dråper hver tur.",
-    "end": "Tom for olje? Avslutt turen. Da kommer nye kort.",
-    "join": "Like farger på rad brenner mye sterkere.",
-    "two": "Et kort som koster to, tenner to flammer.",
-    "gold": "Et gyllent kort. Gull koster lite og trekker flere.",
-    "white": "En hvit flamme tar fargen ved siden av.",
-    "shade": "En skyggeflamme gjør ingenting og skiller fargene.",
-    "half": "Det slukte flammene! Nå kommer det største slaget.",
-    "thorns": "Torner: Når kortet ditt slår, skades du også.",
-    "dimmed": "Svekkelse: Du slår en firedel svakere.",
-    "foeguard": "Det blå skjoldet tar slagene først.",
-    "might": "Det samler kraft. Hvert slag blir hardere.",
-    "wound": "En såret fiende tar mer skade av slag.",
-    "vial": "Trykk på flasken. Den koster ikke olje.",
-    "dark": "Mørket blir dypere. Fienden blir sterkere."
-  },
-  "sign": {
-    "guard": "Vern tar slag først. Ditt forsvinner når neste tur begynner.",
-    "oil": "Olje betaler for kort. Du får tre dråper hver tur; det som er igjen, går tapt.",
-    "might": "Kraft legges til hvert slag.",
-    "wound": "Sår legges til hvert slag mot denne fienden. En tredel gror hver tur.",
-    "dim": "Svekkelse: Slag er en firedel svakere i så mange turer.",
-    "thorns": "Torner: Hvert slag fra et kort skader deg så mye.",
-    "sun": "Hver gang lykten blusser opp, brenner den også alle fiender så mye.",
-    "halo": "Hver gang lykten blusser opp, gir den også så mye vern.",
-    "eye": "Så mange ekstra kort trekker du hver tur.",
-    "white": "En hvit flamme tar fargen til flammen ved siden av.",
-    "shade": "En skyggeflamme fyller en plass og skiller fargene.",
-    "charge": "Dypt åndedrag: Et svært tungt slag kommer neste tur."
-  },
-  "plan": {
-    "is": "Hva det vil gjøre",
-    "hit": "Det vil gi {{n}} skade.",
-    "hits": "Det vil gi {{n}} skade, {{times}} ganger.",
-    "guard": "Det vil verne seg.",
-    "might": "Det vil samle kraft.",
-    "dim": "Det vil svekke deg.",
-    "thorns": "Det vil få torner.",
-    "shade": "Det vil sette en skyggeflamme i lykten din.",
-    "charge": "Det trekker pusten dypt: Etterpå kommer et svært tungt slag.",
-    "call": "Det vil kalle på ungene sine.",
-    "none": "Det sover."
-  },
-  "do": {
-    "hit": "Gi {{n}} skade.",
-    "hitTimes": "Gi {{n}} skade, {{times}} ganger.",
-    "hitAll": "Gi alle fiender {{n}} skade.",
-    "hitAllTimes": "Gi alle fiender {{n}} skade, {{times}} ganger.",
-    "again": "Hvis lykten har blusset opp denne turen, gi {{n}} skade til.",
-    "hitwounds": "Gi {{n}} skade, og {{a}} til for hvert sår.",
-    "hitlights": "Gi {{n}} skade, og {{a}} til for hver flamme i {{color}}.",
-    "guard": "Få {{n}} vern.",
-    "guardlights": "Få {{n}} vern, og {{a}} til for hver flamme i {{color}}.",
-    "snuff": "Slukk den siste flammen.",
-    "white": "Den siste flammen blir hvit og tar fargen ved siden av.",
-    "cleanse": "Skyggeflammer blir blå.",
-    "now": "Lykten blusser opp nå.",
-    "draw_one": "Trekk {{count}} kort.",
-    "draw_other": "Trekk {{count}} kort.",
-    "oil": "Få {{n}} olje.",
-    "might": "Få {{n}} kraft.",
-    "heal": "Leg {{n}}.",
-    "wound": "Sår {{n}}.",
-    "woundAll": "Gi alle fiender sår {{n}}.",
-    "dim": "Svekkelse {{count}}.",
-    "dimAll": "Gi alle fiender svekkelse {{count}}.",
-    "add": "Tenn en flamme til i {{color}}.",
-    "copy": "Tenn en flamme til, lik den siste.",
-    "fill": "Fyll lykten med gylne flammer.",
-    "mightAlways": "Hele kampen: {{n}} kraft til.",
-    "sunAlways": "Hele kampen: Hver gang lykten blusser opp, får alle fiender også {{n}} skade.",
-    "haloAlways": "Hele kampen: Hver gang lykten blusser opp, får du også {{n}} vern.",
-    "eyeAlways_one": "Hele kampen: Trekk {{count}} kort til hver tur.",
-    "eyeAlways_other": "Hele kampen: Trekk {{count}} kort til hver tur."
-  },
-  "card": {
-    "lights_one": "Tenner {{count}} flamme.",
-    "lights_other": "Tenner {{count}} flammer.",
-    "once": "Én gang per kamp.",
-    "slash": "Hugg",
-    "ward": "Vern",
-    "notch": "Hakk",
-    "breath": "Pust",
-    "sweep": "Sveip",
-    "flurry": "Huggregn",
-    "heavyblow": "Tungt slag",
-    "spark": "Gnist",
-    "longflame": "Lang flamme",
-    "afterglow": "Etterglød",
-    "reddawn": "Rød morgen",
-    "backdraft": "Stikkflamme",
-    "reopen": "Gammelt sår",
-    "kindle": "Tenne på",
-    "emberrain": "Glørregn",
-    "fallingstar": "Stjerneskudd",
-    "quickguard": "Raskt vern",
-    "irondoor": "Jerndør",
-    "mist": "Kald tåke",
-    "deepwell": "Dyp brønn",
-    "bluehour": "Blå time",
-    "pinchout": "Klype veken",
-    "shadowfeast": "Drikk mørket",
-    "rime": "Rim",
-    "moonwater": "Månevann",
-    "hightide": "Høyvann",
-    "oildrop": "Siste dråpe",
-    "bleach": "Bleke",
-    "mark": "Merke",
-    "whiteflame": "Hvit flamme",
-    "echo": "Ekko",
-    "wardrum": "Krigstromme",
-    "clearsight": "Klart syn",
-    "halo": "Glorie",
-    "sunfire": "Solild",
-    "highnoon": "Høylys dag"
-  },
-  "vial": {
-    "drink": "Bruk",
-    "aim": "Trykk på en fiende.",
-    "fire": "Ild på flaske",
-    "fireText": "Gi én fiende 18 skade.",
-    "stone": "Steinstøv",
-    "stoneText": "Få 14 vern.",
-    "oil": "Lampeolje",
-    "oilText": "Få 2 olje.",
-    "sight": "Skarpt øye",
-    "sightText": "Trekk 3 kort.",
-    "mend": "Ny hud",
-    "mendText": "Leg 12.",
-    "white": "Hvit ånd",
-    "whiteText": "Tenn to hvite flammer. De tar fargen ved siden av."
-  },
-  "keeps": "Minner",
-  "keep": {
-    "title": "Ta ett minne",
-    "whetstone": {
-      "name": "Bryne",
-      "text": "Begynn hver kamp med 1 kraft."
-    },
-    "bluecloak": {
-      "name": "Blå kappe",
-      "text": "Begynn hver kamp med 8 vern."
-    },
-    "longwick": {
-      "name": "Lang veke",
-      "text": "I den første turen av en kamp får du 1 olje og 1 kort til."
-    },
-    "smalllantern": {
-      "name": "Liten lykt",
-      "text": "Lykten har plass til tre flammer. Tre på rad brenner som fire."
-    },
-    "greatlantern": {
-      "name": "Stor lykt",
-      "text": "Lykten har plass til fem flammer og begynner hver kamp med to hvite."
-    },
-    "ruby": {
-      "name": "Rødt glass",
-      "text": "To eller flere røde flammer på rad brenner som om det var én til."
-    },
-    "sapphire": {
-      "name": "Blått glass",
-      "text": "To eller flere blå flammer på rad brenner som om det var én til."
-    },
-    "amber": {
-      "name": "Gyllent glass",
-      "text": "To eller flere gylne flammer på rad brenner som om det var én til."
-    },
-    "bread": {
-      "name": "Mørkt brød",
-      "text": "Leg 5 etter hver kamp."
-    },
-    "needle": {
-      "name": "Glovarm nål",
-      "text": "Når rødt blusser opp, får alle fiender sår 2. En såret fiende tar mer skade av hvert slag."
-    },
-    "bell": {
-      "name": "Sprukken klokke",
-      "text": "Første gang lykten blusser opp i en tur, får du 4 vern."
-    },
-    "whitewax": {
-      "name": "Hvit voks",
-      "text": "Begynn hver kamp med én hvit flamme. Den tar fargen ved siden av."
-    }
-  },
-  "place": {
-    "fight": "Kamp",
-    "elite": "Sterk fiende",
-    "event": "Noe underlig",
-    "shop": "Bu",
-    "chest": "Skatt",
-    "rest": "Hvilested",
-    "boss": "Natten"
-  },
-  "map": {
-    "first": "Velg hvor du vil gå.",
-    "next": "Hvor nå?",
-    "only": "Oppover."
-  },
-  "cards": {
-    "title": "Ta ett kort",
-    "line": "Trykk på et kort for å lese det.",
-    "take": "Ta det",
-    "none": "Ta ingen",
-    "have_one": "Du har {{count}} kort i {{color}}.",
-    "have_other": "Du har {{count}} kort i {{color}}."
-  },
-  "choose": {
-    "polish": "Puss",
-    "polishLine": "Et pusset kort er sterkere for godt.",
-    "cut": "Fjern",
-    "cutLine": "Med færre kort kommer de gode raskere tilbake.",
-    "copy": "Kopier",
-    "copyLine": "Du får ett til av det samme kortet."
-  },
-  "rest": {
-    "title": "En stille krok",
-    "heal": "Hvil",
-    "healText": "Leg {{n}}. Du har {{hp}} av {{most}}.",
-    "polish": "Puss et kort",
-    "polishText": "Gjør ett kort sterkere for godt.",
-    "bank": "Dekk til glørne",
-    "bankText": "Leg {{n}}, og begynn neste kamp med to hvite flammer."
-  },
-  "shop": {
-    "title": "Lysselgeren",
-    "line": "Trykk på et kort for å lese det.",
-    "buy": "Kjøp for {{n}}",
-    "cut": "Fjern et kort",
-    "cutText": "Ta ett kort ut av kortstokken din.",
-    "leave": "Gå videre"
-  },
-  "event": {
-    "well": {
-      "name": "Brønnen",
-      "line": "Noe glimter langt der nede.",
-      "0": "Klatre ned",
-      "0Text": "Mist 9 liv. Velg ett av tre minner.",
-      "1": "Drikk",
-      "1Text": "Leg 14.",
-      "2": "Gå forbi",
-      "2Text": "Ingenting skjer."
-    },
-    "statue": {
-      "name": "Den blinde statuen",
-      "line": "Hendene er åpne.",
-      "0": "Legg et kort i hendene",
-      "0Text": "Fjern ett kort fra kortstokken din.",
-      "1": "Ta myntene ved føttene",
-      "1Text": "Få 30 mynter."
-    },
-    "forge": {
-      "name": "Den kalde smia",
-      "line": "Ett kull gløder ennå.",
-      "0": "Arbeid med omhu",
-      "0Text": "Velg ett kort å pusse.",
-      "1": "Blås ilden høyt opp",
-      "1Text": "Mist 8 liv. To tilfeldige kort blir pusset."
-    },
-    "peddler": {
-      "name": "Kremmeren",
-      "line": "Det henger masker fra sekken.",
-      "0": "Bytt bort et år",
-      "0Text": "Det fulle livet ditt synker med 6. Velg ett av tre sjeldne kort.",
-      "1": "Bær sekken et stykke",
-      "1Text": "Få 25 mynter."
-    },
-    "travellers": {
-      "name": "Reisende ved et bål",
-      "line": "De gjør plass til deg.",
-      "0": "Del måltidet med dem",
-      "0Text": "Det fulle livet ditt øker med 6.",
-      "1": "Be om medisin",
-      "1Text": "Få 2 flasker."
-    },
-    "mirror": {
-      "name": "Det knuste speilet",
-      "line": "Lykten din ser tilbake.",
-      "0": "Hold opp et kort",
-      "0Text": "Kopier ett kort fra kortstokken din.",
-      "1": "Se deg selv i øynene",
-      "1Text": "Leg 8."
-    }
-  },
-  "twist": {
-    "title": "Hvordan vil du klatre?",
-    "line": "Velg én ting. Den gjelder hele klatringen.",
-    "gift": {
-      "name": "En gave",
-      "text": "Begynn med et minne."
-    },
-    "small": {
-      "name": "Liten lykt",
-      "text": "Den har plass til tre flammer, og tre på rad brenner som fire."
-    },
-    "great": {
-      "name": "Stor lykt",
-      "text": "Den har plass til fem flammer og begynner med to hvite."
-    },
-    "shaded": {
-      "name": "Sot",
-      "text": "Hver kamp begynner med en skyggeflamme. Fiender har en tidel mindre liv."
-    },
-    "thin": {
-      "name": "Skjørt liv",
-      "text": "Du har høyst 42 liv og leger 8 etter hver kamp."
-    },
-    "bright": {
-      "name": "Lys natt",
-      "text": "Rødt og blått blusser opp halvannen gang så sterkt. Fiender gir 2 mer skade."
-    },
-    "mixed": {
-      "name": "Fremmed hånd",
-      "text": "Fire av de første kortene dine er andre. Du har høyst 46 liv."
-    },
-    "cold": {
-      "name": "Kalde ildsteder",
-      "text": "Det finnes ingen hvile. Der ligger det et minne i stedet."
-    }
-  },
-  "night": {
-    "0": "Første natt",
-    "1": "Andre natt",
-    "2": "Tredje natt",
-    "3": "Fjerde natt",
-    "0Text": "Den mildeste klatringen.",
-    "1Text": "Sterkere fiender. Skyggeflammer fra etasje 6. Poeng ×1,3",
-    "2Text": "Fiender begynner med vern og slår hardere. Poeng ×1,65",
-    "3Text": "Mørket blir dypere tidligere. Poeng ×2"
-  },
-  "foe": {
-    "gnawer": "Gnager",
-    "shellback": "Skallrygg",
-    "ragwing": "Fillevinge",
-    "mirejaw": "Myrkjeft",
-    "briar": "Tornekratt",
-    "veil": "Slør",
-    "antlered": "Gevirbærer",
-    "coil": "Kjettingkveil",
-    "sleeper": "Gnager",
-    "youngjaw": "Myrkjeft",
-    "brood": "Yngel",
-    "pup": "Gnager",
-    "flit": "Fillevinge",
-    "nighteater": "Natten Slukeren",
-    "nightbrood": "Natten Moren",
-    "nightveil": "Natten Sløret"
-  },
-  "got": {
-    "polish": "Kortet er pusset: {{name}}.",
-    "coins_one": "{{count}} mynt",
-    "coins_other": "{{count}} mynter",
-    "vial": "Du fant en flaske: {{name}}"
-  },
-  "over": {
-    "first": "Det første lyset er tent",
-    "firstLine": "Men tårnet er mye høyere.",
-    "second": "Høyere og lysere",
-    "secondLine": "Nå velger du din egen vei opp. Hver klatring begynner med nye kort.",
-    "third": "Du kjenner veien",
-    "thirdLine": "Natten venter helt på toppen.",
-    "higher": "Gå høyere",
-    "title": "Startskjerm",
-    "again": "Klatre igjen",
-    "won": "Den store lampen brenner",
-    "wonLine": "Daggryet brer seg nedover tårnet.",
-    "lost": "Lykten slukner",
-    "by": "{{foe}} felte deg: {{n}} skade, {{held}} avverget.",
-    "floors": "Etasjer klatret: {{n}}",
-    "light": "Største oppbluss: {{n}}",
-    "top": "Nådde toppen",
-    "life": "Liv igjen: {{n}}",
-    "quick_one": "På {{count}} tur",
-    "quick_other": "På {{count}} turer",
-    "newBest": "Din beste klatring hittil!",
-    "toBest": "{{n}} poeng igjen til rekorden din."
-  },
-  "day": {
-    "title": "Dagens tårn",
-    "once": "Ett forsøk om dagen",
-    "climb": "Klatre i dag",
-    "done": "I dag nådde du {{score}} poeng.",
-    "yesterday": "Øverst i går: {{name}}, {{score}}"
-  },
-  "week": {
-    "title": "Denne uken",
-    "fresh": "Begynner på nytt hver mandag",
-    "together_one": "Sammen har dere klatret {{count}} etasje denne uken.",
-    "together_other": "Sammen har dere klatret {{count}} etasjer denne uken."
-  },
-  "records": {
-    "title": "Dine klatringer",
-    "best": "Rekord",
-    "runs": "Klatringer",
-    "wins": "Nådde toppen",
-    "more": "Navn og rekorder",
-    "nameless": "Ikke vis navnet mitt på rangeringene",
-    "clear": "Slett rekordene mine",
-    "clearSure": "Trykk igjen for å slette alle"
-  },
-  "menu": {
-    "title": "Meny",
-    "sure": "Spør før en tur med spillbare kort avsluttes",
-    "leave": "Gå til startskjermen",
-    "give": "Gi opp denne klatringen",
-    "giveLine": "Klatringen slutter her. Poengene dine så langt blir lagret.",
-    "giveUp": "Gi opp"
-  },
-  "help": {
-    "title": "Slik virker det",
-    "lantern": "Hvert kort du spiller, tenner en flamme i sin farge. Når alle plassene er tent, blusser lykten opp: Rødt brenner alle fiender, blått verner deg, gull trekker kort og gir olje. Jo lengre en rekke av samme farge er, desto sterkere."
-  }
+"name":"Glasswick",
+"tagline":"Klatre opp i tårnet som slukte lyset.",
+"title":{
+"climb":"Klatre",
+"go":"Klatre videre",
+"where":"Etasje {{floor}} av {{all}} · {{hp}} liv",
+"skip":"Jeg har spilt slike spill før",
+"skipped":"Dette er det korte tårnet. Det hele tårnet og tre andre klatrere venter på startskjermen."
+},
+"sound":"Lyd",
+"close":"Lukk",
+"back":"Tilbake",
+"end":"Avslutt turen",
+"endSure":"Trykk igjen for å avslutte",
+"you":"Deg",
+"nameless":"Noen",
+"cut":"Får ikke kontakt med serveren. Prøver igjen.",
+"cannot":"Denne klatringen kan ikke fortsette slik den ble forlatt, så den slutter der den sto.",
+"waiting":"Venter på serveren.",
+"lost_one":"{{count}} trekk herfra ble angret: Du spilte videre et annet sted.",
+"lost_other":"{{count}} trekk herfra ble angret: Du spilte videre et annet sted.",
+"changed":"Tårnet har forandret seg. Klatringen din endte med {{score}} poeng.",
+"changedDay":"Tårnet har forandret seg. Du kan klatre det på nytt fra begynnelsen.",
+"elsewhere":{
+"title":"Du spiller et annet sted",
+"line":"Denne klatringen er åpen på en annen skjerm.",
+"here":"Spill her"
+},
+"rekindled":"Lykten tar fyr igjen. Du reiser deg med halve livet.",
+"rekindledLast":"Den tok fyr én gang til, for siste gang. Faller du igjen, er klatringen over.",
+"floor":{
+"of":"{{n}}/{{all}}"
+},
+"color":{
+"r":"rødt",
+"s":"blått",
+"a":"gull",
+"p":"hvitt",
+"k":"skygge",
+"n":"grått"
+},
+"press":"Dra det opp eller trykk på det igjen for å spille det.",
+"lamp":{
+"r":"Røde flammer: {{n}} skade på alle fiender.",
+"rWhole":"Blusser hele lykten opp, svekkes de: De slår en firedel svakere.",
+"s":"Blå flammer: {{n}} vern.",
+"sWhole":"Blusser hele lykten opp, får alle fiender også {{n}} skade.",
+"a":"Gylne flammer: {{n}} kort til.",
+"aWhole":"Blusser hele lykten opp, kommer det også mer olje."
+},
+"oil_one":"{{count}} olje",
+"oil_other":"{{count}} olje",
+"pot":"Olje",
+"pile":{
+"draw":"Kort å trekke",
+"spent":"Brukte kort",
+"name":{
+"spent":"de brukte kortene dine",
+"draw":"trekkbunken",
+"burnt":"asken",
+"hand":"hånden din"
+}
+},
+"deck":{
+"title_one":"Kortstokken din · {{count}} kort",
+"title_other":"Kortstokken din · {{count}} kort",
+"see_one":"Se kortstokken din ({{count}} kort)",
+"see_other":"Se kortstokken din ({{count}} kort)",
+"line":"Trykk på et kort for å lese det."
+},
+"hint":{
+"drag":"Dra et kort til udyret.",
+"guard":"Det vil gi {{n}} skade. Blå kort verner.",
+"lantern":"Hvert kort du spiller, blir en flamme. Når lykten er full, blusser den opp!",
+"charge":"Det trekker pusten dypt. Snart kommer et tungt slag.",
+"oil":"Kort koster olje. Kannen fylles igjen hver tur.",
+"end":"Tom for olje? Avslutt turen. Da kommer nye kort.",
+"join":"Like farger på rad brenner mye sterkere.",
+"two":"Et kort som koster to, tenner to flammer.",
+"gold":"Et gyllent kort. Gull gir deg flere kort, eller olje.",
+"white":"En hvit flamme tar fargen ved siden av.",
+"shade":"En skyggeflamme gjør ingenting og skiller fargene.",
+"half":"Det slukte flammene! Nå kommer det største slaget.",
+"thorns":"Torner: Når kortet ditt slår, skades du også.",
+"dimmed":"Svekkelse: Du slår en firedel svakere.",
+"foeguard":"Det blå skjoldet tar slagene først.",
+"might":"Det samler kraft. Hvert slag blir hardere.",
+"wound":"En såret fiende tar mer skade av slag.",
+"vial":"Trykk på flasken. Den koster ikke olje.",
+"dark":"Mørket blir dypere. Fienden blir sterkere.",
+"moths":"La flammer brenne når turen din slutter: Hver av dem får alle møll til å bite. Når lykten blusser opp, brenner halvparten av møllene dine.",
+"tolls":"Klokken slår om så mange turer. Hver gang lykten blusser opp, kommer den nærmere.",
+"glass":"Glass holder når vernet er brukt opp, og det blir værende. Knus det selv og gi et veldig slag.",
+"burden":"En byrde tar bare plass. I en bu kan du bli kvitt den.",
+"ask":"Velg et kort.",
+"spark":"Avslutt kampen med at lykten blusser opp, så er en glo din. Tre av dem åpner veien inn i natten.",
+"foedim":"Det er svekket nå: Slagene er en firedel svakere en stund."
+},
+"sign":{
+"guard":"Vern tar slag først. Ditt forsvinner når neste tur begynner.",
+"oil":"Olje betaler for kort. Kannen fylles igjen hver tur; det som er igjen i den, går tapt.",
+"might":"Kraft legges til hvert slag.",
+"wound":"Sår legges til hvert slag mot denne fienden. En tredel gror hver tur.",
+"dim":"Svekkelse: Slag er en firedel svakere i så mange turer.",
+"thorns":"Torner: Hvert slag fra et kort skader deg så mye.",
+"sun":"Hver gang lykten blusser opp, brenner den også alle fiender så mye.",
+"halo":"Hver gang lykten blusser opp, gir den også så mye vern.",
+"eye":"Så mange ekstra kort trekker du hver tur.",
+"white":"En hvit flamme tar fargen til flammen ved siden av.",
+"shade":"En skyggeflamme fyller en plass og skiller fargene.",
+"charge":"Dypt åndedrag: Et svært tungt slag kommer neste tur.",
+"surge":"Kraft bare denne turen: De røde kortene og de røde flammene dine slår hardere.",
+"firm":"Vernekortene dine gir så mye mer vern.",
+"frail":"Skjør: Kortene dine gir en firedel mindre vern.",
+"lamp":"Så mye mer olje hver tur.",
+"moths":"Møll. Når turen din slutter, biter hver møll én gang for hver flamme som fortsatt brenner. Blusser lykten opp, brenner halvparten av dem, og rødt slår hardere.",
+"glass":"Glass. Det holder når vernet er brukt opp, og blir værende mellom turene. Det en fiende knuser av det, skjærer fienden like mye.",
+"tolls":"Klokker og turene til de slår. Hver gang lykten blusser opp, kommer de én nærmere. To eller flere på én gang svekker alle fiender.",
+"smoulder":"Ulming: Det mister så mye liv når turen begynner, deretter én mindre.",
+"asleep":"Det sover til det blir truffet.",
+"always":"Det kortene dine gjør resten av kampen.",
+"count":"Etter så mange flere av kortene dine gjør det noe."
+},
+"plan":{
+"is":"Hva det vil gjøre",
+"hit":"Det vil gi {{n}} skade.",
+"hits":"Det vil gi {{n}} skade, {{times}} ganger.",
+"guard":"Det vil verne seg.",
+"might":"Det vil samle kraft.",
+"dim":"Det vil svekke deg.",
+"thorns":"Det vil få torner.",
+"shade":"Det vil sette en skyggeflamme i lykten din.",
+"charge":"Det trekker pusten dypt: Etterpå kommer et svært tungt slag.",
+"call":"Det vil kalle på ungene sine.",
+"guardall":"Det vil verne alle fiender: {{n}}.",
+"mightall":"Alle fiender får {{n}} kraft.",
+"heal":"Det vil lege {{n}}.",
+"healall":"Alle fiender leger {{n}}.",
+"foul_one":"Det vil gjøre {{count}} av flammene dine til skygge.",
+"foul_other":"Det vil gjøre {{count}} av flammene dine til skygge.",
+"snuff_one":"Det vil slukke den siste flammen din.",
+"snuff_other":"Det vil slukke de siste {{count}} flammene dine.",
+"snuffAll":"Det vil slukke hele lykten din.",
+"give_one":"Det vil legge {{name}} blant kortene dine.",
+"give_other":"Det vil legge {{count}} × {{name}} blant kortene dine.",
+"steal":"Det vil stjele opptil {{n}} mynter.",
+"frail":"Det vil gjøre deg skjør: Kortene dine gir en firedel mindre vern.",
+"chain_one":"Du trekker {{count}} kort færre neste tur.",
+"chain_other":"Du trekker {{count}} kort færre neste tur.",
+"cleanse":"Det vil riste av seg sårene.",
+"flee":"Det vil løpe sin vei.",
+"die":"Det vil falle fra hverandre.",
+"sleep":"Det sover til det blir truffet.",
+"guardBy":"Det vil verne seg: {{n}}.",
+"mightBy":"Det vil samle kraft: {{n}}.",
+"dimBy":"Det vil svekke deg: {{n}}.",
+"thornsBy":"Det vil få torner: {{n}}.",
+"chargeBy":"Det trekker pusten dypt: Etterpå gir det {{n}} skade."
+},
+"do":{
+"hit":"Gi {{n}} skade.",
+"hitTimes":"Gi {{n}} skade, {{times}} ganger.",
+"hitAll":"Gi alle fiender {{n}} skade.",
+"hitAllTimes":"Gi alle fiender {{n}} skade, {{times}} ganger.",
+"again":"Hvis lykten har blusset opp denne turen, gi {{n}} skade til.",
+"hitwounds":"Gi {{n}} skade, og {{a}} til for hvert sår.",
+"hitlights":"Gi {{n}} skade, og {{a}} til for hver flamme i {{color}}.",
+"guard":"Få {{n}} vern.",
+"guardlights":"Få {{n}} vern, og {{a}} til for hver flamme i {{color}}.",
+"snuff":"Slukk den siste flammen.",
+"white":"Den siste flammen som alt brenner, blir hvit og tar fargen ved siden av.",
+"cleanse":"Skyggeflammer blir blå.",
+"now":"Lykten blusser opp nå.",
+"draw_one":"Trekk {{count}} kort.",
+"draw_other":"Trekk {{count}} kort.",
+"oil":"Få {{n}} olje.",
+"might":"Få {{n}} kraft.",
+"heal":"Leg {{n}}.",
+"wound":"Sår {{n}}.",
+"woundAll":"Gi alle fiender sår {{n}}.",
+"dim":"Svekkelse {{count}}.",
+"dimAll":"Gi alle fiender svekkelse {{count}}.",
+"add":"Tenn en flamme til i {{color}}.",
+"copy":"Tenn en flamme til, lik den siste.",
+"fill":"Fyll lykten med gylne flammer.",
+"mightAlways":"Hele kampen: {{n}} kraft til.",
+"sunAlways":"Hele kampen: Hver gang lykten blusser opp, får alle fiender også {{n}} skade.",
+"haloAlways":"Hele kampen: Hver gang lykten blusser opp, får du også {{n}} vern.",
+"eyeAlways_one":"Hele kampen: Trekk {{count}} kort til hver tur.",
+"eyeAlways_other":"Hele kampen: Trekk {{count}} kort til hver tur.",
+"hitAny":"Gi en tilfeldig fiende {{n}} skade.",
+"hitAnyTimes":"Gi tilfeldige fiender {{n}} skade, {{times}} ganger.",
+"hitLow":"Gi den svakeste fienden {{n}} skade.",
+"hitLowTimes":"Gi den svakeste fienden {{n}} skade, {{times}} ganger.",
+"lose":"Mist {{n}} liv.",
+"mightLess":"Mist {{n}} kraft.",
+"thorns":"Få {{n}} torner.",
+"surge":"Få {{n}} kraft denne turen.",
+"firm":"Vernekortene dine gir {{n}} mer vern denne kampen.",
+"woundLow":"Gi den svakeste fienden sår {{n}}.",
+"woundAny":"Gi en tilfeldig fiende sår {{n}}.",
+"dimLow":"Gi den svakeste fienden svekkelse {{n}}.",
+"dimAny":"Gi en tilfeldig fiende svekkelse {{n}}.",
+"smoulder":"Ulming {{n}}.",
+"smoulderAll":"Gi alle fiender ulming {{n}}.",
+"smoulderAny":"Gi en tilfeldig fiende ulming {{n}}.",
+"smoulderLow":"Gi den svakeste fienden ulming {{n}}.",
+"sap":"Ta {{n}} kraft fra fienden.",
+"sapAll":"Ta {{n}} kraft fra alle fiender.",
+"strip":"Bryt vernet til fienden.",
+"stripAll":"Bryt vernet til alle fiender.",
+"addMany":"Tenn {{n}} flammer til i {{color}}.",
+"fillWith":"Fyll lykten med flammer i {{color}}.",
+"snuffMany":"Slukk de siste {{n}} flammene.",
+"snuffAll":"Slukk alle flammer.",
+"tint":"Flammer i {{from}} brenner nå i {{color}}.",
+"tintAll":"Alle flammer brenner nå i {{color}}.",
+"stay":"Neste gang lykten blusser opp, fortsetter den siste flammen å brenne.",
+"makeHand":"Få {{n}} × {{card}} på hånden.",
+"makeDraw":"Stokk {{n}} × {{card}} inn i trekkbunken.",
+"makeSpent":"Legg {{n}} × {{card}} blant de brukte kortene dine.",
+"burn_one":"Brenn {{count}} kort fra hånden.",
+"burn_other":"Brenn {{count}} kort fra hånden.",
+"burnAll":"Brenn hele hånden.",
+"burnAny":"Brenn et tilfeldig kort fra hånden.",
+"burnColor":"Brenn alle kort i {{color}} fra hånden.",
+"throw_one":"Kast {{count}} kort fra hånden.",
+"throw_other":"Kast {{count}} kort fra hånden.",
+"throwAll":"Kast hele hånden.",
+"throwAny":"Kast et tilfeldig kort fra hånden.",
+"throwColor":"Kast alle kort i {{color}} fra hånden.",
+"pickHand":"Ta {{n}} kort fra {{pile}} opp på hånden.",
+"pickTop":"Legg {{n}} kort fra {{pile}} øverst i trekkbunken.",
+"pickCopy":"Kopier {{n}} kort fra {{pile}} til hånden.",
+"shape":"Puss et kort på hånden for denne kampen.",
+"shapeAll":"Puss hele hånden for denne kampen.",
+"free_one":"Det neste kortet ditt denne turen er gratis.",
+"free_other":"De neste {{count}} kortene dine denne turen er gratis.",
+"freeColor_one":"Det neste kortet ditt i {{color}} er gratis denne turen.",
+"freeColor_other":"De neste {{count}} kortene dine i {{color}} er gratis denne turen.",
+"twice_one":"Det neste kortet ditt denne turen virker to ganger.",
+"twice_other":"De neste {{count}} kortene dine denne turen virker to ganger.",
+"lampAlways":"Hele kampen: {{n}} olje til hver tur.",
+"roomAlways":"Hele kampen: Lykten har plass til {{n}} til.",
+"endturn":"Turen din slutter.",
+"coins":"Få {{n}} mynter.",
+"most":"Det fulle livet ditt øker med {{n}}.",
+"moth_one":"Kall på {{count}} møll.",
+"moth_other":"Kall på {{count}} møll.",
+"glass":"Blås {{n}} glass.",
+"shatter":"Knus glasset ditt: Gi like mye skade.",
+"shatterTimes":"Knus glasset ditt: Gi like mye skade, {{times}} ganger.",
+"shatterAll":"Knus glasset ditt: Gi alle fiender like mye skade.",
+"shatterAllTimes":"Knus glasset ditt: Gi alle fiender like mye skade, {{times}} ganger.",
+"ring":"Bring hver klokke {{n}} nærmere.",
+"bite":"Hver møll biter.",
+"biteTimes":"Hver møll biter {{times}} ganger.",
+"oilLess":"Mist {{n}} olje.",
+"firmLess":"Vernekortene dine gir {{n}} mindre vern denne kampen.",
+"drawSum":"Trekk kort: {{n}}.",
+"mothSum":"Kall på møll: {{n}}.",
+"coinsLess":"Mist {{n}} mynter.",
+"surgeThen":"Få {{n}} kraft den turen.",
+"twiceThen_one":"Det neste kortet den turen virker to ganger.",
+"twiceThen_other":"De neste {{count}} kortene den turen virker to ganger.",
+"freeThen_one":"Det neste kortet den turen er gratis.",
+"freeThen_other":"De neste {{count}} kortene den turen er gratis."
+},
+"card":{
+"lights_one":"Tenner {{count}} flamme.",
+"lights_other":"Tenner {{count}} flammer.",
+"once":"Én gang per kamp.",
+"slash":"Hugg",
+"ward":"Vern",
+"notch":"Hakk",
+"breath":"Pust",
+"sweep":"Sveip",
+"flurry":"Huggregn",
+"heavyblow":"Tungt slag",
+"spark":"Gnist",
+"longflame":"Lang flamme",
+"afterglow":"Etterglød",
+"reddawn":"Rød morgen",
+"backdraft":"Stikkflamme",
+"reopen":"Gammelt sår",
+"kindle":"Tenne på",
+"emberrain":"Glørregn",
+"fallingstar":"Stjerneskudd",
+"quickguard":"Raskt vern",
+"irondoor":"Jerndør",
+"mist":"Kald tåke",
+"deepwell":"Dyp brønn",
+"bluehour":"Blå time",
+"pinchout":"Klype veken",
+"shadowfeast":"Drikk mørket",
+"rime":"Rim",
+"moonwater":"Månevann",
+"hightide":"Høyvann",
+"oildrop":"Siste dråpe",
+"bleach":"Bleke",
+"mark":"Merke",
+"whiteflame":"Hvit flamme",
+"echo":"Ekko",
+"wardrum":"Krigstromme",
+"clearsight":"Klart syn",
+"halo":"Glorie",
+"sunfire":"Solild",
+"highnoon":"Høylys dag",
+"lowcut":"Lavt kutt",
+"sidestep":"Sidesteg",
+"rake":"Rak i glørne",
+"firstblow":"Første slag",
+"pry":"Lirk opp",
+"hookhaul":"Hekt og dra",
+"stair":"Hold trappen",
+"nightwatch":"Nattevakt",
+"crosslight":"Krysslys",
+"trim":"Stuss veken",
+"pilot":"Tennflamme",
+"fuse":"Langsom lunte",
+"burngold":"Brenn gullet",
+"countfires":"Tell ildene",
+"finecracks":"Fine sprekker",
+"pourout":"Hell ut alt",
+"patchwork":"Lappverk",
+"lastword":"Siste ord",
+"coldfront":"Kaldfront",
+"rebuff":"Sprett tilbake",
+"stillwater":"Stille vann",
+"thickcoat":"Tykk frakk",
+"redthread":"Rød tråd",
+"cooldown":"Kjøl ned",
+"bellows":"Blåsebelg",
+"quickmatch":"Rask fyrstikk",
+"relay":"Send videre",
+"setorder":"Skap orden",
+"opening":"Åpningstrekk",
+"redtide":"Alt er rødt",
+"turntide":"Snu strømmen",
+"spreading":"Voksende sprekk",
+"greatfire":"Stor ild",
+"deepwinter":"Dyp vinter",
+"unmoved":"Urokkelig",
+"wholeheart":"Helhjertet",
+"wildfire":"Løpeild",
+"drinkfire":"Drikk ilden",
+"oldscars":"Gamle arr",
+"openhand":"Åpen hånd",
+"goldneedles":"Gullnåler",
+"eveningstar":"Aftenstjerne",
+"fleeting":"Brenner opp hvis du ikke spiller det.",
+"keeps":"Blir på hånden.",
+"first":"Alltid på den første hånden din.",
+"stuck":"Kan ikke spilles.",
+"unlit":"Tenner ingen flamme.",
+"x":"Bruker opp all oljen din.",
+"burden":"Byrde",
+"sparehand":"Ledig hånd",
+"borrowedoil":"Olje på krita",
+"roadsalt":"Veisalt",
+"darkdeal":"Mørk handel",
+"darkstairs":"Ned i mørket",
+"whitewash":"Hvitkalk",
+"swapgoods":"Byttehandel",
+"sharedsoup":"Delt suppe",
+"longrope":"Langt tau",
+"secondlook":"Se igjen",
+"loosechange":"Småpenger",
+"snowball":"Rullende snø",
+"tavernbrawl":"Kroslagsmål",
+"travellight":"Reis lett",
+"restawhile":"Hvil litt",
+"passcup":"Frisk egg",
+"holdcards":"Hold fast alt",
+"ambush":"Bak døren",
+"walkingsong":"Vandresang",
+"wintercoat":"Vinterfrakk",
+"fullmoon":"Fullmåne",
+"doitagain":"Om igjen",
+"hush":"Hysj",
+"smokesignals":"Røyksignaler",
+"biggerlamp":"En hylle til",
+"oilspring":"Oljekilde",
+"thickwalls":"Stein på stein",
+"throwall":"Kast alt",
+"oldfriends":"Opp av asken",
+"shakeoff":"Rist det av",
+"wholepurse":"Hver dråpe",
+"laststand":"Ryggen mot veggen",
+"sleepinggiant":"Vekk kjempen",
+"northernlights":"Nordlys",
+"emptyhands":"Tomme hender",
+"hedgemaze":"Tornehekk",
+"peatfire":"Torvild",
+"freshair":"Frisk luft",
+"ashes":"Aske",
+"leadweight":"Blylodd",
+"deepsplinter":"Dyp flis",
+"wetwick":"Våt veke",
+"coldwhisper":"Kald hvisking",
+"shakinghands":"Skjelvende hender",
+"leakingcan":"Lekk kanne",
+"unpaidbill":"Ubetalt regning",
+"baddream":"Vond drøm",
+"deadweight":"Knust statue",
+"oldgrief":"Gammel sorg",
+"shadowstain":"Skyggeflekk",
+"hunger":"Sult",
+"creepingrot":"Snikende råte",
+"soot":"Sot",
+"cobweb":"Spindelvev",
+"cinder":"Het slagg",
+"matchhead":"Tent fyrstikk",
+"dewdrop":"Duggdråpe",
+"goldleaf":"Bladgull",
+"scald":"Skålding",
+"cloakfold":"Kappefold",
+"opensleeve":"Åpent erme",
+"cuphand":"Hul hånd",
+"wingcut":"Vingekutt",
+"ashsweep":"Askefeier",
+"coalpoke":"Rot i kullet",
+"cinderpinch":"Klype glør",
+"doublewick":"Dobbel veke",
+"shakelamp":"Rist lampen",
+"brightedge":"Blank egg",
+"lowburn":"Lav ild",
+"lampswing":"Sving lampen",
+"downlining":"Dunfôr",
+"dustveil":"Støvslør",
+"wingwall":"Vingemur",
+"stillhands":"Stille hender",
+"heavycloak":"Tung kappe",
+"shutters":"Skodder",
+"eyedust":"Støv i øynene",
+"sugarwater":"Sukkervann",
+"lure":"Lite lokkemiddel",
+"porchlight":"Verandalys",
+"sortthrough":"Sorter",
+"oilput":"Olje til side",
+"dampcloth":"Fuktig klut",
+"unlitblade":"Lysløst blad",
+"pinchwick":"Klypt veke",
+"gnawclean":"Gnagd ren",
+"fanembers":"Vift glørne",
+"wingedflame":"Vinget flamme",
+"tallflame":"Høy flamme",
+"moltendrip":"Smeltet drypp",
+"beforeburst":"Før det brister",
+"singedhand":"Svidd hånd",
+"stirash":"Rør i asken",
+"singedwing":"Svidd vinge",
+"longburn":"Lang brann",
+"sparkrain":"Gnistregn",
+"tippedoil":"Veltet olje",
+"nestwall":"Reir i muren",
+"cocoon":"Kokong",
+"chokedust":"Kvelende støv",
+"nightlight":"De små timer",
+"bareroom":"Nakent rom",
+"nightmilk":"Nattmelk",
+"steadyhand":"Stø hånd",
+"manywings":"Mange vinger",
+"warmash":"Varm aske",
+"mothcharm":"Møllamulett",
+"goldpollen":"Gyllent pollen",
+"readbylight":"Les ved lampelys",
+"sweetsmoke":"Søt røyk",
+"borrowoil":"Lånt olje",
+"foundagain":"Funnet igjen",
+"comeback":"De vender tilbake",
+"twinpale":"To bleke flammer",
+"evenhand":"Jevn hånd",
+"darkcall":"Rop i mørket",
+"hoodlamp":"Skjermet lampe",
+"wingstorm":"Vingestorm",
+"wholeblaze":"Ett stort bluss",
+"ashgarden":"Askehage",
+"burningwings":"Brennende vinger",
+"longnight":"Lengste natt",
+"intofire":"Inn i ilden",
+"mothmantle":"Møllkappe",
+"longsleep":"Lang søvn",
+"moonfilm":"Hinne på månen",
+"healdust":"Legende støv",
+"mothqueen":"Mølldronning",
+"widerlamp":"Videre lampe",
+"wingbeat":"Vingeslag",
+"twinshadow":"Tvillingskygge",
+"steadyoil":"Jevn olje",
+"wholebite":"Lyset av",
+"keptflame":"Gjemt flamme",
+"moonrise":"Måneoppgang",
+"swing":"Klubbeslag",
+"brace":"Stå støtt",
+"handbell":"Håndklokke",
+"tug":"Rykk i snoren",
+"deepbell":"Dyp klokke",
+"crackedbell":"Kløyvd klokke",
+"sheepbells":"Sauebjeller",
+"widearc":"Vid bue",
+"ironhead":"Jernhode",
+"backswing":"Baksving",
+"clapper":"Løs kolv",
+"slowstep":"Tungt steg",
+"waitingblow":"Ventende slag",
+"shoulderin":"Skulderen først",
+"muffledbell":"Dempet klokke",
+"bronzewall":"Bronsemur",
+"widestance":"Under åket",
+"waxrag":"Voks og fille",
+"leanin":"Len deg inn",
+"lowhum":"Lav brumming",
+"doorsill":"Dørstokk",
+"tinbell":"Blikklokke",
+"windchime":"Vindspill",
+"handoverhand":"Hånd over hånd",
+"cuppedear":"Hånd bak øret",
+"chalkmark":"Krittstrek",
+"thinbell":"Tynn klokke",
+"barerope":"Nakent tau",
+"struckbronze":"Slått bronse",
+"towerbell":"Tårnklokke",
+"twinbells":"Tvillingklokker",
+"secondblow":"Mens de vakler",
+"nailhail":"Spikerhagl",
+"rustbell":"Rustklokke",
+"ropeburn":"Taubrann",
+"pound":"Fortsett å hamre",
+"splinterbell":"Flygende fliser",
+"heldhammer":"Enda tyngre",
+"breakframe":"Brekk rammen",
+"coldiron":"Bråkjølt jern",
+"eveningbell":"Aftenklokke",
+"countstrokes":"Tell slagene",
+"underbell":"Gjem deg i klokken",
+"bellskirt":"Pigget kant",
+"ringingears":"Ringing i ørene",
+"towerwalls":"Tykke murer",
+"wetrope":"Vått tau",
+"twohands":"Begge hender",
+"wearythem":"Slit dem ut",
+"oldknees":"Gamle knær",
+"pullrope":"Heng i tauet",
+"bellwatch":"Våken ved klokken",
+"samehour":"Slått to ganger",
+"slowoil":"Oljeklokke",
+"middaybell":"Middagsklokke",
+"errand":"Klokkemus",
+"polishbronze":"Puss bronsen",
+"lightyoke":"Legg ned åket",
+"moonbell":"Måneklokke",
+"plumbweight":"Dødvekt",
+"greatbell":"Den store klokken",
+"thirteenth":"Siste slag",
+"secondpeal":"Klokkens tenner",
+"longpeal":"Lang ringing",
+"fullswing":"Full sving",
+"swayingyoke":"Svaiende åk",
+"fallenbell":"Slipp klokken",
+"bareyoke":"Tom bjelke",
+"nightbell":"Nattklokke",
+"unhurried":"Uten hast",
+"outsideknock":"Banking utenfra",
+"lullaby":"Langsom vuggesang",
+"stoppedhour":"Stanset time",
+"alltogether":"Alle sammen",
+"tirelesshand":"Utrettelig hånd",
+"goldtongue":"Gyllen tunge",
+"castanew":"Støpt på nytt",
+"goldenhour":"Gyllen time",
+"pipejab":"Pipestøt",
+"apron":"Skinnforkle",
+"firstbreath":"Første åndedrag",
+"glasstap":"Bank på glasset",
+"knockloose":"Slå det løst",
+"splinters":"Splinter",
+"glowingend":"Glødende ende",
+"barehands":"Bare hender",
+"swingpipe":"Sving pipen",
+"cinderthrow":"Skuffe med glør",
+"sparkspit":"Sprutende gnister",
+"openstance":"Åpen stilling",
+"setdown":"Tung øse",
+"scorchmark":"Svimerke",
+"thinpane":"Tynn rute",
+"gatherglass":"Hent glass",
+"doublewall":"Dobbel vegg",
+"startover":"Begynn på nytt",
+"steamcloud":"Dampsky",
+"lowstool":"Lav krakk",
+"slowcooling":"Langsom kjøling",
+"foldedcloth":"Brettet klut",
+"deepbreath":"Langt åndedrag",
+"burntfinger":"Brent finger",
+"feedfurnace":"Mat ovnen",
+"sweepup":"Fei opp",
+"handfulsand":"Neve sand",
+"sparkseed":"Ildfrø",
+"quicktap":"Raskt bank",
+"leanonglass":"Len deg på det",
+"secondgather":"Andre lag",
+"feverblow":"Feberblås",
+"openfurnace":"Åpen ovn",
+"moltenpour":"Glødende støp",
+"fancoals":"Vift kullene",
+"fulltoburst":"Full til bristing",
+"jaggededge":"Taggete kant",
+"feverheat":"Feberhete",
+"whitehot":"Hvitglødende",
+"brightshards":"Blanke skår",
+"sharprim":"Skarp kant",
+"bigbubble":"Stor boble",
+"annealed":"Langsom ovn",
+"safebehind":"Trygt bak det",
+"sealcrack":"Tett sprekken",
+"shelfrow":"Full hylle",
+"quench":"Bråkjøling",
+"bluntit":"Sløv kloen",
+"steadyhands":"Stødige hender",
+"sitdown":"Sitt det ut",
+"meltagain":"Smelt det igjen",
+"fetchback":"Hent det tilbake",
+"wincing":"Rykke til",
+"savebreath":"Spar på pusten",
+"eyeforit":"Godt øye",
+"scrapbucket":"Skårbøtte",
+"goldrim":"Gullkant",
+"heatcrack":"Varmesprekk",
+"leftglow":"Siste glød",
+"clearcast":"Klart glass",
+"greatcrash":"Stort brak",
+"lastheat":"Siste hete",
+"livingfurnace":"Levende ovn",
+"blowandbreak":"Blås og knus",
+"furnacemouth":"Ovnens gap",
+"glassheart":"Glasshjerte",
+"overblown":"Overblåst",
+"glasshouse":"Glasshus",
+"stainedlight":"Farget lys",
+"manylayers":"Lag på lag",
+"sistershell":"Tvillingskall",
+"glassscar":"Glassarr",
+"neverout":"Slukner aldri",
+"finework":"Fint arbeid",
+"allbreath":"All pusten din",
+"widemouth":"Vid munn",
+"ringingshards":"Klingende skår",
+"prismlight":"Brutt lys"
+},
+"vial":{
+"drink":"Bruk",
+"aim":"Trykk på en fiende.",
+"fire":{
+"name":"Ild på flaske"
+},
+"stone":{
+"name":"Steinstøv"
+},
+"oil":{
+"name":"Lampeolje"
+},
+"sight":{
+"name":"Skarpt øye"
+},
+"mend":{
+"name":"Ny hud"
+},
+"white":{
+"name":"Hvit ånd"
+},
+"auto":"Virker av seg selv når du ville falt: Du reiser deg med {{n}} % av livet ditt.",
+"pour":"Hell ut",
+"full":"Du har ikke plass til flere flasker.",
+"hail":{
+"name":"Hagl på glass"
+},
+"fog":{
+"name":"Tykk tåke"
+},
+"briarsap":{
+"name":"Tornesaft"
+},
+"acid":{
+"name":"Etsende syre"
+},
+"slowfire":{
+"name":"Langsom ild"
+},
+"courage":{
+"name":"Rødt mot"
+},
+"rustwater":{
+"name":"Rustvann"
+},
+"bluewater":{
+"name":"Blått vann"
+},
+"redink":{
+"name":"Rødt blekk"
+},
+"springwater":{
+"name":"Kildevann"
+},
+"matchjar":{
+"name":"Glass med fyrstikker"
+},
+"quicklime":{
+"name":"Brent kalk"
+},
+"runnerwax":{
+"name":"Løpervoks"
+},
+"mothdust":{
+"name":"Møllstøv"
+},
+"bronzewater":{
+"name":"Bronsevann"
+},
+"meltedglass":{
+"name":"Smeltet glass"
+},
+"breather":{
+"name":"Stjålet pust"
+},
+"doubledram":{
+"name":"Dobbel dram"
+},
+"irontonic":{
+"name":"Jerntonikum"
+},
+"silverpolish":{
+"name":"Sølvpuss"
+},
+"mirrorwater":{
+"name":"Speilvann"
+},
+"ashtea":{
+"name":"Askete"
+},
+"liquidgold":{
+"name":"Flytende gull"
+},
+"midnightoil":{
+"name":"Midnattsolje"
+},
+"nectar":{
+"name":"Nattnektar"
+},
+"echowater":{
+"name":"Ekkovann"
+},
+"coolingsalt":{
+"name":"Sprengsalt"
+},
+"lastember":{
+"name":"Siste glo"
+},
+"everoil":{
+"name":"Uendelig olje"
+},
+"starwater":{
+"name":"Stjernevann"
+},
+"sleepdraught":{
+"name":"Sovedrikk"
+},
+"giantmilk":{
+"name":"Kjempemelk"
+},
+"stormjar":{
+"name":"Storm på glass"
+},
+"redbargain":{
+"name":"Rød handel"
+},
+"sunjar":{
+"name":"Sol på glass"
+},
+"sunset":{
+"name":"Solnedgang på flaske"
+},
+"none":"En plass til en flaske. Kanskje finner du noen på veien."
+},
+"keeps":"Minner",
+"keep":{
+"title":"Ta ett minne",
+"whetstone":{
+"name":"Slipestein"
+},
+"bluecloak":{
+"name":"Blå kappe"
+},
+"longwick":{
+"name":"Lang veke"
+},
+"smalllantern":{
+"name":"Liten lykt"
+},
+"greatlantern":{
+"name":"Stor lykt"
+},
+"ruby":{
+"name":"Rødt glass"
+},
+"sapphire":{
+"name":"Blått glass"
+},
+"amber":{
+"name":"Gyllent glass"
+},
+"bread":{
+"name":"Mørkt brød"
+},
+"needle":{
+"name":"Glovarm nål"
+},
+"bell":{
+"name":"Sprukken klokke"
+},
+"whitewax":{
+"name":"Hvit voks"
+},
+"oilcan":{
+"name":"Oljekanne av messing",
+"text":"Første gang hver kamp fire forente flammer blusser opp, får du 1 olje og trekker 1 kort."
+},
+"poker":{
+"name":"Ildrake",
+"text":"Når du har spilt et rødt kort og to forente flammer brenner, gi en tilfeldig fiende 3 skade."
+},
+"tongs":{
+"name":"Glotang",
+"text":"Når fire eller flere forente flammer blusser opp, tenn en hvit flamme. Den tar fargen ved siden av."
+},
+"frostkey":{
+"name":"Frostnøkkel",
+"text":"Det første slaget hver tur som vernet ditt holder helt, gir alle fiender 6 skade."
+},
+"cellardoor":{
+"name":"Kjellerdør",
+"text":"Opptil 10 av vernet ditt blir værende når turen din begynner."
+},
+"matchcase":{
+"name":"Fyrstikkeske",
+"text":"Hver fjerde gang lykten blusser opp, får du 1 olje og 1 kort."
+},
+"smokering":{
+"name":"Røykring",
+"text":"Når lykten blusser opp for andre gang i en tur, og hver gang etter det, får alle fiender 8 skade."
+},
+"rustnail":{
+"name":"Rusten spiker",
+"text":"Hver kamp begynner med sår 4 på alle fiender."
+},
+"redawl":{
+"name":"Rød syl",
+"text":"Første gang hver tur du sårer en fiende, trekker du 1 kort."
+},
+"twocord":{
+"name":"Tofarget snor",
+"text":"Det første blå kortet etter et rødt gir hver tur 3 kraft for den turen."
+},
+"none":"La dem ligge",
+"sandbag":{
+"name":"Liten sandsekk"
+},
+"candleend":{
+"name":"Lysestumper"
+},
+"matchtin":{
+"name":"Boks med fyrstikker"
+},
+"eyedropper":{
+"name":"Øyedråpeteller"
+},
+"gatelatch":{
+"name":"Grindhasp"
+},
+"burninglens":{
+"name":"Brennglass"
+},
+"honeycomb":{
+"name":"Vokskake"
+},
+"snailshell":{
+"name":"Sneglehus"
+},
+"bluefeather":{
+"name":"Blå fjær"
+},
+"saltpouch":{
+"name":"Saltpung"
+},
+"brassbutton":{
+"name":"Messingknapp"
+},
+"copperkettle":{
+"name":"Kobberkjele"
+},
+"luckypenny":{
+"name":"Ren skilling"
+},
+"sootbrush":{
+"name":"Feiekost"
+},
+"tinwhistle":{
+"name":"Blikkfløyte"
+},
+"oilskin":{
+"name":"Oljehette"
+},
+"fishhook":{
+"name":"Fiskekrok"
+},
+"walkingstick":{
+"name":"Vandrestav"
+},
+"teatin":{
+"name":"Teboks"
+},
+"wickerbasket":{
+"name":"Kurv av vidje"
+},
+"rustedkey":{
+"name":"Rusten nøkkel"
+},
+"peddlertoken":{
+"name":"Kremmerens merke"
+},
+"chamois":{
+"name":"Mykt lær"
+},
+"bedwarmer":{
+"name":"Sengevarmer"
+},
+"damprag":{
+"name":"Fuktig fille"
+},
+"gildedcomb":{
+"name":"Forgylt kam"
+},
+"coalscuttle":{
+"name":"Kullbøtte"
+},
+"glassstopper":{
+"name":"Slipt propp"
+},
+"paperbird":{
+"name":"Papirfugl"
+},
+"nightlight":{
+"name":"Nattlys"
+},
+"lowcandle":{
+"name":"Blafrende lys"
+},
+"wornboots":{
+"name":"Slitte støvler"
+},
+"sewingpin":{
+"name":"Knappenåler"
+},
+"shieldstrap":{
+"name":"Skjoldreim"
+},
+"pepperpot":{
+"name":"Pepperbøsse"
+},
+"hailstone":{
+"name":"Evig haglkorn"
+},
+"sandtimer":{
+"name":"Timeglass"
+},
+"quiltlining":{
+"name":"Vattert fôr"
+},
+"tuningfork":{
+"name":"Stemmegaffel"
+},
+"paintedeggs":{
+"name":"Malte egg"
+},
+"bramblecrown":{
+"name":"Tornekrone"
+},
+"fogbottle":{
+"name":"Dugget rute"
+},
+"drumstick":{
+"name":"Trommestikke"
+},
+"embernail":{
+"name":"Glødende spiker"
+},
+"herbpouch":{
+"name":"Bunt urter"
+},
+"toppledcrown":{
+"name":"Veltet krone"
+},
+"snuffbox":{
+"name":"Snusdåse"
+},
+"polishingrag":{
+"name":"Polerskive"
+},
+"pavingstone":{
+"name":"Brostein"
+},
+"keyring":{
+"name":"Nøkkelring"
+},
+"rainhat":{
+"name":"Regnhatt"
+},
+"tornpage":{
+"name":"Utrevet side"
+},
+"waspjar":{
+"name":"Vepsebol"
+},
+"emberpot":{
+"name":"Glopotte"
+},
+"ragshears":{
+"name":"Fillesaks"
+},
+"carriedcoal":{
+"name":"Medbrakt kull"
+},
+"glowingstub":{
+"name":"Glødende stump"
+},
+"echoshell":{
+"name":"Ekkoskjell"
+},
+"grindwheel":{
+"name":"Slipehjul"
+},
+"standingstone":{
+"name":"Reist stein"
+},
+"chimney":{
+"name":"Høy skorstein"
+},
+"prism":{
+"name":"Prisme"
+},
+"ashurn":{
+"name":"Askeurne"
+},
+"unbrokenmug":{
+"name":"Krus uten skår"
+},
+"hiddencandle":{
+"name":"Skjult lys"
+},
+"runnermedal":{
+"name":"Løpermedalje"
+},
+"openedtrap":{
+"name":"Utløst felle"
+},
+"redflint":{
+"name":"Rød flint"
+},
+"deepbowl":{
+"name":"Dyp bolle"
+},
+"goldbalance":{
+"name":"Gullvekt"
+},
+"sunstone":{
+"name":"Solstein"
+},
+"ramshorn":{
+"name":"Værhorn"
+},
+"coldiron":{
+"name":"Kaldt jern"
+},
+"brokenmirror":{
+"name":"Knust speil"
+},
+"emptyframe":{
+"name":"Tom ramme"
+},
+"heavysatchel":{
+"name":"Tung veske"
+},
+"fallencomet":{
+"name":"Fallen komet"
+},
+"falsebottom":{
+"name":"Dobbelt bunn"
+},
+"clockhand":{
+"name":"Urviser"
+},
+"fireflyjar":{
+"name":"Glass med ildfluer"
+},
+"bleachpowder":{
+"name":"Blekende sol"
+},
+"millwheel":{
+"name":"Møllehjul"
+},
+"strangemap":{
+"name":"Underlig kart"
+},
+"threestrand":{
+"name":"Tretrådet veke"
+},
+"bankedstove":{
+"name":"Tildekt ovn"
+},
+"weathercock":{
+"name":"Værhane"
+},
+"scarmap":{
+"name":"Belte med hakk"
+},
+"candleclock":{
+"name":"Lysur"
+},
+"blackoil":{
+"name":"Svart olje"
+},
+"crackedglobe":{
+"name":"Sprukken kuppel"
+},
+"hollowbook":{
+"name":"Hul bok"
+},
+"stoneyoke":{
+"name":"Steinåk"
+},
+"widebrazier":{
+"name":"Bredt fyrfat"
+},
+"keyholelamp":{
+"name":"Nøkkelhullslampe"
+},
+"frozenhearth":{
+"name":"Frossent ildsted"
+},
+"sealedheart":{
+"name":"Forseglet hjerte"
+},
+"judgescales":{
+"name":"Dommerklubbe"
+},
+"thirstysword":{
+"name":"Tørst sverd"
+},
+"raggedsack":{
+"name":"Fillete sekk"
+},
+"nailedcrate":{
+"name":"Spikret kasse"
+},
+"razor":{
+"name":"Barberkniv"
+},
+"twinmold":{
+"name":"Tvillingform"
+},
+"dyevat":{
+"name":"Fargekar"
+},
+"bannedseal":{
+"name":"Den fredløses segl"
+},
+"bareflame":{
+"name":"Naken flamme"
+},
+"siegewall":{
+"name":"Tårnskjold"
+},
+"whitelightning":{
+"name":"Frosset lyn"
+},
+"weepingcandle":{
+"name":"Gråtende lys"
+},
+"gravedust":{
+"name":"Gravstøv"
+},
+"twofacedmask":{
+"name":"Maske med to ansikter"
+},
+"bottlebelt":{
+"name":"Flaskebelte"
+},
+"drinkinghorn":{
+"name":"Drikkehorn"
+},
+"tallystick":{
+"name":"Karvestokk"
+},
+"letterstack":{
+"name":"Bunke brev"
+},
+"broom":{
+"name":"Bjørkesopelime"
+},
+"loupe":{
+"name":"Gullsmedlupe"
+},
+"keymold":{
+"name":"Nøkkelform"
+},
+"coinpress":{
+"name":"Myntpresse"
+},
+"windupsoldier":{
+"name":"Opptrekkbar soldat"
+},
+"foldingumbrella":{
+"name":"Sammenleggbar paraply"
+},
+"rocketbox":{
+"name":"Kasse raketter"
+},
+"oilcask":{
+"name":"Oljefat"
+},
+"parcel":{
+"name":"Forsinket pakke"
+},
+"featherbed":{
+"name":"Dundyne"
+},
+"tweezers":{
+"name":"Sølvpinsett"
+},
+"shadowcup":{
+"name":"Skyggebeger"
+},
+"blackegg":{
+"name":"Svart egg"
+},
+"whisperjar":{
+"name":"Hviskende krukke"
+},
+"lastcoin":{
+"name":"Kongens siste mynt"
+},
+"waxdouble":{
+"name":"Voksdobbeltgjenger"
+},
+"gianttooth":{
+"name":"Kjempetann"
+},
+"thornnest":{
+"name":"Tornereir"
+},
+"mirrorshard":{
+"name":"Speilskår"
+},
+"dreamingstone":{
+"name":"Drømmende stein"
+},
+"stoppedwatch":{
+"name":"Stanset lommeur"
+},
+"redeye":{
+"name":"Rødt øye"
+},
+"tameshadow":{
+"name":"Tam skygge"
+},
+"unsentletter":{
+"name":"Usendt brev"
+},
+"thiefglove":{
+"name":"Tyvens hanske"
+},
+"frozentear":{
+"name":"Frossen tåre"
+},
+"drownedlantern":{
+"name":"Druknet lykt"
+},
+"gauzeshade":{
+"name":"Gasskjerm"
+},
+"dustjar":{
+"name":"Krukke med støv"
+},
+"feltring":{
+"name":"Filtring"
+},
+"papermoth":{
+"name":"Papirmøll"
+},
+"brasscomb":{
+"name":"Messingkam"
+},
+"lampglass":{
+"name":"Sprukket lampeglass"
+},
+"silverpin":{
+"name":"Sølvnål"
+},
+"coalscoop":{
+"name":"Kullskuffe"
+},
+"widecage":{
+"name":"Vidt trådbur"
+},
+"oldcloak":{
+"name":"Møllspist kappe"
+},
+"yokebell":{
+"name":"Åk av eik"
+},
+"ropeglove":{
+"name":"Slitt hanske"
+},
+"beeswax":{
+"name":"Klump bivoks"
+},
+"ropeend":{
+"name":"Taustump"
+},
+"bruisebell":{
+"name":"Bulkete kubjelle"
+},
+"leadclapper":{
+"name":"Blykolv"
+},
+"smallgong":{
+"name":"Liten gong"
+},
+"deafcap":{
+"name":"Filtlue"
+},
+"patientpurse":{
+"name":"Tålmodig oljeflaske"
+},
+"stormtongue":{
+"name":"Stormkolv"
+},
+"oldpipe":{
+"name":"Gammel blåsepipe"
+},
+"scorchedglove":{
+"name":"Svidd hanske"
+},
+"glassbeads":{
+"name":"Perlesnor"
+},
+"bluemarble":{
+"name":"Blå klinkekule"
+},
+"waterpail":{
+"name":"Vannbøtte"
+},
+"windowlatch":{
+"name":"Vindushasp"
+},
+"cinderpan":{
+"name":"Slaggpanne"
+},
+"thickpane":{
+"name":"Tykk rute"
+},
+"goldhammer":{
+"name":"Gullhammer"
+},
+"furnacekey":{
+"name":"Ovnsnøkkel"
+}
+},
+"place":{
+"fight":"Kamp",
+"elite":"Sterk fiende",
+"event":"Noe underlig",
+"shop":"Bu",
+"chest":"Skatt",
+"rest":"Hvilested",
+"boss":"Natten"
+},
+"map":{
+"first":"Velg hvor du vil gå.",
+"next":"Hvor nå?",
+"only":"Oppover."
+},
+"cards":{
+"title":"Ta ett kort",
+"line":"Velg et av disse.",
+"bring":"Ta med ett kort",
+"trade":"I stedet for: {{card}}",
+"take":"Ta det",
+"none":"Ta ingen",
+"have_one":"Du har {{count}} kort i {{color}}.",
+"have_other":"Du har {{count}} kort i {{color}}."
+},
+"choose":{
+"not":"Dette kortet kan ikke velges.",
+"polish":"Puss",
+"polishLine":"Et pusset kort er sterkere for godt.",
+"cut":"Fjern",
+"cutLine":"Med færre kort kommer de gode raskere tilbake.",
+"copy":"Kopier",
+"copyLine":"Du får ett til av det samme kortet.",
+"change":"Bytt",
+"changeLine":"Det blir til et annet, tilfeldig kort.",
+"left_one":"{{count}} igjen.",
+"left_other":"{{count}} igjen."
+},
+"rest":{
+"title":"En stille krok",
+"heal":"Hvil",
+"healText":"Leg {{n}}. Du har {{hp}} av {{most}}.",
+"polish":"Puss et kort",
+"polishText":"Gjør ett kort sterkere for godt.",
+"bank":"Dekk til bålet"
+},
+"shop":{
+"title":"Lysselgeren",
+"line":"Trykk på et kort for å lese det.",
+"buy":"Kjøp for {{n}}",
+"cut":"Fjern et kort",
+"cutText":"Ta ett kort ut av kortstokken din.",
+"leave":"Gå videre"
+},
+"event":{
+"well":{
+"0":"Klatre ned",
+"1":"Drikk",
+"2":"Gå forbi",
+"name":"Brønnen",
+"line":"Noe glimter langt der nede."
+},
+"statue":{
+"0":"Legg et kort i hendene",
+"1":"Ta myntene ved føttene",
+"name":"Den blinde statuen",
+"line":"Hendene er åpne."
+},
+"forge":{
+"0":"Arbeid med omhu",
+"1":"Blås ilden høyt opp",
+"name":"Den kalde smia",
+"line":"Ett kull gløder ennå."
+},
+"peddler":{
+"0":"Bytt bort et år",
+"1":"Bær sekken et stykke",
+"name":"Kremmeren",
+"line":"Det henger masker fra sekken."
+},
+"travellers":{
+"0":"Del måltidet med dem",
+"1":"Be om medisin",
+"name":"Reisende ved et bål",
+"line":"De gjør plass til deg."
+},
+"mirror":{
+"0":"Hold opp et kort",
+"1":"Se deg selv i øynene",
+"name":"Det knuste speilet",
+"line":"Lykten din ser tilbake."
+},
+"altar":{
+"0":"Strekk armen inn til skulderen",
+"1":"Slipp myntene dine nedi",
+"2":"La det brenne",
+"name":"Det sunkne alteret",
+"line":"Et lys brenner under det svarte vannet."
+},
+"stillpool":{
+"0":"Fisk med en smule lys",
+"1":"Vad uti med staven",
+"2":"Gå rundt",
+"name":"Det stille tjernet",
+"line":"Noe langt snur seg der nede."
+},
+"ferryman":{
+"0":"Betal for en tørr plass",
+"1":"Ta en åre",
+"2":"Prøv et par",
+"name":"Fergemannen",
+"line":"Båten hans er full av gamle sko."
+},
+"candlemaker":{
+"0":"Sitt stille for et voksbilde",
+"1":"Gi henne et kort å rulle",
+"2":"Rør i gryten for henne",
+"name":"Lysestøpersken",
+"line":"Hun trenger en veke. Hvilken som helst."
+},
+"sleepinggiant":{
+"0":"Trekk ut den løse tannen",
+"1":"Gå gjennom lommene hans",
+"2":"List deg videre",
+"name":"Den sovende kjempen",
+"line":"Du tok kneet hans for et trinn."
+},
+"wetlibrary":{
+"0":"Tørk én god side",
+"1":"Vad til hyllene lengst borte",
+"2":"Brenn de tørreste for varmens skyld",
+"name":"Det druknede biblioteket",
+"line":"Bøkene har svulmet opp av vannet."
+},
+"lostchild":{
+"0":"Følg det hjem",
+"1":"Gi det litt av ilden din",
+"2":"Rist på hodet",
+"name":"Barnet i trappen",
+"line":"Det sier ingenting og rekker frem en hånd."
+},
+"smalldoor":{
+"0":"Sett deg og spis",
+"1":"Ta imot det du får",
+"name":"Den lille døren",
+"line":"Bak den står et bord dekket til to."
+},
+"wetchest":{
+"0":"Bryt den opp",
+"1":"Arbeid sakte med den",
+"2":"La den være",
+"name":"Den oppsvulmede kisten",
+"line":"Treverket har lukket seg selv."
+},
+"leechbarrel":{
+"0":"La dem drikke litt",
+"1":"Velt den",
+"2":"Rull den ned trappen",
+"name":"Tønnen",
+"line":"Den summer og er varm å ta på."
+},
+"driftbottle":{
+"0":"Les det",
+"1":"Behold flasken",
+"2":"Skriv et svar",
+"name":"Flasken som driver",
+"line":"Det ligger et brev i den, og ikke noe navn."
+},
+"sunkenbell":{
+"0":"Dykk etter lykten inni",
+"1":"Ring én gang",
+"2":"Lytt fra bredden",
+"name":"Den sunkne klokken",
+"line":"Fisk svømmer inn og ut av den."
+},
+"mossbed":{
+"0":"Sov til du våkner",
+"1":"Hvil øynene",
+"2":"Se under den",
+"name":"Sengen av mose",
+"line":"Noen har sovet her lenge."
+},
+"swingingcage":{
+"0":"Vri om nøkkelen",
+"1":"Ta bare nøkkelen",
+"2":"Rekk inn vannet ditt",
+"name":"Buret som svinger",
+"line":"Nøkkelen står i låsen. Noe sitter med ryggen til deg."
+},
+"chainclerk":{
+"0":"Skriv under der han peker",
+"1":"Betal gebyret",
+"2":"Riv ut siden",
+"name":"Lenkenes skriver",
+"line":"Han skriver navnet ditt før du sier det."
+},
+"furnacemouth":{
+"0":"Kast inn et kort",
+"1":"Grip inn i kullene",
+"2":"Mat det med et minne",
+"name":"Ovnens gap",
+"line":"Det åpner seg når du kommer nær."
+},
+"crowcourt":{
+"0":"Sett deg i stolen",
+"1":"Erkjenn deg skyldig",
+"2":"Tal for en annen",
+"name":"Kråkenes domstol",
+"line":"Tolv kråker og én tom stol."
+},
+"mutebell":{
+"0":"Lån den stemmen din",
+"1":"Slå på den med neven",
+"2":"Heng byrden din på den",
+"3":"La den tie",
+"name":"Klokken uten kolv",
+"line":"Den vil gjerne bli hørt."
+},
+"chainbridge":{
+"0":"Løp",
+"1":"Kryp",
+"2":"Kutt den bak deg",
+"name":"Kjettingbroen",
+"line":"Den har flere hull enn kjetting."
+},
+"coinhammer":{
+"0":"Legg hånden inntil",
+"1":"Legg et kort under den",
+"2":"Smør leddene",
+"name":"Mynthammeren",
+"line":"Den preger fortsatt alt som legges under den."
+},
+"deadletters":{
+"0":"Ta det",
+"1":"Les en fremmeds",
+"2":"Varm hendene over dem",
+"name":"Kassen med døde brev",
+"line":"Ett av dem har håndskriften din."
+},
+"stocks":{
+"0":"La ham gå",
+"1":"Spør hvor han gjemte det",
+"2":"Ta støvlene hans",
+"name":"Tyven i gapestokken",
+"line":"Han smiler med alle sine fire tenner."
+},
+"loosestone":{
+"0":"Trekk den ut",
+"1":"Ta det du når",
+"name":"Den løse steinen",
+"line":"Noe bak den tygger allerede."
+},
+"sootchoir":{
+"0":"Syng med dem",
+"1":"Sett deg og lytt",
+"2":"Blås ut lysene deres",
+"name":"Sotkoret",
+"line":"De synger uten å åpne munnen."
+},
+"scales":{
+"0":"Legg et minne der",
+"1":"Legg et år der",
+"2":"Jevn den ut med hånden",
+"name":"Den tålmodige vekten",
+"line":"Den ene skålen er tom."
+},
+"humjar":{
+"0":"Ta den med deg",
+"1":"Knus den",
+"2":"Sett lokket på igjen",
+"name":"Den hviskende krukken",
+"line":"Den vet hva du vil høre."
+},
+"oilstore":{
+"0":"Fyll hver flaske",
+"1":"Gni den inn i staven",
+"2":"Tørk opp og selg fillene",
+"name":"Oljelageret",
+"line":"Hver hylle drypper."
+},
+"starcrumb":{
+"0":"Spis den",
+"1":"Pakk den inn og ta den med",
+"2":"Sov ved siden av den",
+"name":"En smule av en stjerne",
+"line":"Den har brent hull gjennom fire etasjer."
+},
+"moonbowl":{
+"0":"Drikk månen",
+"1":"Rør i den",
+"2":"Vask staven i den",
+"name":"Månen i en bolle",
+"line":"Det er ikke noe vindu over den."
+},
+"stoppedclock":{
+"0":"Ta den ned fra veggen",
+"1":"Trekk den opp",
+"2":"Vent ut timen",
+"name":"Klokken som stanset",
+"line":"Begge viserne peker på deg."
+},
+"glassgarden":{
+"0":"Plukk den gråtende blomsten",
+"1":"Gå sakte imellom",
+"2":"Sving staven",
+"name":"Glasshagen",
+"line":"Ingenting her har noen gang bøyd seg."
+},
+"smallking":{
+"0":"Åpne hånden hans",
+"1":"Bytt gaver med ham",
+"2":"Bukk og legg igjen et kort",
+"name":"Den lille kongen",
+"line":"Kronen er for stor for ham. Hånden er fortsatt lukket."
+},
+"thorncradle":{
+"0":"Løft ut reiret",
+"1":"Vugg den litt",
+"2":"Rist myntene løs",
+"name":"Vuggen av torner",
+"line":"Den vugger når ingen ser på."
+},
+"warmegg":{
+"0":"Ta et mindre",
+"1":"Len deg mot det",
+"2":"Bank på",
+"name":"Det varme egget",
+"line":"Det er like høyt som deg, og det drømmer."
+},
+"walleye":{
+"0":"Stirr tilbake",
+"1":"Spør hva det ser",
+"2":"Heng skjerfet ditt over det",
+"name":"Øyet i muren",
+"line":"Det har ikke blunket siden du kom inn."
+},
+"whatitsees":{
+"0":"Den som skyndte seg",
+"1":"Den som så seg tilbake",
+"2":"Den som slapp taket",
+"name":"Det det ser",
+"line":"Tre av deg, i tre trapper."
+},
+"followshadow":{
+"0":"Mat den",
+"1":"Snu deg og møt den",
+"2":"Gå fortere",
+"name":"Skyggen som følger etter",
+"line":"Det er ikke din. Din er her."
+},
+"lastlamplighter":{
+"0":"Hold hånden hans i ro",
+"1":"Ta fyrstikken",
+"2":"Ta vakten hans",
+"name":"Den siste lyktetenneren",
+"line":"Én fyrstikk igjen, og hender som skjelver."
+},
+"statueyard":{
+"0":"Bær ut en",
+"1":"Støv av en",
+"2":"Still deg blant dem",
+"name":"Statuenes gård",
+"line":"Den nyeste ser overrasket ut."
+},
+"blindwindow":{
+"0":"Lirk ut en bit",
+"1":"Vent til det går først",
+"2":"Trekk for gardinen",
+"name":"Vinduet uten utside",
+"line":"Noe i det hermer etter deg litt for sent."
+},
+"washstone":{
+"0":"Vask bort alt",
+"1":"Vask ett kort tynt",
+"name":"Vaskesteinen",
+"line":"Vannet renner oppover her."
+},
+"collector":{
+"0":"Betal det han sier",
+"1":"Krangle om hver linje",
+"2":"Tilby blod i stedet",
+"name":"Inkassatoren",
+"line":"Han har navnet ditt, og en liten veske."
+},
+"bonesetter":{
+"0":"Få det skikkelig gjort",
+"1":"La lærlingen øve seg",
+"2":"Hold lampen for dem",
+"name":"Beinlegen",
+"line":"Bordet er rent. Det er ikke gulvet."
+},
+"oldsong":{
+"0":"Lær den på nytt",
+"1":"Nynn med",
+"2":"Syng den på din egen måte",
+"name":"Den som kan sangen",
+"line":"Du har glemt andre vers."
+},
+"twodoors":{
+"0":"Den varme",
+"1":"Den kalde",
+"2":"Ingen av dem",
+"name":"To dører",
+"line":"Én er varm. Én er kald."
+},
+"needleseller":{
+"0":"Et brev nåler",
+"1":"Noe mot smerten",
+"2":"Træ dem for henne",
+"3":"Gå videre",
+"name":"Nåleselgersken",
+"line":"Alle nålene hennes peker samme vei."
+},
+"sleepersdream":{
+"0":"Stig inn",
+"1":"Stig over den",
+"2":"Vekk den sovende varsomt",
+"name":"Den sovendes drøm",
+"line":"Den har rent ut over gulvet."
+},
+"dreamshallow":{
+"0":"Gå dypere",
+"1":"Våkne",
+"name":"Til anklene",
+"line":"Myntene her er laget av kveld."
+},
+"dreamdeep":{
+"0":"Hold pusten",
+"1":"Våkne",
+"name":"Over hodet",
+"line":"Noen har spart på dette til deg."
+},
+"breathingstair":{
+"0":"Gå opp med åndedraget",
+"1":"Løp mellom åndedragene",
+"2":"Stikk et kort under det løse trinnet",
+"name":"Trappen som puster",
+"line":"Den hever og senker seg under deg."
+}
+},
+"twist":{
+"title":"Hvordan vil du klatre?",
+"line":"Velg én ting. Den gjelder hele klatringen.",
+"gift":{
+"name":"En gave"
+},
+"small":{
+"name":"Liten lykt"
+},
+"great":{
+"name":"Stor lykt"
+},
+"shaded":{
+"name":"Sot"
+},
+"thin":{
+"name":"Skjørt liv"
+},
+"bright":{
+"name":"Lys natt"
+},
+"mixed":{
+"name":"Fremmed hånd"
+},
+"cold":{
+"name":"Kalde ildsteder"
+},
+"strangers":{
+"name":"Fremmede"
+},
+"wide":{
+"name":"Stort utvalg"
+},
+"bargain":{
+"name":"Handelen"
+},
+"hurried":{
+"name":"I all hast"
+},
+"brittle":{
+"name":"Sprø natt"
+},
+"salve":{
+"name":"Langsom salve"
+},
+"sharp":{
+"name":"Kvesset"
+},
+"purse":{
+"name":"Full pung"
+},
+"twotops":{
+"name":"To på toppen"
+},
+"hotblood":{
+"name":"Hett blod"
+},
+"cellar":{
+"name":"Flaskekjelleren"
+},
+"market":{
+"name":"Markedsdag"
+},
+"pack":{
+"name":"Tung bør"
+},
+"thrifty":{
+"name":"Sparsom flamme"
+},
+"fullhands":{
+"name":"Fulle hender"
+},
+"shutdoors":{
+"name":"Stengte dører"
+},
+"rednight":{
+"name":"Rød natt"
+},
+"bluenight":{
+"name":"Blå natt"
+},
+"narrow":{
+"name":"Lite utvalg"
+},
+"fellows":{
+"name":"Reisefeller"
+},
+"shortwick":{
+"name":"Kort veke"
+},
+"wings":{
+"name":"Vinger"
+},
+"strongcompany":{
+"name":"Sterkt selskap"
+},
+"threes":{
+"name":"Tre av hver"
+},
+"hunt":{
+"name":"Minnejakt"
+},
+"treasures":{
+"name":"Bare skatter"
+},
+"drafted":{
+"name":"Håndplukket"
+},
+"heap":{
+"name":"Haugen"
+},
+"eggshell":{
+"name":"Eggeskall"
+},
+"endless":{
+"name":"Uten topp"
+}
+},
+"night":{
+"less":"En lettere natt",
+"more":"En hardere natt",
+"pick":"Hvilken natt",
+"name":"Natt {{n}}",
+"gentle":"Den mildeste klatringen.",
+"all":"Alt nettene før denne bringer, følger med.",
+"adds":{
+"hp":"Fiender har {{n}} % mer liv.",
+"elite":"Sterke fiender har ytterligere {{n}} % mer liv.",
+"boss":"Bossene har ytterligere {{n}} % mer liv.",
+"hit":"Fiender slår {{n}} hardere.",
+"weary":"Du leger en firedel mindre etter hver boss.",
+"shade":"Fra sjette etasje i hver del begynner kamper med en skyggeflamme.",
+"poor":"Du finner {{n}} % færre mynter.",
+"hard1":"Fiender kan et verre knep.",
+"hard2":"Sterke fiender kan et verre knep.",
+"hard3":"Bossene kan et verre knep.",
+"guard":"Fiender begynner med {{n}} vern.",
+"deepens":"Mørket blir dypere {{n}} turer tidligere.",
+"wrath":"Når en fiende faller, får de andre {{n}} kraft.",
+"cold":"Hvile leger {{n}} % mindre av livet ditt.",
+"gust":"Hver {{n}}. tur blåser en vind ut den siste flammen din.",
+"spill":"De røde og blå flammene i lykten brenner {{n}} % svakere.",
+"soot":"Når en skyggeflamme brenner med idet lykten blusser opp, leger hver fiende {{n}}.",
+"damp":"Du har {{n}} olje mindre i den første turen av en kamp.",
+"gloom":"Mot en boss begynner lykten din med {{n}} skyggeflammer."
+}
+},
+"foe":{
+"gnawer":"Gnager",
+"shellback":"Skallrygg",
+"ragwing":"Fillevinge",
+"mirejaw":"Myrkjeft",
+"briar":"Tornekratt",
+"veil":"Slør",
+"antlered":"Gevirbærer",
+"coil":"Kjettingkveil",
+"sleeper":"Gnager",
+"youngshell":"Skallrygg",
+"youngbox":"Jernkiste",
+"youngstoker":"Kald fyrbøter",
+"firemoth":"Rustmøll",
+"youngstag":"Gevirbærer",
+"youngjaw":"Myrkjeft",
+"brood":"Yngel",
+"pup":"Gnager",
+"flit":"Fillevinge",
+"nighteater":"Natten Slukeren",
+"nightbrood":"Natten Moren",
+"nightveil":"Natten Sløret",
+"leechling":"Lysigle",
+"snuffer":"Lysslukker",
+"coldeel":"Kald ål",
+"wickthief":"Veketyv",
+"siltcrab":"Slamkrabbe",
+"turnkey":"Slutter",
+"cagebird":"Burfugl",
+"chainhound":"Lenkehund",
+"rustmoth":"Rustmøll",
+"strongbox":"Jernkiste",
+"tallier":"Telleren",
+"hangsack":"Hengesekk",
+"sackling":"Sekkunge",
+"sootmonk":"Sotmunk",
+"smokechild":"Røykbarn",
+"stoker":"Kald fyrbøter",
+"giltrat":"Forgylt rotte",
+"warden":"Burvokter",
+"inmate":"Den i buret",
+"lefthand":"Venstre hånd",
+"righthand":"Høyre hånd",
+"chainloom":"Kjettingvev",
+"greatcage":"Det store buret",
+"houndmaster":"Kennelherren",
+"kennelhound":"Kennelhund",
+"coldfurnace":"Den kalde ovnen",
+"frostmote":"Frostfnugg",
+"redstork":"Rød stork",
+"windkite":"Vinddrage",
+"longeye":"Langøye",
+"roofbeast":"Takbeist",
+"emptyknight":"Tom ridder",
+"glassboar":"Glassvillsvin",
+"moonmoth":"Månemøll",
+"bellhusk":"Klokkeskall",
+"mourner":"Den sørgende",
+"fallenstar":"Fallen stjerne",
+"elderowl":"Gammel ugle",
+"middleowl":"Døsig ugle",
+"youngowl":"Ung ugle",
+"starclock":"Stjerneur",
+"blindmoon":"Den blinde månen",
+"duskkeeper":"Skumringens vokter",
+"dawnkeeper":"Daggryets vokter",
+"glassqueen":"Glassdronningen",
+"darklamp":"Mørk lyktetenner",
+"firstdark":"Det første mørket",
+"nightling":"Nattyngel",
+"ferryman":"Druknet fergemann"
+},
+"got":{
+"polish":"Kortet er pusset: {{name}}.",
+"coins_one":"{{count}} mynt",
+"coins_other":"{{count}} mynter",
+"vial":"Du fant en flaske: {{name}}",
+"cut":"{{name}} er ute av kortstokken din.",
+"losekeep":"Du mistet {{name}}."
+},
+"over":{
+"first":"Det første lyset er tent",
+"firstLine":"Men tårnet er mye høyere.",
+"second":"Høyere og lysere",
+"secondLine":"Nå velger du din egen vei opp. Og ett av kortene dine blir med.",
+"third":"Du kjenner veien",
+"thirdLine":"Natten venter helt på toppen.",
+"higher":"Gå høyere",
+"title":"Startskjerm",
+"again":"Klatre igjen",
+"won":"Den store lampen brenner",
+"wonLine":"Daggryet brer seg nedover tårnet.",
+"lost":"Lykten slukner",
+"lessonLost":"Veien opp er fortsatt åpen. Prøv en gang til.",
+"fourthLost":"Hele tårnet venter.",
+"by":"{{foe}} felte deg: {{n}} skade, {{held}} avverget.",
+"floors":"Etasjer klatret: {{n}}",
+"light":"Største oppbluss: {{n}}",
+"top":"Nådde toppen",
+"life":"Liv igjen: {{n}}",
+"quick_one":"På {{count}} tur",
+"quick_other":"På {{count}} turer",
+"newBest":"Din beste klatring hittil!",
+"toBest":"{{n}} poeng igjen til rekorden din.",
+"sparks":"Glør båret opp: {{n}}",
+"deeds":"Nye bragder",
+"end":{
+"wick":"Wick henger den gamle lykten på kroken sin. I natt er det lys i hver eneste gate der nede.",
+"mora":"Møllene letter alle på én gang, og for første gang flyr de mot morgenen.",
+"tobin":"Tobin slår ett slag på den store klokken. Langt der nede svarer den ene klokken etter den andre.",
+"isolde":"Isolde puster på det nye glasset i lampen, og solen faller gjennom i alle farger."
+}
+},
+"day":{
+"title":"Dagens tårn",
+"once":"Ett forsøk om dagen",
+"of":"Begynt {{day}}",
+"climb":"Klatre i dag",
+"done":"I dag nådde du {{score}} poeng.",
+"yesterday":"Øverst i går: {{name}}, {{score}}"
+},
+"week":{
+"none":"Ingen har klatret denne uken ennå. Du kan bli den første.",
+"title":"Denne uken",
+"fresh":"Begynner på nytt hver mandag",
+"together_one":"Sammen har dere klatret {{count}} etasje denne uken.",
+"together_other":"Sammen har dere klatret {{count}} etasjer denne uken."
+},
+"records":{
+"title":"Dine klatringer",
+"best":"Rekord",
+"last":"De siste poengene dine, også fra dagens tårn.",
+"runs":"Klatringer",
+"wins":"Nådde toppen",
+"more":"Navn og rekorder",
+"nameless":"Ikke vis navnet mitt på rangeringene",
+"clear":"Slett rekordene mine",
+"clearSure":"Trykk igjen for å slette alle, også klatringen du er i gang med"
+},
+"menu":{
+"title":"Meny",
+"music":"Musikk",
+"sure":"Spør før en tur med spillbare kort avsluttes",
+"fast":"Alt går raskere",
+"leave":"Gå til startskjermen",
+"give":"Gi opp denne klatringen",
+"giveLine":"Klatringen slutter her. Poengene dine så langt blir lagret.",
+"giveLesson":"Klatringen slutter her. Ingenting går tapt.",
+"giveUp":"Gi opp"
+},
+"help":{
+"title":"Slik virker det",
+"embers":"Den som en rød oppblussing etterlater med {{n}} liv eller mindre, brenner ut.",
+"lantern":"Hvert kort du spiller, tenner en flamme i sin farge. Når alle plassene er tent, blusser lykten opp: Rødt brenner alle fiender, blått verner deg, gull trekker kort og gir olje. Jo lengre rekke av samme farge, jo sterkere, opptil fem."
+},
+"act":{
+"1":"De druknede etasjene",
+"2":"De hengende burene",
+"3":"Den åpne kronen",
+"4":"Inne i natten",
+"floor":"{{name}} · etasje {{n}}",
+"n":"Del {{n}}"
+},
+"hero":{
+"wick":{
+"name":"Wick",
+"line":"Lyktetenneren. Samler flammer av samme farge til ett stort bluss."
+},
+"mora":{
+"name":"Mora",
+"line":"Møllvokteren. Holder et lite lys brennende, og ved det biter møllene hennes."
+},
+"tobin":{
+"name":"Tobin",
+"line":"Klokkeren. Henger opp klokker nå og lar alle falle i samme øyeblikk."
+},
+"isolde":{
+"name":"Isolde",
+"line":"Glassblåser. Skallet hennes av glass blir værende og skjærer den som bryter det. Kanskje bryter hun det selv først."
+}
+},
+"say":{
+"plus":"{{n}} (+{{a}} per {{what}})",
+"per":"{{a}} per {{what}}",
+"if":"Hvis {{if}}: {{do}}",
+"ifAlso":"Dessuten, hvis {{if}}: {{do}}",
+"repeated":"{{n}} ganger: {{do}}",
+"else":"Hvis ikke: {{do}}",
+"when":"Bare hvis {{if}}.",
+"on":"{{on}}: {{do}}",
+"every":"{{on}}, hver {{n}}. gang: {{do}}",
+"onceTurn":"{{on}}, én gang per tur: {{do}}",
+"always":"Hele kampen. {{do}}",
+"held":"På hånden når turen slutter: {{do}}",
+"next":"Neste tur: {{do}}",
+"toll_one":"Om {{count}} tur slår klokken: {{do}}",
+"toll_other":"Om {{count}} turer slår klokken: {{do}}",
+"all":"alle",
+"onceFight":"{{on}}, én gang per kamp: {{do}}",
+"uses_one":"{{on}}, bare {{count}} gang: {{do}}",
+"uses_other":"{{on}}, bare {{count}} ganger: {{do}}",
+"onIf":"{{on}}, hvis {{if}}",
+"each":"Per {{what}}: {{do}}"
+},
+"count":{
+"r":"rød flamme",
+"s":"blå flamme",
+"a":"gyllen flamme",
+"p":"hvit flamme",
+"k":"skyggeflamme",
+"lit":"tent flamme",
+"room":"ledig plass i lykten",
+"hand":"kort på hånden",
+"draw":"kort i trekkbunken",
+"spent":"brukt kort",
+"burnt":"brent kort",
+"x":"brukt olje",
+"wound":"sår på fienden",
+"dim":"tur fienden er svekket",
+"smoulder":"ulming på fienden",
+"guard":"vern",
+"might":"kraft",
+"oil":"olje igjen",
+"shone":"oppbluss denne turen",
+"blazes":"oppbluss denne kampen",
+"played":"kort spilt før det denne turen",
+"red":"rødt kort spilt denne turen",
+"blue":"blått kort spilt denne turen",
+"gold":"gyllent kort spilt denne turen",
+"foes":"fiende som står",
+"hurt":"gang du har mistet liv denne kampen",
+"gone":"10 liv du mangler",
+"turn":"tur i denne kampen",
+"deck":"kort i kortstokken din",
+"moths":"møll",
+"glass":"glass",
+"tolls":"hengende klokke",
+"keeps":"minne"
+},
+"cond":{
+"joined":"{{n}} flammer av samme farge brenner side om side",
+"last":"den siste flammen brenner i {{color}}",
+"will":"fienden er i ferd med å slå",
+"half":"du har høyst halvparten av livet ditt",
+"atleast":"{{what}}: {{n}} eller mer",
+"below":"{{what}}: under {{n}}",
+"none":"{{what}}: ingen",
+"blazed":"lykten har blusset opp denne turen",
+"few":{
+"r":"færre enn {{n}} røde flammer brenner",
+"s":"færre enn {{n}} blå flammer brenner",
+"a":"færre enn {{n}} gylne flammer brenner",
+"p":"færre enn {{n}} hvite flammer brenner",
+"k":"færre enn {{n}} skyggeflammer brenner",
+"lit":"færre enn {{n}} flammer brenner",
+"hand":"du har færre enn {{n}} kort på hånden",
+"draw":"trekkbunken har færre enn {{n}} kort",
+"spent":"du har færre enn {{n}} brukte kort",
+"burnt":"færre enn {{n}} kort er brent",
+"wound":"fienden har færre enn {{n}} sår",
+"dim":"fienden er svekket i færre enn {{n}} turer",
+"smoulder":"fienden ulmer for mindre enn {{n}}",
+"guard":"du har mindre enn {{n}} vern",
+"might":"du har mindre enn {{n}} kraft",
+"oil":"du har mindre enn {{n}} olje igjen",
+"shone":"lykten har blusset opp færre enn {{n}} ganger denne turen",
+"blazes":"lykten har blusset opp færre enn {{n}} ganger denne kampen",
+"played":"du har spilt færre enn {{n}} kort før det denne turen",
+"red":"du har spilt færre enn {{n}} røde kort denne turen",
+"blue":"du har spilt færre enn {{n}} blå kort denne turen",
+"gold":"du har spilt færre enn {{n}} gylne kort denne turen",
+"foes":"bare én fiende står",
+"hurt":"du har mistet liv færre enn {{n}} ganger denne kampen",
+"turn":"tur {{n}} ikke har begynt",
+"deck":"kortstokken din har færre enn {{n}} kort",
+"moths":"du har færre enn {{n}} møll",
+"glass":"du har mindre enn {{n}} glass",
+"tolls":"færre enn {{n}} klokker henger"
+},
+"no":{
+"r":"ingen rød flamme brenner",
+"s":"ingen blå flamme brenner",
+"a":"ingen gyllen flamme brenner",
+"p":"ingen hvit flamme brenner",
+"k":"ingen skyggeflamme brenner",
+"lit":"ingen flamme brenner",
+"hand":"hånden din er tom",
+"draw":"trekkbunken er tom",
+"spent":"du ikke har noen brukte kort",
+"burnt":"ingen kort er brent",
+"wound":"fienden ikke har noe sår",
+"dim":"fienden ikke er svekket",
+"smoulder":"fienden ikke ulmer",
+"guard":"du ikke har noe vern",
+"might":"du ikke har noen kraft",
+"oil":"du ikke har mer olje",
+"shone":"lykten ikke har blusset opp denne turen",
+"blazes":"lykten ikke har blusset opp denne kampen",
+"played":"det er det første kortet denne turen",
+"red":"du ikke har spilt et rødt kort denne turen",
+"blue":"du ikke har spilt et blått kort denne turen",
+"gold":"du ikke har spilt et gyllent kort denne turen",
+"foes":"ingen fiende står",
+"hurt":"du ikke har mistet liv denne kampen",
+"turn":"kampen ikke har begynt",
+"deck":"kortstokken din er tom",
+"moths":"du ikke har noen møll",
+"glass":"du ikke har noe glass",
+"tolls":"ingen klokke henger"
+},
+"at":{
+"r":"minst {{count}} røde flammer brenner",
+"s":"minst {{count}} blå flammer brenner",
+"a":"minst {{count}} gylne flammer brenner",
+"p":"minst {{count}} hvite flammer brenner",
+"k":"minst {{count}} skyggeflammer brenner",
+"lit":"minst {{count}} flammer brenner",
+"hand":"du fortsatt har minst {{count}} kort på hånden",
+"draw":"trekkbunken har minst {{count}} kort",
+"spent":"du har minst {{count}} brukte kort",
+"burnt":"minst {{count}} kort er brent",
+"wound":"fienden har minst {{count}} sår",
+"dim":"fienden er svekket i minst {{count}} turer",
+"smoulder":"fienden ulmer for minst {{count}}",
+"guard":"du har minst {{count}} vern",
+"might":"du har minst {{count}} kraft",
+"oil":"du har minst {{count}} olje igjen",
+"shone":"lykten har blusset opp minst {{count}} ganger denne turen",
+"blazes":"lykten har blusset opp minst {{count}} ganger denne kampen",
+"played":"du har spilt minst {{count}} kort før det denne turen",
+"red":"du har spilt minst {{count}} røde kort denne turen",
+"blue":"du har spilt minst {{count}} blå kort denne turen",
+"gold":"du har spilt minst {{count}} gylne kort denne turen",
+"foes":"minst {{count}} fiender står",
+"hurt":"du har mistet liv minst {{count}} ganger denne kampen",
+"turn":"det er tur {{count}} eller senere",
+"deck":"kortstokken din har minst {{count}} kort",
+"moths":"du har minst {{count}} møll",
+"glass":"du har minst {{count}} glass",
+"tolls":"minst {{count}} klokker henger"
+},
+"one":{
+"r":"en rød flamme brenner",
+"s":"en blå flamme brenner",
+"a":"en gyllen flamme brenner",
+"p":"en hvit flamme brenner",
+"k":"en skyggeflamme brenner",
+"lit":"en flamme brenner",
+"hand":"du fortsatt har et kort på hånden",
+"draw":"trekkbunken har et kort",
+"spent":"du har et brukt kort",
+"burnt":"et kort er brent",
+"wound":"fienden har et sår",
+"dim":"fienden er svekket",
+"smoulder":"fienden ulmer",
+"guard":"du har vern",
+"might":"du har kraft",
+"oil":"du har olje igjen",
+"shone":"lykten har blusset opp denne turen",
+"blazes":"lykten har blusset opp denne kampen",
+"played":"du har spilt et kort før det denne turen",
+"red":"du har spilt et rødt kort denne turen",
+"blue":"du har spilt et blått kort denne turen",
+"gold":"du har spilt et gyllent kort denne turen",
+"foes":"en fiende står",
+"hurt":"du har mistet liv denne kampen",
+"turn":"kampen har begynt",
+"deck":"kortstokken din har et kort",
+"moths":"du har en møll",
+"glass":"du har glass",
+"tolls":"en klokke henger"
+}
+},
+"on":{
+"fight":"Når en kamp begynner",
+"turn":"Når turen din begynner",
+"end":"Når turen din slutter",
+"play":"Når du spiller et kort",
+"play_r":"Når du spiller et rødt kort",
+"play_s":"Når du spiller et blått kort",
+"play_a":"Når du spiller et gyllent kort",
+"shine":"Når lykten blusser opp",
+"whole":"Når fire eller flere forente flammer blusser opp",
+"hurt":"Når du mister liv",
+"held":"Når du avverger et helt slag",
+"kill":"Når en fiende faller",
+"burnt":"Når et kort brenner opp",
+"shuffle":"Når de brukte kortene dine stokkes",
+"wounded":"Når du sårer en fiende",
+"guarded":"Når du får vern",
+"drink":"Når du bruker en flaske",
+"ring":"Når en klokke slår",
+"shattered":"Når glasset ditt knuses",
+"won":"Når kampen er vunnet",
+"shine_r":"Når rødt blusser opp",
+"shine_s":"Når blått blusser opp",
+"shine_a":"Når gull blusser opp",
+"take":"Når du tar det",
+"floor":"I hver etasje",
+"rest":"Når du kommer til et hvilested",
+"shop":"Når du kommer til en bu",
+"event":"Når du støter på noe underlig",
+"chest":"Når du åpner en kiste",
+"polish":"Når du pusser et kort",
+"card":"Når et kort legges i kortstokken din",
+"boss":"Når en boss faller"
+},
+"climb":{
+"tower":"Hele tårnet",
+"full":"Det korte tårnet"
+},
+"own":{
+"title":"Min egen vei",
+"line":"Still inn klatringen som du vil. Den teller ikke på rangeringene.",
+"seed":"Tårnets nummer",
+"any":"hvilket som helst",
+"go":"Min egen vei: etasje {{floor}} av {{all}}"
+},
+"more":{
+"oil_one":"{{count}} olje til hver tur.",
+"oil_other":"{{count}} olje til hver tur.",
+"oilLess":"{{n}} olje mindre hver tur.",
+"hand_one":"{{count}} kort til hver tur.",
+"hand_other":"{{count}} kort til hver tur.",
+"handLess_one":"{{count}} kort færre hver tur.",
+"handLess_other":"{{count}} kort færre hver tur.",
+"first_one":"{{count}} kort til i den første turen av en kamp.",
+"first_other":"{{count}} kort til i den første turen av en kamp.",
+"size":"Lykten har plass til {{n}} til.",
+"sizeLess":"Lykten har plass til {{n}} færre.",
+"long":"To eller flere forente flammer i {{color}} brenner som om de var én til.",
+"long3":"Tre forente flammer brenner som fire.",
+"blaze":"De røde og blå flammene i lykten brenner {{n}} % sterkere.",
+"blazeLess":"De røde og blå flammene i lykten brenner {{n}} % svakere.",
+"blazeOf":"Når lykten blusser opp, brenner {{color}} {{n}} % sterkere.",
+"blazeOfLess":"Når lykten blusser opp, brenner {{color}} {{n}} % svakere.",
+"offer_one":"{{count}} ekstra kort å velge mellom etter en kamp.",
+"offer_other":"{{count}} ekstra kort å velge mellom etter en kamp.",
+"offerLess_one":"{{count}} kort færre å velge mellom etter en kamp.",
+"offerLess_other":"{{count}} kort færre å velge mellom etter en kamp.",
+"vials_one":"Plass til {{count}} flaske til.",
+"vials_other":"Plass til {{count}} flasker til.",
+"vialsLess":"Plass til {{n}} flaske mindre.",
+"price":"Buene er {{n}} % dyrere.",
+"priceLess":"Buene er {{n}} % billigere.",
+"rest":"Hvile leger {{n}} % mer av det fulle livet ditt.",
+"restLess":"Hvile leger {{n}} % mindre av det fulle livet ditt.",
+"coins":"Du finner {{n}} % flere mynter.",
+"coinsLess":"Du finner {{n}} % færre mynter.",
+"keepguard":"Opptil {{n}} vern blir værende når turen din begynner.",
+"keepoil":"Olje du ikke bruker, blir værende.",
+"keephand":"Kort du ikke spiller, blir på hånden.",
+"glassmost":"Du kan bære {{n}} mer glass.",
+"nodraw":"Du kan ikke trekke kort i løpet av turen din.",
+"norest":"Du kan ikke velge «Hvil» på et hvilested.",
+"noshop":"Buene er stengt for deg.",
+"nopolish":"Du kan ikke pusse kort på et hvilested.",
+"nocoins":"Du finner ikke flere mynter.",
+"noheal":"Du kan ikke leges.",
+"foehp":"Fiender har {{n}} % mer liv.",
+"foehpLess":"Fiender har {{n}} % mindre liv.",
+"foemight":"Fiender slår {{n}} hardere.",
+"foemightLess":"Fiender slår {{n}} mykere.",
+"revive":"Én gang, når du ville falt, reiser du deg med {{n}} % av livet ditt.",
+"shade":"Hver kamp begynner med en skyggeflamme.",
+"cold":"Det finnes ingen hvile. I stedet ligger det et minne der.",
+"strangers":"Du får tilbud om kort fra alle helter.",
+"glassmostLess":"Du kan bære {{n}} mindre glass.",
+"two":"To bosser venter på toppen.",
+"wings":"Du kan gå til et hvilket som helst sted i neste etasje.",
+"strong":"Fra sjette etasje i hver del er halvparten av kampene mot sterke fiender.",
+"threefold":"Hvert kort du velger, får du tre av.",
+"hunt":"Vanlige kamper gir et minne i stedet for kort.",
+"rares":"Etter kamper får du bare tilbud om sjeldne kort.",
+"endless":"Tårnet tar aldri slutt. De tre delene kommer igjen og igjen, og hver gang er alle fiender sterkere."
+},
+"way":{
+"nothing":"Ingenting skjer.",
+"hp":"Mist {{n}} liv.",
+"heal":"Leg {{n}}.",
+"healall":"Leg hele livet ditt.",
+"healpart":"Leg {{n}} % av det fulle livet ditt.",
+"most":"Det fulle livet ditt øker med {{n}}.",
+"mostLess":"Det fulle livet ditt synker med {{n}}.",
+"mostpart":"Det fulle livet ditt synker til {{n}} %.",
+"coins_one":"Få {{count}} mynt.",
+"coins_other":"Få {{count}} mynter.",
+"pay_one":"Betal {{count}} mynt.",
+"pay_other":"Betal {{count}} mynter.",
+"vials_one":"Få {{count}} flaske.",
+"vials_other":"Få {{count}} flasker.",
+"named":"Du får: {{name}}.",
+"polish_one":"{{count}} tilfeldig kort blir pusset.",
+"polish_other":"{{count}} tilfeldige kort blir pusset.",
+"polishall":"Alle kortene dine blir pusset.",
+"swap_one":"{{count}} av de første kortene dine blir til et annet.",
+"swap_other":"{{count}} av de første kortene dine blir til andre.",
+"rare":"Velg ett av tre sjeldne kort.",
+"cards":"Velg ett av tre kort.",
+"cards2":"Velg ett av tre uvanlige kort.",
+"anycards":"Velg ett av tre kort som ikke er noens.",
+"card":"{{name}} legges i kortstokken din.",
+"keep":"Velg ett av tre minner.",
+"keepBoss":"Velg ett av tre minner fra en boss.",
+"gain_one":"Få {{count}} tilfeldig minne.",
+"gain_other":"Få {{count}} tilfeldige minner.",
+"gainBoss":"Få et tilfeldig minne fra en boss.",
+"losekeep":"Mist et tilfeldig minne.",
+"cut_one":"Fjern {{count}} kort fra kortstokken din.",
+"cut_other":"Fjern {{count}} kort fra kortstokken din.",
+"choosePolish_one":"Velg {{count}} kort å pusse.",
+"choosePolish_other":"Velg {{count}} kort å pusse.",
+"copy_one":"Kopier {{count}} kort i kortstokken din.",
+"copy_other":"Kopier {{count}} kort i kortstokken din.",
+"change_one":"Bytt {{count}} kort i kortstokken din mot et annet.",
+"change_other":"Bytt {{count}} kort i kortstokken din mot andre.",
+"cutburdens":"Alle byrder forsvinner fra kortstokken din.",
+"fight":"Kamp: {{names}}.",
+"odds":"{{n}} av 100: {{do}}",
+"oddsElse":"Ellers: {{do}}",
+"embers_one":"Neste kamp begynner med {{count}} hvit flamme.",
+"embers_other":"Neste kamp begynner med {{count}} hvite flammer.",
+"go":"Se hva som kommer.",
+"needCoins":"Krever {{n}} mynter.",
+"needHp":"Krever {{n}} liv.",
+"needKeeps":"Krever et minne.",
+"needBurdens":"Krever en byrde.",
+"needVials":"Krever en flaske.",
+"cardMany":"{{n}} × {{name}} legges i kortstokken din.",
+"draft_one":"Kortstokken din er tom: Velg ett av tre kort, {{count}} gang.",
+"draft_other":"Kortstokken din er tom: Velg ett av tre kort, {{count}} ganger.",
+"heap_one":"Kortstokken din er {{count}} tilfeldig kort.",
+"heap_other":"Kortstokken din er {{count}} tilfeldige kort."
+},
+"trait":{
+"rage":"Hver gang lykten blusser opp, får det {{n}} kraft.",
+"idle":"Slutter turen din uten at lykten har blusset opp, får det {{n}} kraft.",
+"hide":"Det mister høyst {{n}} liv i løpet av en av turene dine.",
+"shy":"Ingen slag tar mer enn {{n}} fra det.",
+"shell":"Vernet forsvinner ikke når turen dets begynner.",
+"split":"Når det faller, kommer det ut to mindre.",
+"wrath":"Når en annen fiende faller, får det {{n}} kraft.",
+"last":"Det gjør noe idet det faller: {{do}}",
+"flameeater":"Når {{color}} blusser opp, leger det {{n}} for hver flamme.",
+"count":"Hver gang du har spilt {{n}} kort: {{do}}"
+},
+"ask":{
+"burn_one":"Velg {{count}} kort å brenne",
+"burn_other":"Velg {{count}} kort å brenne",
+"throw_one":"Velg {{count}} kort å kaste",
+"throw_other":"Velg {{count}} kort å kaste",
+"shape":"Velg et kort å pusse for denne kampen",
+"hand_one":"Ta {{count}} kort opp på hånden",
+"hand_other":"Ta {{count}} kort opp på hånden",
+"top_one":"Legg {{count}} kort øverst i trekkbunken",
+"top_other":"Legg {{count}} kort øverst i trekkbunken",
+"copy_one":"Kopier {{count}} kort til hånden",
+"copy_other":"Kopier {{count}} kort til hånden",
+"do":"Dette"
+},
+"spark":{
+"have":"Glør: {{n}} av 3"
+},
+"deed":{
+"up-wick":{
+"name":"Lyktetennerens vei",
+"text":"Nå toppen av hele tårnet med Wick."
+},
+"up-mora":{
+"name":"Møllvokterens vei",
+"text":"Nå toppen av hele tårnet med Mora."
+},
+"up-tobin":{
+"name":"Klokkens vei",
+"text":"Nå toppen av hele tårnet med Tobin."
+},
+"up-isolde":{
+"name":"Glassets vei",
+"text":"Nå toppen av hele tårnet med Isolde."
+},
+"short-top":{
+"name":"Den korte trappen",
+"text":"Nå toppen av det korte tårnet."
+},
+"first-dark":{
+"name":"Lys ved roten",
+"text":"Bær alle tre glørne opp og gjør slutt på Det første mørket."
+},
+"night-5":{
+"name":"Fem netter",
+"text":"Nå toppen av hele tårnet på natt 5 eller hardere."
+},
+"night-10":{
+"name":"Ti netter",
+"text":"Nå toppen av hele tårnet på natt 10 eller hardere."
+},
+"night-15":{
+"name":"Femten netter",
+"text":"Nå toppen av hele tårnet på natt 15 eller hardere."
+},
+"night-21":{
+"name":"Den aller lengste natten",
+"text":"Nå toppen av hele tårnet på natt 21."
+},
+"boss-1":{
+"name":"Opp av vannet",
+"text":"Slå bossen i den første delen."
+},
+"boss-2":{
+"name":"Ut av lenkene",
+"text":"Slå bossen i den andre delen."
+},
+"boss-3":{
+"name":"Over skyene",
+"text":"Slå bossen i den tredje delen."
+},
+"clean-elite":{
+"name":"Ikke en skramme",
+"text":"Slå en sterk fiende uten å miste liv."
+},
+"clean-boss":{
+"name":"Urørt",
+"text":"Slå en boss uten å miste liv."
+},
+"one-turn":{
+"name":"I ett åndedrag",
+"text":"Vinn en kamp i den første turen din."
+},
+"boss-quick":{
+"name":"Før det våknet",
+"text":"Slå en boss på høyst 4 turer."
+},
+"long-fight":{
+"name":"Den lengste pusten",
+"text":"Vinn en kamp som varte i 15 turer."
+},
+"last-life":{
+"name":"På hengende håret",
+"text":"Vinn en kamp med høyst 3 liv igjen."
+},
+"light-150":{
+"name":"Synlig fra dalen",
+"text":"La lykten blusse opp med 150 på én gang."
+},
+"light-400":{
+"name":"En sol til",
+"text":"La lykten blusse opp med 400 på én gang."
+},
+"three-blazes":{
+"name":"Tre på rad",
+"text":"La lykten blusse opp 3 ganger i én tur."
+},
+"blow-100":{
+"name":"Tung hånd",
+"text":"Ta 100 liv fra en fiende med ett trekk."
+},
+"blow-250":{
+"name":"Ingenting står igjen",
+"text":"Ta 250 liv fra en fiende med ett trekk."
+},
+"guard-100":{
+"name":"Muren",
+"text":"Ha 100 vern på én gang."
+},
+"might-15":{
+"name":"Sterk som en okse",
+"text":"Ha 15 kraft i en kamp."
+},
+"thorns-12":{
+"name":"Ikke rør",
+"text":"Ha 12 torner i en kamp."
+},
+"played-15":{
+"name":"Kvikke fingre",
+"text":"Spill 15 kort i én tur."
+},
+"hand-10":{
+"name":"Hendene fulle",
+"text":"Ha 9 kort på hånden på én gang."
+},
+"burnt-12":{
+"name":"Brenn alt",
+"text":"Brenn 12 kort i én kamp."
+},
+"lit-6":{
+"name":"En lengre veke",
+"text":"Ha som Wick 6 flammer tent på én gang."
+},
+"moths-40":{
+"name":"Svermen",
+"text":"Ha 40 møll rundt lyset."
+},
+"tolls-5":{
+"name":"Klokkespill",
+"text":"Ha 5 klokker hengende på én gang."
+},
+"glass-30":{
+"name":"Glasshuset",
+"text":"Stå bak 30 glass."
+},
+"smoulder-50":{
+"name":"Ulmebrann",
+"text":"La en fiende ulme for 50."
+},
+"wound-30":{
+"name":"Hullete som en sil",
+"text":"Gi en fiende 30 sår."
+},
+"small-deck":{
+"name":"En tynn bylt",
+"text":"Nå en topp med høyst 15 kort."
+},
+"big-deck":{
+"name":"Alt jeg eier",
+"text":"Nå en topp med minst 40 kort."
+},
+"all-polished":{
+"name":"Plettfri",
+"text":"Nå en topp med alle kort pusset."
+},
+"no-rare":{
+"name":"Enkle ting",
+"text":"Nå toppen av hele tårnet uten et sjeldent kort."
+},
+"burdens-4":{
+"name":"Under byrden",
+"text":"Nå en topp med 4 byrder i kortstokken din."
+},
+"full-life":{
+"name":"Frisk som morgenen",
+"text":"Nå en topp med hele livet i behold."
+},
+"quick-top":{
+"name":"Opp i ett strekk",
+"text":"Nå toppen av hele tårnet på høyst 60 turer."
+},
+"coins-600":{
+"name":"Tunge lommer",
+"text":"Bær 600 mynter."
+},
+"keeps-20":{
+"name":"Hver krok full",
+"text":"Bær 20 minner."
+},
+"runs-10":{
+"name":"Igjen",
+"text":"Fullfør 10 klatringer."
+},
+"runs-100":{
+"name":"Og igjen",
+"text":"Fullfør 100 klatringer."
+},
+"days-7":{
+"name":"Hver kveld",
+"text":"Klatre i dagens tårn 7 dager på rad."
+},
+"found-250":{
+"name":"Et nysgjerrig øye",
+"text":"Møt 250 ulike ting i tårnet."
+},
+"found-600":{
+"name":"Ingenting skjult",
+"text":"Møt 600 ulike ting i tårnet."
+},
+"keeps-few":{
+"name":"Tomme knagger",
+"text":"Nå toppen av hele tårnet med høyst 4 minner."
+},
+"coins-none":{
+"name":"Ingenting til fergemannen",
+"text":"Nå toppen med høyst 5 mynter."
+},
+"unpolished":{
+"name":"Som de kom",
+"text":"Nå toppen uten et pusset kort."
+},
+"no-red":{
+"name":"Ingen rød flamme",
+"text":"Nå toppen uten et eneste rødt kort."
+},
+"rares-8":{
+"name":"En hånd full av under",
+"text":"Nå toppen med 8 sjeldne kort."
+},
+"fell-3":{
+"name":"Alle på én gang",
+"text":"Fell 3 fiender med ett trekk."
+},
+"oil-8":{
+"name":"Breddfull",
+"text":"Ha 8 olje på én gang."
+},
+"dim-8":{
+"name":"Knapt en skygge",
+"text":"Legg 8 svekkelse på én fiende."
+},
+"vials-4":{
+"name":"Klirring",
+"text":"Bær 4 flasker på én gang."
+},
+"most-100":{
+"name":"Tykk av voks",
+"text":"Ha et fullt liv på 100."
+}
+},
+"book":{
+"title":"Boken",
+"of":"{{n}} av {{all}}",
+"any":"Alles",
+"burden":"Byrder og mer",
+"did":"Gjort",
+"again":"Klatre denne igjen",
+"tabs":{
+"cards":"Kort",
+"keeps":"Minner",
+"vials":"Flasker",
+"foes":"Fiender",
+"deeds":"Bragder",
+"past":"Tidligere klatringer"
+},
+"none":{
+"cards":"Du har ikke møtt noen av disse ennå.",
+"keeps":"Du har ikke funnet noe minne ennå.",
+"vials":"Du har ikke funnet noen flaske ennå.",
+"foes":"Du har ikke møtt noen fiende ennå.",
+"past":"Ingen klatring ligger bak deg ennå."
+},
+"life":"{{n}} liv."
+}
 }

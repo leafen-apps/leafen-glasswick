@@ -4,6 +4,7 @@ export function openFlat(canvas) {
   const pen = canvas.getContext("2d");
   const css = ([r, g, b], a = 1) => `rgba(${Math.round(r * 255)},${Math.round(g * 255)},${Math.round(b * 255)},${a})`;
   const glow = (x, y, r, color, a) => {
+    if (!(r > 0) || !Number.isFinite(x + y + r)) return;
     const light = pen.createRadialGradient(x, y, 0, x, y, r);
     light.addColorStop(0, css(color, a)); light.addColorStop(1, css(color, 0));
     pen.fillStyle = light; pen.fillRect(x - r, y - r, r * 2, r * 2);

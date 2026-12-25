@@ -1,476 +1,2795 @@
 {
-  "name": "Glasswick",
-  "tagline": "Işığı yutan kuleye tırman.",
-  "title": {
-    "climb": "Tırman",
-    "go": "Tırmanmayı sürdür",
-    "where": "Kat {{floor}}/{{all}} · {{hp}} can",
-    "skip": "Böyle oyunlar oynadım"
-  },
-  "sound": "Ses",
-  "close": "Kapat",
-  "back": "Geri",
-  "end": "Turu bitir",
-  "endSure": "Bitirmek için yine bas",
-  "you": "Sen",
-  "nameless": "Biri",
-  "cut": "Sunucuya ulaşılamıyor. Yeniden deneniyor.",
-  "waiting": "Sunucu bekleniyor.",
-  "lost_one": "Burada yapılan {{count}} hamle geri alındı: başka yerde oynamaya devam ettin.",
-  "lost_other": "Burada yapılan {{count}} hamle geri alındı: başka yerde oynamaya devam ettin.",
-  "changed": "Kule değişti. Tırmanışın {{score}} puanla sona erdi.",
-  "elsewhere": {
-    "title": "Başka bir yerde oynuyorsun",
-    "line": "Bu tırmanış başka bir ekranda açık.",
-    "here": "Burada oyna"
-  },
-  "rekindled": "Fener yeniden tutuşuyor. Canının yarısıyla ayağa kalkıyorsun.",
-  "floor": {
-    "of": "{{n}}/{{all}}"
-  },
-  "color": {
-    "r": "kırmızı",
-    "s": "mavi",
-    "a": "altın",
-    "p": "beyaz"
-  },
-  "press": "Oynamak için yukarı sürükle ya da yine bas.",
-  "lamp": {
-    "r": "Kırmızı alevler: tüm düşmanlara {{n}} hasar.",
-    "rWhole": "Tam harlama onları zayıflatır: dörtte bir daha hafif vururlar.",
-    "s": "Mavi alevler: {{n}} kalkan.",
-    "sWhole": "Tam harlama tüm düşmanlara 22 hasar da verir.",
-    "a": "Altın alevler: {{n}} kart daha.",
-    "aWhole": "Tam harlama fazladan yağ da getirir."
-  },
-  "oil_one": "{{count}} yağ",
-  "oil_other": "{{count}} yağ",
-  "pot": "Yağ",
-  "pile": {
-    "draw": "Çekilecek kartlar",
-    "spent": "Kullanılan kartlar"
-  },
-  "deck": {
-    "title_one": "Desten · {{count}} kart",
-    "title_other": "Desten · {{count}} kart",
-    "see_one": "Desteni gör ({{count}} kart)",
-    "see_other": "Desteni gör ({{count}} kart)",
-    "line": "Okumak için bir karta dokun."
-  },
-  "hint": {
-    "drag": "Bir kartı canavara sürükle.",
-    "guard": "{{n}} hasar vurmak üzere. Mavi kartlar korur.",
-    "lantern": "Oynadığın her kart bir alev olur. Dört olunca fener harlar!",
-    "charge": "Derin bir nefes alıyor. Sonraki tur ağır vuracak.",
-    "oil": "Kartlar yağ harcar. Her tur üç damlan olur.",
-    "end": "Yağ bitti mi? Turu bitir. Sonraki tur yeni kart gelir.",
-    "join": "Yan yana aynı renkler çok daha güçlü yanar.",
-    "two": "İki yağlık kart iki alev yakar.",
-    "gold": "Altın kart geldi. Altın az harcar, daha çok çeker.",
-    "white": "Beyaz alev yanındakinin rengini alır.",
-    "shade": "Gölge alev bir işe yaramaz, renklerini ayırır.",
-    "half": "Alevlerini yuttu! En büyük darbesi geliyor.",
-    "thorns": "Diken: kartla her vuruşun sana da acı verir.",
-    "dimmed": "Sönüksün: vuruşların dörtte bir daha zayıf.",
-    "foeguard": "Mavi kalkan vuruşlarını önce karşılar.",
-    "might": "Güç topluyor. Her vuruşu ağırlaşacak.",
-    "wound": "Yaralı düşman her vuruşta daha çok incinir.",
-    "vial": "Kullanmak için şişeye dokun. Yağ istemez.",
-    "dark": "Karanlık koyulaşıyor. Düşmanlar her tur güçleniyor."
-  },
-  "sign": {
-    "guard": "Vuruşları önce kalkan karşılar. Seninki, sonraki turun başlayınca yok olur.",
-    "oil": "Kartların bedeli yağdır. Her tur üç damlan olur; artan yok olur.",
-    "might": "Güç, her vuruşa eklenir.",
-    "wound": "Yara, bu düşmanın aldığı her vuruşa eklenir. Her tur üçte biri iyileşir.",
-    "dim": "Sönük: bu kadar tur boyunca vuruşlar dörtte bir daha zayıf.",
-    "thorns": "Diken: kartla her vuruş sana bu kadar hasar verir.",
-    "sun": "Her harlama tüm düşmanları da bu kadar yakar.",
-    "halo": "Her harlama bu kadar kalkan da verir.",
-    "eye": "Her tur bu kadar fazla kart çekersin.",
-    "white": "Beyaz alev, yanındaki alevin rengini alır.",
-    "shade": "Gölge alev bir yeri doldurur ve renkleri ayırır.",
-    "charge": "Derin nefes: sonraki tur çok ağır bir darbe gelir."
-  },
-  "plan": {
-    "is": "Ne yapacak",
-    "hit": "{{n}} hasar vuracak.",
-    "hits": "{{times}} kez {{n}} hasar vuracak.",
-    "guard": "Kendini koruyacak.",
-    "might": "Güç toplayacak.",
-    "dim": "Sana sönüklük verecek.",
-    "thorns": "Diken çıkaracak.",
-    "shade": "Fenerine bir gölge alev koyacak.",
-    "charge": "Derin bir nefes alıyor: ardından çok ağır bir darbe gelecek.",
-    "call": "Yavrularını çağıracak.",
-    "none": "Uyuyor."
-  },
-  "do": {
-    "hit": "{{n}} hasar ver.",
-    "hitTimes": "{{times}} kez {{n}} hasar ver.",
-    "hitAll": "Tüm düşmanlara {{n}} hasar ver.",
-    "hitAllTimes": "Tüm düşmanlara {{times}} kez {{n}} hasar ver.",
-    "again": "Fener bu tur harladıysa {{n}} hasar daha ver.",
-    "hitwounds": "{{n}} hasar ver, her yara için {{a}} daha.",
-    "hitlights": "{{n}} hasar ver, her {{color}} alev için {{a}} daha.",
-    "guard": "{{n}} kalkan al.",
-    "guardlights": "{{n}} kalkan al, her {{color}} alev için {{a}} daha.",
-    "snuff": "Son alevi söndür.",
-    "white": "Son alev beyaza döner ve yanındakinin rengini alır.",
-    "cleanse": "Gölge alevler maviye döner.",
-    "now": "Fener hemen harlar.",
-    "draw_one": "{{count}} kart çek.",
-    "draw_other": "{{count}} kart çek.",
-    "oil": "{{n}} yağ kazan.",
-    "might": "{{n}} güç kazan.",
-    "heal": "{{n}} can iyileş.",
-    "wound": "{{n}} yara aç.",
-    "woundAll": "Tüm düşmanlarda {{n}} yara aç.",
-    "dim": "{{count}} tur sönüklük ver.",
-    "dimAll": "Tüm düşmanlara {{count}} tur sönüklük ver.",
-    "add": "Bir {{color}} alev daha yak.",
-    "copy": "Sonuncusu gibi bir alev daha yak.",
-    "fill": "Feneri altın alevlerle doldur.",
-    "mightAlways": "Dövüş boyunca {{n}} güç daha.",
-    "sunAlways": "Dövüş boyunca her harlama tüm düşmanlara {{n}} hasar da verir.",
-    "haloAlways": "Dövüş boyunca her harlama {{n}} kalkan da verir.",
-    "eyeAlways_one": "Dövüş boyunca her tur {{count}} kart daha çek.",
-    "eyeAlways_other": "Dövüş boyunca her tur {{count}} kart daha çek."
-  },
-  "card": {
-    "lights_one": "{{count}} alev yakar.",
-    "lights_other": "{{count}} alev yakar.",
-    "once": "Dövüşte bir kez.",
-    "slash": "Kesik",
-    "ward": "Siper",
-    "notch": "Çentik",
-    "breath": "Nefes",
-    "sweep": "Süpürüş",
-    "flurry": "Peş Peşe",
-    "heavyblow": "Ağır Darbe",
-    "spark": "Kıvılcım",
-    "longflame": "Uzun Alev",
-    "afterglow": "Son Parıltı",
-    "reddawn": "Kızıl Şafak",
-    "backdraft": "Geri Tepen",
-    "reopen": "Eski Yara",
-    "kindle": "Tutuştur",
-    "emberrain": "Köz Yağmuru",
-    "fallingstar": "Kayan Yıldız",
-    "quickguard": "Çabuk Siper",
-    "irondoor": "Demir Kapı",
-    "mist": "Soğuk Sis",
-    "deepwell": "Derin Kuyu",
-    "bluehour": "Mavi Saat",
-    "pinchout": "Fitili Sık",
-    "shadowfeast": "Karanlığı İç",
-    "rime": "Kırağı",
-    "moonwater": "Ay Suyu",
-    "hightide": "Met Vakti",
-    "oildrop": "Son Damla",
-    "bleach": "Soldur",
-    "mark": "İşaret",
-    "whiteflame": "Beyaz Alev",
-    "echo": "Yankı",
-    "wardrum": "Savaş Davulu",
-    "clearsight": "Berrak Göz",
-    "halo": "Hale",
-    "sunfire": "Güneş Ateşi",
-    "highnoon": "Tam Öğle"
-  },
-  "vial": {
-    "drink": "Kullan",
-    "aim": "Bir düşmana dokun.",
-    "fire": "Şişede Ateş",
-    "fireText": "Bir düşmana 18 hasar ver.",
-    "stone": "Taş Tozu",
-    "stoneText": "14 kalkan al.",
-    "oil": "Fener Yağı",
-    "oilText": "2 yağ kazan.",
-    "sight": "Keskin Göz",
-    "sightText": "3 kart çek.",
-    "mend": "Yeni Deri",
-    "mendText": "12 can iyileş.",
-    "white": "Beyaz Ruh",
-    "whiteText": "İki beyaz alev yak. Yanlarındakinin rengini alırlar."
-  },
-  "keeps": "Yadigârlar",
-  "keep": {
-    "title": "Bir yadigâr al",
-    "whetstone": {
-      "name": "Bileği Taşı",
-      "text": "Her dövüşe 1 güçle başla."
-    },
-    "bluecloak": {
-      "name": "Mavi Pelerin",
-      "text": "Her dövüşe 8 kalkanla başla."
-    },
-    "longwick": {
-      "name": "Uzun Fitil",
-      "text": "Dövüşün ilk turunda 1 yağ ve 1 kart daha."
-    },
-    "smalllantern": {
-      "name": "Küçük Fener",
-      "text": "Fener üç alev alır. Bitişik üç alev dört gibi yanar."
-    },
-    "greatlantern": {
-      "name": "Büyük Fener",
-      "text": "Fener beş alev alır ve her dövüşe iki beyaz alevle başlar."
-    },
-    "ruby": {
-      "name": "Kırmızı Cam",
-      "text": "İki ya da daha çok bitişik kırmızı alev, bir fazlaymış gibi yanar."
-    },
-    "sapphire": {
-      "name": "Mavi Cam",
-      "text": "İki ya da daha çok bitişik mavi alev, bir fazlaymış gibi yanar."
-    },
-    "amber": {
-      "name": "Altın Cam",
-      "text": "İki ya da daha çok bitişik altın alev, bir fazlaymış gibi yanar."
-    },
-    "bread": {
-      "name": "Kara Ekmek",
-      "text": "Her dövüşten sonra 5 can iyileş."
-    },
-    "needle": {
-      "name": "Kızgın İğne",
-      "text": "Kırmızı harlayınca tüm düşmanlarda 2 yara aç. Yaralı düşman her vuruştan daha çok hasar alır."
-    },
-    "bell": {
-      "name": "Çatlak Çan",
-      "text": "Her turun ilk harlaması 4 kalkan verir."
-    },
-    "whitewax": {
-      "name": "Beyaz Mum",
-      "text": "Her dövüşe bir beyaz alevle başla. Yanındakinin rengini alır."
-    }
-  },
-  "place": {
-    "fight": "Dövüş",
-    "elite": "Güçlü düşman",
-    "event": "Tuhaf bir şey",
-    "shop": "Dükkân",
-    "chest": "Hazine",
-    "rest": "Dinlenme yeri",
-    "boss": "Gece"
-  },
-  "map": {
-    "first": "Nereye gideceğini seç.",
-    "next": "Sırada neresi var?",
-    "only": "Haydi yukarı."
-  },
-  "cards": {
-    "title": "Bir kart al",
-    "line": "Okumak için bir karta dokun.",
-    "take": "Bunu al",
-    "none": "Hiçbirini alma",
-    "have_one": "{{count}} {{color}} kartın var.",
-    "have_other": "{{count}} {{color}} kartın var."
-  },
-  "choose": {
-    "polish": "Cilala",
-    "polishLine": "Cilalanan kart hep daha güçlü kalır.",
-    "cut": "Çıkar",
-    "cutLine": "Az kart olunca iyileri daha çabuk döner.",
-    "copy": "Kopyala",
-    "copyLine": "Aynı karttan bir tane daha alırsın."
-  },
-  "rest": {
-    "title": "Sessiz bir köşe",
-    "heal": "Dinlen",
-    "healText": "{{n}} can iyileş. Canın {{hp}}/{{most}}.",
-    "polish": "Bir kart cilala",
-    "polishText": "Bir kartı kalıcı olarak güçlendir.",
-    "bank": "Közü ört",
-    "bankText": "{{n}} can iyileş ve sonraki dövüşe iki beyaz alevle başla."
-  },
-  "shop": {
-    "title": "Mumcu",
-    "line": "Okumak için bir karta dokun.",
-    "buy": "Satın al: {{n}}",
-    "cut": "Bir kart çıkar",
-    "cutText": "Destenden bir kart çıkar.",
-    "leave": "Yola devam et"
-  },
-  "event": {
-    "well": {
-      "name": "Kuyu",
-      "line": "Çok aşağıda bir şey parlıyor.",
-      "0": "Aşağı in",
-      "0Text": "9 can kaybet. Üç yadigârdan birini seç.",
-      "1": "Su iç",
-      "1Text": "14 can iyileş.",
-      "2": "Geçip git",
-      "2Text": "Hiçbir şey olmaz."
-    },
-    "statue": {
-      "name": "Kör heykel",
-      "line": "Elleri açık.",
-      "0": "Ellerine bir kart bırak",
-      "0Text": "Destenden bir kart çıkar.",
-      "1": "Ayağının dibindeki paraları al",
-      "1Text": "30 para kazan."
-    },
-    "forge": {
-      "name": "Soğuk demirci ocağı",
-      "line": "Bir kömür hâlâ kor.",
-      "0": "Özenle çalış",
-      "0Text": "Cilalamak için bir kart seç.",
-      "1": "Ateşi harlandır",
-      "1Text": "8 can kaybet. Rastgele iki kart cilalanır."
-    },
-    "peddler": {
-      "name": "Seyyar satıcı",
-      "line": "Yükünden maskeler sarkıyor.",
-      "0": "Bir yılını ver",
-      "0Text": "Azami canın 6 azalır. Üç nadir karttan birini seç.",
-      "1": "Yükünü biraz taşı",
-      "1Text": "25 para kazan."
-    },
-    "travellers": {
-      "name": "Ateş başındaki yolcular",
-      "line": "Sana yer açıyorlar.",
-      "0": "Yemeklerini paylaş",
-      "0Text": "Azami canın 6 artar.",
-      "1": "İlaç iste",
-      "1Text": "2 şişe kazan."
-    },
-    "mirror": {
-      "name": "Kırık ayna",
-      "line": "Fenerin sana geri bakıyor.",
-      "0": "Bir kart kaldır",
-      "0Text": "Destenden bir kartı kopyala.",
-      "1": "Kendi gözlerine bak",
-      "1Text": "8 can iyileş."
-    }
-  },
-  "twist": {
-    "title": "Nasıl tırmanacaksın?",
-    "line": "Birini seç. Tüm tırmanış boyunca sürer.",
-    "gift": {
-      "name": "Armağan",
-      "text": "Bir yadigârla başla."
-    },
-    "small": {
-      "name": "Küçük fener",
-      "text": "Üç alev alır, bitişik üç alev dört gibi yanar."
-    },
-    "great": {
-      "name": "Büyük fener",
-      "text": "Beş alev alır ve iki beyaz alevle başlar."
-    },
-    "shaded": {
-      "name": "İs",
-      "text": "Her dövüş bir gölge alevle başlar. Düşmanların canı onda bir daha az."
-    },
-    "thin": {
-      "name": "İnce can",
-      "text": "En çok 42 canın olur, her dövüşten sonra 8 iyileşirsin."
-    },
-    "bright": {
-      "name": "Aydınlık gece",
-      "text": "Kırmızı ve mavi yarı yarıya daha güçlü harlar. Düşmanlar 2 fazla vurur."
-    },
-    "mixed": {
-      "name": "Yabancı el",
-      "text": "İlk kartlarından dördü başka kartlardır. En çok 46 canın olur."
-    },
-    "cold": {
-      "name": "Soğuk ocaklar",
-      "text": "Dinlenme yok. Yerinde bir yadigâr durur."
-    }
-  },
-  "night": {
-    "0": "İlk gece",
-    "1": "İkinci gece",
-    "2": "Üçüncü gece",
-    "3": "Dördüncü gece",
-    "0Text": "En yumuşak tırmanış.",
-    "1Text": "Daha güçlü düşmanlar. 6. kattan itibaren gölge alevler. Puan ×1,3",
-    "2Text": "Düşmanlar kalkanla başlar ve daha sert vurur. Puan ×1,65",
-    "3Text": "Karanlık daha erken koyulaşır. Puan ×2"
-  },
-  "foe": {
-    "gnawer": "Kemirgen",
-    "shellback": "Kabuksırt",
-    "ragwing": "Yırtıkkanat",
-    "mirejaw": "Bataklıkçene",
-    "briar": "Çalıdiken",
-    "veil": "Peçeli",
-    "antlered": "Şamdanboynuz",
-    "coil": "Zincir Kangalı",
-    "sleeper": "Kemirgen",
-    "youngjaw": "Bataklıkçene",
-    "brood": "Yavru",
-    "pup": "Kemirgen",
-    "flit": "Yırtıkkanat",
-    "nighteater": "Yutan Gece",
-    "nightbrood": "Doğuran Gece",
-    "nightveil": "Peçeli Gece"
-  },
-  "got": {
-    "polish": "Cilalandı: {{name}}",
-    "coins_one": "{{count}} para",
-    "coins_other": "{{count}} para",
-    "vial": "Bir şişe buldun: {{name}}"
-  },
-  "over": {
-    "first": "İlk ışık yandı",
-    "firstLine": "Ama kule çok daha yüksek.",
-    "second": "Daha yüksek, daha parlak",
-    "secondLine": "Artık yolunu kendin seçiyorsun. Her tırmanış yeni kartlarla başlar.",
-    "third": "Yolu biliyorsun",
-    "thirdLine": "Gece en tepede bekliyor.",
-    "higher": "Daha yükseğe",
-    "title": "İlk ekran",
-    "again": "Yeniden tırman",
-    "won": "Büyük ışık yanıyor",
-    "wonLine": "Şafak kuleden aşağı yayılıyor.",
-    "lost": "Fener söndü",
-    "by": "Seni yenen: {{foe}}. {{n}} hasar, {{held}} engellendi.",
-    "floors": "Çıkılan kat: {{n}}",
-    "light": "En büyük harlama: {{n}}",
-    "top": "Tepeye ulaşıldı",
-    "life": "Kalan can: {{n}}",
-    "quick_one": "{{count}} turda",
-    "quick_other": "{{count}} turda",
-    "newBest": "En iyi tırmanışın bu!",
-    "toBest": "En iyine {{n}} puan kaldı."
-  },
-  "day": {
-    "title": "Günün kulesi",
-    "once": "Günde bir deneme",
-    "climb": "Bugünküne tırman",
-    "done": "Bugün {{score}} puana ulaştın.",
-    "yesterday": "Dünün birincisi: {{name}}, {{score}}"
-  },
-  "week": {
-    "title": "Bu hafta",
-    "fresh": "Pazartesi yeniden başlar",
-    "together_one": "Bu hafta hep birlikte {{count}} kat tırmandınız.",
-    "together_other": "Bu hafta hep birlikte {{count}} kat tırmandınız."
-  },
-  "records": {
-    "title": "Tırmanışların",
-    "best": "En iyi",
-    "runs": "Tırmanış",
-    "wins": "Tepeye varış",
-    "more": "Ad ve kayıtlar",
-    "nameless": "Adımı sıralamalarda gösterme",
-    "clear": "Kayıtlarımı sil",
-    "clearSure": "Hepsini silmek için yine bas"
-  },
-  "menu": {
-    "title": "Menü",
-    "sure": "Oynanacak kart varken turu bitirmeden önce sor",
-    "leave": "İlk ekrana git",
-    "give": "Bu tırmanışı bırak",
-    "giveLine": "Tırmanış burada biter. Şimdiye kadarki puanın kalır.",
-    "giveUp": "Bırak"
-  },
-  "help": {
-    "title": "Nasıl oynanır",
-    "lantern": "Oynadığın her kart kendi renginde bir alev yakar. Tüm yerler yanınca fener harlar: kırmızı tüm düşmanları yakar, mavi seni korur, altın kart çektirir ve yağ verir. Aynı renk ne kadar uzun sürerse o kadar güçlü olur."
-  }
+"name":"Glasswick",
+"tagline":"Işığı yutan kuleye tırman.",
+"title":{
+"climb":"Tırman",
+"go":"Tırmanmayı sürdür",
+"where":"Kat {{floor}}/{{all}} · {{hp}} can",
+"skip":"Böyle oyunlar oynadım",
+"skipped":"Bu, kısa kule. Kulenin tamamı ve üç tırmanıcı daha ilk ekranda bekliyor."
+},
+"sound":"Ses",
+"close":"Kapat",
+"back":"Geri",
+"end":"Turu bitir",
+"endSure":"Bitirmek için yine bas",
+"you":"Sen",
+"nameless":"Biri",
+"cut":"Sunucuya ulaşılamıyor. Yeniden deneniyor.",
+"cannot":"Bu tırmanış bırakıldığı gibi sürdürülemiyor, bu yüzden kaldığı yerde bitiyor.",
+"waiting":"Sunucu bekleniyor.",
+"lost_one":"Burada yapılan {{count}} hamle geri alındı: başka yerde oynamaya devam ettin.",
+"lost_other":"Burada yapılan {{count}} hamle geri alındı: başka yerde oynamaya devam ettin.",
+"changed":"Kule değişti. Tırmanışın {{score}} puanla sona erdi.",
+"changedDay":"Kule değişti. Baştan yeniden tırmanabilirsin.",
+"elsewhere":{
+"title":"Başka bir yerde oynuyorsun",
+"line":"Bu tırmanış başka bir ekranda açık.",
+"here":"Burada oyna"
+},
+"rekindled":"Fener yeniden tutuşuyor. Canının yarısıyla ayağa kalkıyorsun.",
+"rekindledLast":"Son bir kez daha tutuştu. Yine düşersen tırmanış biter.",
+"floor":{
+"of":"{{n}}/{{all}}"
+},
+"color":{
+"r":"kırmızı",
+"s":"mavi",
+"a":"altın",
+"p":"beyaz",
+"k":"gölge",
+"n":"alevsiz"
+},
+"press":"Oynamak için yukarı sürükle ya da yine bas.",
+"lamp":{
+"r":"Kırmızı alevler: tüm düşmanlara {{n}} hasar.",
+"rWhole":"Tam harlama onları zayıflatır: dörtte bir daha hafif vururlar.",
+"s":"Mavi alevler: {{n}} kalkan.",
+"sWhole":"Tam harlama tüm düşmanlara {{n}} hasar da verir.",
+"a":"Altın alevler: {{n}} kart daha.",
+"aWhole":"Tam harlama fazladan yağ da getirir."
+},
+"oil_one":"{{count}} yağ",
+"oil_other":"{{count}} yağ",
+"pot":"Yağ",
+"pile":{
+"draw":"Çekilecek kartlar",
+"spent":"Kullanılan kartlar",
+"name":{
+"spent":"kullanılan kartların",
+"draw":"çekme desten",
+"burnt":"küller",
+"hand":"elin"
+}
+},
+"deck":{
+"title_one":"Desten · {{count}} kart",
+"title_other":"Desten · {{count}} kart",
+"see_one":"Desteni gör ({{count}} kart)",
+"see_other":"Desteni gör ({{count}} kart)",
+"line":"Okumak için bir karta dokun."
+},
+"hint":{
+"drag":"Bir kartı canavara sürükle.",
+"guard":"{{n}} hasar vurmak üzere. Mavi kartlar korur.",
+"lantern":"Oynadığın her kart bir alev olur. Fener dolunca harlar!",
+"charge":"Derin bir nefes alıyor. Sonraki tur ağır vuracak.",
+"oil":"Kartlar yağ harcar. Yağdanlık her tur yeniden dolar.",
+"end":"Yağ bitti mi? Turu bitir. Sonraki tur yeni kart gelir.",
+"join":"Yan yana aynı renkler çok daha güçlü yanar.",
+"two":"İki yağlık kart iki alev yakar.",
+"gold":"Altın kart geldi. Altın sana yeni kartlar ya da yağ getirir.",
+"white":"Beyaz alev yanındakinin rengini alır.",
+"shade":"Gölge alev bir işe yaramaz, renklerini ayırır.",
+"half":"Alevlerini yuttu! En büyük darbesi geliyor.",
+"thorns":"Diken: kartla her vuruşun sana da acı verir.",
+"dimmed":"Sönüksün: vuruşların dörtte bir daha zayıf.",
+"foeguard":"Mavi kalkan vuruşlarını önce karşılar.",
+"might":"Güç topluyor. Her vuruşu ağırlaşacak.",
+"wound":"Yaralı düşman her vuruşta daha çok incinir.",
+"vial":"Kullanmak için şişeye dokun. Yağ istemez.",
+"dark":"Karanlık koyulaşıyor. Düşmanlar her tur güçleniyor.",
+"moths":"Turun biterken yanan alev bırak: her biri bütün güveleri ısırmaya yollar. Harlama güvelerinin yarısını yakar.",
+"tolls":"Çan bu kadar tur sonra çalar. Her harlama onu yaklaştırır.",
+"glass":"Cam, kalkandan sonra korur ve kalıcıdır. Büyük bir darbe için onu kendin kır.",
+"burden":"Yük yalnızca yer kaplar. Dükkânda ondan kurtulabilirsin.",
+"ask":"Bir kart seç.",
+"spark":"Bu dövüşü bir harlamayla bitir, köz senin olsun. Üç köz, geceye giden yolu açar.",
+"foedim":"Artık sönük: vuruşları bir süre dörtte bir daha zayıf."
+},
+"sign":{
+"guard":"Vuruşları önce kalkan karşılar. Seninki, sonraki turun başlayınca yok olur.",
+"oil":"Kartların bedeli yağdır. Yağdanlık her tur yeniden dolar; içinde kalan yok olur.",
+"might":"Güç, her vuruşa eklenir.",
+"wound":"Yara, bu düşmanın aldığı her vuruşa eklenir. Her tur üçte biri iyileşir.",
+"dim":"Sönük: bu kadar tur boyunca vuruşlar dörtte bir daha zayıf.",
+"thorns":"Diken: kartla her vuruş sana bu kadar hasar verir.",
+"sun":"Her harlama tüm düşmanları da bu kadar yakar.",
+"halo":"Her harlama bu kadar kalkan da verir.",
+"eye":"Her tur bu kadar fazla kart çekersin.",
+"white":"Beyaz alev, yanındaki alevin rengini alır.",
+"shade":"Gölge alev bir yeri doldurur ve renkleri ayırır.",
+"charge":"Derin nefes: sonraki tur çok ağır bir darbe gelir.",
+"surge":"Yalnızca bu tur için güç: kırmızı kartların ve kırmızı harlaman daha sert vurur.",
+"firm":"Kalkan kartların bu kadar fazla kalkan verir.",
+"frail":"Kırılgan: kartların dörtte bir daha az kalkan verir.",
+"lamp":"Her tur bu kadar fazla yağ.",
+"moths":"Güveler. Turun bitince, hâlâ yanan her alev bütün güveleri birer kez ısırmaya yollar. Harlama yarısını yakar ve kırmızıyı daha sert vurdurur.",
+"glass":"Cam. Kalkandan sonra korur ve turlar arasında kalır. Düşman ne kadarını kırarsa o kadar kesilir.",
+"tolls":"Çanlar ve çalmalarına kalan turlar. Her harlama onları bir tur yaklaştırır. İki ya da daha çoğu birlikte çalarsa tüm düşmanlar söner.",
+"smoulder":"Kor: turu başlayınca bu kadar can kaybeder, sonra kor bir azalır.",
+"asleep":"Vurulana kadar uyur.",
+"always":"Kartlarının bu dövüşün sonuna kadar yaptığı şey.",
+"count":"Bu kadar kart daha oynarsan bir şey yapar."
+},
+"plan":{
+"is":"Ne yapacak",
+"hit":"{{n}} hasar vuracak.",
+"hits":"{{times}} kez {{n}} hasar vuracak.",
+"guard":"Kendini koruyacak.",
+"might":"Güç toplayacak.",
+"dim":"Sana sönüklük verecek.",
+"thorns":"Diken çıkaracak.",
+"shade":"Fenerine bir gölge alev koyacak.",
+"charge":"Derin bir nefes alıyor: ardından çok ağır bir darbe gelecek.",
+"call":"Yavrularını çağıracak.",
+"guardall":"Tüm düşmanları koruyacak: {{n}}.",
+"mightall":"Tüm düşmanlar {{n}} güç kazanacak.",
+"heal":"{{n}} can iyileşecek.",
+"healall":"Tüm düşmanlar {{n}} can iyileşecek.",
+"foul_one":"{{count}} alevini gölgeye çevirecek.",
+"foul_other":"{{count}} alevini gölgeye çevirecek.",
+"snuff_one":"Son alevini söndürecek.",
+"snuff_other":"Son {{count}} alevini söndürecek.",
+"snuffAll":"Bütün fenerini söndürecek.",
+"give_one":"Kartlarının arasına şunu koyacak: {{name}}.",
+"give_other":"Kartlarının arasına şunu koyacak: {{count}} × {{name}}.",
+"steal":"En çok {{n}} para çalacak.",
+"frail":"Seni kırılgan yapacak: kartların dörtte bir daha az kalkan verir.",
+"chain_one":"Sonraki tur {{count}} kart eksik çekeceksin.",
+"chain_other":"Sonraki tur {{count}} kart eksik çekeceksin.",
+"cleanse":"Yaralarından silkinecek.",
+"flee":"Kaçacak.",
+"die":"Dağılıp gidecek.",
+"sleep":"Vurulana kadar uyur.",
+"guardBy":"Kendini koruyacak: {{n}}.",
+"mightBy":"Güç toplayacak: {{n}}.",
+"dimBy":"Sana sönüklük verecek: {{n}}.",
+"thornsBy":"Diken çıkaracak: {{n}}.",
+"chargeBy":"Derin bir nefes alıyor: ardından {{n}} hasar vuracak."
+},
+"do":{
+"hit":"{{n}} hasar ver.",
+"hitTimes":"{{times}} kez {{n}} hasar ver.",
+"hitAll":"Tüm düşmanlara {{n}} hasar ver.",
+"hitAllTimes":"Tüm düşmanlara {{times}} kez {{n}} hasar ver.",
+"again":"Fener bu tur harladıysa {{n}} hasar daha ver.",
+"hitwounds":"{{n}} hasar ver, her yara için {{a}} daha.",
+"hitlights":"{{n}} hasar ver, her {{color}} alev için {{a}} daha.",
+"guard":"{{n}} kalkan al.",
+"guardlights":"{{n}} kalkan al, her {{color}} alev için {{a}} daha.",
+"snuff":"Son alevi söndür.",
+"white":"Yanan son alev beyaza döner ve yanındakinin rengini alır.",
+"cleanse":"Gölge alevler maviye döner.",
+"now":"Fener hemen harlar.",
+"draw_one":"{{count}} kart çek.",
+"draw_other":"{{count}} kart çek.",
+"oil":"{{n}} yağ kazan.",
+"might":"{{n}} güç kazan.",
+"heal":"{{n}} can iyileş.",
+"wound":"{{n}} yara aç.",
+"woundAll":"Tüm düşmanlarda {{n}} yara aç.",
+"dim":"{{count}} tur sönüklük ver.",
+"dimAll":"Tüm düşmanlara {{count}} tur sönüklük ver.",
+"add":"Bir {{color}} alev daha yak.",
+"copy":"Sonuncusu gibi bir alev daha yak.",
+"fill":"Feneri altın alevlerle doldur.",
+"mightAlways":"Dövüş boyunca {{n}} güç daha.",
+"sunAlways":"Dövüş boyunca her harlama tüm düşmanlara {{n}} hasar da verir.",
+"haloAlways":"Dövüş boyunca her harlama {{n}} kalkan da verir.",
+"eyeAlways_one":"Dövüş boyunca her tur {{count}} kart daha çek.",
+"eyeAlways_other":"Dövüş boyunca her tur {{count}} kart daha çek.",
+"hitAny":"Rastgele bir düşmana {{n}} hasar ver.",
+"hitAnyTimes":"Rastgele düşmanlara {{times}} kez {{n}} hasar ver.",
+"hitLow":"En zayıf düşmana {{n}} hasar ver.",
+"hitLowTimes":"En zayıf düşmana {{times}} kez {{n}} hasar ver.",
+"lose":"{{n}} can kaybet.",
+"mightLess":"{{n}} güç kaybet.",
+"thorns":"{{n}} diken kazan.",
+"surge":"Bu tur için {{n}} güç kazan.",
+"firm":"Bu dövüşte kalkan kartların {{n}} fazla kalkan verir.",
+"woundLow":"En zayıf düşmanda {{n}} yara aç.",
+"woundAny":"Rastgele bir düşmanda {{n}} yara aç.",
+"dimLow":"En zayıf düşmana {{n}} tur sönüklük ver.",
+"dimAny":"Rastgele bir düşmana {{n}} tur sönüklük ver.",
+"smoulder":"{{n}} kor ver.",
+"smoulderAll":"Tüm düşmanlara {{n}} kor ver.",
+"smoulderAny":"Rastgele bir düşmana {{n}} kor ver.",
+"smoulderLow":"En zayıf düşmana {{n}} kor ver.",
+"sap":"Düşmandan {{n}} güç al.",
+"sapAll":"Tüm düşmanlardan {{n}} güç al.",
+"strip":"Kalkanını kır.",
+"stripAll":"Tüm düşmanların kalkanını kır.",
+"addMany":"{{n}} {{color}} alev daha yak.",
+"fillWith":"Feneri {{color}} alevlerle doldur.",
+"snuffMany":"Son {{n}} alevi söndür.",
+"snuffAll":"Bütün alevleri söndür.",
+"tint":"{{from}} alevlerin yeni rengi: {{color}}.",
+"tintAll":"Bütün alevlerin yeni rengi: {{color}}.",
+"stay":"Sonraki harlama son alevi yanık bırakır.",
+"makeHand":"Eline {{n}} × {{card}} ekle.",
+"makeDraw":"Çekme destene {{n}} × {{card}} karıştır.",
+"makeSpent":"Kullanılan kartlarına {{n}} × {{card}} ekle.",
+"burn_one":"Elinden {{count}} kart yak.",
+"burn_other":"Elinden {{count}} kart yak.",
+"burnAll":"Elindeki bütün kartları yak.",
+"burnAny":"Elinden rastgele bir kart yak.",
+"burnColor":"Elindeki tüm {{color}} kartları yak.",
+"throw_one":"Elinden {{count}} kart at.",
+"throw_other":"Elinden {{count}} kart at.",
+"throwAll":"Elindeki bütün kartları at.",
+"throwAny":"Elinden rastgele bir kart at.",
+"throwColor":"Elindeki tüm {{color}} kartları at.",
+"pickHand":"{{pile}} içinden eline {{n}} kart al.",
+"pickTop":"{{pile}} içinden çekme destenin üstüne {{n}} kart koy.",
+"pickCopy":"{{pile}} içinden eline {{n}} kart kopyala.",
+"shape":"Bu dövüş için elindeki bir kartı cilala.",
+"shapeAll":"Bu dövüş için elindeki bütün kartları cilala.",
+"free_one":"Bu tur sıradaki kartın bedava.",
+"free_other":"Bu tur sıradaki {{count}} kartın bedava.",
+"freeColor_one":"Bu tur sıradaki {{color}} kartın bedava.",
+"freeColor_other":"Bu tur sıradaki {{count}} {{color}} kartın bedava.",
+"twice_one":"Bu tur sıradaki kartın her şeyi iki kez yapar.",
+"twice_other":"Bu tur sıradaki {{count}} kartın her şeyi iki kez yapar.",
+"lampAlways":"Dövüş boyunca her tur {{n}} yağ daha.",
+"roomAlways":"Dövüş boyunca fener {{n}} alev daha alır.",
+"endturn":"Turun biter.",
+"coins":"{{n}} para kazan.",
+"most":"Azami canın {{n}} artar.",
+"moth_one":"{{count}} güve çağır.",
+"moth_other":"{{count}} güve çağır.",
+"glass":"{{n}} cam üfle.",
+"shatter":"Camını kır: o kadar hasar ver.",
+"shatterTimes":"Camını kır: {{times}} kez o kadar hasar ver.",
+"shatterAll":"Camını kır: tüm düşmanlara o kadar hasar ver.",
+"shatterAllTimes":"Camını kır: tüm düşmanlara {{times}} kez o kadar hasar ver.",
+"ring":"Her çanı {{n}} tur yaklaştır.",
+"bite":"Her güve ısırır.",
+"biteTimes":"Her güve {{times}} kez ısırır.",
+"oilLess":"{{n}} yağ kaybet.",
+"firmLess":"Bu dövüşte kalkan kartların {{n}} eksik kalkan verir.",
+"drawSum":"Çekilen kart: {{n}}.",
+"mothSum":"Çağrılan güve: {{n}}.",
+"coinsLess":"{{n}} para kaybet.",
+"surgeThen":"O tur için {{n}} güç kazan.",
+"twiceThen_one":"O tur sıradaki kart her şeyi iki kez yapar.",
+"twiceThen_other":"O tur sıradaki {{count}} kart her şeyi iki kez yapar.",
+"freeThen_one":"O tur sıradaki kart bedava.",
+"freeThen_other":"O tur sıradaki {{count}} kart bedava."
+},
+"card":{
+"lights_one":"Bu kart {{count}} alev yakar.",
+"lights_other":"Bu kart {{count}} alev yakar.",
+"once":"Dövüşte bir kez.",
+"slash":"Kesik",
+"ward":"Siper",
+"notch":"Çentik",
+"breath":"Nefes",
+"sweep":"Süpürüş",
+"flurry":"Peş Peşe",
+"heavyblow":"Ağır Darbe",
+"spark":"Kıvılcım",
+"longflame":"Uzun Alev",
+"afterglow":"Son Parıltı",
+"reddawn":"Kızıl Şafak",
+"backdraft":"Geri Tepen",
+"reopen":"Eski Yara",
+"kindle":"Tutuştur",
+"emberrain":"Köz Yağmuru",
+"fallingstar":"Kayan Yıldız",
+"quickguard":"Çabuk Siper",
+"irondoor":"Demir Kapı",
+"mist":"Soğuk Sis",
+"deepwell":"Derin Kuyu",
+"bluehour":"Mavi Saat",
+"pinchout":"Fitili Sık",
+"shadowfeast":"Karanlığı İç",
+"rime":"Kırağı",
+"moonwater":"Ay Suyu",
+"hightide":"Met Vakti",
+"oildrop":"Son Damla",
+"bleach":"Soldur",
+"mark":"İşaret",
+"whiteflame":"Beyaz Alev",
+"echo":"Yankı",
+"wardrum":"Savaş Davulu",
+"clearsight":"Berrak Göz",
+"halo":"Hale",
+"sunfire":"Güneş Ateşi",
+"highnoon":"Tam Öğle",
+"lowcut":"Alçak Kesik",
+"sidestep":"Yan Adım",
+"rake":"Korları Eşele",
+"firstblow":"İlk Darbe",
+"pry":"Zorla Aç",
+"hookhaul":"Kancala Çek",
+"stair":"Merdiveni Tut",
+"nightwatch":"Gece Nöbeti",
+"crosslight":"Çapraz Işık",
+"trim":"Fitili Kırp",
+"pilot":"Bekçi Alev",
+"fuse":"Yavaş Fitil",
+"burngold":"Altını Yak",
+"countfires":"Ateşleri Say",
+"finecracks":"İnce Çatlaklar",
+"pourout":"Hepsini Dök",
+"patchwork":"Kırk Yama",
+"lastword":"Son Söz",
+"coldfront":"Soğuk Cephe",
+"rebuff":"Geri Sektir",
+"stillwater":"Durgun Su",
+"thickcoat":"Kalın Palto",
+"redthread":"Kırmızı İplik",
+"cooldown":"Serinle",
+"bellows":"Körük",
+"quickmatch":"Çabuk Kibrit",
+"relay":"Elden Ele",
+"setorder":"Düzene Koy",
+"opening":"Açılış Hamlesi",
+"redtide":"Her Yer Kızıl",
+"turntide":"Rüzgârı Çevir",
+"spreading":"Yayılan Çatlak",
+"greatfire":"Büyük Ateş",
+"deepwinter":"Kara Kış",
+"unmoved":"Yerinden Oynamaz",
+"wholeheart":"Bütün Kalbinle",
+"wildfire":"Orman Yangını",
+"drinkfire":"Ateşi İç",
+"oldscars":"Eski İzler",
+"openhand":"Açık El",
+"goldneedles":"Altın İğneler",
+"eveningstar":"Akşam Yıldızı",
+"fleeting":"Oynanmazsa yanar.",
+"keeps":"Elinde kalır.",
+"first":"Hep ilk elinde gelir.",
+"stuck":"Oynanamaz.",
+"unlit":"Alev yakmaz.",
+"x":"Bütün yağını harcar.",
+"burden":"Yük",
+"sparehand":"Yedek El",
+"borrowedoil":"Veresiye Yağ",
+"roadsalt":"Yol Tuzu",
+"darkdeal":"Karanlık Pazarlık",
+"darkstairs":"Karanlığa İniş",
+"whitewash":"Badana",
+"swapgoods":"Takas",
+"sharedsoup":"Ortak Çorba",
+"longrope":"Uzun Halat",
+"secondlook":"Bir Daha Bak",
+"loosechange":"Bozuk Para",
+"snowball":"Yuvarlanan Kar",
+"tavernbrawl":"Meyhane Kavgası",
+"travellight":"Hafif Yolculuk",
+"restawhile":"Biraz Dinlen",
+"passcup":"Taze Ağız",
+"holdcards":"Her Şeyi Tut",
+"ambush":"Kapı Ardından",
+"walkingsong":"Yol Türküsü",
+"wintercoat":"Kışlık Palto",
+"fullmoon":"Dolunay",
+"doitagain":"Bir Daha",
+"hush":"Şşş",
+"smokesignals":"Duman İşareti",
+"biggerlamp":"Bir Raf Daha",
+"oilspring":"Yağ Pınarı",
+"thickwalls":"Tuğla Tuğla",
+"throwall":"Ne Varsa Fırlat",
+"oldfriends":"Küllerden",
+"shakeoff":"Silkin",
+"wholepurse":"Son Damlasına Dek",
+"laststand":"Sırtın Duvarda",
+"sleepinggiant":"Devi Uyandır",
+"northernlights":"Kuzey Işıkları",
+"emptyhands":"Boş Eller",
+"hedgemaze":"Dikenli Çit",
+"peatfire":"Turba Ateşi",
+"freshair":"Temiz Hava",
+"ashes":"Küller",
+"leadweight":"Kurşun Ağırlık",
+"deepsplinter":"Derin Kıymık",
+"wetwick":"Islak Fitil",
+"coldwhisper":"Soğuk Fısıltı",
+"shakinghands":"Titreyen Eller",
+"leakingcan":"Sızan Yağdanlık",
+"unpaidbill":"Ödenmemiş Borç",
+"baddream":"Kötü Rüya",
+"deadweight":"Kırık Heykel",
+"oldgrief":"Eski Keder",
+"shadowstain":"Gölge Lekesi",
+"hunger":"Açlık",
+"creepingrot":"Sinsi Çürük",
+"soot":"Kurum",
+"cobweb":"Örümcek Ağı",
+"cinder":"Kızgın Cüruf",
+"matchhead":"Çakılan Kibrit",
+"dewdrop":"Çiy Damlası",
+"goldleaf":"Altın Varak",
+"scald":"Haşlama",
+"cloakfold":"Pelerin Kıvrımı",
+"opensleeve":"Açık Yen",
+"cuphand":"Siper Edilen El",
+"wingcut":"Kanat Kesiği",
+"ashsweep":"Kül Süpür",
+"coalpoke":"Koru Dürt",
+"cinderpinch":"Bir Tutam Kor",
+"doublewick":"Çift Fitil",
+"shakelamp":"Lambayı Salla",
+"brightedge":"Parlak Ağız",
+"lowburn":"Kısık Ateş",
+"lampswing":"Lambayı Savur",
+"downlining":"Kuş Tüyü Astar",
+"dustveil":"Toz Peçe",
+"wingwall":"Kanat Duvarı",
+"stillhands":"Sakin Eller",
+"heavycloak":"Ağır Pelerin",
+"shutters":"Kepenkler",
+"eyedust":"Göze Toz",
+"sugarwater":"Şekerli Su",
+"lure":"Küçük Yem",
+"porchlight":"Kapı Işığı",
+"sortthrough":"Ayıkla",
+"oilput":"Kenarda Yağ",
+"dampcloth":"Nemli Bez",
+"unlitblade":"Işıksız Bıçak",
+"pinchwick":"Kısılmış Fitil",
+"gnawclean":"Kemirip Bitir",
+"fanembers":"Közü Yelle",
+"wingedflame":"Kanatlı Alev",
+"tallflame":"Boylu Alev",
+"moltendrip":"Erimiş Damla",
+"beforeburst":"Patlamadan Önce",
+"singedhand":"Dağlanmış El",
+"stirash":"Külü Karıştır",
+"singedwing":"Yanık Kanat",
+"longburn":"Uzun Yanış",
+"sparkrain":"Kıvılcım Yağmuru",
+"tippedoil":"Devrilen Yağ",
+"nestwall":"Duvardaki Yuva",
+"cocoon":"Koza",
+"chokedust":"Boğucu Toz",
+"nightlight":"Gecenin Körü",
+"bareroom":"Çıplak Oda",
+"nightmilk":"Gece Sütü",
+"steadyhand":"Titremeyen El",
+"manywings":"Bir Sürü Kanat",
+"warmash":"Ilık Kül",
+"mothcharm":"Güve Muskası",
+"goldpollen":"Altın Polen",
+"readbylight":"Lamba Işığında",
+"sweetsmoke":"Tatlı Duman",
+"borrowoil":"Ödünç Yağ",
+"foundagain":"Yine Bulundu",
+"comeback":"Geri Gelirler",
+"twinpale":"Solgun İkizler",
+"evenhand":"Denk El",
+"darkcall":"Karanlıkta Çağrı",
+"hoodlamp":"Örtülü Lamba",
+"wingstorm":"Kanat Fırtınası",
+"wholeblaze":"Tek Büyük Yangın",
+"ashgarden":"Kül Bahçesi",
+"burningwings":"Yanan Kanatlar",
+"longnight":"En Uzun Gece",
+"intofire":"Ateşin İçine",
+"mothmantle":"Güve Pelerini",
+"longsleep":"Uzun Uyku",
+"moonfilm":"Ayın Zarı",
+"healdust":"Şifalı Toz",
+"mothqueen":"Güve Kraliçesi",
+"widerlamp":"Geniş Lamba",
+"wingbeat":"Kanat Çırpışı",
+"twinshadow":"İkiz Gölge",
+"steadyoil":"Şaşmaz Yağ",
+"wholebite":"Işıklar Sönsün",
+"keptflame":"Saklanan Alev",
+"moonrise":"Ay Doğuşu",
+"swing":"Tokmak Savur",
+"brace":"Sağlam Bas",
+"handbell":"El Çanı",
+"tug":"İpi Çekiver",
+"deepbell":"Derin Çan",
+"crackedbell":"Yarık Çan",
+"sheepbells":"Koyun Çanları",
+"widearc":"Geniş Yay",
+"ironhead":"Demir Baş",
+"backswing":"Geri Salınım",
+"clapper":"Gevşek Tokmak",
+"slowstep":"Ağır Adım",
+"waitingblow":"Bekleyen Darbe",
+"shoulderin":"Omuz At",
+"muffledbell":"Boğuk Çan",
+"bronzewall":"Tunç Duvar",
+"widestance":"Boyunduruk Altı",
+"waxrag":"Mum ve Paçavra",
+"leanin":"Yaslan",
+"lowhum":"Pes Uğultu",
+"doorsill":"Kapı Eşiği",
+"tinbell":"Teneke Çan",
+"windchime":"Rüzgâr Çanı",
+"handoverhand":"El El Üstüne",
+"cuppedear":"Kulak Kabart",
+"chalkmark":"Tebeşir İzi",
+"thinbell":"İnce Çan",
+"barerope":"Çıplak Halat",
+"struckbronze":"Dövülmüş Tunç",
+"towerbell":"Kule Çanı",
+"twinbells":"İkiz Çanlar",
+"secondblow":"Sersemlemişken",
+"nailhail":"Çivi Dolusu",
+"rustbell":"Paslı Çan",
+"ropeburn":"Halat Yanığı",
+"pound":"Vur Babam Vur",
+"splinterbell":"Uçuşan Kıymık",
+"heldhammer":"Daha da Ağır",
+"breakframe":"Çerçeveyi Kır",
+"coldiron":"Su Verilmiş Demir",
+"eveningbell":"Akşam Çanı",
+"countstrokes":"Vuruşları Say",
+"underbell":"Çanın İçine Gizlen",
+"bellskirt":"Dikenli Kenar",
+"ringingears":"Çınlayan Kulaklar",
+"towerwalls":"Kalın Duvarlar",
+"wetrope":"Islak Halat",
+"twohands":"İki Elle",
+"wearythem":"Yıprat Onları",
+"oldknees":"Yaşlı Dizler",
+"pullrope":"Halata Asıl",
+"bellwatch":"Çan Nöbeti",
+"samehour":"İki Kez Çaldı",
+"slowoil":"Yağ Çanı",
+"middaybell":"Öğle Çanı",
+"errand":"Çan Faresi",
+"polishbronze":"Tuncu Parlat",
+"lightyoke":"Boyunduruğu Bırak",
+"moonbell":"Ay Çanı",
+"plumbweight":"Ölü Ağırlık",
+"greatbell":"Büyük Çan",
+"thirteenth":"Son Vuruş",
+"secondpeal":"Çanın Dişleri",
+"longpeal":"Uzun Çınlama",
+"fullswing":"Tam Salınım",
+"swayingyoke":"Sallanan Boyunduruk",
+"fallenbell":"Çanı Düşür",
+"bareyoke":"Boş Kiriş",
+"nightbell":"Gece Çanı",
+"unhurried":"Acelesi Yok",
+"outsideknock":"Dışarıdan Tıkırtı",
+"lullaby":"Ağır Ninni",
+"stoppedhour":"Duran Saat",
+"alltogether":"Hep Birlikte",
+"tirelesshand":"Yorulmaz El",
+"goldtongue":"Altın Dil",
+"castanew":"Yeniden Dök",
+"goldenhour":"Altın Saat",
+"pipejab":"Çubukla Dürt",
+"apron":"Deri Önlük",
+"firstbreath":"İlk Nefes",
+"glasstap":"Cama Tıkla",
+"knockloose":"Vurup Düşür",
+"splinters":"Kıymıklar",
+"glowingend":"Akkor Uç",
+"barehands":"Çıplak Eller",
+"swingpipe":"Çubuğu Savur",
+"cinderthrow":"Kürek Dolusu Köz",
+"sparkspit":"Kıvılcım Saç",
+"openstance":"Açık Duruş",
+"setdown":"Ağır Kepçe",
+"scorchmark":"Yanık İzi",
+"thinpane":"İnce Cam",
+"gatherglass":"Cam Topla",
+"doublewall":"Çift Duvar",
+"startover":"Baştan Başla",
+"steamcloud":"Buhar Bulutu",
+"lowstool":"Alçak Tabure",
+"slowcooling":"Yavaş Soğuma",
+"foldedcloth":"Katlı Bez",
+"deepbreath":"Uzun Nefes",
+"burntfinger":"Yanık Parmak",
+"feedfurnace":"Fırını Besle",
+"sweepup":"Süpür Topla",
+"handfulsand":"Bir Avuç Kum",
+"sparkseed":"Ateş Tohumu",
+"quicktap":"Hızlı Tıklama",
+"leanonglass":"Ona Yaslan",
+"secondgather":"İkinci Toplama",
+"feverblow":"Ateşli Darbe",
+"openfurnace":"Açık Fırın",
+"moltenpour":"Erimiş Döküm",
+"fancoals":"Korları Yelle",
+"fulltoburst":"Patlayacak Kadar Dolu",
+"jaggededge":"Tırtıklı Ağız",
+"feverheat":"Ateş Nöbeti",
+"whitehot":"Akkor",
+"brightshards":"Parlak Kırıklar",
+"sharprim":"Keskin Kenar",
+"bigbubble":"Koca Kabarcık",
+"annealed":"Yavaş Fırın",
+"safebehind":"Ardında Güvende",
+"sealcrack":"Çatlağı Kapat",
+"shelfrow":"Dolu Raf",
+"quench":"Su Ver",
+"bluntit":"Pençeyi Körelt",
+"steadyhands":"Sağlam Eller",
+"sitdown":"Otur Bekle",
+"meltagain":"Yeniden Erit",
+"fetchback":"Gidip Getir",
+"wincing":"İrkiliş",
+"savebreath":"Nefesini Sakla",
+"eyeforit":"İyi Göz",
+"scrapbucket":"Kırık Kovası",
+"goldrim":"Altın Kenar",
+"heatcrack":"Isı Çatlağı",
+"leftglow":"Son Işıltı",
+"clearcast":"Berrak Cam",
+"greatcrash":"Büyük Şangırtı",
+"lastheat":"Isının Sonu",
+"livingfurnace":"Yaşayan Fırın",
+"blowandbreak":"Üfle ve Kır",
+"furnacemouth":"Fırın Ağzı",
+"glassheart":"Cam Yürek",
+"overblown":"Fazla Üflenmiş",
+"glasshouse":"Cam Ev",
+"stainedlight":"Vitray Işığı",
+"manylayers":"Kat Kat",
+"sistershell":"İkiz Kabuk",
+"glassscar":"Cam Yarası",
+"neverout":"Hiç Sönmez",
+"finework":"İnce İş",
+"allbreath":"Bütün Nefesin",
+"widemouth":"Geniş Ağız",
+"ringingshards":"Çınlayan Kırıklar",
+"prismlight":"Bölünen Işık"
+},
+"vial":{
+"drink":"Kullan",
+"aim":"Bir düşmana dokun.",
+"fire":{
+"name":"Şişede Ateş"
+},
+"stone":{
+"name":"Taş Tozu"
+},
+"oil":{
+"name":"Fener Yağı"
+},
+"sight":{
+"name":"Keskin Göz"
+},
+"mend":{
+"name":"Yeni Deri"
+},
+"white":{
+"name":"Beyaz Ruh"
+},
+"auto":"Düşecekken kendiliğinden kullanılır: canının %{{n}} kadarıyla ayağa kalkarsın.",
+"pour":"Dök gitsin",
+"full":"Başka şişeye yerin yok.",
+"hail":{
+"name":"Kavanozda Dolu"
+},
+"fog":{
+"name":"Yoğun Sis"
+},
+"briarsap":{
+"name":"Diken Özü"
+},
+"acid":{
+"name":"Oyma Asidi"
+},
+"slowfire":{
+"name":"Yavaş Ateş"
+},
+"courage":{
+"name":"Kırmızı Cesaret"
+},
+"rustwater":{
+"name":"Paslı Su"
+},
+"bluewater":{
+"name":"Mavi Su"
+},
+"redink":{
+"name":"Kırmızı Mürekkep"
+},
+"springwater":{
+"name":"Kaynak Suyu"
+},
+"matchjar":{
+"name":"Kavanozda Kibrit"
+},
+"quicklime":{
+"name":"Sönmemiş Kireç"
+},
+"runnerwax":{
+"name":"Koşucu Mumu"
+},
+"mothdust":{
+"name":"Güve Tozu"
+},
+"bronzewater":{
+"name":"Tunç Suyu"
+},
+"meltedglass":{
+"name":"Erimiş Cam"
+},
+"breather":{
+"name":"Çalınmış Nefes"
+},
+"doubledram":{
+"name":"Duble Yudum"
+},
+"irontonic":{
+"name":"Demir Şurubu"
+},
+"silverpolish":{
+"name":"Gümüş Cilası"
+},
+"mirrorwater":{
+"name":"Ayna Suyu"
+},
+"ashtea":{
+"name":"Kül Çayı"
+},
+"liquidgold":{
+"name":"Sıvı Altın"
+},
+"midnightoil":{
+"name":"Gece Yarısı Yağı"
+},
+"nectar":{
+"name":"Gece Balözü"
+},
+"echowater":{
+"name":"Yankı Suyu"
+},
+"coolingsalt":{
+"name":"Çatlatan Tuz"
+},
+"lastember":{
+"name":"Son Köz"
+},
+"everoil":{
+"name":"Bitmeyen Yağ"
+},
+"starwater":{
+"name":"Yıldız Suyu"
+},
+"sleepdraught":{
+"name":"Uyku İksiri"
+},
+"giantmilk":{
+"name":"Dev Sütü"
+},
+"stormjar":{
+"name":"Fırtına Kavanozu"
+},
+"redbargain":{
+"name":"Kırmızı Pazarlık"
+},
+"sunjar":{
+"name":"Kavanozda Güneş"
+},
+"sunset":{
+"name":"Şişede Günbatımı"
+},
+"none":"Bir şişelik yer. Yolda birkaç tane bulabilirsin."
+},
+"keeps":"Yadigârlar",
+"keep":{
+"title":"Bir yadigâr al",
+"whetstone":{
+"name":"Döner Bileği"
+},
+"bluecloak":{
+"name":"Mavi Pelerin"
+},
+"longwick":{
+"name":"Uzun Fitil"
+},
+"smalllantern":{
+"name":"Küçük Fener"
+},
+"greatlantern":{
+"name":"Büyük Fener"
+},
+"ruby":{
+"name":"Kırmızı Cam"
+},
+"sapphire":{
+"name":"Mavi Cam"
+},
+"amber":{
+"name":"Altın Cam"
+},
+"bread":{
+"name":"Kara Ekmek"
+},
+"needle":{
+"name":"Kızgın İğne"
+},
+"bell":{
+"name":"Çatlak Çan"
+},
+"whitewax":{
+"name":"Beyaz Mum"
+},
+"oilcan":{
+"name":"Pirinç Yağdanlık",
+"text":"Her dövüşte bitişik dört alev ilk kez harlayınca 1 yağ kazan ve 1 kart çek."
+},
+"poker":{
+"name":"Demir Süngü",
+"text":"Kırmızı bir kart oynadıktan sonra bitişik iki alev yanıyorsa rastgele bir düşmana 3 hasar ver."
+},
+"tongs":{
+"name":"Köz Maşası",
+"text":"Bitişik dört ya da daha çok alev harlayınca bir beyaz alev yak. Yanındakinin rengini alır."
+},
+"frostkey":{
+"name":"Ayaz Anahtarı",
+"text":"Her tur kalkanının tamamen durdurduğu ilk vuruş, tüm düşmanlara 6 hasar verir."
+},
+"cellardoor":{
+"name":"Kiler Kapısı",
+"text":"Turun başlarken kalkanının 10 kadarı kalır."
+},
+"matchcase":{
+"name":"Kibrit Kutusu",
+"text":"Her dördüncü harlama 1 yağ ve 1 kart verir."
+},
+"smokering":{
+"name":"Duman Halkası",
+"text":"Bir turun ikinci ve sonraki her harlaması tüm düşmanlara 8 hasar verir."
+},
+"rustnail":{
+"name":"Paslı Çivi",
+"text":"Her dövüş, tüm düşmanlarda 4 yarayla başlar."
+},
+"redawl":{
+"name":"Kırmızı Biz",
+"text":"Her tur bir düşmanda ilk kez yara açtığında 1 kart çek."
+},
+"twocord":{
+"name":"İki Renkli İp",
+"text":"Her tur kırmızı karttan sonra oynadığın ilk mavi kart, o tur için 3 güç verir."
+},
+"none":"Bırak kalsınlar",
+"sandbag":{
+"name":"Küçük Kum Torbası"
+},
+"candleend":{
+"name":"Mum Dipleri"
+},
+"matchtin":{
+"name":"Kibrit Tenekesi"
+},
+"eyedropper":{
+"name":"Göz Damlalığı"
+},
+"gatelatch":{
+"name":"Bahçe Mandalı"
+},
+"burninglens":{
+"name":"Yakan Mercek"
+},
+"honeycomb":{
+"name":"Petek"
+},
+"snailshell":{
+"name":"Salyangoz Kabuğu"
+},
+"bluefeather":{
+"name":"Mavi Tüy"
+},
+"saltpouch":{
+"name":"Tuz Kesesi"
+},
+"brassbutton":{
+"name":"Pirinç Düğme"
+},
+"copperkettle":{
+"name":"Bakır Çaydanlık"
+},
+"luckypenny":{
+"name":"Temiz Kuruş"
+},
+"sootbrush":{
+"name":"Baca Fırçası"
+},
+"tinwhistle":{
+"name":"Teneke Düdük"
+},
+"oilskin":{
+"name":"Muşamba Başlık"
+},
+"fishhook":{
+"name":"Balık İğnesi"
+},
+"walkingstick":{
+"name":"Baston"
+},
+"teatin":{
+"name":"Çay Kutusu"
+},
+"wickerbasket":{
+"name":"Hasır Sepet"
+},
+"rustedkey":{
+"name":"Paslanmış Anahtar"
+},
+"peddlertoken":{
+"name":"Çerçi Jetonu"
+},
+"chamois":{
+"name":"Yumuşak Deri"
+},
+"bedwarmer":{
+"name":"Yatak Isıtıcı"
+},
+"damprag":{
+"name":"Nemli Paçavra"
+},
+"gildedcomb":{
+"name":"Yaldızlı Tarak"
+},
+"coalscuttle":{
+"name":"Kömür Kovası"
+},
+"glassstopper":{
+"name":"Kesme Tıpa"
+},
+"paperbird":{
+"name":"Kâğıt Kuş"
+},
+"nightlight":{
+"name":"Gece Lambası"
+},
+"lowcandle":{
+"name":"Titrek Mum"
+},
+"wornboots":{
+"name":"Eskimiş Çizmeler"
+},
+"sewingpin":{
+"name":"Toplu İğneler"
+},
+"shieldstrap":{
+"name":"Kalkan Kayışı"
+},
+"pepperpot":{
+"name":"Biberlik"
+},
+"hailstone":{
+"name":"Erimeyen Dolu"
+},
+"sandtimer":{
+"name":"Kum Saati"
+},
+"quiltlining":{
+"name":"Kapitone Astar"
+},
+"tuningfork":{
+"name":"Diyapazon"
+},
+"paintedeggs":{
+"name":"Boyalı Yumurtalar"
+},
+"bramblecrown":{
+"name":"Böğürtlen Tacı"
+},
+"fogbottle":{
+"name":"Buğulu Cam"
+},
+"drumstick":{
+"name":"Davul Tokmağı"
+},
+"embernail":{
+"name":"Kor Çivi"
+},
+"herbpouch":{
+"name":"Ot Demeti"
+},
+"toppledcrown":{
+"name":"Devrik Taç"
+},
+"snuffbox":{
+"name":"Enfiye Kutusu"
+},
+"polishingrag":{
+"name":"Cila Çarkı"
+},
+"pavingstone":{
+"name":"Kaldırım Taşı"
+},
+"keyring":{
+"name":"Anahtarlık"
+},
+"rainhat":{
+"name":"Yağmur Şapkası"
+},
+"tornpage":{
+"name":"Yırtık Sayfa"
+},
+"waspjar":{
+"name":"Yaban Arısı Yuvası"
+},
+"emberpot":{
+"name":"Köz Çömleği"
+},
+"ragshears":{
+"name":"Paçavra Makası"
+},
+"carriedcoal":{
+"name":"Taşınan Kömür"
+},
+"glowingstub":{
+"name":"Közlenen Mum Dibi"
+},
+"echoshell":{
+"name":"Yankı Kabuğu"
+},
+"grindwheel":{
+"name":"Bileme Çarkı"
+},
+"standingstone":{
+"name":"Dikili Taş"
+},
+"chimney":{
+"name":"Uzun Baca"
+},
+"prism":{
+"name":"Prizma"
+},
+"ashurn":{
+"name":"Kül Vazosu"
+},
+"unbrokenmug":{
+"name":"Sağlam Kupa"
+},
+"hiddencandle":{
+"name":"Saklı Mum"
+},
+"runnermedal":{
+"name":"Koşucu Madalyası"
+},
+"openedtrap":{
+"name":"Kapanmış Kapan"
+},
+"redflint":{
+"name":"Kırmızı Çakmaktaşı"
+},
+"deepbowl":{
+"name":"Derin Kâse"
+},
+"goldbalance":{
+"name":"Altın Terazi"
+},
+"sunstone":{
+"name":"Güneş Taşı"
+},
+"ramshorn":{
+"name":"Koç Boynuzu"
+},
+"coldiron":{
+"name":"Soğuk Demir"
+},
+"brokenmirror":{
+"name":"Kırık Ayna"
+},
+"emptyframe":{
+"name":"Boş Çerçeve"
+},
+"heavysatchel":{
+"name":"Ağır Heybe"
+},
+"fallencomet":{
+"name":"Düşmüş Kuyrukluyıldız"
+},
+"falsebottom":{
+"name":"Çift Dip"
+},
+"clockhand":{
+"name":"Yelkovan"
+},
+"fireflyjar":{
+"name":"Ateşböceği Kavanozu"
+},
+"bleachpowder":{
+"name":"Solduran Güneş"
+},
+"millwheel":{
+"name":"Değirmen Çarkı"
+},
+"strangemap":{
+"name":"Garip Harita"
+},
+"threestrand":{
+"name":"Üç Telli Fitil"
+},
+"bankedstove":{
+"name":"Küllenmiş Soba"
+},
+"weathercock":{
+"name":"Rüzgâr Horozu"
+},
+"scarmap":{
+"name":"Çentikli Kemer"
+},
+"candleclock":{
+"name":"Mum Saati"
+},
+"blackoil":{
+"name":"Kara Yağ"
+},
+"crackedglobe":{
+"name":"Çatlak Küre"
+},
+"hollowbook":{
+"name":"Oyuk Kitap"
+},
+"stoneyoke":{
+"name":"Taş Boyunduruk"
+},
+"widebrazier":{
+"name":"Geniş Mangal"
+},
+"keyholelamp":{
+"name":"Anahtar Deliği Lambası"
+},
+"frozenhearth":{
+"name":"Donmuş Ocak"
+},
+"sealedheart":{
+"name":"Mühürlü Kalp"
+},
+"judgescales":{
+"name":"Yargıcın Tokmağı"
+},
+"thirstysword":{
+"name":"Susamış Kılıç"
+},
+"raggedsack":{
+"name":"Yırtık Çuval"
+},
+"nailedcrate":{
+"name":"Çivili Sandık"
+},
+"razor":{
+"name":"Berber Usturası"
+},
+"twinmold":{
+"name":"İkiz Kalıp"
+},
+"dyevat":{
+"name":"Boya Kazanı"
+},
+"bannedseal":{
+"name":"Kaçağın Mührü"
+},
+"bareflame":{
+"name":"Çıplak Alev"
+},
+"siegewall":{
+"name":"Kule Kalkanı"
+},
+"whitelightning":{
+"name":"Donmuş Şimşek"
+},
+"weepingcandle":{
+"name":"Ağlayan Mum"
+},
+"gravedust":{
+"name":"Mezar Tozu"
+},
+"twofacedmask":{
+"name":"İki Yüzlü Maske"
+},
+"bottlebelt":{
+"name":"Şişe Kemeri"
+},
+"drinkinghorn":{
+"name":"İçki Boynuzu"
+},
+"tallystick":{
+"name":"Çetele Değneği"
+},
+"letterstack":{
+"name":"Mektup Destesi"
+},
+"broom":{
+"name":"Huş Süpürge"
+},
+"loupe":{
+"name":"Kuyumcu Merceği"
+},
+"keymold":{
+"name":"Anahtar Kalıbı"
+},
+"coinpress":{
+"name":"Para Presi"
+},
+"windupsoldier":{
+"name":"Kurmalı Asker"
+},
+"foldingumbrella":{
+"name":"Katlanır Şemsiye"
+},
+"rocketbox":{
+"name":"Bir Kutu Fişek"
+},
+"oilcask":{
+"name":"Yağ Fıçısı"
+},
+"parcel":{
+"name":"Geciken Paket"
+},
+"featherbed":{
+"name":"Kuş Tüyü Yatak"
+},
+"tweezers":{
+"name":"Gümüş Cımbız"
+},
+"shadowcup":{
+"name":"Gölge Kadehi"
+},
+"blackegg":{
+"name":"Kara Yumurta"
+},
+"whisperjar":{
+"name":"Fısıldayan Kavanoz"
+},
+"lastcoin":{
+"name":"Kralın Son Parası"
+},
+"waxdouble":{
+"name":"Balmumu İkiz"
+},
+"gianttooth":{
+"name":"Dev Dişi"
+},
+"thornnest":{
+"name":"Diken Yuvası"
+},
+"mirrorshard":{
+"name":"Ayna Kırığı"
+},
+"dreamingstone":{
+"name":"Düş Gören Taş"
+},
+"stoppedwatch":{
+"name":"Durmuş Köstekli Saat"
+},
+"redeye":{
+"name":"Kızıl Göz"
+},
+"tameshadow":{
+"name":"Evcil Gölge"
+},
+"unsentletter":{
+"name":"Yollanmamış Mektup"
+},
+"thiefglove":{
+"name":"Hırsız Eldiveni"
+},
+"frozentear":{
+"name":"Donmuş Gözyaşı"
+},
+"drownedlantern":{
+"name":"Boğulmuş Fener"
+},
+"gauzeshade":{
+"name":"Tül Abajur"
+},
+"dustjar":{
+"name":"Kavanozda Toz"
+},
+"feltring":{
+"name":"Keçe Halka"
+},
+"papermoth":{
+"name":"Kâğıt Güve"
+},
+"brasscomb":{
+"name":"Pirinç Tarak"
+},
+"lampglass":{
+"name":"Çatlak Lamba Camı"
+},
+"silverpin":{
+"name":"Gümüş Toka"
+},
+"coalscoop":{
+"name":"Kömür Küreği"
+},
+"widecage":{
+"name":"Geniş Tel Kafes"
+},
+"oldcloak":{
+"name":"Güve Yeniği Pelerin"
+},
+"yokebell":{
+"name":"Meşe Boyunduruk"
+},
+"ropeglove":{
+"name":"Yıpranmış Eldiven"
+},
+"beeswax":{
+"name":"Balmumu Topağı"
+},
+"ropeend":{
+"name":"Halat Ucu"
+},
+"bruisebell":{
+"name":"Ezik İnek Çanı"
+},
+"leadclapper":{
+"name":"Kurşun Tokmak"
+},
+"smallgong":{
+"name":"Küçük Gong"
+},
+"deafcap":{
+"name":"Keçe Takke"
+},
+"patientpurse":{
+"name":"Sabırlı Yağ Matarası"
+},
+"stormtongue":{
+"name":"Fırtına Dili"
+},
+"oldpipe":{
+"name":"Eski Üfleme Çubuğu"
+},
+"scorchedglove":{
+"name":"Kavruk Eldiven"
+},
+"glassbeads":{
+"name":"Boncuk Dizisi"
+},
+"bluemarble":{
+"name":"Mavi Bilye"
+},
+"waterpail":{
+"name":"Su Kovası"
+},
+"windowlatch":{
+"name":"Pencere Mandalı"
+},
+"cinderpan":{
+"name":"Cüruf Tavası"
+},
+"thickpane":{
+"name":"Kalın Cam"
+},
+"goldhammer":{
+"name":"Altın Çekiç"
+},
+"furnacekey":{
+"name":"Fırın Anahtarı"
+}
+},
+"place":{
+"fight":"Dövüş",
+"elite":"Güçlü düşman",
+"event":"Tuhaf bir şey",
+"shop":"Dükkân",
+"chest":"Hazine",
+"rest":"Dinlenme yeri",
+"boss":"Gece"
+},
+"map":{
+"first":"Nereye gideceğini seç.",
+"next":"Sırada neresi var?",
+"only":"Haydi yukarı."
+},
+"cards":{
+"title":"Bir kart al",
+"line":"Bunlardan birini al.",
+"bring":"Yanına bir kart al",
+"trade":"Şunun yerine: {{card}}",
+"take":"Bunu al",
+"none":"Hiçbirini alma",
+"have_one":"{{count}} {{color}} kartın var.",
+"have_other":"{{count}} {{color}} kartın var."
+},
+"choose":{
+"not":"Bu kart seçilemez.",
+"polish":"Cilala",
+"polishLine":"Cilalanan kart hep daha güçlü kalır.",
+"cut":"Çıkar",
+"cutLine":"Az kart olunca iyileri daha çabuk döner.",
+"copy":"Kopyala",
+"copyLine":"Aynı karttan bir tane daha alırsın.",
+"change":"Değiştir",
+"changeLine":"Rastgele başka bir karta dönüşür.",
+"left_one":"{{count}} tane kaldı.",
+"left_other":"{{count}} tane kaldı."
+},
+"rest":{
+"title":"Sessiz bir köşe",
+"heal":"Dinlen",
+"healText":"{{n}} can iyileş. Canın {{hp}}/{{most}}.",
+"polish":"Bir kart cilala",
+"polishText":"Bir kartı kalıcı olarak güçlendir.",
+"bank":"Ateşi külle ört"
+},
+"shop":{
+"title":"Mumcu",
+"line":"Okumak için bir karta dokun.",
+"buy":"Satın al: {{n}}",
+"cut":"Bir kart çıkar",
+"cutText":"Destenden bir kart çıkar.",
+"leave":"Yola devam et"
+},
+"event":{
+"well":{
+"0":"Aşağı in",
+"1":"Su iç",
+"2":"Geçip git",
+"name":"Kuyu",
+"line":"Çok aşağıda bir şey parlıyor."
+},
+"statue":{
+"0":"Ellerine bir kart bırak",
+"1":"Ayağının dibindeki paraları al",
+"name":"Kör heykel",
+"line":"Elleri açık."
+},
+"forge":{
+"0":"Özenle çalış",
+"1":"Ateşi harlandır",
+"name":"Soğuk demirci ocağı",
+"line":"Bir kömür hâlâ kor."
+},
+"peddler":{
+"0":"Bir yılını ver",
+"1":"Yükünü biraz taşı",
+"name":"Seyyar satıcı",
+"line":"Yükünden maskeler sarkıyor."
+},
+"travellers":{
+"0":"Yemeklerini paylaş",
+"1":"İlaç iste",
+"name":"Ateş başındaki yolcular",
+"line":"Sana yer açıyorlar."
+},
+"mirror":{
+"0":"Bir kart kaldır",
+"1":"Kendi gözlerine bak",
+"name":"Kırık ayna",
+"line":"Fenerin sana geri bakıyor."
+},
+"altar":{
+"0":"Omzuna kadar uzan",
+"1":"Paralarını bırak",
+"2":"Bırak yansın",
+"name":"Batık sunak",
+"line":"Kara suyun altında bir ışık yanıyor."
+},
+"stillpool":{
+"0":"Işık kırıntısıyla olta at",
+"1":"Değneğinle suya gir",
+"2":"Çevresinden dolaş",
+"name":"Durgun gölcük",
+"line":"Aşağıda uzun bir şey yan dönüyor."
+},
+"ferryman":{
+"0":"Kuru bir yer için öde",
+"1":"Bir kürek al",
+"2":"Bir çift dene",
+"name":"Kayıkçı",
+"line":"Kayığı eski ayakkabılarla dolu."
+},
+"candlemaker":{
+"0":"Mumdan suretin için kıpırdama",
+"1":"Sarması için bir kart ver",
+"2":"Kazanını karıştır",
+"name":"Mum döken kadın",
+"line":"Ona bir fitil lazım. Ne olursa."
+},
+"sleepinggiant":{
+"0":"Sallanan dişi çek",
+"1":"Ceplerini karıştır",
+"2":"Parmak ucunda geç",
+"name":"Uyuyan dev",
+"line":"Dizini basamak sandın."
+},
+"wetlibrary":{
+"0":"Sağlam bir sayfa kurut",
+"1":"Uzaktaki raflara kadar yürü",
+"2":"Isınmak için en kurularını yak",
+"name":"Boğulmuş kütüphane",
+"line":"Kitaplar sudan şişmiş."
+},
+"lostchild":{
+"0":"Evine götür",
+"1":"Ateşinden biraz ver",
+"2":"Başını salla",
+"name":"Merdivendeki çocuk",
+"line":"Hiçbir şey demiyor, elini uzatıyor."
+},
+"smalldoor":{
+"0":"Otur ve ye",
+"1":"Sana verdiğini al",
+"name":"Küçük kapı",
+"line":"Ardında iki kişilik bir sofra."
+},
+"wetchest":{
+"0":"Kırıp aç",
+"1":"Yavaş yavaş uğraş",
+"2":"Olduğu gibi bırak",
+"name":"Şişmiş sandık",
+"line":"Tahta kendi kendini kapatmış."
+},
+"leechbarrel":{
+"0":"Bırak biraz içsinler",
+"1":"Devir",
+"2":"Merdivenden yuvarla",
+"name":"Fıçı",
+"line":"Uğulduyor, dokununca da ılık."
+},
+"driftbottle":{
+"0":"Oku",
+"1":"Şişeyi sakla",
+"2":"Cevap yaz",
+"name":"Sürüklenen şişe",
+"line":"İçinde bir mektup var, isim yok."
+},
+"sunkenbell":{
+"0":"İçindeki fener için dal",
+"1":"Bir kez çal",
+"2":"Kıyıdan dinle",
+"name":"Batık çan",
+"line":"Balıklar girip çıkıyor."
+},
+"mossbed":{
+"0":"Uyanana dek uyu",
+"1":"Gözlerini dinlendir",
+"2":"Altına bak",
+"name":"Yosundan yatak",
+"line":"Biri burada uzun süre uyumuş."
+},
+"swingingcage":{
+"0":"Anahtarı çevir",
+"1":"Yalnızca anahtarı al",
+"2":"Suyunu aradan uzat",
+"name":"Sallanan kafes",
+"line":"Anahtar kilitte. İçeride bir şey, sırtı sana dönük oturuyor."
+},
+"chainclerk":{
+"0":"Gösterdiği yeri imzala",
+"1":"Harcı öde",
+"2":"Sayfayı yırt",
+"name":"Zincirlerin kâtibi",
+"line":"Sen söylemeden adını yazıyor."
+},
+"furnacemouth":{
+"0":"İçine bir kart at",
+"1":"Korlara elini uzat",
+"2":"Ona bir yadigâr yedir",
+"name":"Fırının ağzı",
+"line":"Yaklaşınca açılıyor."
+},
+"crowcourt":{
+"0":"Sandalyeye otur",
+"1":"Suçunu kabul et",
+"2":"Bir başkası için konuş",
+"name":"Kargalar mahkemesi",
+"line":"On iki karga, bir boş sandalye."
+},
+"mutebell":{
+"0":"Sesini ödünç ver",
+"1":"Yumruğunla vur",
+"2":"Yükünü ona as",
+"3":"Sessiz bırak",
+"name":"Dilsiz çan",
+"line":"Duyulmak istiyor."
+},
+"chainbridge":{
+"0":"Koş",
+"1":"Emekle",
+"2":"Geçince ardından kes",
+"name":"Zincir köprü",
+"line":"Boşluğu zincirinden çok."
+},
+"coinhammer":{
+"0":"Elini yanına koy",
+"1":"Altına bir kart koy",
+"2":"Eklemlerini yağla",
+"name":"Para çekici",
+"line":"Altına ne konursa hâlâ damgalıyor."
+},
+"deadletters":{
+"0":"Onu al",
+"1":"Bir yabancınınkini oku",
+"2":"Ellerini üstlerinde ısıt",
+"name":"Ölü mektuplar kutusu",
+"line":"Birinde senin el yazın var."
+},
+"stocks":{
+"0":"Onu serbest bırak",
+"1":"Nereye sakladığını sor",
+"2":"Çizmelerini al",
+"name":"Tomruktaki hırsız",
+"line":"Dört dişinin dördüyle gülümsüyor."
+},
+"loosestone":{
+"0":"Çekip çıkar",
+"1":"Elinin yettiğini al",
+"name":"Oynak taş",
+"line":"Ardındaki şey çoktan çiğnemeye başlamış."
+},
+"sootchoir":{
+"0":"Onlarla söyle",
+"1":"Otur dinle",
+"2":"Mumlarını üfle",
+"name":"Kurum korosu",
+"line":"Ağızlarını açmadan söylüyorlar."
+},
+"scales":{
+"0":"Kefeye bir yadigâr koy",
+"1":"Kefeye bir yıl koy",
+"2":"Elinle dengele",
+"name":"Sabırlı terazi",
+"line":"Bir kefesi boş."
+},
+"humjar":{
+"0":"Yanına al",
+"1":"Kır onu",
+"2":"Kapağını geri kapat",
+"name":"Fısıldayan kavanoz",
+"line":"Ne duymak istediğini biliyor."
+},
+"oilstore":{
+"0":"Bütün şişeleri doldur",
+"1":"Değneğine yedir",
+"2":"Sil, bezleri de sat",
+"name":"Yağ deposu",
+"line":"Her raftan damlıyor."
+},
+"starcrumb":{
+"0":"Ye onu",
+"1":"Sarıp yanına al",
+"2":"Yanında uyu",
+"name":"Bir yıldız kırıntısı",
+"line":"Dört katı delip geçmiş."
+},
+"moonbowl":{
+"0":"Ayı iç",
+"1":"Karıştır",
+"2":"Değneğini içinde yıka",
+"name":"Kâsedeki ay",
+"line":"Üstünde pencere yok."
+},
+"stoppedclock":{
+"0":"Duvardan indir",
+"1":"Kur onu",
+"2":"Saat dolana dek otur",
+"name":"Durmuş saat",
+"line":"İki kolu da seni gösteriyor."
+},
+"glassgarden":{
+"0":"Ağlayan çiçeği kopar",
+"1":"Aralarından yavaşça yürü",
+"2":"Değneğini savur",
+"name":"Cam bahçe",
+"line":"Burada hiçbir şey eğilmemiş."
+},
+"smallking":{
+"0":"Elini aç",
+"1":"Armağan değiş",
+"2":"Eğil ve bir kart bırak",
+"name":"Küçük kral",
+"line":"Tacı ona büyük. Eli hâlâ kapalı."
+},
+"thorncradle":{
+"0":"Yuvayı kaldırıp al",
+"1":"Biraz salla",
+"2":"Paraları silkele",
+"name":"Dikenden beşik",
+"line":"Kimse bakmazken sallanıyor."
+},
+"warmegg":{
+"0":"Daha küçük birini al",
+"1":"Ona yaslan",
+"2":"Tıklat",
+"name":"Ilık yumurta",
+"line":"Senin boyunda ve düş görüyor."
+},
+"walleye":{
+"0":"Sen de ona bak",
+"1":"Ne gördüğünü sor",
+"2":"Üstüne atkını as",
+"name":"Duvardaki göz",
+"line":"Geldiğinden beri hiç kırpılmadı."
+},
+"whatitsees":{
+"0":"Acele eden",
+"1":"Dönüp bakan",
+"2":"Elini bırakan",
+"name":"Gördüğü şey",
+"line":"Üç sen, üç merdivende."
+},
+"followshadow":{
+"0":"Onu besle",
+"1":"Dön ve yüzleş",
+"2":"Hızlı yürü",
+"name":"Peşindeki gölge",
+"line":"Senin değil. Seninki burada."
+},
+"lastlamplighter":{
+"0":"Elini tut, titremesin",
+"1":"Kibriti al",
+"2":"Nöbetini devral",
+"name":"Son fenerci",
+"line":"Tek kibrit kalmış, elleri de titriyor."
+},
+"statueyard":{
+"0":"Birini dışarı taşı",
+"1":"Birinin tozunu al",
+"2":"Aralarında dur",
+"name":"Heykeller avlusu",
+"line":"En yenisi şaşırmış görünüyor."
+},
+"blindwindow":{
+"0":"Bir parça sök",
+"1":"Önce onun gitmesini bekle",
+"2":"Perdeyi çek",
+"name":"Dışarısı olmayan pencere",
+"line":"İçindeki bir şey seni geç taklit ediyor."
+},
+"washstone":{
+"0":"Hepsini yıka gitsin",
+"1":"Bir kartı yıkayıp incelt",
+"name":"Yıkama taşı",
+"line":"Su burada yukarı akıyor."
+},
+"collector":{
+"0":"Ne derse öde",
+"1":"Her satıra itiraz et",
+"2":"Yerine kan teklif et",
+"name":"Tahsildar",
+"line":"Elinde adın ve küçük bir çanta var."
+},
+"bonesetter":{
+"0":"İyi yapılsın",
+"1":"Çırak alıştırma yapsın",
+"2":"Onlara lambayı tut",
+"name":"Kırıkçı",
+"line":"Masa temiz. Yer değil."
+},
+"oldsong":{
+"0":"Baştan öğren",
+"1":"Mırıldanarak eşlik et",
+"2":"Kendi bildiğin gibi söyle",
+"name":"Şarkıyı bilen",
+"line":"İkinci kıtayı unutmuşsun."
+},
+"twodoors":{
+"0":"Sıcak olan",
+"1":"Soğuk olan",
+"2":"Hiçbiri",
+"name":"İki kapı",
+"line":"Biri sıcak. Biri soğuk."
+},
+"needleseller":{
+"0":"Bir paket iğne",
+"1":"Ağrı için bir şey",
+"2":"Onun için iplik geçir",
+"3":"Yürü geç",
+"name":"İğneci kadın",
+"line":"Bütün iğneleri aynı yönü gösteriyor."
+},
+"sleepersdream":{
+"0":"İçine gir",
+"1":"Üstünden atla",
+"2":"Uyuyanı usulca uyandır",
+"name":"Uyuyanın düşü",
+"line":"Yere dökülüp yayılmış."
+},
+"dreamshallow":{
+"0":"Daha derine git",
+"1":"Uyan",
+"name":"Ayak bileğine kadar",
+"line":"Burada paralar akşamdan yapılma."
+},
+"dreamdeep":{
+"0":"Nefesini tut",
+"1":"Uyan",
+"name":"Boyunu aşan yer",
+"line":"Biri bunu senin için saklıyormuş."
+},
+"breathingstair":{
+"0":"Nefesle birlikte çık",
+"1":"İki nefes arasında koş",
+"2":"Oynak basamağın altına bir kart sıkıştır",
+"name":"Nefes alan merdiven",
+"line":"Altında kalkıp iniyor."
+}
+},
+"twist":{
+"title":"Nasıl tırmanacaksın?",
+"line":"Birini seç. Tüm tırmanış boyunca sürer.",
+"gift":{
+"name":"Armağan"
+},
+"small":{
+"name":"Küçük fener"
+},
+"great":{
+"name":"Büyük fener"
+},
+"shaded":{
+"name":"İs"
+},
+"thin":{
+"name":"İnce can"
+},
+"bright":{
+"name":"Aydınlık gece"
+},
+"mixed":{
+"name":"Yabancı el"
+},
+"cold":{
+"name":"Soğuk ocaklar"
+},
+"strangers":{
+"name":"Yabancılar"
+},
+"wide":{
+"name":"Geniş seçim"
+},
+"bargain":{
+"name":"Pazarlık"
+},
+"hurried":{
+"name":"Aceleyle"
+},
+"brittle":{
+"name":"Kırılgan gece"
+},
+"salve":{
+"name":"Yavaş merhem"
+},
+"sharp":{
+"name":"Bilenmiş"
+},
+"purse":{
+"name":"Dolu kese"
+},
+"twotops":{
+"name":"Tepedeki ikili"
+},
+"hotblood":{
+"name":"Kaynayan kan"
+},
+"cellar":{
+"name":"Şişe mahzeni"
+},
+"market":{
+"name":"Panayır günü"
+},
+"pack":{
+"name":"Ağır yük"
+},
+"thrifty":{
+"name":"Tutumlu alev"
+},
+"fullhands":{
+"name":"Dolu eller"
+},
+"shutdoors":{
+"name":"Kapalı kapılar"
+},
+"rednight":{
+"name":"Kızıl gece"
+},
+"bluenight":{
+"name":"Mavi gece"
+},
+"narrow":{
+"name":"Dar seçim"
+},
+"fellows":{
+"name":"Yol arkadaşları"
+},
+"shortwick":{
+"name":"Kısa fitil"
+},
+"wings":{
+"name":"Kanatlar"
+},
+"strongcompany":{
+"name":"Güçlü takım"
+},
+"threes":{
+"name":"Üçer üçer"
+},
+"hunt":{
+"name":"Yadigâr avı"
+},
+"treasures":{
+"name":"Yalnız hazineler"
+},
+"drafted":{
+"name":"Elle seçilmiş"
+},
+"heap":{
+"name":"Yığın"
+},
+"eggshell":{
+"name":"Yumurta kabuğu"
+},
+"endless":{
+"name":"Tepesi yok"
+}
+},
+"night":{
+"less":"Daha kolay bir gece",
+"more":"Daha zor bir gece",
+"pick":"Hangi gece",
+"name":"{{n}}. gece",
+"gentle":"En yumuşak tırmanış.",
+"all":"Önceki gecelerin getirdiği her şey bununla da gelir.",
+"adds":{
+"hp":"Düşmanların canı %{{n}} fazla.",
+"elite":"Güçlü düşmanların canı bir %{{n}} daha fazla.",
+"boss":"Baş düşmanların canı bir %{{n}} daha fazla.",
+"hit":"Düşmanlar {{n}} fazla vurur.",
+"weary":"Her baş düşmandan sonra dörtte bir daha az iyileşirsin.",
+"shade":"Her bölümün altıncı katından sonra dövüşler bir gölge alevle başlar.",
+"poor":"%{{n}} daha az para bulursun.",
+"hard1":"Düşmanlar daha beter bir numara bilir.",
+"hard2":"Güçlü düşmanlar daha beter bir numara bilir.",
+"hard3":"Baş düşmanlar daha beter bir numara bilir.",
+"guard":"Düşmanlar {{n}} kalkanla başlar.",
+"deepens":"Karanlık {{n}} tur daha erken koyulaşır.",
+"wrath":"Bir düşman düşünce ötekiler {{n}} güç kazanır.",
+"cold":"Dinlenmek canını %{{n}} daha az iyileştirir.",
+"gust":"Her {{n}} turda bir rüzgâr son alevini söndürür.",
+"spill":"Fenerin kırmızısı ve mavisi %{{n}} daha zayıf yanar.",
+"soot":"Bir harlamada gölge alev yanarsa her düşman {{n}} can iyileşir.",
+"damp":"Dövüşün ilk turunda {{n}} yağ eksik olur.",
+"gloom":"Baş düşmanlara karşı fenerin {{n}} gölge alevle başlar."
+}
+},
+"foe":{
+"gnawer":"Kemirgen",
+"shellback":"Kabuksırt",
+"ragwing":"Yırtıkkanat",
+"mirejaw":"Bataklıkçene",
+"briar":"Çalıdiken",
+"veil":"Peçeli",
+"antlered":"Şamdanboynuz",
+"coil":"Zincir Kangalı",
+"sleeper":"Kemirgen",
+"youngshell":"Kabuksırt",
+"youngbox":"Demir Sandık",
+"youngstoker":"Soğuk Ateşçi",
+"firemoth":"Pas Güvesi",
+"youngstag":"Şamdanboynuz",
+"youngjaw":"Bataklıkçene",
+"brood":"Yavru",
+"pup":"Kemirgen",
+"flit":"Yırtıkkanat",
+"nighteater":"Yutan Gece",
+"nightbrood":"Doğuran Gece",
+"nightveil":"Peçeli Gece",
+"leechling":"Işık Sülüğü",
+"snuffer":"Söndürücü",
+"coldeel":"Soğuk Yılanbalığı",
+"wickthief":"Fitil Hırsızı",
+"siltcrab":"Mil Yengeci",
+"turnkey":"Zindancı",
+"cagebird":"Kafes Kuşu",
+"chainhound":"Zincirli Tazı",
+"rustmoth":"Pas Güvesi",
+"strongbox":"Demir Sandık",
+"tallier":"Çeteleci",
+"hangsack":"Asılı Çuval",
+"sackling":"Çuvalcık",
+"sootmonk":"Kurum Keşişi",
+"smokechild":"Duman Çocuk",
+"stoker":"Soğuk Ateşçi",
+"giltrat":"Yaldızlı Sıçan",
+"warden":"Kafes Bekçisi",
+"inmate":"Kafesteki",
+"lefthand":"Sol El",
+"righthand":"Sağ El",
+"chainloom":"Zincir Tezgâhı",
+"greatcage":"Büyük Kafes",
+"houndmaster":"Tazıların Efendisi",
+"kennelhound":"Kulübe Tazısı",
+"coldfurnace":"Soğuk Fırın",
+"frostmote":"Ayaz Zerresi",
+"redstork":"Kızıl Leylek",
+"windkite":"Rüzgâr Uçurtması",
+"longeye":"Uzun Göz",
+"roofbeast":"Çatı Canavarı",
+"emptyknight":"Boş Şövalye",
+"glassboar":"Cam Domuz",
+"moonmoth":"Ay Güvesi",
+"bellhusk":"Çan Kabuğu",
+"mourner":"Yas Tutan",
+"fallenstar":"Düşmüş Yıldız",
+"elderowl":"Yaşlı Baykuş",
+"middleowl":"Uykulu Baykuş",
+"youngowl":"Genç Baykuş",
+"starclock":"Yıldız Saati",
+"blindmoon":"Kör Ay",
+"duskkeeper":"Alacakaranlık Bekçisi",
+"dawnkeeper":"Şafak Bekçisi",
+"glassqueen":"Cam Kraliçe",
+"darklamp":"Karanlık Fenerci",
+"firstdark":"İlk Karanlık",
+"nightling":"Gececik",
+"ferryman":"Boğulmuş Kayıkçı"
+},
+"got":{
+"polish":"Cilalandı: {{name}}",
+"coins_one":"{{count}} para",
+"coins_other":"{{count}} para",
+"vial":"Bir şişe buldun: {{name}}",
+"cut":"Destenden çıktı: {{name}}.",
+"losekeep":"Kaybettin: {{name}}."
+},
+"over":{
+"first":"İlk ışık yandı",
+"firstLine":"Ama kule çok daha yüksek.",
+"second":"Daha yüksek, daha parlak",
+"secondLine":"Artık yolunu kendin seçiyorsun. Kartlarından biri de seninle gelir.",
+"third":"Yolu biliyorsun",
+"thirdLine":"Gece en tepede bekliyor.",
+"higher":"Daha yükseğe",
+"title":"İlk ekran",
+"again":"Yeniden tırman",
+"won":"Büyük ışık yanıyor",
+"wonLine":"Şafak kuleden aşağı yayılıyor.",
+"lost":"Fener söndü",
+"lessonLost":"Yukarı yol hâlâ açık. Bir kez daha dene.",
+"fourthLost":"Kulenin tamamı bekliyor.",
+"by":"Seni yenen: {{foe}}. {{n}} hasar, {{held}} engellendi.",
+"floors":"Çıkılan kat: {{n}}",
+"light":"En büyük harlama: {{n}}",
+"top":"Tepeye ulaşıldı",
+"life":"Kalan can: {{n}}",
+"quick_one":"{{count}} turda",
+"quick_other":"{{count}} turda",
+"newBest":"En iyi tırmanışın bu!",
+"toBest":"En iyine {{n}} puan kaldı.",
+"sparks":"Yukarı taşınan köz: {{n}}",
+"deeds":"Yeni marifetler",
+"end":{
+"wick":"Wick eski feneri kancasına asıyor. Bu gece aşağıdaki her sokakta bir ışık var.",
+"mora":"Güveler hep birden havalanıyor ve ilk kez sabaha doğru uçuyor.",
+"tobin":"Tobin büyük çanı bir kez çalıyor. Çok aşağılardan çanlar birer birer karşılık veriyor.",
+"isolde":"Isolde lambanın yeni camına nefesini üflüyor, güneş camdan renk renk süzülüyor."
+}
+},
+"day":{
+"title":"Günün kulesi",
+"once":"Günde bir deneme",
+"of":"Başlangıç: {{day}}",
+"climb":"Bugünküne tırman",
+"done":"Bugün {{score}} puana ulaştın.",
+"yesterday":"Dünün birincisi: {{name}}, {{score}}"
+},
+"week":{
+"none":"Bu hafta henüz tırmanan yok. İlki sen olabilirsin.",
+"title":"Bu hafta",
+"fresh":"Pazartesi yeniden başlar",
+"together_one":"Bu hafta hep birlikte {{count}} kat tırmandınız.",
+"together_other":"Bu hafta hep birlikte {{count}} kat tırmandınız."
+},
+"records":{
+"title":"Tırmanışların",
+"best":"En iyi",
+"last":"Günün kulesi de içinde, son puanların.",
+"runs":"Tırmanış",
+"wins":"Tepeye varış",
+"more":"Ad ve kayıtlar",
+"nameless":"Adımı sıralamalarda gösterme",
+"clear":"Kayıtlarımı sil",
+"clearSure":"Hepsini ve süren tırmanışını silmek için yine bas"
+},
+"menu":{
+"title":"Menü",
+"music":"Müzik",
+"sure":"Oynanacak kart varken turu bitirmeden önce sor",
+"fast":"Her şey daha hızlı",
+"leave":"İlk ekrana git",
+"give":"Bu tırmanışı bırak",
+"giveLine":"Tırmanış burada biter. Şimdiye kadarki puanın kalır.",
+"giveLesson":"Tırmanış burada biter. Hiçbir şey kaybolmaz.",
+"giveUp":"Bırak"
+},
+"help":{
+"title":"Nasıl oynanır",
+"embers":"Kırmızı harlamadan sonra {{n}} ya da daha az canı kalan düşman yanıp söner.",
+"lantern":"Oynadığın her kart kendi renginde bir alev yakar. Tüm yerler yanınca fener harlar: kırmızı tüm düşmanları yakar, mavi seni korur, altın kart çektirir ve yağ verir. Aynı renk ne kadar uzun sürerse o kadar güçlü olur, en çok beşe kadar."
+},
+"act":{
+"1":"Boğulmuş Katlar",
+"2":"Asılı Kafesler",
+"3":"Açık Taç",
+"4":"Gecenin İçi",
+"floor":"{{name}} · {{n}}. kat",
+"n":"{{n}}. bölüm"
+},
+"hero":{
+"wick":{
+"name":"Wick",
+"line":"Fenerci. Aynı renk alevleri tek bir büyük harlamada birleştirir."
+},
+"mora":{
+"name":"Mora",
+"line":"Güve bakıcısı. Küçük bir ışığı yanık tutar, güveleri onunla ısırır."
+},
+"tobin":{
+"name":"Tobin",
+"line":"Çancı. Çanları şimdi asar, hepsini tek bir anda indirir."
+},
+"isolde":{
+"name":"Isolde",
+"line":"Cam ustası. Cam kabuğu kalıcıdır, onu kıranı keser. Belki önce kendi kırar."
+}
+},
+"say":{
+"plus":"{{n}} ({{what}} başına +{{a}})",
+"per":"{{what}} başına {{a}}",
+"if":"{{if}}: {{do}}",
+"ifAlso":"Ayrıca {{if}}: {{do}}",
+"repeated":"{{n}} kez: {{do}}",
+"else":"Değilse: {{do}}",
+"when":"Yalnızca {{if}}.",
+"on":"{{on}}: {{do}}",
+"every":"{{on}}, her {{n}} seferde bir: {{do}}",
+"onceTurn":"{{on}}, turda bir kez: {{do}}",
+"always":"Dövüş boyunca. {{do}}",
+"held":"Tur biterken elindeyse: {{do}}",
+"next":"Sonraki tur: {{do}}",
+"toll_one":"{{count}} tur sonra çan çalar: {{do}}",
+"toll_other":"{{count}} tur sonra çan çalar: {{do}}",
+"all":"tümü",
+"onceFight":"{{on}}, dövüşte bir kez: {{do}}",
+"uses_one":"{{on}}, yalnızca {{count}} kez: {{do}}",
+"uses_other":"{{on}}, yalnızca {{count}} kez: {{do}}",
+"onIf":"{{on}}, {{if}}",
+"each":"{{what}} başına: {{do}}"
+},
+"count":{
+"r":"kırmızı alev",
+"s":"mavi alev",
+"a":"altın alev",
+"p":"beyaz alev",
+"k":"gölge alev",
+"lit":"yanan alev",
+"room":"fenerdeki boş yer",
+"hand":"elindeki kart",
+"draw":"çekme destendeki kart",
+"spent":"kullanılmış kart",
+"burnt":"yanmış kart",
+"x":"harcanan yağ",
+"wound":"üzerindeki yara",
+"dim":"sönük kalacağı tur",
+"smoulder":"üzerindeki kor",
+"guard":"kalkan",
+"might":"güç",
+"oil":"kalan yağ",
+"shone":"bu turdaki harlama",
+"blazes":"bu dövüşteki harlama",
+"played":"bu tur ondan önce oynanan kart",
+"red":"bu tur oynanan kırmızı kart",
+"blue":"bu tur oynanan mavi kart",
+"gold":"bu tur oynanan altın kart",
+"foes":"ayaktaki düşman",
+"hurt":"bu dövüşte can kaybettiğin sefer",
+"gone":"eksik on can",
+"turn":"bu dövüşte geçen tur",
+"deck":"destendeki kart",
+"moths":"güve",
+"glass":"cam",
+"tolls":"asılı çan",
+"keeps":"yadigâr"
+},
+"cond":{
+"joined":"aynı renkten {{n}} alev yan yanaysa",
+"last":"son alevin rengi {{color}} ise",
+"will":"düşman vurmak üzereyse",
+"half":"canın yarıya ya da altına indiyse",
+"atleast":"{{what}}: {{n}} ya da daha çok",
+"below":"{{what}}: {{n}} altında",
+"none":"hiç {{what}} yoksa",
+"blazed":"fener bu tur harladıysa",
+"few":{
+"r":"yanan kırmızı alev sayısı {{n}} altındaysa",
+"s":"yanan mavi alev sayısı {{n}} altındaysa",
+"a":"yanan altın alev sayısı {{n}} altındaysa",
+"p":"yanan beyaz alev sayısı {{n}} altındaysa",
+"k":"yanan gölge alev sayısı {{n}} altındaysa",
+"lit":"yanan alev sayısı {{n}} altındaysa",
+"hand":"elindeki kart sayısı {{n}} altındaysa",
+"draw":"çekme destendeki kart sayısı {{n}} altındaysa",
+"spent":"kullanılmış kart sayısı {{n}} altındaysa",
+"burnt":"yanmış kart sayısı {{n}} altındaysa",
+"wound":"düşmanın yarası {{n}} altındaysa",
+"dim":"düşmanın sönüklüğü {{n}} turun altındaysa",
+"smoulder":"düşmanın koru {{n}} altındaysa",
+"guard":"kalkanın {{n}} altındaysa",
+"might":"gücün {{n}} altındaysa",
+"oil":"kalan yağın {{n}} altındaysa",
+"shone":"fenerin bu turdaki harlama sayısı {{n}} altındaysa",
+"blazes":"fenerin bu dövüşteki harlama sayısı {{n}} altındaysa",
+"played":"bu tur ondan önce oynadığın kart sayısı {{n}} altındaysa",
+"red":"bu tur oynadığın kırmızı kart sayısı {{n}} altındaysa",
+"blue":"bu tur oynadığın mavi kart sayısı {{n}} altındaysa",
+"gold":"bu tur oynadığın altın kart sayısı {{n}} altındaysa",
+"foes":"ayakta tek düşman varsa",
+"hurt":"bu dövüşte can kaybetme sayın {{n}} altındaysa",
+"turn":"{{n}}. tur gelmediyse",
+"deck":"destendeki kart sayısı {{n}} altındaysa",
+"moths":"güvelerinin sayısı {{n}} altındaysa",
+"glass":"camın {{n}} altındaysa",
+"tolls":"asılı çan sayısı {{n}} altındaysa"
+},
+"no":{
+"r":"yanan kırmızı alev yoksa",
+"s":"yanan mavi alev yoksa",
+"a":"yanan altın alev yoksa",
+"p":"yanan beyaz alev yoksa",
+"k":"yanan gölge alev yoksa",
+"lit":"yanan alev yoksa",
+"hand":"elin boşsa",
+"draw":"çekme desten boşsa",
+"spent":"kullanılmış kartın yoksa",
+"burnt":"hiç kart yanmadıysa",
+"wound":"düşmanın yarası yoksa",
+"dim":"düşman sönük değilse",
+"smoulder":"düşmanda kor yoksa",
+"guard":"kalkanın yoksa",
+"might":"gücün yoksa",
+"oil":"yağın kalmadıysa",
+"shone":"fener bu tur harlamadıysa",
+"blazes":"fener bu dövüşte harlamadıysa",
+"played":"bu turun ilk kartıysa",
+"red":"bu tur kırmızı kart oynamadıysan",
+"blue":"bu tur mavi kart oynamadıysan",
+"gold":"bu tur altın kart oynamadıysan",
+"foes":"ayakta düşman yoksa",
+"hurt":"bu dövüşte can kaybetmediysen",
+"turn":"dövüş başlamadıysa",
+"deck":"desten boşsa",
+"moths":"güven yoksa",
+"glass":"camın yoksa",
+"tolls":"asılı çan yoksa"
+},
+"at":{
+"r":"en az {{count}} kırmızı alev yanıyorsa",
+"s":"en az {{count}} mavi alev yanıyorsa",
+"a":"en az {{count}} altın alev yanıyorsa",
+"p":"en az {{count}} beyaz alev yanıyorsa",
+"k":"en az {{count}} gölge alev yanıyorsa",
+"lit":"en az {{count}} alev yanıyorsa",
+"hand":"elinde hâlâ en az {{count}} kart varsa",
+"draw":"çekme destende en az {{count}} kart varsa",
+"spent":"en az {{count}} kullanılmış kartın varsa",
+"burnt":"en az {{count}} kart yandıysa",
+"wound":"düşmanda en az {{count}} yara varsa",
+"dim":"düşman en az {{count}} tur sönükse",
+"smoulder":"düşmanda en az {{count}} kor varsa",
+"guard":"en az {{count}} kalkanın varsa",
+"might":"en az {{count}} gücün varsa",
+"oil":"en az {{count}} yağın kaldıysa",
+"shone":"fener bu tur en az {{count}} kez harladıysa",
+"blazes":"fener bu dövüşte en az {{count}} kez harladıysa",
+"played":"bu tur ondan önce en az {{count}} kart oynadıysan",
+"red":"bu tur en az {{count}} kırmızı kart oynadıysan",
+"blue":"bu tur en az {{count}} mavi kart oynadıysan",
+"gold":"bu tur en az {{count}} altın kart oynadıysan",
+"foes":"ayakta en az {{count}} düşman varsa",
+"hurt":"bu dövüşte en az {{count}} kez can kaybettiysen",
+"turn":"{{count}}. tur ya da sonrasıysa",
+"deck":"destende en az {{count}} kart varsa",
+"moths":"en az {{count}} güven varsa",
+"glass":"en az {{count}} camın varsa",
+"tolls":"en az {{count}} çan asılıysa"
+},
+"one":{
+"r":"kırmızı alev yanıyorsa",
+"s":"mavi alev yanıyorsa",
+"a":"altın alev yanıyorsa",
+"p":"beyaz alev yanıyorsa",
+"k":"gölge alev yanıyorsa",
+"lit":"bir alev yanıyorsa",
+"hand":"elinde hâlâ kart varsa",
+"draw":"çekme destende kart varsa",
+"spent":"kullanılmış kartın varsa",
+"burnt":"yanmış bir kart varsa",
+"wound":"düşmanda yara varsa",
+"dim":"düşman sönükse",
+"smoulder":"düşmanda kor varsa",
+"guard":"kalkanın varsa",
+"might":"gücün varsa",
+"oil":"yağın kaldıysa",
+"shone":"fener bu tur harladıysa",
+"blazes":"fener bu dövüşte harladıysa",
+"played":"bu tur ondan önce kart oynadıysan",
+"red":"bu tur kırmızı kart oynadıysan",
+"blue":"bu tur mavi kart oynadıysan",
+"gold":"bu tur altın kart oynadıysan",
+"foes":"ayakta düşman varsa",
+"hurt":"bu dövüşte can kaybettiysen",
+"turn":"dövüş başladıysa",
+"deck":"destende kart varsa",
+"moths":"güven varsa",
+"glass":"camın varsa",
+"tolls":"asılı çan varsa"
+}
+},
+"on":{
+"fight":"Dövüş başlayınca",
+"turn":"Turun başlayınca",
+"end":"Turun bitince",
+"play":"Kart oynayınca",
+"play_r":"Kırmızı kart oynayınca",
+"play_s":"Mavi kart oynayınca",
+"play_a":"Altın kart oynayınca",
+"shine":"Fener harlayınca",
+"whole":"Bitişik dört ya da daha çok alev harlayınca",
+"hurt":"Can kaybedince",
+"held":"Bir vuruşu tamamen durdurunca",
+"kill":"Bir düşman düşünce",
+"burnt":"Bir kart yanınca",
+"shuffle":"Kullanılan kartların karıştırılınca",
+"wounded":"Bir düşmanda yara açınca",
+"guarded":"Kalkan alınca",
+"drink":"Bir şişe kullanınca",
+"ring":"Bir çan çalınca",
+"shattered":"Camın kırılınca",
+"won":"Dövüş kazanılınca",
+"shine_r":"Kırmızı harlayınca",
+"shine_s":"Mavi harlayınca",
+"shine_a":"Altın harlayınca",
+"take":"Onu aldığında",
+"floor":"Her katta",
+"rest":"Dinlenme yerine varınca",
+"shop":"Dükkâna varınca",
+"event":"Tuhaf bir şeye rastlayınca",
+"chest":"Bir sandık açınca",
+"polish":"Bir kart cilalayınca",
+"card":"Destene bir kart katılınca",
+"boss":"Bir baş düşman düşünce"
+},
+"climb":{
+"tower":"Kulenin tamamı",
+"full":"Kısa kule"
+},
+"own":{
+"title":"Kendi yolum",
+"line":"Tırmanışı dilediğin gibi kur. Sıralamalara sayılmaz.",
+"seed":"Kule numarası",
+"any":"herhangi",
+"go":"Kendi yolum: kat {{floor}}/{{all}}"
+},
+"more":{
+"oil_one":"Her tur {{count}} yağ daha.",
+"oil_other":"Her tur {{count}} yağ daha.",
+"oilLess":"Her tur {{n}} yağ eksik.",
+"hand_one":"Her tur {{count}} kart daha.",
+"hand_other":"Her tur {{count}} kart daha.",
+"handLess_one":"Her tur {{count}} kart eksik.",
+"handLess_other":"Her tur {{count}} kart eksik.",
+"first_one":"Dövüşün ilk turunda {{count}} kart daha.",
+"first_other":"Dövüşün ilk turunda {{count}} kart daha.",
+"size":"Fener {{n}} alev fazla alır.",
+"sizeLess":"Fener {{n}} alev eksik alır.",
+"long":"İki ya da daha çok bitişik {{color}} alev, bir fazlaymış gibi yanar.",
+"long3":"Bitişik üç alev dört gibi yanar.",
+"blaze":"Fenerin kırmızısı ve mavisi %{{n}} daha güçlü yanar.",
+"blazeLess":"Fenerin kırmızısı ve mavisi %{{n}} daha zayıf yanar.",
+"blazeOf":"Fener harlayınca {{color}} alevler %{{n}} daha güçlü yanar.",
+"blazeOfLess":"Fener harlayınca {{color}} alevler %{{n}} daha zayıf yanar.",
+"offer_one":"Dövüşten sonra seçebileceğin {{count}} kart daha.",
+"offer_other":"Dövüşten sonra seçebileceğin {{count}} kart daha.",
+"offerLess_one":"Dövüşten sonra seçebileceğin {{count}} kart eksik.",
+"offerLess_other":"Dövüşten sonra seçebileceğin {{count}} kart eksik.",
+"vials_one":"{{count}} şişelik yer daha.",
+"vials_other":"{{count}} şişelik yer daha.",
+"vialsLess":"{{n}} şişelik yer eksik.",
+"price":"Dükkânlar %{{n}} daha pahalı.",
+"priceLess":"Dükkânlar %{{n}} daha ucuz.",
+"rest":"Dinlenmek azami canının %{{n}} kadarını fazladan iyileştirir.",
+"restLess":"Dinlenmek azami canının %{{n}} kadarını eksik iyileştirir.",
+"coins":"%{{n}} daha çok para bulursun.",
+"coinsLess":"%{{n}} daha az para bulursun.",
+"keepguard":"Turun başlarken en çok {{n}} kalkan kalır.",
+"keepoil":"Kullanmadığın yağ kalır.",
+"keephand":"Oynamadığın kartlar elinde kalır.",
+"glassmost":"{{n}} cam daha taşıyabilirsin.",
+"nodraw":"Turun sırasında kart çekemezsin.",
+"norest":"Dinlenme yerinde “Dinlen” seçilemez.",
+"noshop":"Dükkânlar sana kapalı.",
+"nopolish":"Dinlenme yerinde kart cilalayamazsın.",
+"nocoins":"Artık para bulmazsın.",
+"noheal":"İyileşemezsin.",
+"foehp":"Düşmanların canı %{{n}} fazla.",
+"foehpLess":"Düşmanların canı %{{n}} az.",
+"foemight":"Düşmanlar {{n}} fazla vurur.",
+"foemightLess":"Düşmanlar {{n}} eksik vurur.",
+"revive":"Bir kereliğine, düşecekken canının %{{n}} kadarıyla ayağa kalkarsın.",
+"shade":"Her dövüş bir gölge alevle başlar.",
+"cold":"Dinlenme yok. Yerinde bir yadigâr durur.",
+"strangers":"Sana her kahramanın kartları sunulur.",
+"glassmostLess":"{{n}} cam eksik taşıyabilirsin.",
+"two":"Tepede iki baş düşman bekliyor.",
+"wings":"Sonraki katta istediğin yere geçebilirsin.",
+"strong":"Her bölümün altıncı katından sonra dövüşlerin yarısı güçlü düşmanlarla.",
+"threefold":"Seçtiğin her kart üçer tane gelir.",
+"hunt":"Sıradan dövüşler kart yerine yadigâr bırakır.",
+"rares":"Dövüşlerden sonra yalnızca nadir kartlar sunulur.",
+"endless":"Kule hiç bitmez. Üç bölümü baştan gelir ve her seferinde bütün düşmanlar daha güçlüdür."
+},
+"way":{
+"nothing":"Hiçbir şey olmaz.",
+"hp":"{{n}} can kaybet.",
+"heal":"{{n}} can iyileş.",
+"healall":"Bütün canın iyileşir.",
+"healpart":"Azami canının %{{n}} kadarı iyileşir.",
+"most":"Azami canın {{n}} artar.",
+"mostLess":"Azami canın {{n}} azalır.",
+"mostpart":"Azami canın %{{n}} düzeyine iner.",
+"coins_one":"{{count}} para kazan.",
+"coins_other":"{{count}} para kazan.",
+"pay_one":"{{count}} para öde.",
+"pay_other":"{{count}} para öde.",
+"vials_one":"{{count}} şişe kazan.",
+"vials_other":"{{count}} şişe kazan.",
+"named":"Kazandığın: {{name}}.",
+"polish_one":"Rastgele {{count}} kart cilalanır.",
+"polish_other":"Rastgele {{count}} kart cilalanır.",
+"polishall":"Bütün kartların cilalanır.",
+"swap_one":"İlk kartlarından {{count}} tanesi başka bir karta dönüşür.",
+"swap_other":"İlk kartlarından {{count}} tanesi başka kartlara dönüşür.",
+"rare":"Üç nadir karttan birini seç.",
+"cards":"Üç karttan birini seç.",
+"cards2":"Üç az bulunur karttan birini seç.",
+"anycards":"Üç sahipsiz karttan birini seç.",
+"card":"Destene katılır: {{name}}.",
+"keep":"Üç yadigârdan birini seç.",
+"keepBoss":"Üç baş düşman yadigârından birini seç.",
+"gain_one":"Rastgele {{count}} yadigâr kazan.",
+"gain_other":"Rastgele {{count}} yadigâr kazan.",
+"gainBoss":"Rastgele bir baş düşman yadigârı kazan.",
+"losekeep":"Rastgele bir yadigâr kaybet.",
+"cut_one":"Destenden {{count}} kart çıkar.",
+"cut_other":"Destenden {{count}} kart çıkar.",
+"choosePolish_one":"Cilalamak için {{count}} kart seç.",
+"choosePolish_other":"Cilalamak için {{count}} kart seç.",
+"copy_one":"Destenden {{count}} kart kopyala.",
+"copy_other":"Destenden {{count}} kart kopyala.",
+"change_one":"Destendeki {{count}} kartı başkasıyla değiştir.",
+"change_other":"Destendeki {{count}} kartı başkalarıyla değiştir.",
+"cutburdens":"Bütün yükler destenden çıkar.",
+"fight":"Dövüş: {{names}}.",
+"odds":"%{{n}} olasılıkla: {{do}}",
+"oddsElse":"Yoksa: {{do}}",
+"embers_one":"Sonraki dövüş {{count}} beyaz alevle başlar.",
+"embers_other":"Sonraki dövüş {{count}} beyaz alevle başlar.",
+"go":"Bakalım ne olacak.",
+"needCoins":"{{n}} para gerekir.",
+"needHp":"{{n}} can gerekir.",
+"needKeeps":"Bir yadigâr gerekir.",
+"needBurdens":"Bir yük gerekir.",
+"needVials":"Bir şişe gerekir.",
+"cardMany":"Destene katılır: {{n}} × {{name}}.",
+"draft_one":"Desten boş: {{count}} kez üç karttan birini seç.",
+"draft_other":"Desten boş: {{count}} kez üç karttan birini seç.",
+"heap_one":"Desten rastgele {{count}} kart.",
+"heap_other":"Desten rastgele {{count}} kart."
+},
+"trait":{
+"rage":"Her harlama ona {{n}} güç verir.",
+"idle":"Turun harlama olmadan biterse {{n}} güç kazanır.",
+"hide":"Bir turunda en çok {{n}} can kaybeder.",
+"shy":"Hiçbir vuruş ondan {{n}} candan çoğunu alamaz.",
+"shell":"Kalkanı, turu başlayınca yok olmaz.",
+"split":"Düşünce içinden iki küçüğü çıkar.",
+"wrath":"Başka bir düşman düşünce {{n}} güç kazanır.",
+"last":"Düşerken bir şey yapar: {{do}}",
+"flameeater":"Fenerde {{color}} harlayınca alev başına {{n}} can iyileşir.",
+"count":"Oynadığın her {{n}} karttan sonra: {{do}}"
+},
+"ask":{
+"burn_one":"Yakmak için {{count}} kart seç",
+"burn_other":"Yakmak için {{count}} kart seç",
+"throw_one":"Atmak için {{count}} kart seç",
+"throw_other":"Atmak için {{count}} kart seç",
+"shape":"Bu dövüş için cilalanacak bir kart seç",
+"hand_one":"Eline {{count}} kart al",
+"hand_other":"Eline {{count}} kart al",
+"top_one":"Çekme destenin üstüne {{count}} kart koy",
+"top_other":"Çekme destenin üstüne {{count}} kart koy",
+"copy_one":"Eline {{count}} kart kopyala",
+"copy_other":"Eline {{count}} kart kopyala",
+"do":"Bu olsun"
+},
+"spark":{
+"have":"Köz: {{n}}/3"
+},
+"deed":{
+"up-wick":{
+"name":"Fenercinin Yolu",
+"text":"Wick ile kulenin tamamının tepesine ulaş."
+},
+"up-mora":{
+"name":"Güvenin Yolu",
+"text":"Mora ile kulenin tamamının tepesine ulaş."
+},
+"up-tobin":{
+"name":"Çanın Yolu",
+"text":"Tobin ile kulenin tamamının tepesine ulaş."
+},
+"up-isolde":{
+"name":"Camın Yolu",
+"text":"Isolde ile kulenin tamamının tepesine ulaş."
+},
+"short-top":{
+"name":"Kısa Merdivenden",
+"text":"Kısa kulenin tepesine ulaş."
+},
+"first-dark":{
+"name":"Kökteki Işık",
+"text":"Üç közü de yukarı taşı ve İlk Karanlık’a son ver."
+},
+"night-5":{
+"name":"Beş Gece",
+"text":"5. gecede ya da daha zorunda kulenin tamamının tepesine ulaş."
+},
+"night-10":{
+"name":"On Gece",
+"text":"10. gecede ya da daha zorunda kulenin tamamının tepesine ulaş."
+},
+"night-15":{
+"name":"On Beş Gece",
+"text":"15. gecede ya da daha zorunda kulenin tamamının tepesine ulaş."
+},
+"night-21":{
+"name":"Gecelerin En Uzunu",
+"text":"21. gecede kulenin tamamının tepesine ulaş."
+},
+"boss-1":{
+"name":"Sudan Çıkış",
+"text":"Birinci bölümün baş düşmanını yen."
+},
+"boss-2":{
+"name":"Zincirlerden Çıkış",
+"text":"İkinci bölümün baş düşmanını yen."
+},
+"boss-3":{
+"name":"Bulutların Üstünde",
+"text":"Üçüncü bölümün baş düşmanını yen."
+},
+"clean-elite":{
+"name":"Tek Çizik Yok",
+"text":"Can kaybetmeden güçlü bir düşmanı yen."
+},
+"clean-boss":{
+"name":"El Sürülmemiş",
+"text":"Can kaybetmeden bir baş düşmanı yen."
+},
+"one-turn":{
+"name":"Bir Solukta",
+"text":"Bir dövüşü ilk turunda kazan."
+},
+"boss-quick":{
+"name":"O Uyanmadan",
+"text":"Bir baş düşmanı 4 tur içinde yen."
+},
+"long-fight":{
+"name":"Daha Çok Dayandın",
+"text":"15 tur süren bir dövüşü kazan."
+},
+"last-life":{
+"name":"Pamuk İpliğinde",
+"text":"3 ya da daha az canla bir dövüş kazan."
+},
+"light-150":{
+"name":"Vadiden Görünen",
+"text":"Tek harlama 150 gücünde parlasın."
+},
+"light-400":{
+"name":"İkinci Güneş",
+"text":"Tek harlama 400 gücünde parlasın."
+},
+"three-blazes":{
+"name":"Üst Üste Üç",
+"text":"Fener bir turda 3 kez harlasın."
+},
+"blow-100":{
+"name":"Eli Ağır",
+"text":"Tek hamlede bir düşmandan 100 can al."
+},
+"blow-250":{
+"name":"Taş Üstünde Taş Yok",
+"text":"Tek hamlede bir düşmandan 250 can al."
+},
+"guard-100":{
+"name":"Duvar",
+"text":"Aynı anda 100 kalkanın olsun."
+},
+"might-15":{
+"name":"Öküz Gibi Güçlü",
+"text":"Bir dövüşte 15 gücün olsun."
+},
+"thorns-12":{
+"name":"Dokunma",
+"text":"Bir dövüşte 12 dikenin olsun."
+},
+"played-15":{
+"name":"Çevik Parmaklar",
+"text":"Bir turda 15 kart oyna."
+},
+"hand-10":{
+"name":"İki El de Dolu",
+"text":"Elinde aynı anda 9 kart tut."
+},
+"burnt-12":{
+"name":"Hepsini Yak",
+"text":"Bir dövüşte 12 kart yak."
+},
+"lit-6":{
+"name":"Daha Uzun Bir Fitil",
+"text":"Wick ile aynı anda 6 alevin yansın."
+},
+"moths-40":{
+"name":"Sürü",
+"text":"Işığın çevresinde 40 güven olsun."
+},
+"tolls-5":{
+"name":"Çan Orkestrası",
+"text":"Aynı anda 5 çanın asılı olsun."
+},
+"glass-30":{
+"name":"Cam Ev",
+"text":"30 camın ardında dur."
+},
+"smoulder-50":{
+"name":"Yavaş Ateş",
+"text":"Bir düşmanda 50 kor biriktir."
+},
+"wound-30":{
+"name":"Delik Deşik",
+"text":"Bir düşmanda 30 yara aç."
+},
+"small-deck":{
+"name":"İnce Bir Bohça",
+"text":"15 ya da daha az kartla bir tepeye ulaş."
+},
+"big-deck":{
+"name":"Neyim Varsa",
+"text":"40 ya da daha çok kartla bir tepeye ulaş."
+},
+"all-polished":{
+"name":"Lekesiz",
+"text":"Bütün kartların cilalıyken bir tepeye ulaş."
+},
+"no-rare":{
+"name":"Sade Şeyler",
+"text":"Nadir kart olmadan kulenin tamamının tepesine ulaş."
+},
+"burdens-4":{
+"name":"Yükün Altında",
+"text":"Destende 4 yükle bir tepeye ulaş."
+},
+"full-life":{
+"name":"Sabah Gibi Taze",
+"text":"Canın tamken bir tepeye ulaş."
+},
+"quick-top":{
+"name":"Bir Çırpıda Yukarı",
+"text":"60 tur içinde kulenin tamamının tepesine ulaş."
+},
+"coins-600":{
+"name":"Ağır Cepler",
+"text":"600 para taşı."
+},
+"keeps-20":{
+"name":"Her Kanca Dolu",
+"text":"20 yadigâr taşı."
+},
+"runs-10":{
+"name":"Yeniden",
+"text":"10 tırmanış bitir."
+},
+"runs-100":{
+"name":"Yine Yeniden",
+"text":"100 tırmanış bitir."
+},
+"days-7":{
+"name":"Her Akşam",
+"text":"7 gün üst üste günün kulesine tırman."
+},
+"found-250":{
+"name":"Meraklı Göz",
+"text":"Kulede 250 farklı şeyle karşılaş."
+},
+"found-600":{
+"name":"Saklı Bir Şey Yok",
+"text":"Kulede 600 farklı şeyle karşılaş."
+},
+"keeps-few":{
+"name":"Boş Askılar",
+"text":"4 ya da daha az yadigârla kulenin tamamının tepesine ulaş."
+},
+"coins-none":{
+"name":"Kayıkçıya Para Yok",
+"text":"5 ya da daha az parayla tepeye ulaş."
+},
+"unpolished":{
+"name":"Geldikleri Gibi",
+"text":"Cilalı hiç kart olmadan tepeye ulaş."
+},
+"no-red":{
+"name":"Kırmızı Alev Yok",
+"text":"Tek bir kırmızı kart olmadan tepeye ulaş."
+},
+"rares-8":{
+"name":"Bir El Dolusu Harika",
+"text":"8 nadir kartla tepeye ulaş."
+},
+"fell-3":{
+"name":"Hepsi Birden",
+"text":"Tek hamlede 3 düşman devir."
+},
+"oil-8":{
+"name":"Ağzına Kadar",
+"text":"Aynı anda 8 yağın olsun."
+},
+"dim-8":{
+"name":"Gölgesi Bile Kalmadı",
+"text":"Bir düşmanda 8 tur sönüklük biriktir."
+},
+"vials-4":{
+"name":"Şıngır Şıngır",
+"text":"Aynı anda 4 şişe taşı."
+},
+"most-100":{
+"name":"Mumu Bol",
+"text":"Azami canın 100 olsun."
+}
+},
+"book":{
+"title":"Kitap",
+"of":"{{n}}/{{all}}",
+"any":"Herkesin",
+"burden":"Yükler ve dahası",
+"did":"Yapıldı",
+"again":"Buna yeniden tırman",
+"tabs":{
+"cards":"Kartlar",
+"keeps":"Yadigârlar",
+"vials":"Şişeler",
+"foes":"Düşmanlar",
+"deeds":"Marifetler",
+"past":"Geçmiş tırmanışlar"
+},
+"none":{
+"cards":"Henüz bunların hiçbiriyle karşılaşmadın.",
+"keeps":"Henüz yadigâr bulmadın.",
+"vials":"Henüz şişe bulmadın.",
+"foes":"Henüz bir düşmanla karşılaşmadın.",
+"past":"Henüz ardında bir tırmanış yok."
+},
+"life":"Can: {{n}}."
+}
 }

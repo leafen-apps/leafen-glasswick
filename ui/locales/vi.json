@@ -1,465 +1,2744 @@
 {
-  "name": "Glasswick",
-  "tagline": "Leo lên tòa tháp đã nuốt mất ánh sáng.",
-  "title": {
-    "climb": "Leo tháp",
-    "go": "Leo tiếp",
-    "where": "Tầng {{floor}} trên {{all}} · {{hp}} máu",
-    "skip": "Tôi từng chơi loại này rồi"
-  },
-  "sound": "Âm thanh",
-  "close": "Đóng",
-  "back": "Quay lại",
-  "end": "Hết lượt",
-  "endSure": "Nhấn lần nữa để hết lượt",
-  "you": "Bạn",
-  "nameless": "Ai đó",
-  "cut": "Không kết nối được máy chủ. Đang thử lại.",
-  "waiting": "Đang chờ máy chủ.",
-  "lost_other": "{{count}} nước đi ở đây đã bị hủy: bạn đã chơi tiếp ở nơi khác.",
-  "changed": "Tòa tháp đã đổi khác. Chuyến leo của bạn dừng ở {{score}} điểm.",
-  "elsewhere": {
-    "title": "Bạn đang chơi ở nơi khác",
-    "line": "Chuyến leo này đang mở trên một màn hình khác.",
-    "here": "Chơi ở đây"
-  },
-  "rekindled": "Đèn lồng lại bén lửa. Bạn đứng dậy với nửa số máu.",
-  "floor": {
-    "of": "{{n}}/{{all}}"
-  },
-  "color": {
-    "r": "đỏ",
-    "s": "xanh",
-    "a": "vàng",
-    "p": "trắng"
-  },
-  "press": "Kéo lên hoặc nhấn lần nữa để đánh lá này.",
-  "lamp": {
-    "r": "Lửa đỏ: gây {{n}} sát thương cho mọi kẻ địch.",
-    "rWhole": "Bùng cháy trọn vẹn làm chúng yếu đi: đòn đánh nhẹ đi một phần tư.",
-    "s": "Lửa xanh: {{n}} khiên.",
-    "sWhole": "Bùng cháy trọn vẹn còn gây 22 sát thương cho mọi kẻ địch.",
-    "a": "Lửa vàng: thêm {{n}} lá bài.",
-    "aWhole": "Bùng cháy trọn vẹn còn cho thêm dầu."
-  },
-  "oil_other": "{{count}} dầu",
-  "pot": "Dầu",
-  "pile": {
-    "draw": "Bài chờ rút",
-    "spent": "Bài đã dùng"
-  },
-  "deck": {
-    "title_other": "Bộ bài của bạn · {{count}} lá",
-    "see_other": "Xem bộ bài ({{count}} lá)",
-    "line": "Chạm vào một lá để đọc."
-  },
-  "hint": {
-    "drag": "Kéo một lá bài vào quái thú.",
-    "guard": "Nó sắp đánh {{n}}. Lá xanh đỡ được đòn.",
-    "lantern": "Mỗi lá bạn đánh hóa thành ngọn lửa. Đủ bốn, đèn bùng cháy!",
-    "charge": "Nó hít một hơi sâu. Lượt sau sẽ có đòn nặng.",
-    "oil": "Đánh bài tốn dầu. Mỗi lượt bạn có ba giọt.",
-    "end": "Hết dầu? Hãy kết thúc lượt. Lượt sau có bài mới.",
-    "join": "Lửa cùng màu cạnh nhau cháy mạnh hơn nhiều.",
-    "two": "Lá tốn hai dầu thắp hai ngọn lửa.",
-    "gold": "Có lá vàng rồi. Lá vàng tốn ít dầu và rút thêm bài.",
-    "white": "Lửa trắng lấy màu của ngọn bên cạnh.",
-    "shade": "Lửa bóng tối vô dụng và chia cắt các màu.",
-    "half": "Nó nuốt lửa của bạn! Đòn lớn nhất sắp tới.",
-    "thorns": "Gai: mỗi đòn từ lá bài làm bạn đau lại.",
-    "dimmed": "Bạn bị lu mờ: đòn đánh yếu đi một phần tư.",
-    "foeguard": "Khiên xanh sẽ đỡ đòn của bạn trước.",
-    "might": "Nó đang dồn sức mạnh. Mọi đòn sau sẽ nặng hơn.",
-    "wound": "Kẻ địch có vết thương sẽ đau hơn mỗi đòn.",
-    "vial": "Chạm vào lọ để dùng. Không tốn dầu.",
-    "dark": "Bóng tối dày thêm. Mỗi lượt kẻ địch lại mạnh hơn."
-  },
-  "sign": {
-    "guard": "Khiên đỡ đòn trước. Khiên của bạn mất đi khi lượt sau của bạn bắt đầu.",
-    "oil": "Dầu dùng để đánh bài. Mỗi lượt bạn có ba giọt; phần còn lại sẽ mất.",
-    "might": "Sức mạnh được cộng vào mỗi đòn đánh.",
-    "wound": "Vết thương được cộng vào mỗi đòn kẻ địch này phải chịu. Mỗi lượt lành một phần ba.",
-    "dim": "Lu mờ: đòn đánh yếu đi một phần tư trong ngần này lượt.",
-    "thorns": "Gai: mỗi đòn từ lá bài làm bạn mất ngần này máu.",
-    "sun": "Mỗi lần bùng cháy còn đốt mọi kẻ địch ngần này.",
-    "halo": "Mỗi lần bùng cháy còn cho bạn ngần này khiên.",
-    "eye": "Mỗi lượt bạn rút thêm ngần này lá.",
-    "white": "Lửa trắng lấy màu của ngọn lửa bên cạnh.",
-    "shade": "Lửa bóng tối chiếm một chỗ và chia cắt các màu.",
-    "charge": "Hơi thở sâu: lượt sau sẽ có một đòn rất nặng."
-  },
-  "plan": {
-    "is": "Nó sắp làm gì",
-    "hit": "Nó sẽ gây {{n}} sát thương.",
-    "hits": "Nó sẽ gây {{n}} sát thương, {{times}} lần.",
-    "guard": "Nó sẽ dựng khiên.",
-    "might": "Nó sẽ dồn sức mạnh.",
-    "dim": "Nó sẽ làm bạn lu mờ.",
-    "thorns": "Nó sẽ mọc gai.",
-    "shade": "Nó sẽ đặt một ngọn lửa bóng tối vào đèn của bạn.",
-    "charge": "Nó hít một hơi sâu: tiếp theo là một đòn rất nặng.",
-    "call": "Nó sẽ gọi con non.",
-    "none": "Nó đang ngủ."
-  },
-  "do": {
-    "hit": "Gây {{n}} sát thương.",
-    "hitTimes": "Gây {{n}} sát thương, {{times}} lần.",
-    "hitAll": "Mọi kẻ địch: {{n}} sát thương.",
-    "hitAllTimes": "Mọi kẻ địch: {{n}} sát thương, {{times}} lần.",
-    "again": "Nếu đèn đã bùng cháy trong lượt này, gây thêm {{n}} sát thương.",
-    "hitwounds": "Gây {{n}} sát thương, thêm {{a}} cho mỗi vết thương.",
-    "hitlights": "Gây {{n}} sát thương, thêm {{a}} cho mỗi ngọn lửa {{color}}.",
-    "guard": "Nhận {{n}} khiên.",
-    "guardlights": "Nhận {{n}} khiên, thêm {{a}} cho mỗi ngọn lửa {{color}}.",
-    "snuff": "Dập tắt ngọn lửa cuối cùng.",
-    "white": "Ngọn lửa cuối hóa trắng và lấy màu của ngọn bên cạnh.",
-    "cleanse": "Lửa bóng tối hóa xanh.",
-    "now": "Đèn lồng bùng cháy ngay.",
-    "draw_other": "Rút {{count}} lá bài.",
-    "oil": "Nhận {{n}} dầu.",
-    "might": "Nhận {{n}} sức mạnh.",
-    "heal": "Hồi {{n}} máu.",
-    "wound": "Gây {{n}} vết thương.",
-    "woundAll": "Mọi kẻ địch: {{n}} vết thương.",
-    "dim": "Lu mờ {{count}} lượt.",
-    "dimAll": "Làm mọi kẻ địch lu mờ {{count}} lượt.",
-    "add": "Thắp thêm một ngọn lửa {{color}}.",
-    "copy": "Thắp thêm một ngọn lửa giống ngọn cuối cùng.",
-    "fill": "Lấp đầy đèn lồng bằng lửa vàng.",
-    "mightAlways": "Suốt trận, thêm {{n}} sức mạnh.",
-    "sunAlways": "Suốt trận, mỗi lần bùng cháy còn gây {{n}} sát thương cho mọi kẻ địch.",
-    "haloAlways": "Suốt trận, mỗi lần bùng cháy còn cho {{n}} khiên.",
-    "eyeAlways_other": "Suốt trận, mỗi lượt rút thêm {{count}} lá."
-  },
-  "card": {
-    "lights_other": "Thắp {{count}} ngọn lửa.",
-    "once": "Mỗi trận một lần.",
-    "slash": "Chém",
-    "ward": "Chống đỡ",
-    "notch": "Khía",
-    "breath": "Hơi thở",
-    "sweep": "Quét ngang",
-    "flurry": "Chém dồn",
-    "heavyblow": "Đòn nặng",
-    "spark": "Tia lửa",
-    "longflame": "Lửa dài",
-    "afterglow": "Tàn quang",
-    "reddawn": "Rạng đông đỏ",
-    "backdraft": "Lửa dội",
-    "reopen": "Vết xưa",
-    "kindle": "Nhóm lửa",
-    "emberrain": "Mưa tàn lửa",
-    "fallingstar": "Sao rơi",
-    "quickguard": "Đỡ nhanh",
-    "irondoor": "Cửa sắt",
-    "mist": "Sương lạnh",
-    "deepwell": "Giếng sâu",
-    "bluehour": "Giờ xanh",
-    "pinchout": "Bấm tắt",
-    "shadowfeast": "Uống tối",
-    "rime": "Sương muối",
-    "moonwater": "Nước trăng",
-    "hightide": "Triều dâng",
-    "oildrop": "Giọt cuối",
-    "bleach": "Tẩy màu",
-    "mark": "Đánh dấu",
-    "whiteflame": "Lửa trắng",
-    "echo": "Tiếng vọng",
-    "wardrum": "Trống trận",
-    "clearsight": "Mắt sáng",
-    "halo": "Quầng sáng",
-    "sunfire": "Lửa mặt trời",
-    "highnoon": "Chính ngọ"
-  },
-  "vial": {
-    "drink": "Dùng",
-    "aim": "Chạm vào một kẻ địch.",
-    "fire": "Lửa đóng chai",
-    "fireText": "Gây 18 sát thương cho một kẻ địch.",
-    "stone": "Bụi đá",
-    "stoneText": "Nhận 14 khiên.",
-    "oil": "Dầu đèn",
-    "oilText": "Nhận 2 dầu.",
-    "sight": "Mắt tinh",
-    "sightText": "Rút 3 lá bài.",
-    "mend": "Da mới",
-    "mendText": "Hồi 12 máu.",
-    "white": "Linh hồn trắng",
-    "whiteText": "Thắp hai ngọn lửa trắng. Chúng lấy màu của ngọn bên cạnh."
-  },
-  "keeps": "Kỷ vật",
-  "keep": {
-    "title": "Chọn một kỷ vật",
-    "whetstone": {
-      "name": "Đá mài",
-      "text": "Bắt đầu mỗi trận với 1 sức mạnh."
-    },
-    "bluecloak": {
-      "name": "Áo choàng xanh",
-      "text": "Bắt đầu mỗi trận với 8 khiên."
-    },
-    "longwick": {
-      "name": "Bấc dài",
-      "text": "Trong lượt đầu của trận, thêm 1 dầu và 1 lá bài."
-    },
-    "smalllantern": {
-      "name": "Đèn lồng nhỏ",
-      "text": "Đèn chứa ba ngọn lửa. Ba ngọn liền nhau cháy như bốn."
-    },
-    "greatlantern": {
-      "name": "Đèn lồng lớn",
-      "text": "Đèn chứa năm ngọn lửa, và bắt đầu mỗi trận với hai ngọn trắng."
-    },
-    "ruby": {
-      "name": "Kính đỏ",
-      "text": "Từ hai ngọn lửa đỏ liền nhau trở lên sẽ cháy như dài thêm một ngọn."
-    },
-    "sapphire": {
-      "name": "Kính xanh",
-      "text": "Từ hai ngọn lửa xanh liền nhau trở lên sẽ cháy như dài thêm một ngọn."
-    },
-    "amber": {
-      "name": "Kính vàng",
-      "text": "Từ hai ngọn lửa vàng liền nhau trở lên sẽ cháy như dài thêm một ngọn."
-    },
-    "bread": {
-      "name": "Bánh mì đen",
-      "text": "Hồi 5 máu sau mỗi trận."
-    },
-    "needle": {
-      "name": "Kim nung",
-      "text": "Khi lửa đỏ bùng cháy, gây 2 vết thương cho mọi kẻ địch. Kẻ địch có vết thương sẽ đau hơn mỗi đòn."
-    },
-    "bell": {
-      "name": "Chuông nứt",
-      "text": "Lần bùng cháy đầu tiên mỗi lượt cho 4 khiên."
-    },
-    "whitewax": {
-      "name": "Sáp trắng",
-      "text": "Bắt đầu mỗi trận với một ngọn lửa trắng. Nó lấy màu của ngọn bên cạnh."
-    }
-  },
-  "place": {
-    "fight": "Giao đấu",
-    "elite": "Kẻ địch mạnh",
-    "event": "Chuyện lạ",
-    "shop": "Cửa hàng",
-    "chest": "Kho báu",
-    "rest": "Chỗ nghỉ",
-    "boss": "Màn đêm"
-  },
-  "map": {
-    "first": "Chọn nơi muốn đến.",
-    "next": "Tiếp theo đi đâu?",
-    "only": "Đi lên thôi."
-  },
-  "cards": {
-    "title": "Chọn một lá bài",
-    "line": "Chạm vào một lá để đọc.",
-    "take": "Lấy lá này",
-    "none": "Không lấy",
-    "have_other": "Bạn có {{count}} lá {{color}}."
-  },
-  "choose": {
-    "polish": "Mài giũa",
-    "polishLine": "Lá đã mài giũa sẽ mạnh hơn mãi mãi.",
-    "cut": "Loại bỏ",
-    "cutLine": "Càng ít bài, lá tốt càng sớm trở lại.",
-    "copy": "Sao chép",
-    "copyLine": "Bạn có thêm một lá y như vậy."
-  },
-  "rest": {
-    "title": "Một góc yên tĩnh",
-    "heal": "Nghỉ ngơi",
-    "healText": "Hồi {{n}} máu. Bạn có {{hp}} trên {{most}}.",
-    "polish": "Mài giũa một lá bài",
-    "polishText": "Làm một lá mạnh hơn mãi mãi.",
-    "bank": "Ủ than hồng",
-    "bankText": "Hồi {{n}} máu, và bắt đầu trận sau với hai ngọn lửa trắng."
-  },
-  "shop": {
-    "title": "Người bán nến",
-    "line": "Chạm vào một lá để đọc.",
-    "buy": "Mua với giá {{n}}",
-    "cut": "Loại bỏ một lá",
-    "cutText": "Lấy một lá ra khỏi bộ bài.",
-    "leave": "Đi tiếp"
-  },
-  "event": {
-    "well": {
-      "name": "Cái giếng",
-      "line": "Có gì đó lấp lánh tận dưới sâu.",
-      "0": "Trèo xuống",
-      "0Text": "Mất 9 máu. Chọn một trong ba kỷ vật.",
-      "1": "Uống nước",
-      "1Text": "Hồi 14 máu.",
-      "2": "Đi qua",
-      "2Text": "Không có gì xảy ra."
-    },
-    "statue": {
-      "name": "Pho tượng mù",
-      "line": "Đôi tay nó để mở.",
-      "0": "Đặt một lá bài vào tay nó",
-      "0Text": "Loại một lá khỏi bộ bài.",
-      "1": "Lấy những đồng xu dưới chân",
-      "1Text": "Nhận 30 đồng xu."
-    },
-    "forge": {
-      "name": "Lò rèn nguội",
-      "line": "Một hòn than vẫn còn đỏ.",
-      "0": "Làm thật cẩn thận",
-      "0Text": "Chọn một lá để mài giũa.",
-      "1": "Thổi lửa bùng cao",
-      "1Text": "Mất 8 máu. Hai lá ngẫu nhiên được mài giũa."
-    },
-    "peddler": {
-      "name": "Người bán rong",
-      "line": "Trên gánh hàng treo đầy mặt nạ.",
-      "0": "Đổi một năm đời",
-      "0Text": "Máu tối đa giảm 6. Chọn một trong ba lá hiếm.",
-      "1": "Gánh hàng giúp một đoạn",
-      "1Text": "Nhận 25 đồng xu."
-    },
-    "travellers": {
-      "name": "Lữ khách bên đống lửa",
-      "line": "Họ nhường chỗ cho bạn.",
-      "0": "Ăn cùng họ",
-      "0Text": "Máu tối đa tăng 6.",
-      "1": "Xin ít thuốc",
-      "1Text": "Nhận 2 lọ thuốc."
-    },
-    "mirror": {
-      "name": "Tấm gương vỡ",
-      "line": "Đèn lồng của bạn nhìn lại bạn.",
-      "0": "Giơ một lá bài lên",
-      "0Text": "Sao chép một lá trong bộ bài.",
-      "1": "Nhìn vào mắt chính mình",
-      "1Text": "Hồi 8 máu."
-    }
-  },
-  "twist": {
-    "title": "Bạn sẽ leo thế nào?",
-    "line": "Chọn một điều. Nó kéo dài suốt chuyến leo.",
-    "gift": {
-      "name": "Món quà",
-      "text": "Bắt đầu với một kỷ vật."
-    },
-    "small": {
-      "name": "Đèn lồng nhỏ",
-      "text": "Chứa ba ngọn lửa, và ba ngọn liền nhau cháy như bốn."
-    },
-    "great": {
-      "name": "Đèn lồng lớn",
-      "text": "Chứa năm ngọn lửa, và bắt đầu với hai ngọn trắng."
-    },
-    "shaded": {
-      "name": "Muội đèn",
-      "text": "Mỗi trận bắt đầu với một ngọn lửa bóng tối. Kẻ địch ít máu hơn một phần mười."
-    },
-    "thin": {
-      "name": "Đời mỏng manh",
-      "text": "Bạn có tối đa 42 máu, và hồi 8 sau mỗi trận."
-    },
-    "bright": {
-      "name": "Đêm sáng",
-      "text": "Lửa đỏ và xanh bùng cháy mạnh gấp rưỡi. Kẻ địch đánh mạnh thêm 2."
-    },
-    "mixed": {
-      "name": "Bài lạ",
-      "text": "Bốn lá trong bộ bài đầu là những lá khác. Bạn có tối đa 46 máu."
-    },
-    "cold": {
-      "name": "Lò sưởi lạnh",
-      "text": "Không có chỗ nghỉ. Thay vào đó là một kỷ vật."
-    }
-  },
-  "night": {
-    "0": "Đêm thứ nhất",
-    "1": "Đêm thứ hai",
-    "2": "Đêm thứ ba",
-    "3": "Đêm thứ tư",
-    "0Text": "Chuyến leo êm nhất.",
-    "1Text": "Kẻ địch mạnh hơn. Lửa bóng tối từ tầng 6. Điểm ×1,3",
-    "2Text": "Kẻ địch có sẵn khiên và đánh mạnh hơn. Điểm ×1,65",
-    "3Text": "Bóng tối dày lên sớm hơn. Điểm ×2"
-  },
-  "foe": {
-    "gnawer": "Kẻ Gặm",
-    "shellback": "Lưng Mai",
-    "ragwing": "Cánh Rách",
-    "mirejaw": "Hàm Bùn",
-    "briar": "Gai Bụi",
-    "veil": "Kẻ Phủ Màn",
-    "antlered": "Sừng Nến",
-    "coil": "Cuộn Xích",
-    "sleeper": "Kẻ Gặm",
-    "youngjaw": "Hàm Bùn",
-    "brood": "Con Non",
-    "pup": "Kẻ Gặm",
-    "flit": "Cánh Rách",
-    "nighteater": "Đêm Nuốt Chửng",
-    "nightbrood": "Đêm Mẹ",
-    "nightveil": "Đêm Phủ Màn"
-  },
-  "got": {
-    "polish": "Đã mài giũa: {{name}}",
-    "coins_other": "{{count}} đồng xu",
-    "vial": "Bạn tìm thấy một lọ: {{name}}"
-  },
-  "over": {
-    "first": "Ngọn đèn đầu tiên đã sáng",
-    "firstLine": "Nhưng tháp còn cao hơn nhiều.",
-    "second": "Cao hơn, và sáng hơn",
-    "secondLine": "Giờ bạn tự chọn đường lên. Mỗi chuyến leo bắt đầu với bộ bài mới.",
-    "third": "Bạn đã biết đường",
-    "thirdLine": "Màn đêm đợi ở tận đỉnh tháp.",
-    "higher": "Lên cao hơn",
-    "title": "Màn hình đầu",
-    "again": "Leo lần nữa",
-    "won": "Ngọn đèn lớn rực cháy",
-    "wonLine": "Bình minh lan xuống khắp tháp.",
-    "lost": "Đèn lồng đã tắt",
-    "by": "{{foe}} đã hạ gục bạn: {{n}} sát thương, đỡ được {{held}}.",
-    "floors": "Số tầng đã leo: {{n}}",
-    "light": "Bùng cháy lớn nhất: {{n}}",
-    "top": "Đã lên tới đỉnh",
-    "life": "Máu còn lại: {{n}}",
-    "quick_other": "Trong {{count}} lượt",
-    "newBest": "Chuyến leo tốt nhất từ trước!",
-    "toBest": "Còn {{n}} điểm là tới kỷ lục."
-  },
-  "day": {
-    "title": "Tháp hôm nay",
-    "once": "Mỗi ngày một lần",
-    "climb": "Leo tháp hôm nay",
-    "done": "Hôm nay bạn đạt {{score}} điểm.",
-    "yesterday": "Hạng nhất hôm qua: {{name}}, {{score}}"
-  },
-  "week": {
-    "title": "Tuần này",
-    "fresh": "Bắt đầu lại vào thứ Hai",
-    "together_other": "Tuần này mọi người đã cùng leo {{count}} tầng."
-  },
-  "records": {
-    "title": "Các chuyến leo",
-    "best": "Tốt nhất",
-    "runs": "Số lần leo",
-    "wins": "Lên tới đỉnh",
-    "more": "Tên và kỷ lục",
-    "nameless": "Không hiện tên tôi trên bảng xếp hạng",
-    "clear": "Xóa kỷ lục của tôi",
-    "clearSure": "Nhấn lần nữa để xóa hết"
-  },
-  "menu": {
-    "title": "Menu",
-    "sure": "Hỏi trước khi hết lượt nếu còn lá đánh được",
-    "leave": "Về màn hình đầu",
-    "give": "Bỏ chuyến leo này",
-    "giveLine": "Chuyến leo dừng ở đây. Điểm đến lúc này vẫn được giữ.",
-    "giveUp": "Bỏ cuộc"
-  },
-  "help": {
-    "title": "Cách chơi",
-    "lantern": "Mỗi lá bài bạn đánh thắp một ngọn lửa cùng màu. Khi mọi chỗ đều sáng, đèn lồng bùng cháy: đỏ đốt mọi kẻ địch, xanh che chở bạn, vàng rút bài và cho dầu. Một màu nối càng dài thì càng mạnh."
-  }
+"name":"Glasswick",
+"tagline":"Leo lên tòa tháp đã nuốt mất ánh sáng.",
+"title":{
+"climb":"Leo tháp",
+"go":"Leo tiếp",
+"where":"Tầng {{floor}} trên {{all}} · {{hp}} máu",
+"skip":"Tôi từng chơi loại này rồi",
+"skipped":"Đây là tháp ngắn. Tòa tháp trọn vẹn và ba người leo nữa đang đợi ở màn hình đầu."
+},
+"sound":"Âm thanh",
+"close":"Đóng",
+"back":"Quay lại",
+"end":"Hết lượt",
+"endSure":"Nhấn lần nữa để hết lượt",
+"you":"Bạn",
+"nameless":"Ai đó",
+"cut":"Không kết nối được máy chủ. Đang thử lại.",
+"cannot":"Chuyến leo này không thể tiếp tục như lúc dừng, nên nó kết thúc ngay tại đây.",
+"waiting":"Đang chờ máy chủ.",
+"lost_other":"{{count}} nước đi ở đây đã bị hủy: bạn đã chơi tiếp ở nơi khác.",
+"changed":"Tòa tháp đã đổi khác. Chuyến leo của bạn dừng ở {{score}} điểm.",
+"changedDay":"Tòa tháp đã đổi khác. Bạn có thể leo lại từ đầu.",
+"elsewhere":{
+"title":"Bạn đang chơi ở nơi khác",
+"line":"Chuyến leo này đang mở trên một màn hình khác.",
+"here":"Chơi ở đây"
+},
+"rekindled":"Đèn lồng lại bén lửa. Bạn đứng dậy với nửa số máu.",
+"rekindledLast":"Đèn bén lửa một lần nữa, lần cuối cùng. Ngã thêm lần nữa là chuyến leo kết thúc.",
+"floor":{
+"of":"{{n}}/{{all}}"
+},
+"color":{
+"r":"đỏ",
+"s":"xanh",
+"a":"vàng",
+"p":"trắng",
+"k":"bóng tối",
+"n":"không lửa"
+},
+"press":"Kéo lên hoặc nhấn lần nữa để đánh lá này.",
+"lamp":{
+"r":"Lửa đỏ: gây {{n}} sát thương cho mọi kẻ địch.",
+"rWhole":"Bùng cháy trọn vẹn làm chúng yếu đi: đòn đánh nhẹ đi một phần tư.",
+"s":"Lửa xanh: {{n}} khiên.",
+"sWhole":"Bùng cháy trọn vẹn còn gây {{n}} sát thương cho mọi kẻ địch.",
+"a":"Lửa vàng: thêm {{n}} lá bài.",
+"aWhole":"Bùng cháy trọn vẹn còn cho thêm dầu."
+},
+"oil_other":"{{count}} dầu",
+"pot":"Dầu",
+"pile":{
+"draw":"Bài chờ rút",
+"spent":"Bài đã dùng",
+"name":{
+"spent":"bài đã dùng",
+"draw":"bài chờ rút",
+"burnt":"tro tàn",
+"hand":"bài trên tay"
+}
+},
+"deck":{
+"title_other":"Bộ bài của bạn · {{count}} lá",
+"see_other":"Xem bộ bài ({{count}} lá)",
+"line":"Chạm vào một lá để đọc."
+},
+"hint":{
+"drag":"Kéo một lá bài vào quái thú.",
+"guard":"Nó sắp đánh {{n}}. Lá xanh đỡ được đòn.",
+"lantern":"Mỗi lá bạn đánh hóa thành ngọn lửa. Khi đèn lồng đầy, nó bùng cháy!",
+"charge":"Nó hít một hơi sâu. Lượt sau sẽ có đòn nặng.",
+"oil":"Đánh bài tốn dầu. Bình dầu đầy lại mỗi lượt.",
+"end":"Hết dầu? Hãy kết thúc lượt. Lượt sau có bài mới.",
+"join":"Lửa cùng màu cạnh nhau cháy mạnh hơn nhiều.",
+"two":"Lá tốn hai dầu thắp hai ngọn lửa.",
+"gold":"Có lá vàng rồi. Vàng cho bạn thêm bài, hoặc thêm dầu.",
+"white":"Lửa trắng lấy màu của ngọn bên cạnh.",
+"shade":"Lửa bóng tối vô dụng và chia cắt các màu.",
+"half":"Nó nuốt lửa của bạn! Đòn lớn nhất sắp tới.",
+"thorns":"Gai: mỗi đòn từ lá bài làm bạn đau lại.",
+"dimmed":"Bạn bị lu mờ: đòn đánh yếu đi một phần tư.",
+"foeguard":"Khiên xanh sẽ đỡ đòn của bạn trước.",
+"might":"Nó đang dồn sức mạnh. Mọi đòn sau sẽ nặng hơn.",
+"wound":"Kẻ địch có vết thương sẽ đau hơn mỗi đòn.",
+"vial":"Chạm vào lọ để dùng. Không tốn dầu.",
+"dark":"Bóng tối dày thêm. Mỗi lượt kẻ địch lại mạnh hơn.",
+"moths":"Hãy để lửa còn sáng khi hết lượt: mỗi ngọn khiến mọi con bướm đêm lao vào cắn. Bùng cháy sẽ thiêu một nửa số bướm.",
+"tolls":"Chuông sẽ ngân sau chừng ấy lượt. Mỗi lần bùng cháy kéo nó lại gần hơn.",
+"glass":"Thủy tinh đỡ đòn sau khiên, và không mất đi. Tự tay đập vỡ nó để tung một đòn lớn.",
+"burden":"Gánh nặng chỉ chiếm chỗ. Cửa hàng có thể bỏ nó đi.",
+"ask":"Hãy chọn một lá bài.",
+"spark":"Kết thúc trận này bằng một lần bùng cháy, bạn sẽ có một hòn than hồng. Đủ ba hòn thì đường vào màn đêm sẽ mở.",
+"foedim":"Giờ nó lu mờ rồi: đòn đánh yếu đi một phần tư trong ít lâu."
+},
+"sign":{
+"guard":"Khiên đỡ đòn trước. Khiên của bạn mất đi khi lượt sau của bạn bắt đầu.",
+"oil":"Dầu dùng để đánh bài. Bình đầy lại mỗi lượt; phần còn thừa sẽ mất.",
+"might":"Sức mạnh được cộng vào mỗi đòn đánh.",
+"wound":"Vết thương được cộng vào mỗi đòn kẻ địch này phải chịu. Mỗi lượt lành một phần ba.",
+"dim":"Lu mờ: đòn đánh yếu đi một phần tư trong ngần này lượt.",
+"thorns":"Gai: mỗi đòn từ lá bài làm bạn mất ngần này máu.",
+"sun":"Mỗi lần bùng cháy còn đốt mọi kẻ địch ngần này.",
+"halo":"Mỗi lần bùng cháy còn cho bạn ngần này khiên.",
+"eye":"Mỗi lượt bạn rút thêm ngần này lá.",
+"white":"Lửa trắng lấy màu của ngọn lửa bên cạnh.",
+"shade":"Lửa bóng tối chiếm một chỗ và chia cắt các màu.",
+"charge":"Hơi thở sâu: lượt sau sẽ có một đòn rất nặng.",
+"surge":"Sức mạnh chỉ trong lượt này: lá đỏ và lửa đỏ của bạn đánh mạnh hơn.",
+"firm":"Các lá khiên của bạn cho thêm ngần này khiên.",
+"frail":"Mỏng manh: bài của bạn cho ít khiên hơn một phần tư.",
+"lamp":"Thêm ngần này dầu mỗi lượt.",
+"moths":"Bướm đêm. Khi hết lượt của bạn, mỗi ngọn lửa còn sáng khiến từng con bướm cắn một lần. Bùng cháy thiêu một nửa số bướm, và làm lửa đỏ mạnh hơn.",
+"glass":"Thủy tinh. Nó đỡ đòn sau khiên và còn lại qua các lượt. Kẻ địch làm vỡ bao nhiêu thì bị cứa bấy nhiêu.",
+"tolls":"Các quả chuông và số lượt còn lại trước khi ngân. Mỗi lần bùng cháy rút ngắn một lượt. Hai quả trở lên cùng ngân sẽ làm mọi kẻ địch lu mờ.",
+"smoulder":"Âm ỉ: nó mất ngần này máu khi lượt của nó bắt đầu, rồi giảm đi một.",
+"asleep":"Nó ngủ cho đến khi bị đánh.",
+"always":"Những gì bài của bạn làm trong suốt phần còn lại của trận.",
+"count":"Khi bạn đánh thêm ngần này lá nữa, nó sẽ làm gì đó."
+},
+"plan":{
+"is":"Nó sắp làm gì",
+"hit":"Nó sẽ gây {{n}} sát thương.",
+"hits":"Nó sẽ gây {{n}} sát thương, {{times}} lần.",
+"guard":"Nó sẽ dựng khiên.",
+"might":"Nó sẽ dồn sức mạnh.",
+"dim":"Nó sẽ làm bạn lu mờ.",
+"thorns":"Nó sẽ mọc gai.",
+"shade":"Nó sẽ đặt một ngọn lửa bóng tối vào đèn của bạn.",
+"charge":"Nó hít một hơi sâu: tiếp theo là một đòn rất nặng.",
+"call":"Nó sẽ gọi con non.",
+"guardall":"Nó sẽ che chắn cho mọi kẻ địch: {{n}}.",
+"mightall":"Mọi kẻ địch sẽ nhận {{n}} sức mạnh.",
+"heal":"Nó sẽ hồi {{n}} máu.",
+"healall":"Mọi kẻ địch sẽ hồi {{n}} máu.",
+"foul_other":"Nó sẽ biến {{count}} ngọn lửa của bạn thành bóng tối.",
+"snuff_other":"Nó sẽ dập tắt {{count}} ngọn lửa cuối của bạn.",
+"snuffAll":"Nó sẽ dập tắt cả đèn lồng của bạn.",
+"give_other":"Nó sẽ bỏ {{count}} lá {{name}} vào bài của bạn.",
+"steal":"Nó sẽ trộm tối đa {{n}} đồng xu.",
+"frail":"Nó sẽ làm bạn mỏng manh: bài của bạn cho ít khiên hơn một phần tư.",
+"chain_other":"Lượt sau bạn rút ít đi {{count}} lá.",
+"cleanse":"Nó sẽ rũ bỏ các vết thương.",
+"flee":"Nó sẽ bỏ chạy.",
+"die":"Nó sẽ rã ra.",
+"sleep":"Nó ngủ cho đến khi bị đánh.",
+"guardBy":"Nó sẽ tự che chắn: {{n}}.",
+"mightBy":"Nó sẽ dồn sức mạnh: {{n}}.",
+"dimBy":"Nó sẽ làm bạn lu mờ: {{n}}.",
+"thornsBy":"Nó sẽ mọc gai: {{n}}.",
+"chargeBy":"Nó hít một hơi sâu: tiếp theo nó gây {{n}} sát thương."
+},
+"do":{
+"hit":"Gây {{n}} sát thương.",
+"hitTimes":"Gây {{n}} sát thương, {{times}} lần.",
+"hitAll":"Mọi kẻ địch: {{n}} sát thương.",
+"hitAllTimes":"Mọi kẻ địch: {{n}} sát thương, {{times}} lần.",
+"again":"Nếu đèn đã bùng cháy trong lượt này, gây thêm {{n}} sát thương.",
+"hitwounds":"Gây {{n}} sát thương, thêm {{a}} cho mỗi vết thương.",
+"hitlights":"Gây {{n}} sát thương, thêm {{a}} cho mỗi ngọn lửa {{color}}.",
+"guard":"Nhận {{n}} khiên.",
+"guardlights":"Nhận {{n}} khiên, thêm {{a}} cho mỗi ngọn lửa {{color}}.",
+"snuff":"Dập tắt ngọn lửa cuối cùng.",
+"white":"Ngọn lửa cuối đang sáng hóa trắng và lấy màu của ngọn bên cạnh.",
+"cleanse":"Lửa bóng tối hóa xanh.",
+"now":"Đèn lồng bùng cháy ngay.",
+"draw_other":"Rút {{count}} lá bài.",
+"oil":"Nhận {{n}} dầu.",
+"might":"Nhận {{n}} sức mạnh.",
+"heal":"Hồi {{n}} máu.",
+"wound":"Gây {{n}} vết thương.",
+"woundAll":"Mọi kẻ địch: {{n}} vết thương.",
+"dim":"Lu mờ {{count}} lượt.",
+"dimAll":"Làm mọi kẻ địch lu mờ {{count}} lượt.",
+"add":"Thắp thêm một ngọn lửa {{color}}.",
+"copy":"Thắp thêm một ngọn lửa giống ngọn cuối cùng.",
+"fill":"Lấp đầy đèn lồng bằng lửa vàng.",
+"mightAlways":"Suốt trận, thêm {{n}} sức mạnh.",
+"sunAlways":"Suốt trận, mỗi lần bùng cháy còn gây {{n}} sát thương cho mọi kẻ địch.",
+"haloAlways":"Suốt trận, mỗi lần bùng cháy còn cho {{n}} khiên.",
+"eyeAlways_other":"Suốt trận, mỗi lượt rút thêm {{count}} lá.",
+"hitAny":"Gây {{n}} sát thương cho một kẻ địch ngẫu nhiên.",
+"hitAnyTimes":"Gây {{n}} sát thương cho kẻ địch ngẫu nhiên, {{times}} lần.",
+"hitLow":"Gây {{n}} sát thương cho kẻ địch yếu nhất.",
+"hitLowTimes":"Gây {{n}} sát thương cho kẻ địch yếu nhất, {{times}} lần.",
+"lose":"Mất {{n}} máu.",
+"mightLess":"Mất {{n}} sức mạnh.",
+"thorns":"Nhận {{n}} gai.",
+"surge":"Nhận {{n}} sức mạnh trong lượt này.",
+"firm":"Suốt trận này, các lá khiên cho thêm {{n}} khiên.",
+"woundLow":"Kẻ địch yếu nhất: {{n}} vết thương.",
+"woundAny":"Một kẻ địch ngẫu nhiên: {{n}} vết thương.",
+"dimLow":"Làm kẻ địch yếu nhất lu mờ {{n}} lượt.",
+"dimAny":"Làm một kẻ địch ngẫu nhiên lu mờ {{n}} lượt.",
+"smoulder":"Âm ỉ {{n}}.",
+"smoulderAll":"Mọi kẻ địch: âm ỉ {{n}}.",
+"smoulderAny":"Một kẻ địch ngẫu nhiên: âm ỉ {{n}}.",
+"smoulderLow":"Kẻ địch yếu nhất: âm ỉ {{n}}.",
+"sap":"Lấy của nó {{n}} sức mạnh.",
+"sapAll":"Lấy của mọi kẻ địch {{n}} sức mạnh.",
+"strip":"Phá khiên của nó.",
+"stripAll":"Phá khiên của mọi kẻ địch.",
+"addMany":"Thắp thêm {{n}} ngọn lửa {{color}}.",
+"fillWith":"Lấp đầy đèn lồng bằng lửa {{color}}.",
+"snuffMany":"Dập tắt {{n}} ngọn lửa cuối.",
+"snuffAll":"Dập tắt mọi ngọn lửa.",
+"tint":"Lửa {{from}} hóa thành lửa {{color}}.",
+"tintAll":"Mọi ngọn lửa hóa thành lửa {{color}}.",
+"stay":"Lần bùng cháy tới để lại ngọn lửa cuối.",
+"makeHand":"Thêm {{n}} lá {{card}} vào tay.",
+"makeDraw":"Trộn {{n}} lá {{card}} vào bài chờ rút.",
+"makeSpent":"Bỏ {{n}} lá {{card}} vào bài đã dùng.",
+"burn_other":"Đốt bỏ {{count}} lá trên tay.",
+"burnAll":"Đốt bỏ cả tay bài.",
+"burnAny":"Đốt bỏ một lá ngẫu nhiên trên tay.",
+"burnColor":"Đốt bỏ mọi lá {{color}} trên tay.",
+"throw_other":"Bỏ {{count}} lá trên tay.",
+"throwAll":"Bỏ cả tay bài.",
+"throwAny":"Bỏ một lá ngẫu nhiên trên tay.",
+"throwColor":"Bỏ mọi lá {{color}} trên tay.",
+"pickHand":"Chọn {{n}} lá từ {{pile}} đưa lên tay.",
+"pickTop":"Chọn {{n}} lá từ {{pile}} đặt lên đầu chồng rút.",
+"pickCopy":"Chọn {{n}} lá từ {{pile}}, chép thêm một bản lên tay.",
+"shape":"Mài giũa một lá trên tay cho trận này.",
+"shapeAll":"Mài giũa cả tay bài cho trận này.",
+"free_other":"Trong lượt này, {{count}} lá tiếp theo không tốn dầu.",
+"freeColor_other":"Trong lượt này, {{count}} lá {{color}} tiếp theo không tốn dầu.",
+"twice_other":"Trong lượt này, {{count}} lá tiếp theo có hiệu lực hai lần.",
+"lampAlways":"Suốt trận, thêm {{n}} dầu mỗi lượt.",
+"roomAlways":"Suốt trận, đèn chứa thêm {{n}} ngọn lửa.",
+"endturn":"Lượt của bạn kết thúc.",
+"coins":"Nhận {{n}} đồng xu.",
+"most":"Máu tối đa tăng {{n}}.",
+"moth_other":"Gọi {{count}} con bướm đêm.",
+"glass":"Thổi {{n}} thủy tinh.",
+"shatter":"Đập vỡ thủy tinh của bạn: gây bấy nhiêu sát thương.",
+"shatterTimes":"Đập vỡ thủy tinh của bạn: gây bấy nhiêu sát thương, {{times}} lần.",
+"shatterAll":"Đập vỡ thủy tinh của bạn: gây bấy nhiêu sát thương cho mọi kẻ địch.",
+"shatterAllTimes":"Đập vỡ thủy tinh của bạn: gây bấy nhiêu sát thương cho mọi kẻ địch, {{times}} lần.",
+"ring":"Mọi quả chuông ngân sớm hơn {{n}} lượt.",
+"bite":"Mọi con bướm đêm cắn.",
+"biteTimes":"Mọi con bướm đêm cắn {{times}} lần.",
+"oilLess":"Mất {{n}} dầu.",
+"firmLess":"Suốt trận này, các lá khiên cho ít đi {{n}} khiên.",
+"drawSum":"Rút bài: {{n}}.",
+"mothSum":"Gọi bướm đêm: {{n}}.",
+"coinsLess":"Mất {{n}} đồng xu.",
+"surgeThen":"Nhận {{n}} sức mạnh trong lượt đó.",
+"twiceThen_other":"Trong lượt đó, {{count}} lá tiếp theo có hiệu lực hai lần.",
+"freeThen_other":"Trong lượt đó, {{count}} lá tiếp theo không tốn dầu."
+},
+"card":{
+"lights_other":"Thắp {{count}} ngọn lửa.",
+"once":"Mỗi trận một lần.",
+"slash":"Chém",
+"ward":"Chống đỡ",
+"notch":"Khía",
+"breath":"Hơi thở",
+"sweep":"Quét ngang",
+"flurry":"Chém dồn",
+"heavyblow":"Đòn nặng",
+"spark":"Tia lửa",
+"longflame":"Lửa dài",
+"afterglow":"Tàn quang",
+"reddawn":"Rạng đông đỏ",
+"backdraft":"Lửa dội",
+"reopen":"Vết xưa",
+"kindle":"Nhóm lửa",
+"emberrain":"Mưa tàn lửa",
+"fallingstar":"Sao rơi",
+"quickguard":"Đỡ nhanh",
+"irondoor":"Cửa sắt",
+"mist":"Sương lạnh",
+"deepwell":"Giếng sâu",
+"bluehour":"Giờ xanh",
+"pinchout":"Bấm tắt",
+"shadowfeast":"Uống tối",
+"rime":"Sương muối",
+"moonwater":"Nước trăng",
+"hightide":"Triều dâng",
+"oildrop":"Giọt cuối",
+"bleach":"Tẩy màu",
+"mark":"Đánh dấu",
+"whiteflame":"Lửa trắng",
+"echo":"Tiếng vọng",
+"wardrum":"Trống trận",
+"clearsight":"Mắt sáng",
+"halo":"Quầng sáng",
+"sunfire":"Lửa mặt trời",
+"highnoon":"Chính ngọ",
+"lowcut":"Chém thấp",
+"sidestep":"Lách mình",
+"rake":"Cào than",
+"firstblow":"Đòn đầu",
+"pry":"Nạy ra",
+"hookhaul":"Móc kéo",
+"stair":"Giữ cầu thang",
+"nightwatch":"Canh đêm",
+"crosslight":"Ánh giao nhau",
+"trim":"Tỉa bấc",
+"pilot":"Lửa mồi",
+"fuse":"Ngòi chậm",
+"burngold":"Đốt vàng",
+"countfires":"Đếm lửa",
+"finecracks":"Vết rạn nhỏ",
+"pourout":"Dốc cạn",
+"patchwork":"Chắp vá",
+"lastword":"Lời cuối",
+"coldfront":"Đợt rét",
+"rebuff":"Dội lại",
+"stillwater":"Nước lặng",
+"thickcoat":"Áo dày",
+"redthread":"Chỉ đỏ",
+"cooldown":"Hạ nhiệt",
+"bellows":"Ống bễ",
+"quickmatch":"Diêm nhanh",
+"relay":"Truyền tay",
+"setorder":"Xếp lại",
+"opening":"Nước mở màn",
+"redtide":"Đỏ rực",
+"turntide":"Xoay con nước",
+"spreading":"Vết nứt lan",
+"greatfire":"Đại hỏa",
+"deepwinter":"Đông sâu",
+"unmoved":"Không lay chuyển",
+"wholeheart":"Trọn lòng",
+"wildfire":"Lửa hoang",
+"drinkfire":"Uống lửa",
+"oldscars":"Sẹo cũ",
+"openhand":"Bàn tay mở",
+"goldneedles":"Kim vàng",
+"eveningstar":"Sao hôm",
+"fleeting":"Cháy thành tro nếu không đánh.",
+"keeps":"Ở lại trên tay.",
+"first":"Luôn có trong tay bài đầu tiên.",
+"stuck":"Không thể đánh.",
+"unlit":"Không thắp lửa.",
+"x":"Dùng hết dầu của bạn.",
+"burden":"Gánh nặng",
+"sparehand":"Tay rảnh",
+"borrowedoil":"Dầu mua chịu",
+"roadsalt":"Muối đường",
+"darkdeal":"Giao kèo tối",
+"darkstairs":"Xuống bóng tối",
+"whitewash":"Quét vôi",
+"swapgoods":"Đổi hàng",
+"sharedsoup":"Chung bát súp",
+"longrope":"Dây dài",
+"secondlook":"Nhìn lại",
+"loosechange":"Tiền lẻ",
+"snowball":"Tuyết lăn",
+"tavernbrawl":"Ẩu đả quán rượu",
+"travellight":"Đi nhẹ người",
+"restawhile":"Nghỉ một lát",
+"passcup":"Lưỡi mới mài",
+"holdcards":"Ôm hết",
+"ambush":"Sau cánh cửa",
+"walkingsong":"Khúc đi đường",
+"wintercoat":"Áo mùa đông",
+"fullmoon":"Trăng tròn",
+"doitagain":"Làm hai lần",
+"hush":"Suỵt",
+"smokesignals":"Khói hiệu",
+"biggerlamp":"Thêm một ngăn",
+"oilspring":"Suối dầu",
+"thickwalls":"Từng viên gạch",
+"throwall":"Ném tất cả",
+"oldfriends":"Từ tro tàn",
+"shakeoff":"Rũ sạch",
+"wholepurse":"Đến giọt cuối",
+"laststand":"Lưng chạm tường",
+"sleepinggiant":"Gọi khổng lồ",
+"northernlights":"Cực quang",
+"emptyhands":"Tay trắng",
+"hedgemaze":"Hàng rào gai",
+"peatfire":"Lửa than bùn",
+"freshair":"Khí trời",
+"ashes":"Tro",
+"leadweight":"Quả chì",
+"deepsplinter":"Dằm sâu",
+"wetwick":"Bấc ướt",
+"coldwhisper":"Lời thì thầm lạnh",
+"shakinghands":"Tay run",
+"leakingcan":"Bình rò",
+"unpaidbill":"Nợ chưa trả",
+"baddream":"Ác mộng",
+"deadweight":"Tượng vỡ",
+"oldgrief":"Nỗi buồn cũ",
+"shadowstain":"Vệt bóng tối",
+"hunger":"Cơn đói",
+"creepingrot":"Mục rữa lan",
+"soot":"Bồ hóng",
+"cobweb":"Mạng nhện",
+"cinder":"Xỉ nóng",
+"matchhead":"Que diêm quẹt",
+"dewdrop":"Giọt sương",
+"goldleaf":"Vàng lá",
+"scald":"Bỏng",
+"cloakfold":"Nếp áo choàng",
+"opensleeve":"Ống tay mở",
+"cuphand":"Khum tay",
+"wingcut":"Cánh sắc",
+"ashsweep":"Quét tro",
+"coalpoke":"Khều than",
+"cinderpinch":"Nhúm xỉ than",
+"doublewick":"Bấc đôi",
+"shakelamp":"Lắc đèn",
+"brightedge":"Lưỡi sáng",
+"lowburn":"Lửa riu riu",
+"lampswing":"Vung đèn",
+"downlining":"Lót lông tơ",
+"dustveil":"Màn bụi",
+"wingwall":"Tường cánh",
+"stillhands":"Tay yên",
+"heavycloak":"Áo choàng nặng",
+"shutters":"Cửa chớp",
+"eyedust":"Bụi vào mắt",
+"sugarwater":"Nước đường",
+"lure":"Mồi nhỏ",
+"porchlight":"Đèn hiên",
+"sortthrough":"Lựa bài",
+"oilput":"Dầu để dành",
+"dampcloth":"Khăn ẩm",
+"unlitblade":"Lưỡi không lửa",
+"pinchwick":"Bấc bị bấm",
+"gnawclean":"Gặm sạch",
+"fanembers":"Quạt than hồng",
+"wingedflame":"Lửa có cánh",
+"tallflame":"Lửa cao",
+"moltendrip":"Giọt nóng chảy",
+"beforeburst":"Trước khi vỡ",
+"singedhand":"Tay cháy sém",
+"stirash":"Khuấy tro",
+"singedwing":"Cánh cháy sém",
+"longburn":"Cháy lâu",
+"sparkrain":"Mưa tia lửa",
+"tippedoil":"Dầu đổ",
+"nestwall":"Tổ trong tường",
+"cocoon":"Kén",
+"chokedust":"Bụi nghẹt thở",
+"nightlight":"Khuya khoắt",
+"bareroom":"Phòng trống",
+"nightmilk":"Sữa đêm",
+"steadyhand":"Tay vững",
+"manywings":"Muôn cánh",
+"warmash":"Tro ấm",
+"mothcharm":"Bùa bướm đêm",
+"goldpollen":"Phấn hoa vàng",
+"readbylight":"Đọc bên đèn",
+"sweetsmoke":"Khói ngọt",
+"borrowoil":"Dầu vay",
+"foundagain":"Tìm lại được",
+"comeback":"Chúng trở về",
+"twinpale":"Đôi lửa nhạt",
+"evenhand":"Tay công bằng",
+"darkcall":"Gọi trong tối",
+"hoodlamp":"Đèn che",
+"wingstorm":"Bão cánh",
+"wholeblaze":"Một trận lửa",
+"ashgarden":"Vườn tro",
+"burningwings":"Cánh cháy",
+"longnight":"Đêm dài nhất",
+"intofire":"Vào trong lửa",
+"mothmantle":"Áo cánh bướm",
+"longsleep":"Giấc ngủ dài",
+"moonfilm":"Màng trăng",
+"healdust":"Bụi chữa lành",
+"mothqueen":"Bướm chúa",
+"widerlamp":"Đèn rộng hơn",
+"wingbeat":"Nhịp cánh",
+"twinshadow":"Bóng đôi",
+"steadyoil":"Dầu đều đặn",
+"wholebite":"Tắt đèn",
+"keptflame":"Lửa giữ lại",
+"moonrise":"Trăng lên",
+"swing":"Vung vồ",
+"brace":"Trụ vững",
+"handbell":"Chuông tay",
+"tug":"Giật dây",
+"deepbell":"Chuông trầm",
+"crackedbell":"Chuông tách",
+"sheepbells":"Chuông cừu",
+"widearc":"Vòng rộng",
+"ironhead":"Đầu sắt",
+"backswing":"Vung ngược",
+"clapper":"Quả lắc lỏng",
+"slowstep":"Bước chậm",
+"waitingblow":"Đòn chờ",
+"shoulderin":"Hích vai",
+"muffledbell":"Chuông bọc vải",
+"bronzewall":"Tường đồng",
+"widestance":"Dưới ách",
+"waxrag":"Sáp và giẻ",
+"leanin":"Tựa vào",
+"lowhum":"Tiếng rền",
+"doorsill":"Ngưỡng cửa",
+"tinbell":"Chuông thiếc",
+"windchime":"Chuông gió",
+"handoverhand":"Tay nối tay",
+"cuppedear":"Khum tai nghe",
+"chalkmark":"Dấu phấn",
+"thinbell":"Chuông mỏng",
+"barerope":"Dây trơ",
+"struckbronze":"Gõ đồng",
+"towerbell":"Chuông tháp",
+"twinbells":"Chuông đôi",
+"secondblow":"Khi chúng choáng",
+"nailhail":"Mưa đinh",
+"rustbell":"Chuông gỉ",
+"ropeburn":"Dây cứa tay",
+"pound":"Nện không ngừng",
+"splinterbell":"Mảnh văng",
+"heldhammer":"Càng nặng hơn",
+"breakframe":"Đập khung",
+"coldiron":"Sắt tôi",
+"eveningbell":"Chuông chiều",
+"countstrokes":"Đếm tiếng chuông",
+"underbell":"Nấp trong chuông",
+"bellskirt":"Vành gai",
+"ringingears":"Ù tai",
+"towerwalls":"Tường dày",
+"wetrope":"Dây ướt",
+"twohands":"Cả hai tay",
+"wearythem":"Bào mòn chúng",
+"oldknees":"Gối già",
+"pullrope":"Đu dây chuông",
+"bellwatch":"Thức bên chuông",
+"samehour":"Gõ hai lần",
+"slowoil":"Chuông dầu",
+"middaybell":"Chuông trưa",
+"errand":"Chuột chuông",
+"polishbronze":"Đánh bóng đồng",
+"lightyoke":"Hạ ách xuống",
+"moonbell":"Chuông trăng",
+"plumbweight":"Nặng trịch",
+"greatbell":"Đại chuông",
+"thirteenth":"Hồi cuối",
+"secondpeal":"Răng chuông",
+"longpeal":"Hồi dài",
+"fullswing":"Vung hết sức",
+"swayingyoke":"Ách đung đưa",
+"fallenbell":"Thả chuông",
+"bareyoke":"Xà trống",
+"nightbell":"Chuông đêm",
+"unhurried":"Thong thả",
+"outsideknock":"Tiếng gõ ngoài kia",
+"lullaby":"Khúc ru chậm",
+"stoppedhour":"Giờ đứng lại",
+"alltogether":"Cùng ngân",
+"tirelesshand":"Tay không mỏi",
+"goldtongue":"Lưỡi vàng",
+"castanew":"Đúc lại",
+"goldenhour":"Giờ vàng",
+"pipejab":"Thọc ống",
+"apron":"Tạp dề da",
+"firstbreath":"Hơi đầu tiên",
+"glasstap":"Gõ thủy tinh",
+"knockloose":"Gõ cho rời",
+"splinters":"Mảnh vụn",
+"glowingend":"Đầu ống đỏ",
+"barehands":"Tay không",
+"swingpipe":"Vung ống",
+"cinderthrow":"Xẻng than hồng",
+"sparkspit":"Tia lửa bắn",
+"openstance":"Thế hở",
+"setdown":"Muôi nặng",
+"scorchmark":"Vết sém",
+"thinpane":"Tấm mỏng",
+"gatherglass":"Lấy thủy tinh",
+"doublewall":"Vách đôi",
+"startover":"Làm lại từ đầu",
+"steamcloud":"Mây hơi nước",
+"lowstool":"Ghế thấp",
+"slowcooling":"Nguội từ từ",
+"foldedcloth":"Khăn gấp",
+"deepbreath":"Hơi thở dài",
+"burntfinger":"Ngón tay bỏng",
+"feedfurnace":"Nuôi lò",
+"sweepup":"Quét gom",
+"handfulsand":"Nắm cát",
+"sparkseed":"Hạt giống lửa",
+"quicktap":"Gõ nhanh",
+"leanonglass":"Tựa lên nó",
+"secondgather":"Lấy lần hai",
+"feverblow":"Đòn sốt",
+"openfurnace":"Lò mở",
+"moltenpour":"Rót nóng chảy",
+"fancoals":"Quạt than",
+"fulltoburst":"Căng sắp vỡ",
+"jaggededge":"Mép lởm chởm",
+"feverheat":"Cơn sốt",
+"whitehot":"Nóng trắng",
+"brightshards":"Mảnh sáng",
+"sharprim":"Vành sắc",
+"bigbubble":"Bong bóng lớn",
+"annealed":"Lò chậm",
+"safebehind":"Nấp an toàn",
+"sealcrack":"Trám vết nứt",
+"shelfrow":"Kệ đầy",
+"quench":"Tôi nước",
+"bluntit":"Mài cùn vuốt",
+"steadyhands":"Đôi tay vững",
+"sitdown":"Ngồi chờ",
+"meltagain":"Nấu chảy lại",
+"fetchback":"Đem trở lại",
+"wincing":"Nhăn mặt",
+"savebreath":"Dành hơi",
+"eyeforit":"Mắt tinh nghề",
+"scrapbucket":"Thùng phế liệu",
+"goldrim":"Viền vàng",
+"heatcrack":"Nứt nhiệt",
+"leftglow":"Ánh hồng cuối",
+"clearcast":"Kính trong",
+"greatcrash":"Đổ vỡ lớn",
+"lastheat":"Chút nóng cuối",
+"livingfurnace":"Lò sống",
+"blowandbreak":"Thổi rồi đập",
+"furnacemouth":"Miệng lò",
+"glassheart":"Tim thủy tinh",
+"overblown":"Thổi quá tay",
+"glasshouse":"Nhà thủy tinh",
+"stainedlight":"Ánh kính màu",
+"manylayers":"Lớp chồng lớp",
+"sistershell":"Vỏ đôi",
+"glassscar":"Sẹo thủy tinh",
+"neverout":"Không bao giờ tắt",
+"finework":"Tay nghề khéo",
+"allbreath":"Dốc hết hơi",
+"widemouth":"Miệng rộng",
+"ringingshards":"Mảnh ngân vang",
+"prismlight":"Ánh tách màu"
+},
+"vial":{
+"drink":"Dùng",
+"aim":"Chạm vào một kẻ địch.",
+"fire":{
+"name":"Lửa đóng chai"
+},
+"stone":{
+"name":"Bụi đá"
+},
+"oil":{
+"name":"Dầu đèn"
+},
+"sight":{
+"name":"Mắt tinh"
+},
+"mend":{
+"name":"Da mới"
+},
+"white":{
+"name":"Linh hồn trắng"
+},
+"auto":"Tự dùng khi bạn sắp ngã: bạn đứng dậy với {{n}}% máu.",
+"pour":"Đổ đi",
+"full":"Bạn hết chỗ để lọ rồi.",
+"hail":{
+"name":"Mưa đá trong hũ"
+},
+"fog":{
+"name":"Sương dày"
+},
+"briarsap":{
+"name":"Nhựa gai"
+},
+"acid":{
+"name":"Axit khắc"
+},
+"slowfire":{
+"name":"Lửa chậm"
+},
+"courage":{
+"name":"Can đảm đỏ"
+},
+"rustwater":{
+"name":"Nước gỉ"
+},
+"bluewater":{
+"name":"Nước xanh"
+},
+"redink":{
+"name":"Mực đỏ"
+},
+"springwater":{
+"name":"Nước suối"
+},
+"matchjar":{
+"name":"Hũ diêm"
+},
+"quicklime":{
+"name":"Vôi sống"
+},
+"runnerwax":{
+"name":"Sáp người chạy"
+},
+"mothdust":{
+"name":"Bụi bướm đêm"
+},
+"bronzewater":{
+"name":"Nước đồng"
+},
+"meltedglass":{
+"name":"Thủy tinh lỏng"
+},
+"breather":{
+"name":"Hơi thở đánh cắp"
+},
+"doubledram":{
+"name":"Hai liều"
+},
+"irontonic":{
+"name":"Thuốc bổ sắt"
+},
+"silverpolish":{
+"name":"Thuốc đánh bạc"
+},
+"mirrorwater":{
+"name":"Nước gương"
+},
+"ashtea":{
+"name":"Trà tro"
+},
+"liquidgold":{
+"name":"Vàng lỏng"
+},
+"midnightoil":{
+"name":"Dầu nửa đêm"
+},
+"nectar":{
+"name":"Mật đêm"
+},
+"echowater":{
+"name":"Nước vọng"
+},
+"coolingsalt":{
+"name":"Muối làm nứt"
+},
+"lastember":{
+"name":"Hòn than cuối"
+},
+"everoil":{
+"name":"Dầu bất tận"
+},
+"starwater":{
+"name":"Nước sao"
+},
+"sleepdraught":{
+"name":"Thuốc ngủ"
+},
+"giantmilk":{
+"name":"Sữa khổng lồ"
+},
+"stormjar":{
+"name":"Hũ bão"
+},
+"redbargain":{
+"name":"Giao kèo đỏ"
+},
+"sunjar":{
+"name":"Hũ mặt trời"
+},
+"sunset":{
+"name":"Hoàng hôn đóng chai"
+},
+"none":"Chỗ để một lọ. Có thể bạn sẽ tìm thấy vài lọ trên đường."
+},
+"keeps":"Kỷ vật",
+"keep":{
+"title":"Chọn một kỷ vật",
+"whetstone":{
+"name":"Đá mài tròn"
+},
+"bluecloak":{
+"name":"Áo choàng xanh"
+},
+"longwick":{
+"name":"Bấc dài"
+},
+"smalllantern":{
+"name":"Đèn lồng nhỏ"
+},
+"greatlantern":{
+"name":"Đèn lồng lớn"
+},
+"ruby":{
+"name":"Kính đỏ"
+},
+"sapphire":{
+"name":"Kính xanh"
+},
+"amber":{
+"name":"Kính vàng"
+},
+"bread":{
+"name":"Bánh mì đen"
+},
+"needle":{
+"name":"Kim nung"
+},
+"bell":{
+"name":"Chuông nứt"
+},
+"whitewax":{
+"name":"Sáp trắng"
+},
+"oilcan":{
+"name":"Bình dầu đồng",
+"text":"Mỗi trận, lần đầu có bốn ngọn lửa liền nhau bùng cháy, nhận 1 dầu và rút 1 lá."
+},
+"poker":{
+"name":"Que cời sắt",
+"text":"Sau khi bạn đánh một lá đỏ, nếu có hai ngọn lửa liền nhau đang sáng, gây 3 sát thương cho một kẻ địch ngẫu nhiên."
+},
+"tongs":{
+"name":"Kẹp than",
+"text":"Khi bốn ngọn lửa liền nhau trở lên bùng cháy, thắp một ngọn lửa trắng. Nó lấy màu của ngọn bên cạnh."
+},
+"frostkey":{
+"name":"Chìa khóa sương giá",
+"text":"Mỗi lượt, đòn đầu tiên bị khiên của bạn chặn trọn gây 6 sát thương cho mọi kẻ địch."
+},
+"cellardoor":{
+"name":"Cửa hầm",
+"text":"Tối đa 10 khiên của bạn còn lại khi lượt của bạn bắt đầu."
+},
+"matchcase":{
+"name":"Bao diêm",
+"text":"Cứ lần bùng cháy thứ tư lại cho 1 dầu và 1 lá bài."
+},
+"smokering":{
+"name":"Vòng khói",
+"text":"Từ lần bùng cháy thứ hai trong lượt, mỗi lần gây 8 sát thương cho mọi kẻ địch."
+},
+"rustnail":{
+"name":"Đinh gỉ",
+"text":"Mỗi trận bắt đầu với 4 vết thương trên mọi kẻ địch."
+},
+"redawl":{
+"name":"Dùi đỏ",
+"text":"Mỗi lượt, lần đầu bạn gây vết thương cho kẻ địch, rút 1 lá."
+},
+"twocord":{
+"name":"Dây hai màu",
+"text":"Mỗi lượt, lá xanh đầu tiên đánh sau một lá đỏ cho 3 sức mạnh trong lượt đó."
+},
+"none":"Để lại hết",
+"sandbag":{
+"name":"Bao cát nhỏ"
+},
+"candleend":{
+"name":"Mẩu nến"
+},
+"matchtin":{
+"name":"Hộp diêm thiếc"
+},
+"eyedropper":{
+"name":"Ống nhỏ mắt"
+},
+"gatelatch":{
+"name":"Then cổng"
+},
+"burninglens":{
+"name":"Kính hội tụ"
+},
+"honeycomb":{
+"name":"Tổ ong mật"
+},
+"snailshell":{
+"name":"Vỏ ốc sên"
+},
+"bluefeather":{
+"name":"Lông vũ xanh"
+},
+"saltpouch":{
+"name":"Túi muối"
+},
+"brassbutton":{
+"name":"Cúc đồng"
+},
+"copperkettle":{
+"name":"Ấm đồng"
+},
+"luckypenny":{
+"name":"Đồng xu sạch"
+},
+"sootbrush":{
+"name":"Chổi ống khói"
+},
+"tinwhistle":{
+"name":"Còi thiếc"
+},
+"oilskin":{
+"name":"Mũ vải dầu"
+},
+"fishhook":{
+"name":"Lưỡi câu"
+},
+"walkingstick":{
+"name":"Gậy đi đường"
+},
+"teatin":{
+"name":"Hộp trà"
+},
+"wickerbasket":{
+"name":"Giỏ mây"
+},
+"rustedkey":{
+"name":"Chìa khóa gỉ"
+},
+"peddlertoken":{
+"name":"Thẻ người bán rong"
+},
+"chamois":{
+"name":"Da mềm"
+},
+"bedwarmer":{
+"name":"Lồng ấp giường"
+},
+"damprag":{
+"name":"Giẻ ẩm"
+},
+"gildedcomb":{
+"name":"Lược mạ vàng"
+},
+"coalscuttle":{
+"name":"Thùng than"
+},
+"glassstopper":{
+"name":"Nút chai khắc"
+},
+"paperbird":{
+"name":"Chim giấy"
+},
+"nightlight":{
+"name":"Đèn ngủ"
+},
+"lowcandle":{
+"name":"Nến sắp tàn"
+},
+"wornboots":{
+"name":"Ủng mòn"
+},
+"sewingpin":{
+"name":"Ghim may"
+},
+"shieldstrap":{
+"name":"Đai khiên"
+},
+"pepperpot":{
+"name":"Lọ tiêu"
+},
+"hailstone":{
+"name":"Hạt mưa đá không tan"
+},
+"sandtimer":{
+"name":"Đồng hồ cát"
+},
+"quiltlining":{
+"name":"Lớp lót chần bông"
+},
+"tuningfork":{
+"name":"Âm thoa"
+},
+"paintedeggs":{
+"name":"Trứng vẽ"
+},
+"bramblecrown":{
+"name":"Vương miện gai"
+},
+"fogbottle":{
+"name":"Tấm kính mờ"
+},
+"drumstick":{
+"name":"Dùi trống"
+},
+"embernail":{
+"name":"Đinh than hồng"
+},
+"herbpouch":{
+"name":"Bó thảo dược"
+},
+"toppledcrown":{
+"name":"Vương miện đổ"
+},
+"snuffbox":{
+"name":"Hộp thuốc hít"
+},
+"polishingrag":{
+"name":"Bánh đánh bóng"
+},
+"pavingstone":{
+"name":"Đá lát đường"
+},
+"keyring":{
+"name":"Vòng chìa khóa"
+},
+"rainhat":{
+"name":"Mũ đi mưa"
+},
+"tornpage":{
+"name":"Trang sách rách"
+},
+"waspjar":{
+"name":"Tổ ong vò vẽ"
+},
+"emberpot":{
+"name":"Hũ than hồng"
+},
+"ragshears":{
+"name":"Kéo cắt giẻ"
+},
+"carriedcoal":{
+"name":"Than mang theo"
+},
+"glowingstub":{
+"name":"Mẩu nến còn đỏ"
+},
+"echoshell":{
+"name":"Vỏ ốc vọng"
+},
+"grindwheel":{
+"name":"Đá mài quay"
+},
+"standingstone":{
+"name":"Đá dựng"
+},
+"chimney":{
+"name":"Ống khói cao"
+},
+"prism":{
+"name":"Lăng kính"
+},
+"ashurn":{
+"name":"Bình tro"
+},
+"unbrokenmug":{
+"name":"Cốc không sứt"
+},
+"hiddencandle":{
+"name":"Cây nến giấu kín"
+},
+"runnermedal":{
+"name":"Huy chương chạy"
+},
+"openedtrap":{
+"name":"Bẫy đã sập"
+},
+"redflint":{
+"name":"Đá lửa đỏ"
+},
+"deepbowl":{
+"name":"Bát sâu"
+},
+"goldbalance":{
+"name":"Cân vàng"
+},
+"sunstone":{
+"name":"Đá mặt trời"
+},
+"ramshorn":{
+"name":"Sừng cừu"
+},
+"coldiron":{
+"name":"Sắt lạnh"
+},
+"brokenmirror":{
+"name":"Gương vỡ"
+},
+"emptyframe":{
+"name":"Khung tranh trống"
+},
+"heavysatchel":{
+"name":"Túi đeo nặng"
+},
+"fallencomet":{
+"name":"Sao chổi rơi"
+},
+"falsebottom":{
+"name":"Đáy giả"
+},
+"clockhand":{
+"name":"Kim đồng hồ"
+},
+"fireflyjar":{
+"name":"Hũ đom đóm"
+},
+"bleachpowder":{
+"name":"Nắng tẩy màu"
+},
+"millwheel":{
+"name":"Bánh xe cối"
+},
+"strangemap":{
+"name":"Bản đồ lạ"
+},
+"threestrand":{
+"name":"Bấc ba sợi"
+},
+"bankedstove":{
+"name":"Bếp ủ lửa"
+},
+"weathercock":{
+"name":"Chong chóng gà"
+},
+"scarmap":{
+"name":"Thắt lưng khấc"
+},
+"candleclock":{
+"name":"Nến đo giờ"
+},
+"blackoil":{
+"name":"Dầu đen"
+},
+"crackedglobe":{
+"name":"Chao đèn nứt"
+},
+"hollowbook":{
+"name":"Sách rỗng"
+},
+"stoneyoke":{
+"name":"Ách đá"
+},
+"widebrazier":{
+"name":"Lò than rộng"
+},
+"keyholelamp":{
+"name":"Đèn lỗ khóa"
+},
+"frozenhearth":{
+"name":"Lò sưởi đóng băng"
+},
+"sealedheart":{
+"name":"Trái tim niêm phong"
+},
+"judgescales":{
+"name":"Búa quan tòa"
+},
+"thirstysword":{
+"name":"Gươm khát"
+},
+"raggedsack":{
+"name":"Bao rách"
+},
+"nailedcrate":{
+"name":"Thùng đóng đinh"
+},
+"razor":{
+"name":"Dao cạo thợ cắt tóc"
+},
+"twinmold":{
+"name":"Khuôn đôi"
+},
+"dyevat":{
+"name":"Thùng nhuộm"
+},
+"bannedseal":{
+"name":"Ấn kẻ ngoài vòng"
+},
+"bareflame":{
+"name":"Lửa trần"
+},
+"siegewall":{
+"name":"Khiên tháp"
+},
+"whitelightning":{
+"name":"Tia chớp đóng băng"
+},
+"weepingcandle":{
+"name":"Cây nến khóc"
+},
+"gravedust":{
+"name":"Bụi mộ"
+},
+"twofacedmask":{
+"name":"Mặt nạ hai mặt"
+},
+"bottlebelt":{
+"name":"Đai đeo lọ"
+},
+"drinkinghorn":{
+"name":"Sừng uống rượu"
+},
+"tallystick":{
+"name":"Que khắc đếm"
+},
+"letterstack":{
+"name":"Chồng thư"
+},
+"broom":{
+"name":"Chổi bạch dương"
+},
+"loupe":{
+"name":"Kính lúp thợ kim hoàn"
+},
+"keymold":{
+"name":"Khuôn chìa khóa"
+},
+"coinpress":{
+"name":"Máy dập tiền"
+},
+"windupsoldier":{
+"name":"Lính dây cót"
+},
+"foldingumbrella":{
+"name":"Ô gấp"
+},
+"rocketbox":{
+"name":"Hộp pháo hoa"
+},
+"oilcask":{
+"name":"Thùng dầu"
+},
+"parcel":{
+"name":"Bưu kiện trễ"
+},
+"featherbed":{
+"name":"Nệm lông"
+},
+"tweezers":{
+"name":"Nhíp bạc"
+},
+"shadowcup":{
+"name":"Chén bóng tối"
+},
+"blackegg":{
+"name":"Trứng đen"
+},
+"whisperjar":{
+"name":"Hũ thì thầm"
+},
+"lastcoin":{
+"name":"Đồng xu cuối của vua"
+},
+"waxdouble":{
+"name":"Hình nhân sáp"
+},
+"gianttooth":{
+"name":"Răng khổng lồ"
+},
+"thornnest":{
+"name":"Tổ gai"
+},
+"mirrorshard":{
+"name":"Mảnh gương"
+},
+"dreamingstone":{
+"name":"Hòn đá nằm mơ"
+},
+"stoppedwatch":{
+"name":"Đồng hồ đứng"
+},
+"redeye":{
+"name":"Mắt đỏ"
+},
+"tameshadow":{
+"name":"Cái bóng đã thuần"
+},
+"unsentletter":{
+"name":"Lá thư chưa gửi"
+},
+"thiefglove":{
+"name":"Găng tay kẻ trộm"
+},
+"frozentear":{
+"name":"Giọt lệ đóng băng"
+},
+"drownedlantern":{
+"name":"Đèn lồng chìm"
+},
+"gauzeshade":{
+"name":"Chụp đèn sa"
+},
+"dustjar":{
+"name":"Hũ bụi phấn"
+},
+"feltring":{
+"name":"Vòng nỉ"
+},
+"papermoth":{
+"name":"Bướm giấy"
+},
+"brasscomb":{
+"name":"Lược đồng"
+},
+"lampglass":{
+"name":"Ống đèn nứt"
+},
+"silverpin":{
+"name":"Kim cài bạc"
+},
+"coalscoop":{
+"name":"Xẻng xúc than"
+},
+"widecage":{
+"name":"Lồng lưới rộng"
+},
+"oldcloak":{
+"name":"Áo choàng nhậy cắn"
+},
+"yokebell":{
+"name":"Ách gỗ sồi"
+},
+"ropeglove":{
+"name":"Găng tay mòn"
+},
+"beeswax":{
+"name":"Cục sáp ong"
+},
+"ropeend":{
+"name":"Đầu dây"
+},
+"bruisebell":{
+"name":"Chuông bò móp"
+},
+"leadclapper":{
+"name":"Quả lắc chì"
+},
+"smallgong":{
+"name":"Chiêng nhỏ"
+},
+"deafcap":{
+"name":"Mũ nỉ"
+},
+"patientpurse":{
+"name":"Bình dầu kiên nhẫn"
+},
+"stormtongue":{
+"name":"Lưỡi bão"
+},
+"oldpipe":{
+"name":"Ống thổi cũ"
+},
+"scorchedglove":{
+"name":"Găng tay cháy sém"
+},
+"glassbeads":{
+"name":"Chuỗi hạt"
+},
+"bluemarble":{
+"name":"Viên bi xanh"
+},
+"waterpail":{
+"name":"Xô nước"
+},
+"windowlatch":{
+"name":"Chốt cửa sổ"
+},
+"cinderpan":{
+"name":"Khay xỉ"
+},
+"thickpane":{
+"name":"Tấm kính dày"
+},
+"goldhammer":{
+"name":"Búa vàng"
+},
+"furnacekey":{
+"name":"Chìa khóa lò"
+}
+},
+"place":{
+"fight":"Giao đấu",
+"elite":"Kẻ địch mạnh",
+"event":"Chuyện lạ",
+"shop":"Cửa hàng",
+"chest":"Kho báu",
+"rest":"Chỗ nghỉ",
+"boss":"Màn đêm"
+},
+"map":{
+"first":"Chọn nơi muốn đến.",
+"next":"Tiếp theo đi đâu?",
+"only":"Đi lên thôi."
+},
+"cards":{
+"title":"Chọn một lá bài",
+"line":"Chọn một trong các lá này.",
+"bring":"Mang theo một lá bài",
+"trade":"Thay cho lá: {{card}}",
+"take":"Lấy lá này",
+"none":"Không lấy",
+"have_other":"Bạn có {{count}} lá {{color}}."
+},
+"choose":{
+"not":"Không thể chọn lá bài này.",
+"polish":"Mài giũa",
+"polishLine":"Lá đã mài giũa sẽ mạnh hơn mãi mãi.",
+"cut":"Loại bỏ",
+"cutLine":"Càng ít bài, lá tốt càng sớm trở lại.",
+"copy":"Sao chép",
+"copyLine":"Bạn có thêm một lá y như vậy.",
+"change":"Đổi",
+"changeLine":"Nó hóa thành một lá khác, ngẫu nhiên.",
+"left_other":"Còn {{count}} lá nữa"
+},
+"rest":{
+"title":"Một góc yên tĩnh",
+"heal":"Nghỉ ngơi",
+"healText":"Hồi {{n}} máu. Bạn có {{hp}} trên {{most}}.",
+"polish":"Mài giũa một lá bài",
+"polishText":"Làm một lá mạnh hơn mãi mãi.",
+"bank":"Ủ lửa"
+},
+"shop":{
+"title":"Người bán nến",
+"line":"Chạm vào một lá để đọc.",
+"buy":"Mua với giá {{n}}",
+"cut":"Loại bỏ một lá",
+"cutText":"Lấy một lá ra khỏi bộ bài.",
+"leave":"Đi tiếp"
+},
+"event":{
+"well":{
+"0":"Trèo xuống",
+"1":"Uống nước",
+"2":"Đi qua",
+"name":"Cái giếng",
+"line":"Có gì đó lấp lánh tận dưới sâu."
+},
+"statue":{
+"0":"Đặt một lá bài vào tay nó",
+"1":"Lấy những đồng xu dưới chân",
+"name":"Pho tượng mù",
+"line":"Đôi tay nó để mở."
+},
+"forge":{
+"0":"Làm thật cẩn thận",
+"1":"Thổi lửa bùng cao",
+"name":"Lò rèn nguội",
+"line":"Một hòn than vẫn còn đỏ."
+},
+"peddler":{
+"0":"Đổi một năm đời",
+"1":"Gánh hàng giúp một đoạn",
+"name":"Người bán rong",
+"line":"Trên gánh hàng treo đầy mặt nạ."
+},
+"travellers":{
+"0":"Ăn cùng họ",
+"1":"Xin ít thuốc",
+"name":"Lữ khách bên đống lửa",
+"line":"Họ nhường chỗ cho bạn."
+},
+"mirror":{
+"0":"Giơ một lá bài lên",
+"1":"Nhìn vào mắt chính mình",
+"name":"Tấm gương vỡ",
+"line":"Đèn lồng của bạn nhìn lại bạn."
+},
+"altar":{
+"0":"Thò tay vào tới vai",
+"1":"Thả tiền xu xuống",
+"2":"Cứ để nó cháy",
+"name":"Bàn thờ chìm",
+"line":"Một đốm lửa cháy dưới làn nước đen."
+},
+"stillpool":{
+"0":"Câu bằng một mẩu ánh sáng",
+"1":"Chống gậy lội xuống",
+"2":"Đi vòng qua",
+"name":"Vũng nước lặng",
+"line":"Có thứ gì dài trở mình bên dưới."
+},
+"ferryman":{
+"0":"Trả tiền cho chỗ ngồi khô",
+"1":"Cầm một mái chèo",
+"2":"Thử một đôi",
+"name":"Người lái đò",
+"line":"Thuyền ông chất đầy giày cũ."
+},
+"candlemaker":{
+"0":"Ngồi yên cho bà nặn tượng sáp",
+"1":"Đưa bà một lá bài để cuốn",
+"2":"Khuấy nồi giúp bà",
+"name":"Người làm nến",
+"line":"Bà cần một sợi bấc. Bấc gì cũng được."
+},
+"sleepinggiant":{
+"0":"Nhổ chiếc răng lung lay",
+"1":"Lục túi ông ta",
+"2":"Rón rén đi tiếp",
+"name":"Người khổng lồ ngủ",
+"line":"Bạn đã tưởng đầu gối ông là bậc thang."
+},
+"wetlibrary":{
+"0":"Hong khô một trang còn tốt",
+"1":"Lội tới các kệ phía xa",
+"2":"Đốt cuốn khô nhất cho ấm",
+"name":"Thư viện chìm",
+"line":"Sách trương lên vì ngấm nước."
+},
+"lostchild":{
+"0":"Đưa nó về nhà",
+"1":"Chia cho nó chút lửa",
+"2":"Lắc đầu",
+"name":"Đứa trẻ trên cầu thang",
+"line":"Nó không nói gì, chỉ chìa tay ra."
+},
+"smalldoor":{
+"0":"Ngồi xuống ăn",
+"1":"Nhận thứ nó đưa",
+"name":"Cánh cửa nhỏ",
+"line":"Sau cửa là bàn ăn dọn cho hai người."
+},
+"wetchest":{
+"0":"Đập ra",
+"1":"Nạy từ từ",
+"2":"Để yên nó",
+"name":"Chiếc rương trương nước",
+"line":"Gỗ đã tự khép kín lại."
+},
+"leechbarrel":{
+"0":"Cho chúng uống một chút",
+"1":"Xô đổ nó",
+"2":"Lăn nó xuống cầu thang",
+"name":"Cái thùng",
+"line":"Nó kêu u u, và chạm vào thấy ấm."
+},
+"driftbottle":{
+"0":"Đọc thư",
+"1":"Giữ lấy cái chai",
+"2":"Viết lời đáp",
+"name":"Cái chai trôi dạt",
+"line":"Trong chai có một lá thư, không ghi tên."
+},
+"sunkenbell":{
+"0":"Lặn xuống lấy đèn lồng bên trong",
+"1":"Gõ nó một tiếng",
+"2":"Đứng trên bờ lắng nghe",
+"name":"Quả chuông chìm",
+"line":"Cá bơi ra bơi vào trong nó."
+},
+"mossbed":{
+"0":"Ngủ đến khi tự thức",
+"1":"Nhắm mắt một lát",
+"2":"Nhìn xuống dưới",
+"name":"Chiếc giường rêu",
+"line":"Ai đó đã ngủ ở đây rất lâu."
+},
+"swingingcage":{
+"0":"Vặn chìa khóa",
+"1":"Chỉ lấy chìa khóa",
+"2":"Đưa nước của bạn qua song",
+"name":"Chiếc lồng đung đưa",
+"line":"Chìa còn cắm trong ổ. Có gì đó ngồi quay lưng lại."
+},
+"chainclerk":{
+"0":"Ký vào chỗ ông ta chỉ",
+"1":"Trả lệ phí",
+"2":"Xé trang đó đi",
+"name":"Viên thư lại xiềng xích",
+"line":"Ông ta viết tên bạn trước khi bạn kịp nói."
+},
+"furnacemouth":{
+"0":"Ném một lá bài vào",
+"1":"Thò tay vào đống than",
+"2":"Cho nó ăn một kỷ vật",
+"name":"Miệng lò",
+"line":"Nó há ra khi bạn tới gần."
+},
+"crowcourt":{
+"0":"Ngồi vào ghế",
+"1":"Nhận tội",
+"2":"Lên tiếng thay người khác",
+"name":"Phiên tòa quạ",
+"line":"Mười hai con quạ, và một chiếc ghế trống."
+},
+"mutebell":{
+"0":"Cho nó mượn giọng của bạn",
+"1":"Đấm vào nó",
+"2":"Treo gánh nặng lên nó",
+"3":"Để nó im lặng",
+"name":"Quả chuông không lưỡi",
+"line":"Nó muốn được nghe thấy."
+},
+"chainbridge":{
+"0":"Chạy qua",
+"1":"Bò qua",
+"2":"Chặt đứt nó sau lưng",
+"name":"Cầu xích",
+"line":"Khoảng hở nhiều hơn xích."
+},
+"coinhammer":{
+"0":"Đặt tay cạnh nó",
+"1":"Đặt một lá bài bên dưới",
+"2":"Tra dầu vào khớp",
+"name":"Búa dập tiền",
+"line":"Nó vẫn dập bất cứ thứ gì đặt bên dưới."
+},
+"deadletters":{
+"0":"Lấy lá thư đó",
+"1":"Đọc thư người lạ",
+"2":"Sưởi tay trên đống thư",
+"name":"Hộp thư không người nhận",
+"line":"Có một lá mang nét chữ của bạn."
+},
+"stocks":{
+"0":"Thả hắn ra",
+"1":"Hỏi hắn giấu ở đâu",
+"2":"Lấy đôi ủng của hắn",
+"name":"Tên trộm bị cùm",
+"line":"Hắn cười, khoe đủ cả bốn chiếc răng."
+},
+"loosestone":{
+"0":"Rút nó ra",
+"1":"Lấy những gì với tới",
+"name":"Viên đá lỏng",
+"line":"Có gì đó phía sau đã bắt đầu nhai."
+},
+"sootchoir":{
+"0":"Hát cùng họ",
+"1":"Ngồi lắng nghe",
+"2":"Thổi tắt nến của họ",
+"name":"Dàn đồng ca bồ hóng",
+"line":"Họ hát mà không hé miệng."
+},
+"scales":{
+"0":"Đặt một kỷ vật lên",
+"1":"Đặt một năm đời lên",
+"2":"Lấy tay giữ cho cân",
+"name":"Chiếc cân kiên nhẫn",
+"line":"Một bên còn trống."
+},
+"humjar":{
+"0":"Mang nó theo",
+"1":"Đập vỡ nó",
+"2":"Đậy nắp lại",
+"name":"Chiếc hũ thì thầm",
+"line":"Nó biết bạn muốn nghe điều gì."
+},
+"oilstore":{
+"0":"Đổ đầy mọi chai",
+"1":"Xoa dầu lên gậy",
+"2":"Lau dọn rồi bán giẻ",
+"name":"Kho dầu",
+"line":"Kệ nào cũng nhỏ giọt."
+},
+"starcrumb":{
+"0":"Ăn nó",
+"1":"Gói lại mang theo",
+"2":"Ngủ bên cạnh nó",
+"name":"Mẩu vụn của một vì sao",
+"line":"Nó đã đốt thủng bốn tầng tháp."
+},
+"moonbowl":{
+"0":"Uống mặt trăng",
+"1":"Khuấy nó lên",
+"2":"Rửa gậy trong đó",
+"name":"Mặt trăng trong bát",
+"line":"Phía trên không có cửa sổ nào."
+},
+"stoppedclock":{
+"0":"Gỡ nó khỏi tường",
+"1":"Lên dây cót",
+"2":"Ngồi đợi hết giờ",
+"name":"Chiếc đồng hồ đứng",
+"line":"Cả hai kim đều chỉ vào bạn."
+},
+"glassgarden":{
+"0":"Hái bông hoa đang khóc",
+"1":"Đi chậm giữa các luống",
+"2":"Vung gậy",
+"name":"Khu vườn thủy tinh",
+"line":"Chẳng thứ gì ở đây từng cúi mình."
+},
+"smallking":{
+"0":"Mở bàn tay ông ra",
+"1":"Đổi quà với ông",
+"2":"Cúi chào, để lại một lá bài",
+"name":"Vị vua nhỏ",
+"line":"Vương miện quá rộng. Bàn tay ông vẫn nắm chặt."
+},
+"thorncradle":{
+"0":"Nhấc cái tổ ra",
+"1":"Đưa nôi một lát",
+"2":"Lắc cho xu rơi ra",
+"name":"Chiếc nôi gai",
+"line":"Nó đung đưa khi không ai nhìn."
+},
+"warmegg":{
+"0":"Lấy một quả nhỏ hơn",
+"1":"Tựa vào nó",
+"2":"Gõ thử",
+"name":"Quả trứng ấm",
+"line":"Nó cao bằng bạn, và đang nằm mơ."
+},
+"walleye":{
+"0":"Nhìn trả lại",
+"1":"Hỏi nó thấy gì",
+"2":"Phủ khăn choàng lên nó",
+"name":"Con mắt trong tường",
+"line":"Từ lúc bạn vào, nó chưa hề chớp."
+},
+"whatitsees":{
+"0":"Kẻ đã vội vã",
+"1":"Kẻ đã ngoái nhìn",
+"2":"Kẻ đã buông tay",
+"name":"Điều nó thấy",
+"line":"Ba bạn, trên ba cầu thang."
+},
+"followshadow":{
+"0":"Cho nó ăn",
+"1":"Quay lại đối mặt nó",
+"2":"Đi nhanh hơn",
+"name":"Cái bóng bám theo",
+"line":"Nó không phải của bạn. Bóng của bạn ở đây."
+},
+"lastlamplighter":{
+"0":"Giữ vững tay ông",
+"1":"Lấy que diêm",
+"2":"Canh thay ông",
+"name":"Người thắp đèn cuối cùng",
+"line":"Còn một que diêm, và đôi tay run rẩy."
+},
+"statueyard":{
+"0":"Khiêng một bức ra",
+"1":"Phủi bụi cho một bức",
+"2":"Đứng giữa chúng",
+"name":"Sân tượng",
+"line":"Bức mới nhất trông có vẻ ngạc nhiên."
+},
+"blindwindow":{
+"0":"Nạy lấy một mảnh",
+"1":"Đợi nó động trước",
+"2":"Kéo rèm lại",
+"name":"Cửa sổ không có bên ngoài",
+"line":"Có gì đó trong ấy bắt chước bạn, chậm một nhịp."
+},
+"washstone":{
+"0":"Gột sạch tất cả",
+"1":"Giặt một lá bài đến mòn",
+"name":"Phiến đá giặt",
+"line":"Nước ở đây chảy ngược lên."
+},
+"collector":{
+"0":"Trả số hắn đòi",
+"1":"Cãi từng dòng",
+"2":"Trả bằng máu",
+"name":"Kẻ thu nợ",
+"line":"Hắn có tên bạn, và một cái túi nhỏ."
+},
+"bonesetter":{
+"0":"Nhờ chữa cho tử tế",
+"1":"Để học trò tập tay nghề",
+"2":"Cầm đèn giúp họ",
+"name":"Thầy nắn xương",
+"line":"Bàn thì sạch. Sàn thì không."
+},
+"oldsong":{
+"0":"Học lại từ đầu",
+"1":"Ngân nga theo",
+"2":"Hát theo cách của bạn",
+"name":"Người nhớ bài hát",
+"line":"Bạn đã quên mất đoạn hai."
+},
+"twodoors":{
+"0":"Cánh cửa ấm",
+"1":"Cánh cửa lạnh",
+"2":"Không cửa nào",
+"name":"Hai cánh cửa",
+"line":"Một cửa ấm. Một cửa lạnh."
+},
+"needleseller":{
+"0":"Một gói kim",
+"1":"Thứ gì đó giảm đau",
+"2":"Xâu kim giúp bà",
+"3":"Đi tiếp",
+"name":"Bà bán kim",
+"line":"Mọi cây kim của bà đều chỉ về một hướng."
+},
+"sleepersdream":{
+"0":"Bước vào",
+"1":"Bước qua nó",
+"2":"Nhẹ nhàng đánh thức",
+"name":"Giấc mơ của người ngủ",
+"line":"Nó đã tràn ra khắp sàn."
+},
+"dreamshallow":{
+"0":"Đi sâu hơn",
+"1":"Tỉnh dậy",
+"name":"Ngập mắt cá",
+"line":"Đồng xu ở đây làm bằng hoàng hôn."
+},
+"dreamdeep":{
+"0":"Nín thở",
+"1":"Tỉnh dậy",
+"name":"Ngập quá đầu",
+"line":"Ai đó vẫn giữ thứ này cho bạn."
+},
+"breathingstair":{
+"0":"Đi lên theo hơi thở",
+"1":"Chạy giữa hai hơi thở",
+"2":"Chèn một lá bài dưới bậc lỏng",
+"name":"Cầu thang biết thở",
+"line":"Nó phập phồng dưới chân bạn."
+}
+},
+"twist":{
+"title":"Bạn sẽ leo thế nào?",
+"line":"Chọn một điều. Nó kéo dài suốt chuyến leo.",
+"gift":{
+"name":"Món quà"
+},
+"small":{
+"name":"Đèn lồng nhỏ"
+},
+"great":{
+"name":"Đèn lồng lớn"
+},
+"shaded":{
+"name":"Muội đèn"
+},
+"thin":{
+"name":"Đời mỏng manh"
+},
+"bright":{
+"name":"Đêm sáng"
+},
+"mixed":{
+"name":"Bài lạ"
+},
+"cold":{
+"name":"Lò sưởi lạnh"
+},
+"strangers":{
+"name":"Người lạ"
+},
+"wide":{
+"name":"Nhiều lựa chọn"
+},
+"bargain":{
+"name":"Giao kèo"
+},
+"hurried":{
+"name":"Vội vã"
+},
+"brittle":{
+"name":"Đêm dễ vỡ"
+},
+"salve":{
+"name":"Thuốc mỡ chậm"
+},
+"sharp":{
+"name":"Mài sắc"
+},
+"purse":{
+"name":"Túi tiền đầy"
+},
+"twotops":{
+"name":"Hai kẻ trên đỉnh"
+},
+"hotblood":{
+"name":"Máu nóng"
+},
+"cellar":{
+"name":"Hầm lọ"
+},
+"market":{
+"name":"Ngày phiên chợ"
+},
+"pack":{
+"name":"Hành lý nặng"
+},
+"thrifty":{
+"name":"Lửa tiết kiệm"
+},
+"fullhands":{
+"name":"Đầy tay"
+},
+"shutdoors":{
+"name":"Cửa đóng then cài"
+},
+"rednight":{
+"name":"Đêm đỏ"
+},
+"bluenight":{
+"name":"Đêm xanh"
+},
+"narrow":{
+"name":"Ít lựa chọn"
+},
+"fellows":{
+"name":"Bạn đường"
+},
+"shortwick":{
+"name":"Bấc ngắn"
+},
+"wings":{
+"name":"Đôi cánh"
+},
+"strongcompany":{
+"name":"Toàn kẻ mạnh"
+},
+"threes":{
+"name":"Bộ ba"
+},
+"hunt":{
+"name":"Săn kỷ vật"
+},
+"treasures":{
+"name":"Chỉ toàn báu vật"
+},
+"drafted":{
+"name":"Tự tay chọn"
+},
+"heap":{
+"name":"Một đống bài"
+},
+"eggshell":{
+"name":"Vỏ trứng"
+},
+"endless":{
+"name":"Không có đỉnh"
+}
+},
+"night":{
+"less":"Đêm dễ hơn",
+"more":"Đêm khó hơn",
+"pick":"Chọn đêm nào",
+"name":"Đêm {{n}}",
+"gentle":"Chuyến leo êm nhất.",
+"all":"Mọi thử thách của những đêm trước cũng đi cùng.",
+"adds":{
+"hp":"Kẻ địch có thêm {{n}}% máu.",
+"elite":"Kẻ địch mạnh có thêm {{n}}% máu nữa.",
+"boss":"Các trùm có thêm {{n}}% máu nữa.",
+"hit":"Kẻ địch đánh mạnh thêm {{n}}.",
+"weary":"Bạn hồi ít hơn một phần tư sau mỗi trùm.",
+"shade":"Từ tầng thứ sáu của mỗi phần, trận đấu bắt đầu với một ngọn lửa bóng tối.",
+"poor":"Bạn nhặt được ít hơn {{n}}% đồng xu.",
+"hard1":"Kẻ địch biết một chiêu hiểm hơn.",
+"hard2":"Kẻ địch mạnh biết một chiêu hiểm hơn.",
+"hard3":"Các trùm biết một chiêu hiểm hơn.",
+"guard":"Kẻ địch bắt đầu với {{n}} khiên.",
+"deepens":"Bóng tối dày lên sớm hơn {{n}} lượt.",
+"wrath":"Khi một kẻ địch gục, những kẻ còn lại nhận {{n}} sức mạnh.",
+"cold":"Nghỉ ngơi hồi ít hơn {{n}}% máu.",
+"gust":"Cứ {{n}} lượt, một cơn gió thổi tắt ngọn lửa cuối của bạn.",
+"spill":"Lửa đỏ và xanh của đèn yếu đi {{n}}%.",
+"soot":"Khi lửa bóng tối cháy trong một lần bùng cháy, mọi kẻ địch hồi {{n}} máu.",
+"damp":"Bớt {{n}} dầu trong lượt đầu của trận.",
+"gloom":"Khi đấu với trùm, đèn lồng bắt đầu với {{n}} ngọn lửa bóng tối."
+}
+},
+"foe":{
+"gnawer":"Kẻ Gặm",
+"shellback":"Lưng Mai",
+"ragwing":"Cánh Rách",
+"mirejaw":"Hàm Bùn",
+"briar":"Gai Bụi",
+"veil":"Kẻ Phủ Màn",
+"antlered":"Sừng Nến",
+"coil":"Cuộn Xích",
+"sleeper":"Kẻ Gặm",
+"youngshell":"Lưng Mai",
+"youngbox":"Rương Sắt",
+"youngstoker":"Thợ Lò Nguội",
+"firemoth":"Bướm Gỉ",
+"youngstag":"Sừng Nến",
+"youngjaw":"Hàm Bùn",
+"brood":"Con Non",
+"pup":"Kẻ Gặm",
+"flit":"Cánh Rách",
+"nighteater":"Đêm Nuốt Chửng",
+"nightbrood":"Đêm Mẹ",
+"nightveil":"Đêm Phủ Màn",
+"leechling":"Đỉa Ánh Sáng",
+"snuffer":"Kẻ Tắt Đèn",
+"coldeel":"Lươn Lạnh",
+"wickthief":"Kẻ Trộm Bấc",
+"siltcrab":"Cua Bùn",
+"turnkey":"Cai Ngục",
+"cagebird":"Chim Lồng",
+"chainhound":"Chó Săn Xích",
+"rustmoth":"Bướm Gỉ",
+"strongbox":"Rương Sắt",
+"tallier":"Kẻ Ghi Sổ",
+"hangsack":"Bao Treo",
+"sackling":"Bao Con",
+"sootmonk":"Tu Sĩ Bồ Hóng",
+"smokechild":"Đứa Trẻ Khói",
+"stoker":"Thợ Lò Nguội",
+"giltrat":"Chuột Mạ Vàng",
+"warden":"Kẻ Canh Lồng",
+"inmate":"Kẻ Trong Lồng",
+"lefthand":"Tay Trái",
+"righthand":"Tay Phải",
+"chainloom":"Khung Dệt Xích",
+"greatcage":"Chiếc Lồng Lớn",
+"houndmaster":"Chúa Chuồng Chó",
+"kennelhound":"Chó Chuồng",
+"coldfurnace":"Lò Lửa Nguội",
+"frostmote":"Hạt Sương Giá",
+"redstork":"Cò Đỏ",
+"windkite":"Diều Gió",
+"longeye":"Mắt Dài",
+"roofbeast":"Thú Mái Nhà",
+"emptyknight":"Hiệp Sĩ Rỗng",
+"glassboar":"Lợn Rừng Thủy Tinh",
+"moonmoth":"Bướm Trăng",
+"bellhusk":"Vỏ Chuông",
+"mourner":"Kẻ Khóc Tang",
+"fallenstar":"Sao Sa",
+"elderowl":"Cú Già",
+"middleowl":"Cú Ngái Ngủ",
+"youngowl":"Cú Non",
+"starclock":"Đồng Hồ Sao",
+"blindmoon":"Mặt Trăng Mù",
+"duskkeeper":"Kẻ Giữ Hoàng Hôn",
+"dawnkeeper":"Kẻ Giữ Bình Minh",
+"glassqueen":"Nữ Hoàng Thủy Tinh",
+"darklamp":"Người Thắp Đèn Tối",
+"firstdark":"Bóng Tối Đầu Tiên",
+"nightling":"Con Của Đêm",
+"ferryman":"Người Lái Đò Chết Đuối"
+},
+"got":{
+"polish":"Đã mài giũa: {{name}}",
+"coins_other":"{{count}} đồng xu",
+"vial":"Bạn tìm thấy một lọ: {{name}}",
+"cut":"{{name}} đã rời bộ bài của bạn.",
+"losekeep":"Bạn đã mất {{name}}."
+},
+"over":{
+"first":"Ngọn đèn đầu tiên đã sáng",
+"firstLine":"Nhưng tháp còn cao hơn nhiều.",
+"second":"Cao hơn, và sáng hơn",
+"secondLine":"Giờ bạn tự chọn đường lên. Và một lá bài của bạn sẽ đi cùng.",
+"third":"Bạn đã biết đường",
+"thirdLine":"Màn đêm đợi ở tận đỉnh tháp.",
+"higher":"Lên cao hơn",
+"title":"Màn hình đầu",
+"again":"Leo lần nữa",
+"won":"Ngọn đèn lớn rực cháy",
+"wonLine":"Bình minh lan xuống khắp tháp.",
+"lost":"Đèn lồng đã tắt",
+"lessonLost":"Đường lên vẫn mở. Thử lại lần nữa nhé.",
+"fourthLost":"Cả tòa tháp đang đợi.",
+"by":"{{foe}} đã hạ gục bạn: {{n}} sát thương, đỡ được {{held}}.",
+"floors":"Số tầng đã leo: {{n}}",
+"light":"Bùng cháy lớn nhất: {{n}}",
+"top":"Đã lên tới đỉnh",
+"life":"Máu còn lại: {{n}}",
+"quick_other":"Trong {{count}} lượt",
+"newBest":"Chuyến leo tốt nhất từ trước!",
+"toBest":"Còn {{n}} điểm là tới kỷ lục.",
+"sparks":"Than hồng đã mang lên: {{n}}",
+"deeds":"Chiến tích mới",
+"end":{
+"wick":"Wick treo chiếc đèn lồng cũ lên móc. Đêm nay, con phố nào dưới kia cũng sáng đèn.",
+"mora":"Đàn bướm đêm cùng lúc bay lên, và lần đầu tiên chúng bay về phía ban mai.",
+"tobin":"Tobin kéo quả chuông lớn một tiếng. Tít dưới xa, từng quả chuông lần lượt đáp lời.",
+"isolde":"Isolde hà hơi lên lớp kính mới của ngọn đèn lớn, và nắng rọi qua, muôn màu."
+}
+},
+"day":{
+"title":"Tháp hôm nay",
+"once":"Mỗi ngày một lần",
+"of":"Bắt đầu ngày {{day}}",
+"climb":"Leo tháp hôm nay",
+"done":"Hôm nay bạn đạt {{score}} điểm.",
+"yesterday":"Hạng nhất hôm qua: {{name}}, {{score}}"
+},
+"week":{
+"none":"Tuần này chưa có chuyến leo nào. Bạn có thể là người đầu tiên.",
+"title":"Tuần này",
+"fresh":"Bắt đầu lại vào thứ Hai",
+"together_other":"Tuần này mọi người đã cùng leo {{count}} tầng."
+},
+"records":{
+"title":"Các chuyến leo",
+"best":"Tốt nhất",
+"last":"Các điểm gần đây của bạn, gồm cả tháp hôm nay.",
+"runs":"Số lần leo",
+"wins":"Lên tới đỉnh",
+"more":"Tên và kỷ lục",
+"nameless":"Không hiện tên tôi trên bảng xếp hạng",
+"clear":"Xóa kỷ lục của tôi",
+"clearSure":"Nhấn lần nữa để xóa hết, cả chuyến leo đang dở"
+},
+"menu":{
+"title":"Menu",
+"music":"Nhạc",
+"sure":"Hỏi trước khi hết lượt nếu còn lá đánh được",
+"fast":"Mọi thứ chạy nhanh hơn",
+"leave":"Về màn hình đầu",
+"give":"Bỏ chuyến leo này",
+"giveLine":"Chuyến leo dừng ở đây. Điểm đến lúc này vẫn được giữ.",
+"giveLesson":"Chuyến leo dừng ở đây. Bạn không mất gì cả.",
+"giveUp":"Bỏ cuộc"
+},
+"help":{
+"title":"Cách chơi",
+"embers":"Kẻ địch còn {{n}} máu hoặc ít hơn sau khi lửa đỏ bùng cháy sẽ cháy tàn.",
+"lantern":"Mỗi lá bài bạn đánh thắp một ngọn lửa cùng màu. Khi mọi chỗ đều sáng, đèn lồng bùng cháy: đỏ đốt mọi kẻ địch, xanh che chở bạn, vàng rút bài và cho dầu. Một màu nối càng dài thì càng mạnh, tối đa năm ngọn."
+},
+"act":{
+"1":"Những Tầng Chìm",
+"2":"Những Chiếc Lồng Treo",
+"3":"Đỉnh Tháp Lộ Thiên",
+"4":"Bên Trong Màn Đêm",
+"floor":"{{name}} · tầng {{n}}",
+"n":"Phần {{n}}"
+},
+"hero":{
+"wick":{
+"name":"Wick",
+"line":"Người thắp đèn. Nối những ngọn lửa cùng màu thành một trận bùng cháy lớn."
+},
+"mora":{
+"name":"Mora",
+"line":"Người nuôi bướm đêm. Giữ một ánh sáng nhỏ luôn cháy, và bướm của cô cắn nhờ ánh ấy."
+},
+"tobin":{
+"name":"Tobin",
+"line":"Người kéo chuông. Treo chuông lúc này, rồi để tất cả ngân lên trong một khắc."
+},
+"isolde":{
+"name":"Isolde",
+"line":"Thợ thổi thủy tinh. Lớp vỏ thủy tinh của cô không mất đi, và cứa kẻ nào làm vỡ nó. Cô cũng có thể đập vỡ nó trước."
+}
+},
+"say":{
+"plus":"{{n}} (+{{a}} cho mỗi {{what}})",
+"per":"{{a}} cho mỗi {{what}}",
+"if":"Nếu {{if}}: {{do}}",
+"ifAlso":"Ngoài ra, nếu {{if}}: {{do}}",
+"repeated":"{{n}} lần: {{do}}",
+"else":"Nếu không: {{do}}",
+"when":"Chỉ đánh được nếu {{if}}.",
+"on":"{{on}}: {{do}}",
+"every":"{{on}}, cứ {{n}} lần: {{do}}",
+"onceTurn":"{{on}}, mỗi lượt một lần: {{do}}",
+"always":"Suốt trận. {{do}}",
+"held":"Nếu còn trên tay khi hết lượt: {{do}}",
+"next":"Lượt sau: {{do}}",
+"toll_other":"Sau {{count}} lượt chuông ngân: {{do}}",
+"all":"tất cả",
+"onceFight":"{{on}}, mỗi trận một lần: {{do}}",
+"uses_other":"{{on}}, tổng cộng chỉ {{count}} lần: {{do}}",
+"onIf":"{{on}}, nếu {{if}}",
+"each":"Với mỗi {{what}}: {{do}}"
+},
+"count":{
+"r":"ngọn lửa đỏ",
+"s":"ngọn lửa xanh",
+"a":"ngọn lửa vàng",
+"p":"ngọn lửa trắng",
+"k":"ngọn lửa bóng tối",
+"lit":"ngọn lửa đang sáng",
+"room":"chỗ trống trong đèn",
+"hand":"lá trên tay",
+"draw":"lá chờ rút",
+"spent":"lá đã dùng",
+"burnt":"lá đã đốt bỏ",
+"x":"giọt dầu đã dùng",
+"wound":"vết thương trên nó",
+"dim":"lượt nó bị lu mờ",
+"smoulder":"điểm âm ỉ trên nó",
+"guard":"điểm khiên",
+"might":"điểm sức mạnh",
+"oil":"giọt dầu còn lại",
+"shone":"lần bùng cháy trong lượt này",
+"blazes":"lần bùng cháy trong trận",
+"played":"lá đã đánh trước nó trong lượt này",
+"red":"lá đỏ đã đánh trong lượt này",
+"blue":"lá xanh đã đánh trong lượt này",
+"gold":"lá vàng đã đánh trong lượt này",
+"foes":"kẻ địch còn đứng",
+"hurt":"lần bạn mất máu trong trận",
+"gone":"mười máu bạn đang thiếu",
+"turn":"lượt của trận này",
+"deck":"lá trong bộ bài",
+"moths":"con bướm đêm",
+"glass":"điểm thủy tinh",
+"tolls":"quả chuông đang treo",
+"keeps":"kỷ vật"
+},
+"cond":{
+"joined":"có {{n}} ngọn lửa cùng màu liền nhau",
+"last":"ngọn lửa cuối có màu {{color}}",
+"will":"kẻ địch sắp đánh",
+"half":"bạn còn nửa số máu trở xuống",
+"atleast":"{{what}}: từ {{n}} trở lên",
+"below":"{{what}}: ít hơn {{n}}",
+"none":"không có {{what}}",
+"blazed":"đèn đã bùng cháy trong lượt này",
+"few":{
+"r":"có ít hơn {{n}} ngọn lửa đỏ đang sáng",
+"s":"có ít hơn {{n}} ngọn lửa xanh đang sáng",
+"a":"có ít hơn {{n}} ngọn lửa vàng đang sáng",
+"p":"có ít hơn {{n}} ngọn lửa trắng đang sáng",
+"k":"có ít hơn {{n}} ngọn lửa bóng tối",
+"lit":"có ít hơn {{n}} ngọn lửa đang sáng",
+"hand":"bạn cầm ít hơn {{n}} lá",
+"draw":"còn ít hơn {{n}} lá chờ rút",
+"spent":"có ít hơn {{n}} lá đã dùng",
+"burnt":"có ít hơn {{n}} lá đã đốt bỏ",
+"wound":"kẻ địch có ít hơn {{n}} vết thương",
+"dim":"kẻ địch bị lu mờ ít hơn {{n}} lượt",
+"smoulder":"kẻ địch âm ỉ ít hơn {{n}}",
+"guard":"bạn có ít hơn {{n}} khiên",
+"might":"bạn có ít hơn {{n}} sức mạnh",
+"oil":"bạn còn ít hơn {{n}} dầu",
+"shone":"đèn bùng cháy ít hơn {{n}} lần trong lượt này",
+"blazes":"đèn bùng cháy ít hơn {{n}} lần trong trận",
+"played":"bạn đánh ít hơn {{n}} lá trước nó trong lượt này",
+"red":"bạn đánh ít hơn {{n}} lá đỏ trong lượt này",
+"blue":"bạn đánh ít hơn {{n}} lá xanh trong lượt này",
+"gold":"bạn đánh ít hơn {{n}} lá vàng trong lượt này",
+"foes":"chỉ còn một kẻ địch",
+"hurt":"bạn mất máu ít hơn {{n}} lần trong trận",
+"turn":"chưa tới lượt {{n}}",
+"deck":"bộ bài của bạn có ít hơn {{n}} lá",
+"moths":"bạn có ít hơn {{n}} con bướm đêm",
+"glass":"bạn có ít hơn {{n}} thủy tinh",
+"tolls":"có ít hơn {{n}} quả chuông đang treo"
+},
+"no":{
+"r":"không có ngọn lửa đỏ nào",
+"s":"không có ngọn lửa xanh nào",
+"a":"không có ngọn lửa vàng nào",
+"p":"không có ngọn lửa trắng nào",
+"k":"không có ngọn lửa bóng tối nào",
+"lit":"không có ngọn lửa nào đang sáng",
+"hand":"tay bạn không còn lá nào",
+"draw":"không còn bài chờ rút",
+"spent":"không có bài đã dùng",
+"burnt":"chưa có lá nào bị đốt bỏ",
+"wound":"kẻ địch không có vết thương",
+"dim":"kẻ địch không bị lu mờ",
+"smoulder":"kẻ địch không âm ỉ",
+"guard":"bạn không có khiên",
+"might":"bạn không có sức mạnh",
+"oil":"bạn đã hết dầu",
+"shone":"đèn chưa bùng cháy trong lượt này",
+"blazes":"đèn chưa bùng cháy trong trận",
+"played":"đây là lá đầu tiên trong lượt",
+"red":"bạn chưa đánh lá đỏ nào trong lượt này",
+"blue":"bạn chưa đánh lá xanh nào trong lượt này",
+"gold":"bạn chưa đánh lá vàng nào trong lượt này",
+"foes":"không còn kẻ địch nào",
+"hurt":"bạn chưa mất máu trong trận",
+"turn":"trận đấu chưa bắt đầu",
+"deck":"bộ bài của bạn trống",
+"moths":"bạn không có bướm đêm",
+"glass":"bạn không có thủy tinh",
+"tolls":"không có chuông nào đang treo"
+},
+"at":{
+"r":"có ít nhất {{count}} ngọn lửa đỏ đang sáng",
+"s":"có ít nhất {{count}} ngọn lửa xanh đang sáng",
+"a":"có ít nhất {{count}} ngọn lửa vàng đang sáng",
+"p":"có ít nhất {{count}} ngọn lửa trắng đang sáng",
+"k":"có ít nhất {{count}} ngọn lửa bóng tối",
+"lit":"có ít nhất {{count}} ngọn lửa đang sáng",
+"hand":"bạn còn cầm ít nhất {{count}} lá",
+"draw":"còn ít nhất {{count}} lá chờ rút",
+"spent":"có ít nhất {{count}} lá đã dùng",
+"burnt":"đã đốt bỏ ít nhất {{count}} lá",
+"wound":"kẻ địch có ít nhất {{count}} vết thương",
+"dim":"kẻ địch còn lu mờ ít nhất {{count}} lượt",
+"smoulder":"kẻ địch âm ỉ ít nhất {{count}}",
+"guard":"bạn có ít nhất {{count}} khiên",
+"might":"bạn có ít nhất {{count}} sức mạnh",
+"oil":"bạn còn ít nhất {{count}} dầu",
+"shone":"đèn đã bùng cháy ít nhất {{count}} lần trong lượt này",
+"blazes":"đèn đã bùng cháy ít nhất {{count}} lần trong trận",
+"played":"bạn đã đánh ít nhất {{count}} lá trước nó trong lượt này",
+"red":"bạn đã đánh ít nhất {{count}} lá đỏ trong lượt này",
+"blue":"bạn đã đánh ít nhất {{count}} lá xanh trong lượt này",
+"gold":"bạn đã đánh ít nhất {{count}} lá vàng trong lượt này",
+"foes":"còn ít nhất {{count}} kẻ địch",
+"hurt":"bạn đã mất máu ít nhất {{count}} lần trong trận",
+"turn":"đã tới lượt {{count}} hoặc muộn hơn",
+"deck":"bộ bài của bạn có ít nhất {{count}} lá",
+"moths":"bạn có ít nhất {{count}} con bướm đêm",
+"glass":"bạn có ít nhất {{count}} thủy tinh",
+"tolls":"có ít nhất {{count}} quả chuông đang treo"
+},
+"one":{
+"r":"có ngọn lửa đỏ đang sáng",
+"s":"có ngọn lửa xanh đang sáng",
+"a":"có ngọn lửa vàng đang sáng",
+"p":"có ngọn lửa trắng đang sáng",
+"k":"có ngọn lửa bóng tối",
+"lit":"có ngọn lửa đang sáng",
+"hand":"bạn còn bài trên tay",
+"draw":"còn bài chờ rút",
+"spent":"có bài đã dùng",
+"burnt":"đã có lá bị đốt bỏ",
+"wound":"kẻ địch có vết thương",
+"dim":"kẻ địch bị lu mờ",
+"smoulder":"kẻ địch đang âm ỉ",
+"guard":"bạn có khiên",
+"might":"bạn có sức mạnh",
+"oil":"bạn còn dầu",
+"shone":"đèn đã bùng cháy trong lượt này",
+"blazes":"đèn đã bùng cháy trong trận",
+"played":"bạn đã đánh một lá trước nó trong lượt này",
+"red":"bạn đã đánh một lá đỏ trong lượt này",
+"blue":"bạn đã đánh một lá xanh trong lượt này",
+"gold":"bạn đã đánh một lá vàng trong lượt này",
+"foes":"còn kẻ địch đang đứng",
+"hurt":"bạn đã mất máu trong trận",
+"turn":"trận đấu đã bắt đầu",
+"deck":"bộ bài của bạn còn lá",
+"moths":"bạn có bướm đêm",
+"glass":"bạn có thủy tinh",
+"tolls":"có chuông đang treo"
+}
+},
+"on":{
+"fight":"Khi trận đấu bắt đầu",
+"turn":"Khi lượt của bạn bắt đầu",
+"end":"Khi lượt của bạn kết thúc",
+"play":"Khi bạn đánh một lá",
+"play_r":"Khi bạn đánh một lá đỏ",
+"play_s":"Khi bạn đánh một lá xanh",
+"play_a":"Khi bạn đánh một lá vàng",
+"shine":"Khi đèn bùng cháy",
+"whole":"Khi bốn ngọn lửa liền nhau trở lên bùng cháy",
+"hurt":"Khi bạn mất máu",
+"held":"Khi bạn chặn trọn một đòn",
+"kill":"Khi một kẻ địch gục",
+"burnt":"Khi một lá bị đốt bỏ",
+"shuffle":"Khi bài đã dùng được xáo lại",
+"wounded":"Khi bạn gây vết thương cho kẻ địch",
+"guarded":"Khi bạn nhận khiên",
+"drink":"Khi bạn dùng một lọ",
+"ring":"Khi chuông ngân",
+"shattered":"Khi thủy tinh của bạn vỡ",
+"won":"Khi thắng trận",
+"shine_r":"Khi lửa đỏ bùng cháy",
+"shine_s":"Khi lửa xanh bùng cháy",
+"shine_a":"Khi lửa vàng bùng cháy",
+"take":"Khi bạn lấy nó",
+"floor":"Ở mỗi tầng",
+"rest":"Khi bạn tới chỗ nghỉ",
+"shop":"Khi bạn tới cửa hàng",
+"event":"Khi bạn gặp chuyện lạ",
+"chest":"Khi bạn mở rương",
+"polish":"Khi bạn mài giũa một lá",
+"card":"Khi một lá vào bộ bài",
+"boss":"Khi một trùm gục"
+},
+"climb":{
+"tower":"Cả tòa tháp",
+"full":"Tháp ngắn"
+},
+"own":{
+"title":"Lối của tôi",
+"line":"Sắp đặt chuyến leo theo ý bạn. Không tính vào xếp hạng.",
+"seed":"Số của tháp",
+"any":"bất kỳ",
+"go":"Lối của tôi: tầng {{floor}} trên {{all}}"
+},
+"more":{
+"oil_other":"Thêm {{count}} dầu mỗi lượt.",
+"oilLess":"Bớt {{n}} dầu mỗi lượt.",
+"hand_other":"Thêm {{count}} lá mỗi lượt.",
+"handLess_other":"Bớt {{count}} lá mỗi lượt.",
+"first_other":"Thêm {{count}} lá trong lượt đầu của trận.",
+"size":"Đèn chứa thêm {{n}} ngọn lửa.",
+"sizeLess":"Đèn chứa ít đi {{n}} ngọn lửa.",
+"long":"Từ hai ngọn lửa {{color}} liền nhau trở lên sẽ cháy như dài thêm một ngọn.",
+"long3":"Ba ngọn lửa liền nhau cháy như bốn.",
+"blaze":"Lửa đỏ và xanh của đèn mạnh hơn {{n}}%.",
+"blazeLess":"Lửa đỏ và xanh của đèn yếu đi {{n}}%.",
+"blazeOf":"Khi đèn bùng cháy, lửa {{color}} mạnh hơn {{n}}%.",
+"blazeOfLess":"Khi đèn bùng cháy, lửa {{color}} yếu đi {{n}}%.",
+"offer_other":"Thêm {{count}} lá để chọn sau mỗi trận.",
+"offerLess_other":"Bớt {{count}} lá để chọn sau mỗi trận.",
+"vials_other":"Thêm chỗ cho {{count}} lọ.",
+"vialsLess":"Bớt {{n}} chỗ để lọ.",
+"price":"Cửa hàng đắt hơn {{n}}%.",
+"priceLess":"Cửa hàng rẻ hơn {{n}}%.",
+"rest":"Nghỉ ngơi hồi thêm {{n}}% máu tối đa.",
+"restLess":"Nghỉ ngơi hồi ít đi {{n}}% máu tối đa.",
+"coins":"Bạn nhặt được nhiều hơn {{n}}% đồng xu.",
+"coinsLess":"Bạn nhặt được ít hơn {{n}}% đồng xu.",
+"keepguard":"Tối đa {{n}} khiên còn lại khi lượt của bạn bắt đầu.",
+"keepoil":"Dầu bạn không dùng sẽ còn lại.",
+"keephand":"Lá bạn không đánh sẽ ở lại trên tay.",
+"glassmost":"Bạn giữ được thêm {{n}} thủy tinh.",
+"nodraw":"Bạn không thể rút bài trong lượt của mình.",
+"norest":"Bạn không thể chọn “Nghỉ ngơi” ở chỗ nghỉ.",
+"noshop":"Cửa hàng đóng cửa với bạn.",
+"nopolish":"Bạn không thể mài giũa bài ở chỗ nghỉ.",
+"nocoins":"Bạn không nhặt được đồng xu nào nữa.",
+"noheal":"Bạn không thể hồi máu.",
+"foehp":"Kẻ địch có thêm {{n}}% máu.",
+"foehpLess":"Kẻ địch có ít hơn {{n}}% máu.",
+"foemight":"Kẻ địch đánh mạnh thêm {{n}}.",
+"foemightLess":"Kẻ địch đánh nhẹ đi {{n}}.",
+"revive":"Một lần duy nhất, khi sắp ngã, bạn đứng dậy với {{n}}% máu.",
+"shade":"Mỗi trận bắt đầu với một ngọn lửa bóng tối.",
+"cold":"Không có chỗ nghỉ. Thay vào đó là một kỷ vật.",
+"strangers":"Bạn được chọn bài của mọi nhân vật.",
+"glassmostLess":"Bạn giữ được ít đi {{n}} thủy tinh.",
+"two":"Hai trùm đợi trên đỉnh tháp.",
+"wings":"Bạn có thể bước tới bất kỳ chỗ nào ở tầng kế tiếp.",
+"strong":"Từ tầng thứ sáu của mỗi phần, một nửa số trận là với kẻ địch mạnh.",
+"threefold":"Mỗi lá bạn chọn sẽ thành ba lá.",
+"hunt":"Các trận thường để lại một kỷ vật thay cho bài.",
+"rares":"Sau trận chỉ có bài hiếm để chọn.",
+"endless":"Tháp không bao giờ hết. Ba phần cứ lặp lại, và mỗi vòng mọi kẻ địch lại mạnh hơn."
+},
+"way":{
+"nothing":"Không có gì xảy ra.",
+"hp":"Mất {{n}} máu.",
+"heal":"Hồi {{n}} máu.",
+"healall":"Hồi đầy máu.",
+"healpart":"Hồi {{n}}% máu tối đa.",
+"most":"Máu tối đa tăng {{n}}.",
+"mostLess":"Máu tối đa giảm {{n}}.",
+"mostpart":"Máu tối đa giảm còn {{n}}%.",
+"coins_other":"Nhận {{count}} đồng xu.",
+"pay_other":"Trả {{count}} đồng xu.",
+"vials_other":"Nhận {{count}} lọ.",
+"named":"Nhận {{name}}.",
+"polish_other":"{{count}} lá ngẫu nhiên được mài giũa.",
+"polishall":"Mọi lá bài của bạn được mài giũa.",
+"swap_other":"{{count}} lá ban đầu của bạn hóa thành lá khác.",
+"rare":"Chọn một trong ba lá hiếm.",
+"cards":"Chọn một trong ba lá.",
+"cards2":"Chọn một trong ba lá ít gặp.",
+"anycards":"Chọn một trong ba lá không thuộc về ai.",
+"card":"{{name}} vào bộ bài của bạn.",
+"keep":"Chọn một trong ba kỷ vật.",
+"keepBoss":"Chọn một trong ba kỷ vật của trùm.",
+"gain_other":"Nhận {{count}} kỷ vật ngẫu nhiên.",
+"gainBoss":"Nhận một kỷ vật ngẫu nhiên của trùm.",
+"losekeep":"Mất một kỷ vật ngẫu nhiên.",
+"cut_other":"Loại bỏ {{count}} lá khỏi bộ bài.",
+"choosePolish_other":"Chọn {{count}} lá để mài giũa.",
+"copy_other":"Sao chép {{count}} lá trong bộ bài.",
+"change_other":"Đổi {{count}} lá trong bộ bài lấy lá khác.",
+"cutburdens":"Mọi gánh nặng rời bộ bài của bạn.",
+"fight":"Giao đấu: {{names}}.",
+"odds":"{{n}}% cơ may: {{do}}",
+"oddsElse":"Nếu không: {{do}}",
+"embers_other":"Trận sau bắt đầu với {{count}} ngọn lửa trắng.",
+"go":"Xem điều gì sẽ tới.",
+"needCoins":"Cần {{n}} đồng xu.",
+"needHp":"Cần {{n}} máu.",
+"needKeeps":"Cần một kỷ vật.",
+"needBurdens":"Cần một gánh nặng.",
+"needVials":"Cần một lọ.",
+"cardMany":"{{n}} lá {{name}} vào bộ bài của bạn.",
+"draft_other":"Bộ bài của bạn trống không: chọn một trong ba lá, {{count}} lần.",
+"heap_other":"Bộ bài của bạn là {{count}} lá ngẫu nhiên."
+},
+"trait":{
+"rage":"Mỗi lần bùng cháy cho nó {{n}} sức mạnh.",
+"idle":"Nếu lượt của bạn kết thúc mà không bùng cháy, nó nhận {{n}} sức mạnh.",
+"hide":"Nó mất tối đa {{n}} máu trong một lượt của bạn.",
+"shy":"Không đòn nào lấy của nó quá {{n}} máu.",
+"shell":"Khiên của nó không mất khi lượt của nó bắt đầu.",
+"split":"Khi nó gục, hai con nhỏ hơn chui ra.",
+"wrath":"Khi một kẻ địch khác gục, nó nhận {{n}} sức mạnh.",
+"last":"Nó làm một việc khi gục xuống: {{do}}",
+"flameeater":"Khi lửa {{color}} bùng cháy, nó hồi {{n}} máu cho mỗi ngọn lửa.",
+"count":"Cứ sau {{n}} lá bạn đánh: {{do}}"
+},
+"ask":{
+"burn_other":"Chọn {{count}} lá để đốt bỏ",
+"throw_other":"Chọn {{count}} lá để bỏ",
+"shape":"Chọn một lá để mài giũa cho trận này",
+"hand_other":"Chọn {{count}} lá đưa lên tay",
+"top_other":"Chọn {{count}} lá đặt lên đầu chồng rút",
+"copy_other":"Chọn {{count}} lá để chép lên tay",
+"do":"Lá này"
+},
+"spark":{
+"have":"Than hồng: {{n}} trên 3"
+},
+"deed":{
+"up-wick":{
+"name":"Lối người thắp đèn",
+"text":"Lên tới đỉnh cả tòa tháp với Wick."
+},
+"up-mora":{
+"name":"Lối bướm đêm",
+"text":"Lên tới đỉnh cả tòa tháp với Mora."
+},
+"up-tobin":{
+"name":"Lối tiếng chuông",
+"text":"Lên tới đỉnh cả tòa tháp với Tobin."
+},
+"up-isolde":{
+"name":"Lối thủy tinh",
+"text":"Lên tới đỉnh cả tòa tháp với Isolde."
+},
+"short-top":{
+"name":"Cầu thang ngắn",
+"text":"Lên tới đỉnh tháp ngắn."
+},
+"first-dark":{
+"name":"Ánh sáng tận gốc",
+"text":"Mang cả ba hòn than lên và chấm dứt Bóng Tối Đầu Tiên."
+},
+"night-5":{
+"name":"Năm đêm",
+"text":"Lên tới đỉnh cả tòa tháp ở đêm 5 hoặc khó hơn."
+},
+"night-10":{
+"name":"Mười đêm",
+"text":"Lên tới đỉnh cả tòa tháp ở đêm 10 hoặc khó hơn."
+},
+"night-15":{
+"name":"Mười lăm đêm",
+"text":"Lên tới đỉnh cả tòa tháp ở đêm 15 hoặc khó hơn."
+},
+"night-21":{
+"name":"Đêm dài hơn mọi đêm",
+"text":"Lên tới đỉnh cả tòa tháp ở đêm 21."
+},
+"boss-1":{
+"name":"Ra khỏi nước",
+"text":"Hạ trùm của phần một."
+},
+"boss-2":{
+"name":"Thoát xiềng xích",
+"text":"Hạ trùm của phần hai."
+},
+"boss-3":{
+"name":"Trên những tầng mây",
+"text":"Hạ trùm của phần ba."
+},
+"clean-elite":{
+"name":"Không một vết xước",
+"text":"Hạ một kẻ địch mạnh mà không mất máu."
+},
+"clean-boss":{
+"name":"Chẳng ai chạm tới",
+"text":"Hạ một trùm mà không mất máu."
+},
+"one-turn":{
+"name":"Trong một hơi thở",
+"text":"Thắng một trận ngay lượt đầu."
+},
+"boss-quick":{
+"name":"Trước khi nó tỉnh",
+"text":"Hạ một trùm trong vòng 4 lượt."
+},
+"long-fight":{
+"name":"Bền bỉ hơn",
+"text":"Thắng một trận kéo dài 15 lượt."
+},
+"last-life":{
+"name":"Treo đầu sợi tóc",
+"text":"Thắng một trận khi còn 3 máu trở xuống."
+},
+"light-150":{
+"name":"Thấy từ thung lũng",
+"text":"Để một lần bùng cháy sáng tới 150."
+},
+"light-400":{
+"name":"Mặt trời thứ hai",
+"text":"Để một lần bùng cháy sáng tới 400."
+},
+"three-blazes":{
+"name":"Ba lần liền",
+"text":"Để đèn bùng cháy 3 lần trong một lượt."
+},
+"blow-100":{
+"name":"Nặng tay",
+"text":"Lấy 100 máu của một kẻ địch trong một nước đi."
+},
+"blow-250":{
+"name":"Không còn gì đứng vững",
+"text":"Lấy 250 máu của một kẻ địch trong một nước đi."
+},
+"guard-100":{
+"name":"Bức tường",
+"text":"Có 100 khiên cùng lúc."
+},
+"might-15":{
+"name":"Khỏe như trâu",
+"text":"Có 15 sức mạnh trong một trận."
+},
+"thorns-12":{
+"name":"Đừng chạm vào",
+"text":"Có 12 gai trong một trận."
+},
+"played-15":{
+"name":"Ngón tay nhanh",
+"text":"Đánh 15 lá trong một lượt."
+},
+"hand-10":{
+"name":"Đầy cả hai tay",
+"text":"Cầm 9 lá cùng lúc."
+},
+"burnt-12":{
+"name":"Đốt sạch",
+"text":"Đốt bỏ 12 lá trong một trận."
+},
+"lit-6":{
+"name":"Bấc dài hơn",
+"text":"Với Wick, có 6 ngọn lửa sáng cùng lúc."
+},
+"moths-40":{
+"name":"Đàn bướm",
+"text":"Có 40 con bướm đêm quanh ánh đèn."
+},
+"tolls-5":{
+"name":"Dàn chuông",
+"text":"Treo 5 quả chuông cùng lúc."
+},
+"glass-30":{
+"name":"Ngôi nhà thủy tinh",
+"text":"Đứng sau 30 thủy tinh."
+},
+"smoulder-50":{
+"name":"Lửa chậm",
+"text":"Để một kẻ địch âm ỉ tới 50."
+},
+"wound-30":{
+"name":"Thủng lỗ chỗ",
+"text":"Gây cho một kẻ địch 30 vết thương."
+},
+"small-deck":{
+"name":"Tay nải mỏng",
+"text":"Lên tới đỉnh với 15 lá trở xuống."
+},
+"big-deck":{
+"name":"Mọi thứ tôi có",
+"text":"Lên tới đỉnh với 40 lá trở lên."
+},
+"all-polished":{
+"name":"Sáng bóng",
+"text":"Lên tới đỉnh với mọi lá đều đã mài giũa."
+},
+"no-rare":{
+"name":"Những thứ giản dị",
+"text":"Lên tới đỉnh cả tòa tháp mà không có lá hiếm nào."
+},
+"burdens-4":{
+"name":"Dưới sức nặng",
+"text":"Lên tới đỉnh với 4 gánh nặng trong bộ bài."
+},
+"full-life":{
+"name":"Tươi như ban mai",
+"text":"Lên tới đỉnh với đầy máu."
+},
+"quick-top":{
+"name":"Một mạch lên đỉnh",
+"text":"Lên tới đỉnh cả tòa tháp trong vòng 60 lượt."
+},
+"coins-600":{
+"name":"Túi nặng trĩu",
+"text":"Mang theo 600 đồng xu."
+},
+"keeps-20":{
+"name":"Móc nào cũng đầy",
+"text":"Mang theo 20 kỷ vật."
+},
+"runs-10":{
+"name":"Lần nữa",
+"text":"Hoàn thành 10 chuyến leo."
+},
+"runs-100":{
+"name":"Lại lần nữa",
+"text":"Hoàn thành 100 chuyến leo."
+},
+"days-7":{
+"name":"Mỗi buổi tối",
+"text":"Leo tháp hôm nay 7 ngày liên tiếp."
+},
+"found-250":{
+"name":"Con mắt tò mò",
+"text":"Gặp 250 thứ khác nhau trong tháp."
+},
+"found-600":{
+"name":"Không gì còn giấu",
+"text":"Gặp 600 thứ khác nhau trong tháp."
+},
+"keeps-few":{
+"name":"Móc trống",
+"text":"Lên tới đỉnh cả tòa tháp với 4 kỷ vật trở xuống."
+},
+"coins-none":{
+"name":"Chẳng còn gì cho người lái đò",
+"text":"Lên tới đỉnh với 5 đồng xu trở xuống."
+},
+"unpolished":{
+"name":"Để nguyên như thế",
+"text":"Lên tới đỉnh mà không có lá nào được mài giũa."
+},
+"no-red":{
+"name":"Không lửa đỏ",
+"text":"Lên tới đỉnh mà không có một lá đỏ nào."
+},
+"rares-8":{
+"name":"Tay bài kỳ diệu",
+"text":"Lên tới đỉnh với 8 lá hiếm."
+},
+"fell-3":{
+"name":"Tất cả cùng lúc",
+"text":"Hạ 3 kẻ địch trong một nước đi."
+},
+"oil-8":{
+"name":"Đầy tràn",
+"text":"Có 8 dầu cùng lúc."
+},
+"dim-8":{
+"name":"Gần như không còn bóng",
+"text":"Dồn 8 lượt lu mờ lên một kẻ địch."
+},
+"vials-4":{
+"name":"Lanh canh",
+"text":"Mang 4 lọ cùng lúc."
+},
+"most-100":{
+"name":"Lớp sáp dày",
+"text":"Có máu tối đa là 100."
+}
+},
+"book":{
+"title":"Cuốn sách",
+"of":"{{n}} trên {{all}}",
+"any":"Của chung",
+"burden":"Gánh nặng và thứ khác",
+"did":"Đã xong",
+"again":"Leo lại tháp này",
+"tabs":{
+"cards":"Bài",
+"keeps":"Kỷ vật",
+"vials":"Lọ",
+"foes":"Kẻ địch",
+"deeds":"Chiến tích",
+"past":"Các chuyến đã leo"
+},
+"none":{
+"cards":"Bạn chưa gặp thứ nào ở đây.",
+"keeps":"Bạn chưa tìm thấy kỷ vật nào.",
+"vials":"Bạn chưa tìm thấy lọ nào.",
+"foes":"Bạn chưa gặp kẻ địch nào.",
+"past":"Bạn chưa có chuyến leo nào."
+},
+"life":"Máu {{n}}."
+}
 }

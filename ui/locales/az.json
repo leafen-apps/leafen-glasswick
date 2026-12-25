@@ -1,476 +1,2795 @@
 {
-  "name": "Glasswick",
-  "tagline": "İşığı udmuş qülləyə qalxın.",
-  "title": {
-    "climb": "Qalx",
-    "go": "Qalxmağa davam",
-    "where": "Mərtəbə {{floor}}/{{all}} · Can {{hp}}",
-    "skip": "Belə oyunlar oynamışam"
-  },
-  "sound": "Səs",
-  "close": "Bağla",
-  "back": "Geri",
-  "end": "Növbəni bitir",
-  "endSure": "Bitirmək üçün yenə basın",
-  "you": "Siz",
-  "nameless": "Kimsə",
-  "cut": "Serverə çatmaq olmur. Yenidən cəhd edilir.",
-  "waiting": "Server gözlənilir.",
-  "lost_one": "Buradakı {{count}} gediş geri alındı: siz başqa yerdə davam etmisiniz.",
-  "lost_other": "Buradakı {{count}} gediş geri alındı: siz başqa yerdə davam etmisiniz.",
-  "changed": "Qüllə dəyişib. Qalxışınız {{score}} xalla başa çatdı.",
-  "elsewhere": {
-    "title": "Başqa yerdə oynayırsınız",
-    "line": "Bu qalxış başqa ekranda açıqdır.",
-    "here": "Burada oyna"
-  },
-  "rekindled": "Fənər yenidən alışır. Canınızın yarısı ilə qalxırsınız.",
-  "floor": {
-    "of": "{{n}}/{{all}}"
-  },
-  "color": {
-    "r": "qırmızı",
-    "s": "mavi",
-    "a": "qızılı",
-    "p": "ağ"
-  },
-  "press": "Oynamaq üçün onu yuxarı çəkin və ya yenə basın.",
-  "lamp": {
-    "r": "Qırmızı alovlar: bütün düşmənlərə {{n}} zərər.",
-    "rWhole": "Tam şölə onları zəiflədir: zərbələri dörddə bir yüngülləşir.",
-    "s": "Mavi alovlar: {{n}} qalxan.",
-    "sWhole": "Tam şölə bütün düşmənlərə 22 zərər də vurur.",
-    "a": "Qızılı alovlar: daha {{n}} kart.",
-    "aWhole": "Tam şölə əlavə yağ da gətirir."
-  },
-  "oil_one": "{{count}} yağ",
-  "oil_other": "{{count}} yağ",
-  "pot": "Yağ",
-  "pile": {
-    "draw": "Çəkiləcək kartlar",
-    "spent": "İşlənmiş kartlar"
-  },
-  "deck": {
-    "title_one": "Dəstiniz · {{count}} kart",
-    "title_other": "Dəstiniz · {{count}} kart",
-    "see_one": "Dəstinizə baxın ({{count}} kart)",
-    "see_other": "Dəstinizə baxın ({{count}} kart)",
-    "line": "Oxumaq üçün karta toxunun."
-  },
-  "hint": {
-    "drag": "Kartı vəhşinin üstünə çəkin.",
-    "guard": "İndi {{n}} zərər vuracaq. Mavi kartlar qoruyur.",
-    "lantern": "Oynadığınız hər kart alova çevrilir. Dörd alovda fənər şölələnir!",
-    "charge": "Dərindən nəfəs alır. Növbəti dəfə ağır zərbə gəlir.",
-    "oil": "Kart yağ istəyir. Hər növbədə üç damla alırsınız.",
-    "end": "Yağ bitdi? Növbəni bitirin. Sonra yeni kartlar gəlir.",
-    "join": "Yan-yana eyni rənglər qat-qat güclü yanır.",
-    "two": "İki yağlıq kart iki alov yandırır.",
-    "gold": "Qızılı kart gəldi. Ucuzdur və əlavə kart çəkir.",
-    "white": "Ağ alov yanındakı rəngi alır.",
-    "shade": "Kölgə alovu heç nə etmir və rəngləri ayırır.",
-    "half": "Alovlarınızı uddu! Ən böyük zərbəsi gəlir.",
-    "thorns": "Tikanlar: kartla hər zərbə sizi də incidir.",
-    "dimmed": "Solmusunuz: zərbələriniz dörddə bir zəifdir.",
-    "foeguard": "Əvvəlcə mavi qalxan zərbə alır.",
-    "might": "Güc toplayır. Hər zərbəsi artacaq.",
-    "wound": "Yaralı düşmən hər zərbədən çox zərər alır.",
-    "vial": "Flakona toxunub işlədin. Yağ istəmir.",
-    "dark": "Qaranlıq dərinləşir. Düşmənlər hər növbə güclənir."
-  },
-  "sign": {
-    "guard": "Zərbəni əvvəlcə qalxan alır. Qalxanınız növbəti növbəniz başlayanda itir.",
-    "oil": "Kartların haqqı yağla ödənir. Hər növbədə üç damla alırsınız, qalanı itir.",
-    "might": "Güc hər zərbəyə əlavə olunur.",
-    "wound": "Yara bu düşmənin aldığı hər zərbəyə əlavə olunur. Hər növbədə üçdə biri sağalır.",
-    "dim": "Solğunluq: bu qədər növbə ərzində zərbələr dörddə bir zəifdir.",
-    "thorns": "Tikanlar: kartla hər zərbə sizə bu qədər zərər vurur.",
-    "sun": "Hər şölə bütün düşmənləri bu qədər də yandırır.",
-    "halo": "Hər şölə bu qədər qalxan da verir.",
-    "eye": "Hər növbədə bu qədər çox kart çəkirsiniz.",
-    "white": "Ağ alov yanındakı alovun rəngini alır.",
-    "shade": "Kölgə alovu bir yer tutur və rəngləri ayırır.",
-    "charge": "Dərin nəfəs: növbəti növbədə çox ağır zərbə gəlir."
-  },
-  "plan": {
-    "is": "Nə edəcək",
-    "hit": "{{n}} zərər vuracaq.",
-    "hits": "{{times}} dəfə {{n}} zərər vuracaq.",
-    "guard": "Özünü qoruyacaq.",
-    "might": "Güc toplayacaq.",
-    "dim": "Sizi solduracaq.",
-    "thorns": "Tikan çıxaracaq.",
-    "shade": "Fənərinizə kölgə alovu qoyacaq.",
-    "charge": "Dərindən nəfəs alır: ardınca çox ağır zərbə gəlir.",
-    "call": "Balalarını çağıracaq.",
-    "none": "Yatır."
-  },
-  "do": {
-    "hit": "{{n}} zərər vur.",
-    "hitTimes": "{{times}} dəfə {{n}} zərər vur.",
-    "hitAll": "Bütün düşmənlərə {{n}} zərər vur.",
-    "hitAllTimes": "Bütün düşmənlərə {{times}} dəfə {{n}} zərər vur.",
-    "again": "Bu növbədə fənər şölələnibsə, daha {{n}} zərər vur.",
-    "hitwounds": "{{n}} zərər vur, hər yara üçün daha {{a}}.",
-    "hitlights": "{{n}} zərər vur, hər {{color}} alov üçün daha {{a}}.",
-    "guard": "{{n}} qalxan.",
-    "guardlights": "{{n}} qalxan, hər {{color}} alov üçün daha {{a}}.",
-    "snuff": "Son alovu söndür.",
-    "white": "Son alov ağarır və yanındakı rəngi alır.",
-    "cleanse": "Kölgə alovları mavi olur.",
-    "now": "Fənər indi şölələnir.",
-    "draw_one": "{{count}} kart çək.",
-    "draw_other": "{{count}} kart çək.",
-    "oil": "{{n}} yağ al.",
-    "might": "{{n}} güc al.",
-    "heal": "{{n}} can bərpa et.",
-    "wound": "{{n}} yara.",
-    "woundAll": "Bütün düşmənlərə {{n}} yara.",
-    "dim": "{{count}} növbə solğunluq.",
-    "dimAll": "Bütün düşmənlərə {{count}} növbə solğunluq.",
-    "add": "Daha bir {{color}} alov yandır.",
-    "copy": "Sonuncu kimi daha bir alov yandır.",
-    "fill": "Fənəri qızılı alovlarla doldur.",
-    "mightAlways": "Döyüş boyu daha {{n}} güc.",
-    "sunAlways": "Döyüş boyu hər şölə bütün düşmənlərə {{n}} zərər də vurur.",
-    "haloAlways": "Döyüş boyu hər şölə {{n}} qalxan da verir.",
-    "eyeAlways_one": "Döyüş boyu hər növbədə daha {{count}} kart çək.",
-    "eyeAlways_other": "Döyüş boyu hər növbədə daha {{count}} kart çək."
-  },
-  "card": {
-    "lights_one": "{{count}} alov yandırır.",
-    "lights_other": "{{count}} alov yandırır.",
-    "once": "Döyüşdə bir dəfə.",
-    "slash": "Kəsik",
-    "ward": "Müdafiə",
-    "notch": "Çərtik",
-    "breath": "Nəfəs",
-    "sweep": "Süpürmə",
-    "flurry": "Zərbə yağışı",
-    "heavyblow": "Ağır zərbə",
-    "spark": "Qığılcım",
-    "longflame": "Uzun alov",
-    "afterglow": "Son şəfəq",
-    "reddawn": "Qızıl dan",
-    "backdraft": "Geri alov",
-    "reopen": "Köhnə yara",
-    "kindle": "Alışdırma",
-    "emberrain": "Köz yağışı",
-    "fallingstar": "Axan ulduz",
-    "quickguard": "Cəld qalxan",
-    "irondoor": "Dəmir qapı",
-    "mist": "Soyuq duman",
-    "deepwell": "Dərin quyu",
-    "bluehour": "Mavi saat",
-    "pinchout": "Fitili sıx",
-    "shadowfeast": "Zülməti iç",
-    "rime": "Qırov",
-    "moonwater": "Ay suyu",
-    "hightide": "Qabarma",
-    "oildrop": "Son damla",
-    "bleach": "Ağartma",
-    "mark": "Nişan",
-    "whiteflame": "Ağ alov",
-    "echo": "Əks-səda",
-    "wardrum": "Döyüş təbili",
-    "clearsight": "Aydın baxış",
-    "halo": "Hale",
-    "sunfire": "Günəş odu",
-    "highnoon": "Günorta"
-  },
-  "vial": {
-    "drink": "İşlət",
-    "aim": "Düşmənə toxunun.",
-    "fire": "Şüşədə od",
-    "fireText": "Bir düşmənə 18 zərər vur.",
-    "stone": "Daş tozu",
-    "stoneText": "14 qalxan.",
-    "oil": "Çıraq yağı",
-    "oilText": "2 yağ al.",
-    "sight": "İti göz",
-    "sightText": "3 kart çək.",
-    "mend": "Təzə dəri",
-    "mendText": "12 can bərpa et.",
-    "white": "Ağ ruh",
-    "whiteText": "İki ağ alov yandır. Onlar yanındakı rəngi alır."
-  },
-  "keeps": "Yadigarlar",
-  "keep": {
-    "title": "Bir yadigar götürün",
-    "whetstone": {
-      "name": "Bülöv daşı",
-      "text": "Hər döyüşə 1 güclə başlayın."
-    },
-    "bluecloak": {
-      "name": "Mavi plaş",
-      "text": "Hər döyüşə 8 qalxanla başlayın."
-    },
-    "longwick": {
-      "name": "Uzun fitil",
-      "text": "Döyüşün ilk növbəsində 1 yağ və 1 kart artıq."
-    },
-    "smalllantern": {
-      "name": "Kiçik fənər",
-      "text": "Fənər üç alov tutur. Bitişik üç alov dörd alov kimi yanır."
-    },
-    "greatlantern": {
-      "name": "Böyük fənər",
-      "text": "Fənər beş alov tutur və hər döyüşə iki ağ alovla başlayır."
-    },
-    "ruby": {
-      "name": "Qırmızı şüşə",
-      "text": "İki və ya daha çox bitişik qırmızı alov biri də varmış kimi yanır."
-    },
-    "sapphire": {
-      "name": "Mavi şüşə",
-      "text": "İki və ya daha çox bitişik mavi alov biri də varmış kimi yanır."
-    },
-    "amber": {
-      "name": "Qızılı şüşə",
-      "text": "İki və ya daha çox bitişik qızılı alov biri də varmış kimi yanır."
-    },
-    "bread": {
-      "name": "Qara çörək",
-      "text": "Hər döyüşdən sonra 5 can bərpa edin."
-    },
-    "needle": {
-      "name": "İsti iynə",
-      "text": "Qırmızı şölələnəndə bütün düşmənlərə 2 yara. Yaralı düşmən hər zərbədən çox zərər alır."
-    },
-    "bell": {
-      "name": "Çatlaq zəng",
-      "text": "Hər növbənin ilk şöləsi 4 qalxan verir."
-    },
-    "whitewax": {
-      "name": "Ağ mum",
-      "text": "Hər döyüşə bir ağ alovla başlayın. O, yanındakı rəngi alır."
-    }
-  },
-  "place": {
-    "fight": "Döyüş",
-    "elite": "Güclü düşmən",
-    "event": "Qəribə bir şey",
-    "shop": "Dükan",
-    "chest": "Xəzinə",
-    "rest": "Dincəlmə yeri",
-    "boss": "Gecə"
-  },
-  "map": {
-    "first": "Hara gedəcəyinizi seçin.",
-    "next": "İndi hara?",
-    "only": "Yuxarıya doğru."
-  },
-  "cards": {
-    "title": "Bir kart götürün",
-    "line": "Oxumaq üçün karta toxunun.",
-    "take": "Götür",
-    "none": "Heç birini götürmə",
-    "have_one": "Sizdə {{count}} {{color}} kart var.",
-    "have_other": "Sizdə {{count}} {{color}} kart var."
-  },
-  "choose": {
-    "polish": "Cilala",
-    "polishLine": "Cilalanmış kart həmişəlik güclənir.",
-    "cut": "Çıxar",
-    "cutLine": "Kart az olanda yaxşıları tez qayıdır.",
-    "copy": "Köçür",
-    "copyLine": "Eyni kartdan birini də alırsınız."
-  },
-  "rest": {
-    "title": "Sakit bir künc",
-    "heal": "Dincəl",
-    "healText": "{{n}} can bərpa et. Canınız: {{hp}}/{{most}}.",
-    "polish": "Kart cilala",
-    "polishText": "Bir kartı həmişəlik gücləndir.",
-    "bank": "Közü külə basdır",
-    "bankText": "{{n}} can bərpa et və növbəti döyüşə iki ağ alovla başla."
-  },
-  "shop": {
-    "title": "Şam satan",
-    "line": "Oxumaq üçün karta toxunun.",
-    "buy": "Qiyməti {{n}}: al",
-    "cut": "Kart çıxar",
-    "cutText": "Dəstinizdən bir kart çıxarın.",
-    "leave": "Yola düş"
-  },
-  "event": {
-    "well": {
-      "name": "Quyu",
-      "line": "Çox dərində nəsə parıldayır.",
-      "0": "Aşağı en",
-      "0Text": "9 can itirirsiniz. Üç yadigardan birini seçin.",
-      "1": "İç",
-      "1Text": "14 can bərpa et.",
-      "2": "Yanından keç",
-      "2Text": "Heç nə baş vermir."
-    },
-    "statue": {
-      "name": "Kor heykəl",
-      "line": "Əlləri açıqdır.",
-      "0": "Əllərinə bir kart qoy",
-      "0Text": "Dəstinizdən bir kart çıxarın.",
-      "1": "Ayağının altındakı sikkələri götür",
-      "1Text": "30 sikkə alırsınız."
-    },
-    "forge": {
-      "name": "Soyuq dəmirçixana",
-      "line": "Bir köz hələ közərir.",
-      "0": "Ehtiyatla işlə",
-      "0Text": "Cilalamaq üçün bir kart seçin.",
-      "1": "Odu gur üfür",
-      "1Text": "8 can itirirsiniz. Təsadüfi iki kart cilalanır."
-    },
-    "peddler": {
-      "name": "Səyyar satıcı",
-      "line": "Yükündən maskalar asılıb.",
-      "0": "Ömründən bir il ver",
-      "0Text": "Tam canınız 6 azalır. Üç nadir kartdan birini seçin.",
-      "1": "Yükünü bir az daşı",
-      "1Text": "25 sikkə alırsınız."
-    },
-    "travellers": {
-      "name": "Ocaq başında yolçular",
-      "line": "Sizə yer verirlər.",
-      "0": "Yeməklərinə şərik ol",
-      "0Text": "Tam canınız 6 artır.",
-      "1": "Dərman istə",
-      "1Text": "2 flakon alırsınız."
-    },
-    "mirror": {
-      "name": "Sınıq güzgü",
-      "line": "Fənəriniz sizə baxır.",
-      "0": "Bir kart göstər",
-      "0Text": "Dəstinizdən bir kartı köçürün.",
-      "1": "Öz gözlərinə bax",
-      "1Text": "8 can bərpa et."
-    }
-  },
-  "twist": {
-    "title": "Necə qalxacaqsınız?",
-    "line": "Birini seçin. Bütün qalxış boyu qalır.",
-    "gift": {
-      "name": "Hədiyyə",
-      "text": "Bir yadigarla başlayın."
-    },
-    "small": {
-      "name": "Kiçik fənər",
-      "text": "Üç alov tutur, bitişik üç alov dörd alov kimi yanır."
-    },
-    "great": {
-      "name": "Böyük fənər",
-      "text": "Beş alov tutur və iki ağ alovla başlayır."
-    },
-    "shaded": {
-      "name": "His",
-      "text": "Hər döyüş bir kölgə alovu ilə başlayır. Düşmənlərin canı onda bir azdır."
-    },
-    "thin": {
-      "name": "İncə can",
-      "text": "Canınız ən çoxu 42-dir, hər döyüşdən sonra 8 can bərpa olunur."
-    },
-    "bright": {
-      "name": "İşıqlı gecə",
-      "text": "Qırmızı və mavi bir yarım qat güclü şölələnir. Düşmənlər 2 zərər artıq vurur."
-    },
-    "mixed": {
-      "name": "Yad əl",
-      "text": "İlk kartlarınızdan dördü başqadır. Canınız ən çoxu 46-dır."
-    },
-    "cold": {
-      "name": "Soyuq ocaqlar",
-      "text": "Dincəlmək yoxdur. Əvəzində orada bir yadigar var."
-    }
-  },
-  "night": {
-    "0": "Birinci gecə",
-    "1": "İkinci gecə",
-    "2": "Üçüncü gecə",
-    "3": "Dördüncü gecə",
-    "0Text": "Ən yumşaq qalxış.",
-    "1Text": "Daha güclü düşmənlər. 6-cı mərtəbədən kölgə alovları. Xal ×1.3",
-    "2Text": "Düşmənlər qalxanla başlayır və daha bərk vurur. Xal ×1.65",
-    "3Text": "Qaranlıq daha tez dərinləşir. Xal ×2"
-  },
-  "foe": {
-    "gnawer": "Gəmirən",
-    "shellback": "Çanaqlı",
-    "ragwing": "Cırıq Qanad",
-    "mirejaw": "Bataq Ağız",
-    "briar": "Qaratikan",
-    "veil": "Örtüklü",
-    "antlered": "Buynuzlu",
-    "coil": "Zəncir Qıvrım",
-    "sleeper": "Gəmirən",
-    "youngjaw": "Bataq Ağız",
-    "brood": "Balalar",
-    "pup": "Gəmirən",
-    "flit": "Cırıq Qanad",
-    "nighteater": "Udan Gecə",
-    "nightbrood": "Ana Gecə",
-    "nightveil": "Örtən Gecə"
-  },
-  "got": {
-    "polish": "Kart cilalandı: {{name}}",
-    "coins_one": "{{count}} sikkə",
-    "coins_other": "{{count}} sikkə",
-    "vial": "Flakon tapdınız: {{name}}"
-  },
-  "over": {
-    "first": "İlk işıq yandı",
-    "firstLine": "Amma qüllə daha çox ucadır.",
-    "second": "Daha uca, daha parlaq",
-    "secondLine": "İndi yolunuzu özünüz seçirsiniz. Hər qalxış təzə kartlarla başlayır.",
-    "third": "Yolu tanıyırsınız",
-    "thirdLine": "Gecə ən yuxarıda gözləyir.",
-    "higher": "Daha yuxarı",
-    "title": "İlk ekran",
-    "again": "Yenidən qalx",
-    "won": "Böyük çıraq yanır",
-    "wonLine": "Dan işığı qüllə boyu aşağı yayılır.",
-    "lost": "Fənər sönür",
-    "by": "{{foe}} sizi yıxdı: {{n}} zərər, {{held}} qorundu.",
-    "floors": "Qalxılan mərtəbələr: {{n}}",
-    "light": "Ən böyük şölə: {{n}}",
-    "top": "Zirvəyə çatdınız",
-    "life": "Qalan can: {{n}}",
-    "quick_one": "{{count}} növbədə",
-    "quick_other": "{{count}} növbədə",
-    "newBest": "İndiyədək ən yaxşı qalxışınız!",
-    "toBest": "Ən yaxşı nəticənizə {{n}} xal qalıb."
-  },
-  "day": {
-    "title": "Günün qülləsi",
-    "once": "Gündə bir cəhd",
-    "climb": "Bugünkü qülləyə",
-    "done": "Bu gün {{score}} xal topladınız.",
-    "yesterday": "Dünənin birincisi: {{name}}, {{score}}"
-  },
-  "week": {
-    "title": "Bu həftə",
-    "fresh": "Bazar ertəsi yenidən başlayır",
-    "together_one": "Bu həftə birlikdə {{count}} mərtəbə qalxmısınız.",
-    "together_other": "Bu həftə birlikdə {{count}} mərtəbə qalxmısınız."
-  },
-  "records": {
-    "title": "Qalxışlarınız",
-    "best": "Ən yaxşı",
-    "runs": "Qalxışlar",
-    "wins": "Zirvəyə çatma",
-    "more": "Ad və nəticələr",
-    "nameless": "Adımı sıralamada göstərmə",
-    "clear": "Nəticələrimi sil",
-    "clearSure": "Hamısını silmək üçün yenə basın"
-  },
-  "menu": {
-    "title": "Menyu",
-    "sure": "Oynana bilən kart qalanda növbəni bitirməzdən əvvəl soruş",
-    "leave": "İlk ekrana keç",
-    "give": "Bu qalxışdan əl çək",
-    "giveLine": "Qalxış burada bitir. İndiyədək yığılan xal qalır.",
-    "giveUp": "Əl çək"
-  },
-  "help": {
-    "title": "Necə oynanır",
-    "lantern": "Oynadığınız hər kart öz rəngində bir alov yandırır. Bütün yerlər yananda fənər şölələnir: qırmızı bütün düşmənləri yandırır, mavi sizi qoruyur, qızılı kart çəkir və yağ verir. Bir rəngin sırası nə qədər uzundursa, o qədər güclüdür."
-  }
+"name":"Glasswick",
+"tagline":"İşığı udmuş qülləyə qalxın.",
+"title":{
+"climb":"Qalx",
+"go":"Qalxmağa davam",
+"where":"Mərtəbə {{floor}}/{{all}} · Can {{hp}}",
+"skip":"Belə oyunlar oynamışam",
+"skipped":"Bu, qısa qüllədir. Bütöv qüllə və daha üç dırmanan ilk ekranda gözləyir."
+},
+"sound":"Səs",
+"close":"Bağla",
+"back":"Geri",
+"end":"Növbəni bitir",
+"endSure":"Bitirmək üçün yenə basın",
+"you":"Siz",
+"nameless":"Kimsə",
+"cut":"Serverə çatmaq olmur. Yenidən cəhd edilir.",
+"cannot":"Bu qalxış qaldığı kimi davam edə bilmir, ona görə dayandığı yerdə bitir.",
+"waiting":"Server gözlənilir.",
+"lost_one":"Buradakı {{count}} gediş geri alındı: siz başqa yerdə davam etmisiniz.",
+"lost_other":"Buradakı {{count}} gediş geri alındı: siz başqa yerdə davam etmisiniz.",
+"changed":"Qüllə dəyişib. Qalxışınız {{score}} xalla başa çatdı.",
+"changedDay":"Qüllə dəyişib. Ona əvvəldən yenidən qalxa bilərsiniz.",
+"elsewhere":{
+"title":"Başqa yerdə oynayırsınız",
+"line":"Bu qalxış başqa ekranda açıqdır.",
+"here":"Burada oyna"
+},
+"rekindled":"Fənər yenidən alışır. Canınızın yarısı ilə qalxırsınız.",
+"rekindledLast":"O, sonuncu dəfə yenidən alışdı. Bir də yıxılsanız, qalxış bitəcək.",
+"floor":{
+"of":"{{n}}/{{all}}"
+},
+"color":{
+"r":"qırmızı",
+"s":"mavi",
+"a":"qızılı",
+"p":"ağ",
+"k":"kölgə",
+"n":"alovsuz"
+},
+"press":"Oynamaq üçün onu yuxarı çəkin və ya yenə basın.",
+"lamp":{
+"r":"Qırmızı alovlar: bütün düşmənlərə {{n}} zərər.",
+"rWhole":"Tam şölə onları zəiflədir: zərbələri dörddə bir yüngülləşir.",
+"s":"Mavi alovlar: {{n}} qalxan.",
+"sWhole":"Tam şölə bütün düşmənlərə {{n}} zərər də vurur.",
+"a":"Qızılı alovlar: daha {{n}} kart.",
+"aWhole":"Tam şölə əlavə yağ da gətirir."
+},
+"oil_one":"{{count}} yağ",
+"oil_other":"{{count}} yağ",
+"pot":"Yağ",
+"pile":{
+"draw":"Çəkiləcək kartlar",
+"spent":"İşlənmiş kartlar",
+"name":{
+"spent":"işlənmiş kartlar",
+"draw":"çəkmə dəsti",
+"burnt":"kül",
+"hand":"əl"
+}
+},
+"deck":{
+"title_one":"Dəstiniz · {{count}} kart",
+"title_other":"Dəstiniz · {{count}} kart",
+"see_one":"Dəstinizə baxın ({{count}} kart)",
+"see_other":"Dəstinizə baxın ({{count}} kart)",
+"line":"Oxumaq üçün karta toxunun."
+},
+"hint":{
+"drag":"Kartı vəhşinin üstünə çəkin.",
+"guard":"İndi {{n}} zərər vuracaq. Mavi kartlar qoruyur.",
+"lantern":"Oynadığınız hər kart alova çevrilir. Fənər dolanda şölələnir!",
+"charge":"Dərindən nəfəs alır. Növbəti dəfə ağır zərbə gəlir.",
+"oil":"Kart yağ istəyir. Yağdan hər növbədə yenidən dolur.",
+"end":"Yağ bitdi? Növbəni bitirin. Sonra yeni kartlar gəlir.",
+"join":"Yan-yana eyni rənglər qat-qat güclü yanır.",
+"two":"İki yağlıq kart iki alov yandırır.",
+"gold":"Qızılı kart gəldi. Qızılı sizə yeni kartlar, ya da yağ gətirir.",
+"white":"Ağ alov yanındakı rəngi alır.",
+"shade":"Kölgə alovu heç nə etmir və rəngləri ayırır.",
+"half":"Alovlarınızı uddu! Ən böyük zərbəsi gəlir.",
+"thorns":"Tikanlar: kartla hər zərbə sizi də incidir.",
+"dimmed":"Solmusunuz: zərbələriniz dörddə bir zəifdir.",
+"foeguard":"Əvvəlcə mavi qalxan zərbə alır.",
+"might":"Güc toplayır. Hər zərbəsi artacaq.",
+"wound":"Yaralı düşmən hər zərbədən çox zərər alır.",
+"vial":"Flakona toxunub işlədin. Yağ istəmir.",
+"dark":"Qaranlıq dərinləşir. Düşmənlər hər növbə güclənir.",
+"moths":"Növbəniz bitəndə yanan alov saxlayın: hər biri bütün pərvanələri dişləməyə göndərir. Şölə pərvanələrin yarısını yandırır.",
+"tolls":"Zəng bu qədər növbədən sonra çalınır. Hər şölə onu yaxınlaşdırır.",
+"glass":"Şüşə qalxandan sonra qoruyur və qalır. Böyük zərbə üçün onu özünüz sındırın.",
+"burden":"Yük yalnız yer tutur. Onu dükanda çıxartmaq olar.",
+"ask":"Bir kart seçin.",
+"spark":"Bu döyüşü şölə ilə bitirin, köz sizin olsun. Üç köz gecəyə gedən yolu açır.",
+"foedim":"İndi solğundur: zərbələri bir müddət dörddə bir zəifdir."
+},
+"sign":{
+"guard":"Zərbəni əvvəlcə qalxan alır. Qalxanınız növbəti növbəniz başlayanda itir.",
+"oil":"Kartların haqqı yağla ödənir. Yağdan hər növbədə yenidən dolur, içində qalan itir.",
+"might":"Güc hər zərbəyə əlavə olunur.",
+"wound":"Yara bu düşmənin aldığı hər zərbəyə əlavə olunur. Hər növbədə üçdə biri sağalır.",
+"dim":"Solğunluq: bu qədər növbə ərzində zərbələr dörddə bir zəifdir.",
+"thorns":"Tikanlar: kartla hər zərbə sizə bu qədər zərər vurur.",
+"sun":"Hər şölə bütün düşmənləri bu qədər də yandırır.",
+"halo":"Hər şölə bu qədər qalxan da verir.",
+"eye":"Hər növbədə bu qədər çox kart çəkirsiniz.",
+"white":"Ağ alov yanındakı alovun rəngini alır.",
+"shade":"Kölgə alovu bir yer tutur və rəngləri ayırır.",
+"charge":"Dərin nəfəs: növbəti növbədə çox ağır zərbə gəlir.",
+"surge":"Yalnız bu növbə üçün güc: qırmızı kartlarınız və qırmızı şöləniz daha bərk vurur.",
+"firm":"Qalxan kartlarınız bu qədər artıq qalxan verir.",
+"frail":"Kövrək: kartlarınız dörddə bir az qalxan verir.",
+"lamp":"Hər növbədə bu qədər artıq yağ.",
+"moths":"Pərvanələr. Növbəniz bitəndə hələ yanan hər alov bütün pərvanələri bir dəfə dişləməyə göndərir. Şölə onların yarısını yandırır və qırmızını gücləndirir.",
+"glass":"Şüşə. Qalxandan sonra qoruyur və növbələr arası qalır. Düşmən ondan nə qədər sındırsa, özü də o qədər kəsilir.",
+"tolls":"Zənglər və çalınmalarına qalan növbələr. Hər şölə onları bir növbə yaxınlaşdırır. İkisi və ya daha çoxu birdən çalınsa, bütün düşmənlər solur.",
+"smoulder":"Közərmə: öz növbəsi başlayanda bu qədər can itirir, sonra bir az azalır.",
+"asleep":"Vurulana qədər yatır.",
+"always":"Kartlarınızın bu döyüşün sonunadək etdiyi.",
+"count":"Daha bu qədər kart oynasanız, nəsə edir."
+},
+"plan":{
+"is":"Nə edəcək",
+"hit":"{{n}} zərər vuracaq.",
+"hits":"{{times}} dəfə {{n}} zərər vuracaq.",
+"guard":"Özünü qoruyacaq.",
+"might":"Güc toplayacaq.",
+"dim":"Sizi solduracaq.",
+"thorns":"Tikan çıxaracaq.",
+"shade":"Fənərinizə kölgə alovu qoyacaq.",
+"charge":"Dərindən nəfəs alır: ardınca çox ağır zərbə gəlir.",
+"call":"Balalarını çağıracaq.",
+"guardall":"Bütün düşmənləri qoruyacaq: {{n}}.",
+"mightall":"Bütün düşmənlər {{n}} güc alacaq.",
+"heal":"{{n}} can bərpa edəcək.",
+"healall":"Bütün düşmənlər {{n}} can bərpa edəcək.",
+"foul_one":"{{count}} alovunuzu kölgəyə çevirəcək.",
+"foul_other":"{{count}} alovunuzu kölgəyə çevirəcək.",
+"snuff_one":"Son alovunuzu söndürəcək.",
+"snuff_other":"Son {{count}} alovunuzu söndürəcək.",
+"snuffAll":"Bütün fənərinizi söndürəcək.",
+"give_one":"Kartlarınızın arasına bunu qoyacaq: {{name}}.",
+"give_other":"Kartlarınızın arasına bunu qoyacaq: {{count}} × {{name}}.",
+"steal":"Ən çoxu {{n}} sikkə oğurlayacaq.",
+"frail":"Sizi kövrək edəcək: kartlarınız dörddə bir az qalxan verəcək.",
+"chain_one":"Növbəti növbədə {{count}} kart az çəkəcəksiniz.",
+"chain_other":"Növbəti növbədə {{count}} kart az çəkəcəksiniz.",
+"cleanse":"Yaralarını silkələyib atacaq.",
+"flee":"Qaçacaq.",
+"die":"Dağılacaq.",
+"sleep":"Vurulana qədər yatır.",
+"guardBy":"Özünü qoruyacaq: {{n}}.",
+"mightBy":"Güc toplayacaq: {{n}}.",
+"dimBy":"Sizi solduracaq: {{n}}.",
+"thornsBy":"Tikan çıxaracaq: {{n}}.",
+"chargeBy":"Dərindən nəfəs alır: ardınca {{n}} zərər vuracaq."
+},
+"do":{
+"hit":"{{n}} zərər vur.",
+"hitTimes":"{{times}} dəfə {{n}} zərər vur.",
+"hitAll":"Bütün düşmənlərə {{n}} zərər vur.",
+"hitAllTimes":"Bütün düşmənlərə {{times}} dəfə {{n}} zərər vur.",
+"again":"Bu növbədə fənər şölələnibsə, daha {{n}} zərər vur.",
+"hitwounds":"{{n}} zərər vur, hər yara üçün daha {{a}}.",
+"hitlights":"{{n}} zərər vur, hər {{color}} alov üçün daha {{a}}.",
+"guard":"{{n}} qalxan.",
+"guardlights":"{{n}} qalxan, hər {{color}} alov üçün daha {{a}}.",
+"snuff":"Son alovu söndür.",
+"white":"Yanan son alov ağarır və yanındakı rəngi alır.",
+"cleanse":"Kölgə alovları mavi olur.",
+"now":"Fənər indi şölələnir.",
+"draw_one":"{{count}} kart çək.",
+"draw_other":"{{count}} kart çək.",
+"oil":"{{n}} yağ al.",
+"might":"{{n}} güc al.",
+"heal":"{{n}} can bərpa et.",
+"wound":"{{n}} yara.",
+"woundAll":"Bütün düşmənlərə {{n}} yara.",
+"dim":"{{count}} növbə solğunluq.",
+"dimAll":"Bütün düşmənlərə {{count}} növbə solğunluq.",
+"add":"Daha bir {{color}} alov yandır.",
+"copy":"Sonuncu kimi daha bir alov yandır.",
+"fill":"Fənəri qızılı alovlarla doldur.",
+"mightAlways":"Döyüş boyu daha {{n}} güc.",
+"sunAlways":"Döyüş boyu hər şölə bütün düşmənlərə {{n}} zərər də vurur.",
+"haloAlways":"Döyüş boyu hər şölə {{n}} qalxan da verir.",
+"eyeAlways_one":"Döyüş boyu hər növbədə daha {{count}} kart çək.",
+"eyeAlways_other":"Döyüş boyu hər növbədə daha {{count}} kart çək.",
+"hitAny":"Təsadüfi düşmənə {{n}} zərər vur.",
+"hitAnyTimes":"Təsadüfi düşmənlərə {{times}} dəfə {{n}} zərər vur.",
+"hitLow":"Ən zəif düşmənə {{n}} zərər vur.",
+"hitLowTimes":"Ən zəif düşmənə {{times}} dəfə {{n}} zərər vur.",
+"lose":"{{n}} can itir.",
+"mightLess":"{{n}} güc itir.",
+"thorns":"{{n}} tikan al.",
+"surge":"Bu növbə üçün {{n}} güc al.",
+"firm":"Bu döyüşdə qalxan kartları {{n}} artıq qalxan verir.",
+"woundLow":"Ən zəif düşmənə {{n}} yara.",
+"woundAny":"Təsadüfi düşmənə {{n}} yara.",
+"dimLow":"Ən zəif düşmənə {{n}} növbə solğunluq.",
+"dimAny":"Təsadüfi düşmənə {{n}} növbə solğunluq.",
+"smoulder":"{{n}} közərmə.",
+"smoulderAll":"Bütün düşmənlərə {{n}} közərmə.",
+"smoulderAny":"Təsadüfi düşmənə {{n}} közərmə.",
+"smoulderLow":"Ən zəif düşmənə {{n}} közərmə.",
+"sap":"Düşməndən {{n}} güc al.",
+"sapAll":"Bütün düşmənlərdən {{n}} güc al.",
+"strip":"Qalxanını qır.",
+"stripAll":"Bütün düşmənlərin qalxanını qır.",
+"addMany":"Daha {{n}} {{color}} alov yandır.",
+"fillWith":"Fənəri {{color}} alovlarla doldur.",
+"snuffMany":"Son {{n}} alovu söndür.",
+"snuffAll":"Bütün alovları söndür.",
+"tint":"Bütün {{from}} alovların yeni rəngi: {{color}}.",
+"tintAll":"Bütün alovların yeni rəngi: {{color}}.",
+"stay":"Növbəti şölə son alovu yanar saxlayır.",
+"makeHand":"Ələ {{n}} × {{card}} qoy.",
+"makeDraw":"Çəkmə dəstinə {{n}} × {{card}} qarışdır.",
+"makeSpent":"İşlənmiş kartlara {{n}} × {{card}} qoy.",
+"burn_one":"Əldən {{count}} kart yandır.",
+"burn_other":"Əldən {{count}} kart yandır.",
+"burnAll":"Əldəki bütün kartları yandır.",
+"burnAny":"Əldən təsadüfi bir kart yandır.",
+"burnColor":"Əldəki bütün {{color}} kartları yandır.",
+"throw_one":"Əldən {{count}} kart at.",
+"throw_other":"Əldən {{count}} kart at.",
+"throwAll":"Əldəki bütün kartları at.",
+"throwAny":"Əldən təsadüfi bir kart at.",
+"throwColor":"Əldəki bütün {{color}} kartları at.",
+"pickHand":"Ələ {{n}} kart götür. Haradan: {{pile}}.",
+"pickTop":"Çəkmə dəstinin üstünə {{n}} kart qoy. Haradan: {{pile}}.",
+"pickCopy":"Ələ {{n}} kart köçür. Haradan: {{pile}}.",
+"shape":"Bu döyüş üçün əldəki bir kartı cilala.",
+"shapeAll":"Bu döyüş üçün əldəki bütün kartları cilala.",
+"free_one":"Bu növbədə növbəti kart pulsuzdur.",
+"free_other":"Bu növbədə növbəti {{count}} kart pulsuzdur.",
+"freeColor_one":"Bu növbədə növbəti {{color}} kart pulsuzdur.",
+"freeColor_other":"Bu növbədə növbəti {{count}} {{color}} kart pulsuzdur.",
+"twice_one":"Bu növbədə növbəti kart hər şeyi iki dəfə edir.",
+"twice_other":"Bu növbədə növbəti {{count}} kart hər şeyi iki dəfə edir.",
+"lampAlways":"Döyüş boyu hər növbədə daha {{n}} yağ.",
+"roomAlways":"Döyüş boyu fənər daha {{n}} alov tutur.",
+"endturn":"Növbəniz bitir.",
+"coins":"{{n}} sikkə al.",
+"most":"Tam canınız {{n}} artır.",
+"moth_one":"{{count}} pərvanə çağır.",
+"moth_other":"{{count}} pərvanə çağır.",
+"glass":"{{n}} şüşə üfür.",
+"shatter":"Şüşəni sındır: o qədər zərər vur.",
+"shatterTimes":"Şüşəni sındır: {{times}} dəfə o qədər zərər vur.",
+"shatterAll":"Şüşəni sındır: bütün düşmənlərə o qədər zərər vur.",
+"shatterAllTimes":"Şüşəni sındır: bütün düşmənlərə {{times}} dəfə o qədər zərər vur.",
+"ring":"Hər zəngi {{n}} növbə yaxınlaşdır.",
+"bite":"Hər pərvanə dişləyir.",
+"biteTimes":"Hər pərvanə {{times}} dəfə dişləyir.",
+"oilLess":"{{n}} yağ itir.",
+"firmLess":"Bu döyüşdə qalxan kartları {{n}} az qalxan verir.",
+"drawSum":"Çəkilən kart: {{n}}.",
+"mothSum":"Çağırılan pərvanə: {{n}}.",
+"coinsLess":"{{n}} sikkə itir.",
+"surgeThen":"Həmin növbə üçün {{n}} güc al.",
+"twiceThen_one":"Həmin növbədə növbəti kart hər şeyi iki dəfə edir.",
+"twiceThen_other":"Həmin növbədə növbəti {{count}} kart hər şeyi iki dəfə edir.",
+"freeThen_one":"Həmin növbədə növbəti kart pulsuzdur.",
+"freeThen_other":"Həmin növbədə növbəti {{count}} kart pulsuzdur."
+},
+"card":{
+"lights_one":"Bu kart {{count}} alov yandırır.",
+"lights_other":"Bu kart {{count}} alov yandırır.",
+"once":"Döyüşdə bir dəfə.",
+"slash":"Kəsik",
+"ward":"Müdafiə",
+"notch":"Çərtik",
+"breath":"Nəfəs",
+"sweep":"Süpürmə",
+"flurry":"Zərbə yağışı",
+"heavyblow":"Ağır zərbə",
+"spark":"Qığılcım",
+"longflame":"Uzun alov",
+"afterglow":"Son şəfəq",
+"reddawn":"Qızıl dan",
+"backdraft":"Geri alov",
+"reopen":"Köhnə yara",
+"kindle":"Alışdırma",
+"emberrain":"Köz yağışı",
+"fallingstar":"Axan ulduz",
+"quickguard":"Cəld qalxan",
+"irondoor":"Dəmir qapı",
+"mist":"Soyuq duman",
+"deepwell":"Dərin quyu",
+"bluehour":"Mavi saat",
+"pinchout":"Fitili sıx",
+"shadowfeast":"Zülməti iç",
+"rime":"Qırov",
+"moonwater":"Ay suyu",
+"hightide":"Qabarma",
+"oildrop":"Son damla",
+"bleach":"Ağartma",
+"mark":"Nişan",
+"whiteflame":"Ağ alov",
+"echo":"Əks-səda",
+"wardrum":"Döyüş təbili",
+"clearsight":"Aydın baxış",
+"halo":"Hale",
+"sunfire":"Günəş odu",
+"highnoon":"Günorta",
+"lowcut":"Alçaq kəsik",
+"sidestep":"Yana addım",
+"rake":"Közü eşələ",
+"firstblow":"İlk zərbə",
+"pry":"Zorla aç",
+"hookhaul":"Qarmaqla çək",
+"stair":"Pilləni qoru",
+"nightwatch":"Gecə növbəsi",
+"crosslight":"Çarpaz işıq",
+"trim":"Fitili qırx",
+"pilot":"Gözətçi alov",
+"fuse":"Yavaş fitil",
+"burngold":"Qızılı yandır",
+"countfires":"Odları say",
+"finecracks":"İncə çatlar",
+"pourout":"Hamısını tök",
+"patchwork":"Qırxyamaq",
+"lastword":"Son söz",
+"coldfront":"Soyuq cəbhə",
+"rebuff":"Geri sıçrat",
+"stillwater":"Durğun su",
+"thickcoat":"Qalın palto",
+"redthread":"Qırmızı sap",
+"cooldown":"Sərinlən",
+"bellows":"Körük",
+"quickmatch":"Cəld kibrit",
+"relay":"Əldən-ələ",
+"setorder":"Səliqəyə sal",
+"opening":"İlk gediş",
+"redtide":"Hər yan qırmızı",
+"turntide":"Axını döndər",
+"spreading":"Yayılan çat",
+"greatfire":"Böyük od",
+"deepwinter":"Sərt qış",
+"unmoved":"Sarsılmaz",
+"wholeheart":"Bütün ürəklə",
+"wildfire":"Meşə yanğını",
+"drinkfire":"Odu iç",
+"oldscars":"Köhnə çapıqlar",
+"openhand":"Açıq əl",
+"goldneedles":"Qızıl iynələr",
+"eveningstar":"Axşam ulduzu",
+"fleeting":"Oynanmasa, yanır.",
+"keeps":"Əlinizdə qalır.",
+"first":"Həmişə ilk əlinizdə gəlir.",
+"stuck":"Oynamaq olmur.",
+"unlit":"Alov yandırmır.",
+"x":"Bütün yağınızı xərcləyir.",
+"burden":"Yük",
+"sparehand":"Ehtiyat əl",
+"borrowedoil":"Nisyə yağ",
+"roadsalt":"Yol duzu",
+"darkdeal":"Qara sövdə",
+"darkstairs":"Zülmətə eniş",
+"whitewash":"Ağartı",
+"swapgoods":"Mal dəyişmə",
+"sharedsoup":"Şərikli şorba",
+"longrope":"Uzun kəndir",
+"secondlook":"Bir də bax",
+"loosechange":"Xırda pul",
+"snowball":"Diyirlənən qar",
+"tavernbrawl":"Meyxana davası",
+"travellight":"Yüngül yol",
+"restawhile":"Bir az dincəl",
+"passcup":"Təzə tiyə",
+"holdcards":"Hər şeyi saxla",
+"ambush":"Qapı dalından",
+"walkingsong":"Yol mahnısı",
+"wintercoat":"Qış paltosu",
+"fullmoon":"Bədirlənmiş ay",
+"doitagain":"İki qat",
+"hush":"Sus",
+"smokesignals":"Tüstü nişanı",
+"biggerlamp":"Bir rəf də",
+"oilspring":"Yağ bulağı",
+"thickwalls":"Kərpic-kərpic",
+"throwall":"Hamısını tulla",
+"oldfriends":"Külün içindən",
+"shakeoff":"Silkələn",
+"wholepurse":"Son damlayadək",
+"laststand":"Arxan divarda",
+"sleepinggiant":"Divi oyat",
+"northernlights":"Şimal parıltısı",
+"emptyhands":"Boş əllər",
+"hedgemaze":"Tikanlı çəpər",
+"peatfire":"Torf odu",
+"freshair":"Təmiz hava",
+"ashes":"Kül",
+"leadweight":"Qurğuşun yük",
+"deepsplinter":"Dərin qəlpə",
+"wetwick":"Yaş fitil",
+"coldwhisper":"Soyuq pıçıltı",
+"shakinghands":"Titrək əllər",
+"leakingcan":"Axan yağdan",
+"unpaidbill":"Ödənməmiş borc",
+"baddream":"Pis yuxu",
+"deadweight":"Sınıq heykəl",
+"oldgrief":"Köhnə qəm",
+"shadowstain":"Kölgə ləkəsi",
+"hunger":"Aclıq",
+"creepingrot":"Sürünən çürük",
+"soot":"Qurum",
+"cobweb":"Hörümçək toru",
+"cinder":"Qızmar kösöv",
+"matchhead":"Çəkilən kibrit",
+"dewdrop":"Şeh damlası",
+"goldleaf":"Qızıl vərəq",
+"scald":"Pörtmə",
+"cloakfold":"Plaş qatı",
+"opensleeve":"Açıq qol",
+"cuphand":"Ovuc içi",
+"wingcut":"Qanad kəsiyi",
+"ashsweep":"Külü süpür",
+"coalpoke":"Közü qurdala",
+"cinderpinch":"Bir çimdik köz",
+"doublewick":"Qoşa fitil",
+"shakelamp":"Çırağı silkələ",
+"brightedge":"Parlaq tiyə",
+"lowburn":"Zəif yanış",
+"lampswing":"Çırağı yellə",
+"downlining":"Tük astar",
+"dustveil":"Toz örtük",
+"wingwall":"Qanad divarı",
+"stillhands":"Sakit əllər",
+"heavycloak":"Ağır plaş",
+"shutters":"Pəncərə qapağı",
+"eyedust":"Gözə toz",
+"sugarwater":"Şəkərli su",
+"lure":"Kiçik tələ",
+"porchlight":"Eyvan işığı",
+"sortthrough":"Seçib-ayır",
+"oilput":"Yığılmış yağ",
+"dampcloth":"Nəm əski",
+"unlitblade":"İşıqsız tiyə",
+"pinchwick":"Sıxılmış fitil",
+"gnawclean":"Gəmirib təmizlə",
+"fanembers":"Közü yelpiklə",
+"wingedflame":"Qanadlı alov",
+"tallflame":"Uca alov",
+"moltendrip":"Ərimiş damcı",
+"beforeburst":"Partlamamış",
+"singedhand":"Ütülmüş əl",
+"stirash":"Külü qarışdır",
+"singedwing":"Ütülmüş qanad",
+"longburn":"Uzun yanış",
+"sparkrain":"Qığılcım yağışı",
+"tippedoil":"Aşan yağ",
+"nestwall":"Divarda yuva",
+"cocoon":"Barama",
+"chokedust":"Boğucu toz",
+"nightlight":"Gecə yarısı",
+"bareroom":"Çılpaq otaq",
+"nightmilk":"Gecə südü",
+"steadyhand":"Möhkəm əl",
+"manywings":"Çoxlu qanad",
+"warmash":"İlıq kül",
+"mothcharm":"Pərvanə əfsunu",
+"goldpollen":"Qızıl tozcuq",
+"readbylight":"Çıraq işığında",
+"sweetsmoke":"Şirin tüstü",
+"borrowoil":"Borc yağ",
+"foundagain":"Yenə tapıldı",
+"comeback":"Onlar qayıdır",
+"twinpale":"Solğun əkizlər",
+"evenhand":"Bərabər əl",
+"darkcall":"Qaranlıqda səs",
+"hoodlamp":"Örtülü çıraq",
+"wingstorm":"Qanad tufanı",
+"wholeblaze":"Bir böyük şölə",
+"ashgarden":"Kül bağı",
+"burningwings":"Yanan qanadlar",
+"longnight":"Ən uzun gecə",
+"intofire":"Odun içinə",
+"mothmantle":"Pərvanə örpəyi",
+"longsleep":"Uzun yuxu",
+"moonfilm":"Ayın pərdəsi",
+"healdust":"Məlhəm tozu",
+"mothqueen":"Pərvanə mələkə",
+"widerlamp":"Geniş çıraq",
+"wingbeat":"Qanad çalışı",
+"twinshadow":"Əkiz kölgə",
+"steadyoil":"Səngiməz yağ",
+"wholebite":"İşıqlar söndü",
+"keptflame":"Qorunan alov",
+"moonrise":"Ay doğuşu",
+"swing":"Toxmaq zərbəsi",
+"brace":"Möhkəm dayan",
+"handbell":"Əl zəngi",
+"tug":"İpi dart",
+"deepbell":"Dərin zəng",
+"crackedbell":"Yarılmış zəng",
+"sheepbells":"Qoyun zəngləri",
+"widearc":"Geniş qövs",
+"ironhead":"Dəmir baş",
+"backswing":"Geri yellənmə",
+"clapper":"Boş zəng dili",
+"slowstep":"Ağır addım",
+"waitingblow":"Gözləyən zərbə",
+"shoulderin":"Çiyin zərbəsi",
+"muffledbell":"Boğuq zəng",
+"bronzewall":"Tunc divar",
+"widestance":"Boyunduruq altı",
+"waxrag":"Mum və cındır",
+"leanin":"Söykən",
+"lowhum":"Asta uğultu",
+"doorsill":"Astana",
+"tinbell":"Tənəkə zəng",
+"windchime":"Külək zəngi",
+"handoverhand":"Əl əl üstə",
+"cuppedear":"Qulaq as",
+"chalkmark":"Təbaşir izi",
+"thinbell":"Nazik zəng",
+"barerope":"Çılpaq kəndir",
+"struckbronze":"Döyülmüş tunc",
+"towerbell":"Qüllə zəngi",
+"twinbells":"Əkiz zənglər",
+"secondblow":"Səndələyərkən",
+"nailhail":"Mismar dolusu",
+"rustbell":"Paslı zəng",
+"ropeburn":"Kəndir yanığı",
+"pound":"Vurmağa davam",
+"splinterbell":"Uçan qəlpələr",
+"heldhammer":"Daha da ağır",
+"breakframe":"Çərçivəni qır",
+"coldiron":"Suvarılmış dəmir",
+"eveningbell":"Axşam zəngi",
+"countstrokes":"Zərbələri say",
+"underbell":"Zəngdə gizlən",
+"bellskirt":"Tikanlı haşiyə",
+"ringingears":"Cingildəyən qulaq",
+"towerwalls":"Qalın divarlar",
+"wetrope":"Yaş kəndir",
+"twohands":"İki əllə",
+"wearythem":"Əldən sal",
+"oldknees":"Qoca dizlər",
+"pullrope":"Kəndirdən asıl",
+"bellwatch":"Zəng başında",
+"samehour":"İki kərə çalınan",
+"slowoil":"Yağ zəngi",
+"middaybell":"Günorta zəngi",
+"errand":"Zəng siçanı",
+"polishbronze":"Tuncu parıldat",
+"lightyoke":"Boyunduruğu qoy",
+"moonbell":"Ay zəngi",
+"plumbweight":"Ölü yük",
+"greatbell":"Böyük zəng",
+"thirteenth":"Son zərbə",
+"secondpeal":"Zəngin dişləri",
+"longpeal":"Uzun cingilti",
+"fullswing":"Tam yellənmə",
+"swayingyoke":"Yellənən boyunduruq",
+"fallenbell":"Zəngi sal",
+"bareyoke":"Boş tir",
+"nightbell":"Gecə zəngi",
+"unhurried":"Tələsmədən",
+"outsideknock":"Çöldən taqqıltı",
+"lullaby":"Asta layla",
+"stoppedhour":"Dayanmış saat",
+"alltogether":"Hamı birdən",
+"tirelesshand":"Yorulmaz əl",
+"goldtongue":"Qızıl dil",
+"castanew":"Yenidən tök",
+"goldenhour":"Qızıl saat",
+"pipejab":"Boru ilə dürt",
+"apron":"Dəri önlük",
+"firstbreath":"İlk nəfəs",
+"glasstap":"Şüşəni taqqıldat",
+"knockloose":"Vurub sal",
+"splinters":"Qəlpələr",
+"glowingend":"Közərən uc",
+"barehands":"Yalın əllər",
+"swingpipe":"Borunu yellə",
+"cinderthrow":"Bir kürək köz",
+"sparkspit":"Qığılcım saç",
+"openstance":"Açıq duruş",
+"setdown":"Ağır çömçə",
+"scorchmark":"Yanıq izi",
+"thinpane":"Nazik şüşə",
+"gatherglass":"Şüşə yığ",
+"doublewall":"Qoşa divar",
+"startover":"Təzədən başla",
+"steamcloud":"Buxar buludu",
+"lowstool":"Alçaq kətil",
+"slowcooling":"Yavaş soyuma",
+"foldedcloth":"Qatlanmış əski",
+"deepbreath":"Uzun nəfəs",
+"burntfinger":"Yanmış barmaq",
+"feedfurnace":"Kürəni bəslə",
+"sweepup":"Süpür-yığışdır",
+"handfulsand":"Bir ovuc qum",
+"sparkseed":"Od toxumu",
+"quicktap":"Cəld taqqıltı",
+"leanonglass":"Ona söykən",
+"secondgather":"İkinci yığım",
+"feverblow":"Qızdırmalı zərbə",
+"openfurnace":"Açıq kürə",
+"moltenpour":"Ərimiş axın",
+"fancoals":"Koru yelpiklə",
+"fulltoburst":"Partlayacaq qədər",
+"jaggededge":"Kələ-kötür tiyə",
+"feverheat":"Qızdırma",
+"whitehot":"Ağappaq köz",
+"brightshards":"Parlaq qırıqlar",
+"sharprim":"İti kənar",
+"bigbubble":"Böyük qabarcıq",
+"annealed":"Yavaş soba",
+"safebehind":"Arxasında aman",
+"sealcrack":"Çatı tut",
+"shelfrow":"Dolu rəf",
+"quench":"Suya sal",
+"bluntit":"Caynağı kütləşdir",
+"steadyhands":"Titrəməz əllər",
+"sitdown":"Otur gözlə",
+"meltagain":"Yenidən ərit",
+"fetchback":"Get gətir",
+"wincing":"Diksinmə",
+"savebreath":"Nəfəsini saxla",
+"eyeforit":"Sərrast göz",
+"scrapbucket":"Qırıq vedrəsi",
+"goldrim":"Qızıl haşiyə",
+"heatcrack":"İstidən çat",
+"leftglow":"Son közərti",
+"clearcast":"Şəffaf şüşə",
+"greatcrash":"Böyük cingilti",
+"lastheat":"İstinin sonu",
+"livingfurnace":"Canlı kürə",
+"blowandbreak":"Üfür və sındır",
+"furnacemouth":"Kürə ağzı",
+"glassheart":"Şüşə ürək",
+"overblown":"Həddən artıq",
+"glasshouse":"Şüşə ev",
+"stainedlight":"Vitraj işığı",
+"manylayers":"Qat-qat",
+"sistershell":"Əkiz qabıq",
+"glassscar":"Şüşə çapığı",
+"neverout":"Heç vaxt sönməz",
+"finework":"Zərif iş",
+"allbreath":"Bütün nəfəsin",
+"widemouth":"Geniş ağız",
+"ringingshards":"Cingildəyən qırıq",
+"prismlight":"Bölünən işıq"
+},
+"vial":{
+"drink":"İşlət",
+"aim":"Düşmənə toxunun.",
+"fire":{
+"name":"Şüşədə od"
+},
+"stone":{
+"name":"Daş tozu"
+},
+"oil":{
+"name":"Çıraq yağı"
+},
+"sight":{
+"name":"İti göz"
+},
+"mend":{
+"name":"Təzə dəri"
+},
+"white":{
+"name":"Ağ ruh"
+},
+"auto":"Yıxılacağınız an özü işə düşür: canınızın {{n}}%-i ilə qalxırsınız.",
+"pour":"Tök getsin",
+"full":"Daha flakon üçün yeriniz yoxdur.",
+"hail":{
+"name":"Bankada dolu"
+},
+"fog":{
+"name":"Qatı duman"
+},
+"briarsap":{
+"name":"Tikan şirəsi"
+},
+"acid":{
+"name":"Aşındıran turşu"
+},
+"slowfire":{
+"name":"Yavaş od"
+},
+"courage":{
+"name":"Qırmızı cəsarət"
+},
+"rustwater":{
+"name":"Paslı su"
+},
+"bluewater":{
+"name":"Mavi su"
+},
+"redink":{
+"name":"Qırmızı mürəkkəb"
+},
+"springwater":{
+"name":"Bulaq suyu"
+},
+"matchjar":{
+"name":"Bir banka kibrit"
+},
+"quicklime":{
+"name":"Sönməmiş əhəng"
+},
+"runnerwax":{
+"name":"Qaçışçı mumu"
+},
+"mothdust":{
+"name":"Pərvanə tozu"
+},
+"bronzewater":{
+"name":"Tunc suyu"
+},
+"meltedglass":{
+"name":"Ərimiş şüşə"
+},
+"breather":{
+"name":"Oğurlanmış nəfəs"
+},
+"doubledram":{
+"name":"İkiqat qurtum"
+},
+"irontonic":{
+"name":"Dəmir şərbəti"
+},
+"silverpolish":{
+"name":"Gümüş cilası"
+},
+"mirrorwater":{
+"name":"Güzgü suyu"
+},
+"ashtea":{
+"name":"Kül çayı"
+},
+"liquidgold":{
+"name":"Maye qızıl"
+},
+"midnightoil":{
+"name":"Gecəyarı yağı"
+},
+"nectar":{
+"name":"Gecə nektarı"
+},
+"echowater":{
+"name":"Əks-səda suyu"
+},
+"coolingsalt":{
+"name":"Çatladan duz"
+},
+"lastember":{
+"name":"Son köz"
+},
+"everoil":{
+"name":"Tükənməz yağ"
+},
+"starwater":{
+"name":"Ulduz suyu"
+},
+"sleepdraught":{
+"name":"Yuxu dərmanı"
+},
+"giantmilk":{
+"name":"Div südü"
+},
+"stormjar":{
+"name":"Bankada tufan"
+},
+"redbargain":{
+"name":"Qırmızı sövdə"
+},
+"sunjar":{
+"name":"Bankada günəş"
+},
+"sunset":{
+"name":"Şüşədə qürub"
+},
+"none":"Bir flakonluq yer. Yolda tapa bilərsiniz."
+},
+"keeps":"Yadigarlar",
+"keep":{
+"title":"Bir yadigar götürün",
+"whetstone":{
+"name":"Dəyirmi bülöv"
+},
+"bluecloak":{
+"name":"Mavi plaş"
+},
+"longwick":{
+"name":"Uzun fitil"
+},
+"smalllantern":{
+"name":"Kiçik fənər"
+},
+"greatlantern":{
+"name":"Böyük fənər"
+},
+"ruby":{
+"name":"Qırmızı şüşə"
+},
+"sapphire":{
+"name":"Mavi şüşə"
+},
+"amber":{
+"name":"Qızılı şüşə"
+},
+"bread":{
+"name":"Qara çörək"
+},
+"needle":{
+"name":"İsti iynə"
+},
+"bell":{
+"name":"Çatlaq zəng"
+},
+"whitewax":{
+"name":"Ağ mum"
+},
+"oilcan":{
+"name":"Bürünc yağdan",
+"text":"Hər döyüşdə dörd bitişik alov ilk dəfə şölələnəndə 1 yağ alın və 1 kart çəkin."
+},
+"poker":{
+"name":"Dəmir şiş",
+"text":"Qırmızı kart oynadıqdan sonra iki bitişik alov yanırsa, təsadüfi düşmənə 3 zərər vurun."
+},
+"tongs":{
+"name":"Köz maşası",
+"text":"Dörd və ya daha çox bitişik alov şölələnəndə bir ağ alov yandırın. O, yanındakı rəngi alır."
+},
+"frostkey":{
+"name":"Şaxta açarı",
+"text":"Hər növbədə qalxanınızın tam saxladığı ilk zərbə bütün düşmənlərə 6 zərər vurur."
+},
+"cellardoor":{
+"name":"Zirzəmi qapısı",
+"text":"Növbəniz başlayanda qalxanınızın 10-a qədəri qalır."
+},
+"matchcase":{
+"name":"Kibrit qabı",
+"text":"Hər dördüncü şölə 1 yağ və 1 kart verir."
+},
+"smokering":{
+"name":"Tüstü halqası",
+"text":"Növbənin ikinci və ondan sonrakı hər şöləsi bütün düşmənlərə 8 zərər vurur."
+},
+"rustnail":{
+"name":"Paslı mismar",
+"text":"Hər döyüş bütün düşmənlərdə 4 yara ilə başlayır."
+},
+"redawl":{
+"name":"Qırmızı biz",
+"text":"Hər növbədə düşməni ilk dəfə yaralayanda 1 kart çəkin."
+},
+"twocord":{
+"name":"İkirəngli qaytan",
+"text":"Hər növbədə qırmızıdan sonra oynadığınız ilk mavi kart həmin növbə üçün 3 güc verir."
+},
+"none":"Qoy qalsınlar",
+"sandbag":{
+"name":"Kiçik qum kisəsi"
+},
+"candleend":{
+"name":"Şam qalıqları"
+},
+"matchtin":{
+"name":"Kibrit qutusu"
+},
+"eyedropper":{
+"name":"Göz damcısı"
+},
+"gatelatch":{
+"name":"Darvaza cəftəsi"
+},
+"burninglens":{
+"name":"Yandıran linza"
+},
+"honeycomb":{
+"name":"Şan"
+},
+"snailshell":{
+"name":"İlbiz qabığı"
+},
+"bluefeather":{
+"name":"Mavi lələk"
+},
+"saltpouch":{
+"name":"Duz kisəsi"
+},
+"brassbutton":{
+"name":"Bürünc düymə"
+},
+"copperkettle":{
+"name":"Mis çaydan"
+},
+"luckypenny":{
+"name":"Təmiz qəpik"
+},
+"sootbrush":{
+"name":"Baca fırçası"
+},
+"tinwhistle":{
+"name":"Tənəkə fit"
+},
+"oilskin":{
+"name":"Müşəmbə başlıq"
+},
+"fishhook":{
+"name":"Balıq qarmağı"
+},
+"walkingstick":{
+"name":"Əl ağacı"
+},
+"teatin":{
+"name":"Çay qutusu"
+},
+"wickerbasket":{
+"name":"Hörmə səbət"
+},
+"rustedkey":{
+"name":"Paslanmış açar"
+},
+"peddlertoken":{
+"name":"Çərçi nişanı"
+},
+"chamois":{
+"name":"Yumşaq dəri"
+},
+"bedwarmer":{
+"name":"Yataq qızdıran"
+},
+"damprag":{
+"name":"Nəm cındır"
+},
+"gildedcomb":{
+"name":"Qızılı daraq"
+},
+"coalscuttle":{
+"name":"Kömür vedrəsi"
+},
+"glassstopper":{
+"name":"Yonma tıxac"
+},
+"paperbird":{
+"name":"Kağız quş"
+},
+"nightlight":{
+"name":"Gecə çırağı"
+},
+"lowcandle":{
+"name":"Titrək şam"
+},
+"wornboots":{
+"name":"Köhnə çəkmələr"
+},
+"sewingpin":{
+"name":"Sancaqlar"
+},
+"shieldstrap":{
+"name":"Qalxan qayışı"
+},
+"pepperpot":{
+"name":"İstiotqabı"
+},
+"hailstone":{
+"name":"Əriməz dolu"
+},
+"sandtimer":{
+"name":"Qum saatı"
+},
+"quiltlining":{
+"name":"Sırıqlı astar"
+},
+"tuningfork":{
+"name":"Kamerton"
+},
+"paintedeggs":{
+"name":"Boyalı yumurtalar"
+},
+"bramblecrown":{
+"name":"Böyürtkən tacı"
+},
+"fogbottle":{
+"name":"Tərləmiş şüşə"
+},
+"drumstick":{
+"name":"Təbil çubuğu"
+},
+"embernail":{
+"name":"Köz mismar"
+},
+"herbpouch":{
+"name":"Ot dəstəsi"
+},
+"toppledcrown":{
+"name":"Aşmış tac"
+},
+"snuffbox":{
+"name":"Burunotu qabı"
+},
+"polishingrag":{
+"name":"Cila çarxı"
+},
+"pavingstone":{
+"name":"Küçə daşı"
+},
+"keyring":{
+"name":"Açar halqası"
+},
+"rainhat":{
+"name":"Yağış papağı"
+},
+"tornpage":{
+"name":"Cırıq səhifə"
+},
+"waspjar":{
+"name":"Eşşəkarısı yuvası"
+},
+"emberpot":{
+"name":"Köz dibçəyi"
+},
+"ragshears":{
+"name":"Cındır qayçısı"
+},
+"carriedcoal":{
+"name":"Daşınan köz"
+},
+"glowingstub":{
+"name":"Közərən şam dibi"
+},
+"echoshell":{
+"name":"Əks-səda balıqqulağı"
+},
+"grindwheel":{
+"name":"İtiləmə çarxı"
+},
+"standingstone":{
+"name":"Dikili daş"
+},
+"chimney":{
+"name":"Hündür baca"
+},
+"prism":{
+"name":"Prizma"
+},
+"ashurn":{
+"name":"Kül qabı"
+},
+"unbrokenmug":{
+"name":"Bütöv fincan"
+},
+"hiddencandle":{
+"name":"Gizli şam"
+},
+"runnermedal":{
+"name":"Qaçışçı medalı"
+},
+"openedtrap":{
+"name":"Qapanmış tələ"
+},
+"redflint":{
+"name":"Qırmızı çaxmaq"
+},
+"deepbowl":{
+"name":"Dərin kasa"
+},
+"goldbalance":{
+"name":"Qızıl tərəzi"
+},
+"sunstone":{
+"name":"Günəş daşı"
+},
+"ramshorn":{
+"name":"Qoç buynuzu"
+},
+"coldiron":{
+"name":"Soyuq dəmir"
+},
+"brokenmirror":{
+"name":"Sınıq güzgü"
+},
+"emptyframe":{
+"name":"Boş çərçivə"
+},
+"heavysatchel":{
+"name":"Ağır heybə"
+},
+"fallencomet":{
+"name":"Düşmüş komet"
+},
+"falsebottom":{
+"name":"Saxta dib"
+},
+"clockhand":{
+"name":"Saat əqrəbi"
+},
+"fireflyjar":{
+"name":"Atəşböcəyi bankası"
+},
+"bleachpowder":{
+"name":"Ağardan günəş"
+},
+"millwheel":{
+"name":"Dəyirman çarxı"
+},
+"strangemap":{
+"name":"Qəribə xəritə"
+},
+"threestrand":{
+"name":"Üçtelli fitil"
+},
+"bankedstove":{
+"name":"Küllənmiş soba"
+},
+"weathercock":{
+"name":"Yel xoruzu"
+},
+"scarmap":{
+"name":"Kərtikli kəmər"
+},
+"candleclock":{
+"name":"Şam saatı"
+},
+"blackoil":{
+"name":"Qara yağ"
+},
+"crackedglobe":{
+"name":"Çatlaq qlobus"
+},
+"hollowbook":{
+"name":"Oyulmuş kitab"
+},
+"stoneyoke":{
+"name":"Daş boyunduruq"
+},
+"widebrazier":{
+"name":"Geniş manqal"
+},
+"keyholelamp":{
+"name":"Açar deşiyi çırağı"
+},
+"frozenhearth":{
+"name":"Donmuş ocaq"
+},
+"sealedheart":{
+"name":"Möhürlü ürək"
+},
+"judgescales":{
+"name":"Hakim çəkici"
+},
+"thirstysword":{
+"name":"Susuz qılınc"
+},
+"raggedsack":{
+"name":"Cırıq çuval"
+},
+"nailedcrate":{
+"name":"Mismarlı yeşik"
+},
+"razor":{
+"name":"Dəllək ülgücü"
+},
+"twinmold":{
+"name":"Əkiz qəlib"
+},
+"dyevat":{
+"name":"Boya çəni"
+},
+"bannedseal":{
+"name":"Qaçaq möhürü"
+},
+"bareflame":{
+"name":"Çılpaq alov"
+},
+"siegewall":{
+"name":"Qüllə qalxanı"
+},
+"whitelightning":{
+"name":"Donmuş şimşək"
+},
+"weepingcandle":{
+"name":"Ağlayan şam"
+},
+"gravedust":{
+"name":"Qəbir tozu"
+},
+"twofacedmask":{
+"name":"İkiüzlü maska"
+},
+"bottlebelt":{
+"name":"Şüşə kəməri"
+},
+"drinkinghorn":{
+"name":"İçki buynuzu"
+},
+"tallystick":{
+"name":"Çətələ"
+},
+"letterstack":{
+"name":"Məktub qalağı"
+},
+"broom":{
+"name":"Tozağacı süpürgə"
+},
+"loupe":{
+"name":"Zərgər lupası"
+},
+"keymold":{
+"name":"Açar qəlibi"
+},
+"coinpress":{
+"name":"Sikkə presi"
+},
+"windupsoldier":{
+"name":"Qurmalı əsgər"
+},
+"foldingumbrella":{
+"name":"Qatlanan çətir"
+},
+"rocketbox":{
+"name":"Bir qutu fişəng"
+},
+"oilcask":{
+"name":"Yağ çəlləyi"
+},
+"parcel":{
+"name":"Gecikən bağlama"
+},
+"featherbed":{
+"name":"Lələk döşək"
+},
+"tweezers":{
+"name":"Gümüş maqqaş"
+},
+"shadowcup":{
+"name":"Kölgə piyaləsi"
+},
+"blackegg":{
+"name":"Qara yumurta"
+},
+"whisperjar":{
+"name":"Pıçıldayan banka"
+},
+"lastcoin":{
+"name":"Şahın son sikkəsi"
+},
+"waxdouble":{
+"name":"Mum əkiz"
+},
+"gianttooth":{
+"name":"Div dişi"
+},
+"thornnest":{
+"name":"Tikan yuvası"
+},
+"mirrorshard":{
+"name":"Güzgü qırığı"
+},
+"dreamingstone":{
+"name":"Yuxu görən daş"
+},
+"stoppedwatch":{
+"name":"Dayanmış cib saatı"
+},
+"redeye":{
+"name":"Qırmızı göz"
+},
+"tameshadow":{
+"name":"Əhli kölgə"
+},
+"unsentletter":{
+"name":"Getməmiş məktub"
+},
+"thiefglove":{
+"name":"Oğru əlcəyi"
+},
+"frozentear":{
+"name":"Donmuş göz yaşı"
+},
+"drownedlantern":{
+"name":"Batmış fənər"
+},
+"gauzeshade":{
+"name":"Tənzif abajur"
+},
+"dustjar":{
+"name":"Bir banka toz"
+},
+"feltring":{
+"name":"Keçə halqa"
+},
+"papermoth":{
+"name":"Kağız pərvanə"
+},
+"brasscomb":{
+"name":"Bürünc daraq"
+},
+"lampglass":{
+"name":"Çatlaq çıraq şüşəsi"
+},
+"silverpin":{
+"name":"Gümüş sancaq"
+},
+"coalscoop":{
+"name":"Kömür beli"
+},
+"widecage":{
+"name":"Geniş məftil qəfəs"
+},
+"oldcloak":{
+"name":"Güvə yemiş plaş"
+},
+"yokebell":{
+"name":"Palıd boyunduruq"
+},
+"ropeglove":{
+"name":"Köhnəlmiş əlcək"
+},
+"beeswax":{
+"name":"Bir parça arı mumu"
+},
+"ropeend":{
+"name":"Kəndir ucu"
+},
+"bruisebell":{
+"name":"Əzik inək zəngi"
+},
+"leadclapper":{
+"name":"Qurğuşun dil"
+},
+"smallgong":{
+"name":"Kiçik qonq"
+},
+"deafcap":{
+"name":"Keçə papaq"
+},
+"patientpurse":{
+"name":"Səbirli yağ qabı"
+},
+"stormtongue":{
+"name":"Tufan dili"
+},
+"oldpipe":{
+"name":"Köhnə üfürmə borusu"
+},
+"scorchedglove":{
+"name":"Yanıq əlcək"
+},
+"glassbeads":{
+"name":"Muncuq sapı"
+},
+"bluemarble":{
+"name":"Mavi şüşə kürə"
+},
+"waterpail":{
+"name":"Su vedrəsi"
+},
+"windowlatch":{
+"name":"Pəncərə cəftəsi"
+},
+"cinderpan":{
+"name":"Köz tavası"
+},
+"thickpane":{
+"name":"Qalın şüşə"
+},
+"goldhammer":{
+"name":"Qızıl çəkic"
+},
+"furnacekey":{
+"name":"Kürə açarı"
+}
+},
+"place":{
+"fight":"Döyüş",
+"elite":"Güclü düşmən",
+"event":"Qəribə bir şey",
+"shop":"Dükan",
+"chest":"Xəzinə",
+"rest":"Dincəlmə yeri",
+"boss":"Gecə"
+},
+"map":{
+"first":"Hara gedəcəyinizi seçin.",
+"next":"İndi hara?",
+"only":"Yuxarıya doğru."
+},
+"cards":{
+"title":"Bir kart götürün",
+"line":"Bunlardan birini seçin.",
+"bring":"Özünüzlə bir kart götürün",
+"trade":"Bunun yerinə: {{card}}",
+"take":"Götür",
+"none":"Heç birini götürmə",
+"have_one":"Sizdə {{count}} {{color}} kart var.",
+"have_other":"Sizdə {{count}} {{color}} kart var."
+},
+"choose":{
+"not":"Bu kartı seçmək olmaz.",
+"polish":"Cilala",
+"polishLine":"Cilalanmış kart həmişəlik güclənir.",
+"cut":"Çıxar",
+"cutLine":"Kart az olanda yaxşıları tez qayıdır.",
+"copy":"Köçür",
+"copyLine":"Eyni kartdan birini də alırsınız.",
+"change":"Dəyiş",
+"changeLine":"Təsadüfi başqa bir karta çevrilir.",
+"left_one":"Daha {{count}} qalıb.",
+"left_other":"Daha {{count}} qalıb."
+},
+"rest":{
+"title":"Sakit bir künc",
+"heal":"Dincəl",
+"healText":"{{n}} can bərpa et. Canınız: {{hp}}/{{most}}.",
+"polish":"Kart cilala",
+"polishText":"Bir kartı həmişəlik gücləndir.",
+"bank":"Ocağı külə basdır"
+},
+"shop":{
+"title":"Şam satan",
+"line":"Oxumaq üçün karta toxunun.",
+"buy":"Qiyməti {{n}}: al",
+"cut":"Kart çıxar",
+"cutText":"Dəstinizdən bir kart çıxarın.",
+"leave":"Yola düş"
+},
+"event":{
+"well":{
+"0":"Aşağı en",
+"1":"İç",
+"2":"Yanından keç",
+"name":"Quyu",
+"line":"Çox dərində nəsə parıldayır."
+},
+"statue":{
+"0":"Əllərinə bir kart qoy",
+"1":"Ayağının altındakı sikkələri götür",
+"name":"Kor heykəl",
+"line":"Əlləri açıqdır."
+},
+"forge":{
+"0":"Ehtiyatla işlə",
+"1":"Odu gur üfür",
+"name":"Soyuq dəmirçixana",
+"line":"Bir köz hələ közərir."
+},
+"peddler":{
+"0":"Ömründən bir il ver",
+"1":"Yükünü bir az daşı",
+"name":"Səyyar satıcı",
+"line":"Yükündən maskalar asılıb."
+},
+"travellers":{
+"0":"Yeməklərinə şərik ol",
+"1":"Dərman istə",
+"name":"Ocaq başında yolçular",
+"line":"Sizə yer verirlər."
+},
+"mirror":{
+"0":"Bir kart göstər",
+"1":"Öz gözlərinə bax",
+"name":"Sınıq güzgü",
+"line":"Fənəriniz sizə baxır."
+},
+"altar":{
+"0":"Çiyninə qədər əlini sal",
+"1":"Sikkələrini at",
+"2":"Qoy yansın",
+"name":"Batmış mehrab",
+"line":"Qara suyun altında işıq yanır."
+},
+"stillpool":{
+"0":"İşıq qırıntısı ilə balıq tut",
+"1":"Əsanla suya gir",
+"2":"Dolanıb keç",
+"name":"Durğun gölməçə",
+"line":"Aşağıda uzun nəsə çevrilir."
+},
+"ferryman":{
+"0":"Quru yer üçün pul ver",
+"1":"Bir avar götür",
+"2":"Bir cütünü yoxla",
+"name":"Bərəçi",
+"line":"Qayığı köhnə ayaqqabı ilə doludur."
+},
+"candlemaker":{
+"0":"Mum surətin üçün tərpənmədən otur",
+"1":"Bükməyə ona bir kart ver",
+"2":"Qazanını qarışdır",
+"name":"Şamqayıran qadın",
+"line":"Ona fitil lazımdır. Necə olursa-olsun."
+},
+"sleepinggiant":{
+"0":"Laxlayan dişi çək",
+"1":"Ciblərini axtar",
+"2":"Barmaqucu keç",
+"name":"Yatmış div",
+"line":"Dizini pilləkən sandınız."
+},
+"wetlibrary":{
+"0":"Yaxşı bir səhifəni qurut",
+"1":"Uzaq rəflərə qədər get",
+"2":"Qızınmaq üçün ən qurularını yandır",
+"name":"Batmış kitabxana",
+"line":"Kitablar sudan şişib."
+},
+"lostchild":{
+"0":"Onu evinə apar",
+"1":"Odundan ona pay ver",
+"2":"Başını bula",
+"name":"Pilləkəndəki uşaq",
+"line":"Heç nə demir, əlini uzadır."
+},
+"smalldoor":{
+"0":"Otur, ye",
+"1":"Verdiyini qəbul et",
+"name":"Kiçik qapı",
+"line":"Arxasında iki nəfərlik süfrə açılıb."
+},
+"wetchest":{
+"0":"Sındırıb aç",
+"1":"Yavaş-yavaş əlləş",
+"2":"Qoy qalsın",
+"name":"Şişmiş sandıq",
+"line":"Taxta öz-özünü bağlayıb."
+},
+"leechbarrel":{
+"0":"Qoy bir az içsinlər",
+"1":"Aşır",
+"2":"Pilləkəndən diyirlə",
+"name":"Çəllək",
+"line":"Vızıldayır, toxunanda da ilıqdır."
+},
+"driftbottle":{
+"0":"Oxu",
+"1":"Şüşəni saxla",
+"2":"Cavab yaz",
+"name":"Üzən şüşə",
+"line":"İçində məktub var, ad yoxdur."
+},
+"sunkenbell":{
+"0":"İçindəki fənər üçün suya cum",
+"1":"Bir dəfə çal",
+"2":"Sahildən dinlə",
+"name":"Batmış zəng",
+"line":"Balıqlar girib-çıxır."
+},
+"mossbed":{
+"0":"Oyanana qədər yat",
+"1":"Gözlərini dincəlt",
+"2":"Altına bax",
+"name":"Mamırdan yataq",
+"line":"Kimsə burada uzun müddət yatıb."
+},
+"swingingcage":{
+"0":"Açarı burub aç",
+"1":"Yalnız açarı götür",
+"2":"Suyunu aradan uzat",
+"name":"Yellənən qəfəs",
+"line":"Açar qıfıldadır. İçəridə nəsə arxasını sizə çevirib oturub."
+},
+"chainclerk":{
+"0":"Göstərdiyi yerə qol çək",
+"1":"Haqqını ödə",
+"2":"Səhifəni cır",
+"name":"Zəncirlərin katibi",
+"line":"Siz deməmiş adınızı yazır."
+},
+"furnacemouth":{
+"0":"İçinə bir kart at",
+"1":"Közə əl uzat",
+"2":"Ona bir yadigar yedir",
+"name":"Kürənin ağzı",
+"line":"Yaxınlaşanda açılır."
+},
+"crowcourt":{
+"0":"Stulda otur",
+"1":"Günahını boynuna al",
+"2":"Başqasının yerinə danış",
+"name":"Qarğalar məhkəməsi",
+"line":"On iki qarğa və bir boş stul."
+},
+"mutebell":{
+"0":"Səsini ona borc ver",
+"1":"Yumruqla vur",
+"2":"Yükünü ondan as",
+"3":"Qoy susqun qalsın",
+"name":"Dilsiz zəng",
+"line":"Eşidilmək istəyir."
+},
+"chainbridge":{
+"0":"Qaç",
+"1":"Sürün",
+"2":"Keçəndən sonra kəs",
+"name":"Zəncir körpü",
+"line":"Boşluğu zəncirindən çoxdur."
+},
+"coinhammer":{
+"0":"Əlini yanına qoy",
+"1":"Altına bir kart qoy",
+"2":"Oynaqlarını yağla",
+"name":"Sikkə çəkici",
+"line":"Altına nə qoyulsa, hələ də möhürləyir."
+},
+"deadletters":{
+"0":"Onu götür",
+"1":"Yad birininkini oxu",
+"2":"Əllərini üstündə qızdır",
+"name":"Ölü məktublar qutusu",
+"line":"Birində sizin xəttiniz var."
+},
+"stocks":{
+"0":"Burax getsin",
+"1":"Harada gizlətdiyini soruş",
+"2":"Çəkmələrini götür",
+"name":"Kündədəki oğru",
+"line":"Dörd dişinin dördü ilə də gülümsəyir."
+},
+"loosestone":{
+"0":"Dartıb çıxar",
+"1":"Əlin çatanı götür",
+"name":"Laxlayan daş",
+"line":"Arxasındakı artıq nəsə çeynəyir."
+},
+"sootchoir":{
+"0":"Onlarla oxu",
+"1":"Otur, dinlə",
+"2":"Şamlarını üfür",
+"name":"Qurum xoru",
+"line":"Ağızlarını açmadan oxuyurlar."
+},
+"scales":{
+"0":"Gözə bir yadigar qoy",
+"1":"Gözə bir il qoy",
+"2":"Əlinlə tarazla",
+"name":"Səbirli tərəzi",
+"line":"Bir gözü boşdur."
+},
+"humjar":{
+"0":"Özünlə apar",
+"1":"Sındır",
+"2":"Qapağını bağla",
+"name":"Pıçıldayan banka",
+"line":"Nə eşitmək istədiyinizi bilir."
+},
+"oilstore":{
+"0":"Bütün şüşələri doldur",
+"1":"Əsana sürt",
+"2":"Sil, əskiləri də sat",
+"name":"Yağ anbarı",
+"line":"Hər rəfdən damcılayır."
+},
+"starcrumb":{
+"0":"Ye",
+"1":"Bük, özünlə apar",
+"2":"Yanında yat",
+"name":"Ulduz qırıntısı",
+"line":"Dörd mərtəbəni yandırıb deşib."
+},
+"moonbowl":{
+"0":"Ayı iç",
+"1":"Qarışdır",
+"2":"Əsanı içində yu",
+"name":"Kasadakı ay",
+"line":"Üstündə pəncərə yoxdur."
+},
+"stoppedclock":{
+"0":"Divardan götür",
+"1":"Qur onu",
+"2":"Saat bitənədək otur",
+"name":"Dayanmış saat",
+"line":"Hər iki əqrəbi sizi göstərir."
+},
+"glassgarden":{
+"0":"Ağlayan gülü qopar",
+"1":"Aralarından yavaşca keç",
+"2":"Əsanı yellə",
+"name":"Şüşə bağ",
+"line":"Burada heç nə əyilməyib."
+},
+"smallking":{
+"0":"Əlini aç",
+"1":"Hədiyyə dəyiş",
+"2":"Baş əy, bir kart qoy",
+"name":"Kiçik şah",
+"line":"Tacı ona böyükdür. Əli hələ də yumuludur."
+},
+"thorncradle":{
+"0":"Yuvanı qaldırıb götür",
+"1":"Bir az yırğala",
+"2":"Sikkələri silkələ",
+"name":"Tikandan beşik",
+"line":"Heç kim baxmayanda yırğalanır."
+},
+"warmegg":{
+"0":"Kiçiklərindən birini götür",
+"1":"Ona söykən",
+"2":"Taqqıldat",
+"name":"İlıq yumurta",
+"line":"Boyu sizin qədərdir və yuxu görür."
+},
+"walleye":{
+"0":"Sən də ona bax",
+"1":"Nə gördüyünü soruş",
+"2":"Üstünə şərfini as",
+"name":"Divardakı göz",
+"line":"Siz gələndən bəri qırpılmayıb."
+},
+"whatitsees":{
+"0":"Tələsən",
+"1":"Dönüb baxan",
+"2":"Əlini buraxan",
+"name":"Gördüyü",
+"line":"Üç pilləkəndə üç dəfə siz."
+},
+"followshadow":{
+"0":"Onu yedir",
+"1":"Dön, üzünə bax",
+"2":"Addımını yeyinlət",
+"name":"İzləyən kölgə",
+"line":"Sizin deyil. Sizinki buradadır."
+},
+"lastlamplighter":{
+"0":"Əlindən tut, əsməsin",
+"1":"Kibriti götür",
+"2":"Onun yerinə keşik çək",
+"name":"Son çıraqçı",
+"line":"Bir kibriti qalıb, əlləri də əsir."
+},
+"statueyard":{
+"0":"Birini çölə çıxar",
+"1":"Birinin tozunu al",
+"2":"Aralarında dayan",
+"name":"Heykəllər həyəti",
+"line":"Ən təzəsi təəccüblü görünür."
+},
+"blindwindow":{
+"0":"Bir parçasını qopar",
+"1":"Gözlə, əvvəl o getsin",
+"2":"Pərdəni çək",
+"name":"Çölü olmayan pəncərə",
+"line":"İçində nəsə sizi gec yamsılayır."
+},
+"washstone":{
+"0":"Hamısını yu getsin",
+"1":"Bir kartı yuyub nazilt",
+"name":"Yuma daşı",
+"line":"Su burada yuxarı axır."
+},
+"collector":{
+"0":"Nə desə, ödə",
+"1":"Hər sətirlə mübahisə et",
+"2":"Əvəzinə qan təklif et",
+"name":"Borcyığan",
+"line":"Əlində adınız və kiçik bir kisə var."
+},
+"bonesetter":{
+"0":"Yaxşı etsinlər",
+"1":"Şagird məşq eləsin",
+"2":"Onlara çıraq tut",
+"name":"Sınıqçı",
+"line":"Masa təmizdir. Döşəmə yox."
+},
+"oldsong":{
+"0":"Yenidən öyrən",
+"1":"Zümzümə et",
+"2":"Öz bildiyin kimi oxu",
+"name":"Mahnını bilən",
+"line":"İkinci bəndi unutmusunuz."
+},
+"twodoors":{
+"0":"İsti olan",
+"1":"Soyuq olan",
+"2":"Heç biri",
+"name":"İki qapı",
+"line":"Biri istidir. Biri soyuq."
+},
+"needleseller":{
+"0":"Bir bükülü iynə",
+"1":"Ağrı üçün bir şey",
+"2":"Onun üçün sapla",
+"3":"Keç get",
+"name":"İynəsatan qadın",
+"line":"Bütün iynələri eyni yeri göstərir."
+},
+"sleepersdream":{
+"0":"İçinə gir",
+"1":"Üstündən keç",
+"2":"Yatanı ehmalca oyat",
+"name":"Yatanın yuxusu",
+"line":"Döşəməyə dağılıb."
+},
+"dreamshallow":{
+"0":"Daha dərinə get",
+"1":"Oyan",
+"name":"Topuğa qədər",
+"line":"Burada sikkələr axşamdan düzəlib."
+},
+"dreamdeep":{
+"0":"Nəfəsini saxla",
+"1":"Oyan",
+"name":"Boydan yuxarı",
+"line":"Kimsə bunu sizin üçün saxlayıb."
+},
+"breathingstair":{
+"0":"Nəfəslə birgə qalx",
+"1":"İki nəfəs arası qaç",
+"2":"Laxlayan pillənin altına kart qoy",
+"name":"Nəfəs alan pilləkən",
+"line":"Altınızda qalxıb-enir."
+}
+},
+"twist":{
+"title":"Necə qalxacaqsınız?",
+"line":"Birini seçin. Bütün qalxış boyu qalır.",
+"gift":{
+"name":"Hədiyyə"
+},
+"small":{
+"name":"Kiçik fənər"
+},
+"great":{
+"name":"Böyük fənər"
+},
+"shaded":{
+"name":"His"
+},
+"thin":{
+"name":"İncə can"
+},
+"bright":{
+"name":"İşıqlı gecə"
+},
+"mixed":{
+"name":"Yad əl"
+},
+"cold":{
+"name":"Soyuq ocaqlar"
+},
+"strangers":{
+"name":"Yadlar"
+},
+"wide":{
+"name":"Geniş seçim"
+},
+"bargain":{
+"name":"Sövdə"
+},
+"hurried":{
+"name":"Tələsik"
+},
+"brittle":{
+"name":"Kövrək gecə"
+},
+"salve":{
+"name":"Yavaş məlhəm"
+},
+"sharp":{
+"name":"İtilənmiş"
+},
+"purse":{
+"name":"Dolu kisə"
+},
+"twotops":{
+"name":"Zirvədəki ikili"
+},
+"hotblood":{
+"name":"Qaynar qan"
+},
+"cellar":{
+"name":"Flakon zirzəmisi"
+},
+"market":{
+"name":"Yarmarka günü"
+},
+"pack":{
+"name":"Ağır yük"
+},
+"thrifty":{
+"name":"Qənaətcil alov"
+},
+"fullhands":{
+"name":"Dolu əllər"
+},
+"shutdoors":{
+"name":"Bağlı qapılar"
+},
+"rednight":{
+"name":"Qırmızı gecə"
+},
+"bluenight":{
+"name":"Mavi gecə"
+},
+"narrow":{
+"name":"Dar seçim"
+},
+"fellows":{
+"name":"Yol yoldaşları"
+},
+"shortwick":{
+"name":"Qısa fitil"
+},
+"wings":{
+"name":"Qanadlar"
+},
+"strongcompany":{
+"name":"Güclü dəstə"
+},
+"threes":{
+"name":"Üç-üç"
+},
+"hunt":{
+"name":"Yadigar ovu"
+},
+"treasures":{
+"name":"Yalnız xəzinələr"
+},
+"drafted":{
+"name":"Əllə seçilmiş"
+},
+"heap":{
+"name":"Qalaq"
+},
+"eggshell":{
+"name":"Yumurta qabığı"
+},
+"endless":{
+"name":"Zirvəsiz"
+}
+},
+"night":{
+"less":"Daha asan gecə",
+"more":"Daha çətin gecə",
+"pick":"Hansı gecə",
+"name":"Gecə {{n}}",
+"gentle":"Ən yumşaq qalxış.",
+"all":"Bundan əvvəlki gecələrin gətirdiyi hər şey onunla gəlir.",
+"adds":{
+"hp":"Düşmənlərin canı {{n}}% çoxdur.",
+"elite":"Güclü düşmənlərin canı daha {{n}}% çoxdur.",
+"boss":"Baş düşmənlərin canı daha {{n}}% çoxdur.",
+"hit":"Düşmənlər {{n}} artıq vurur.",
+"weary":"Hər baş düşməndən sonra dörddə bir az sağalırsınız.",
+"shade":"Hər hissənin altıncı mərtəbəsindən döyüşlər bir kölgə alovu ilə başlayır.",
+"poor":"{{n}}% az sikkə tapırsınız.",
+"hard1":"Düşmənlər daha pis bir fənd bilir.",
+"hard2":"Güclü düşmənlər daha pis bir fənd bilir.",
+"hard3":"Baş düşmənlər daha pis bir fənd bilir.",
+"guard":"Düşmənlər {{n}} qalxanla başlayır.",
+"deepens":"Qaranlıq {{n}} növbə tez dərinləşir.",
+"wrath":"Bir düşmən yıxılanda o birilər {{n}} güc alır.",
+"cold":"Dincəlmək canınızı {{n}}% az bərpa edir.",
+"gust":"Hər {{n}} növbədən bir külək son alovunuzu söndürür.",
+"spill":"Fənərin qırmızısı və mavisi {{n}}% zəif yanır.",
+"soot":"Şölədə kölgə alovu yananda hər düşmən {{n}} can bərpa edir.",
+"damp":"Döyüşün ilk növbəsində {{n}} yağ az olur.",
+"gloom":"Baş düşmənə qarşı fənəriniz {{n}} kölgə alovu ilə başlayır."
+}
+},
+"foe":{
+"gnawer":"Gəmirən",
+"shellback":"Çanaqlı",
+"ragwing":"Cırıq Qanad",
+"mirejaw":"Bataq Ağız",
+"briar":"Qaratikan",
+"veil":"Örtüklü",
+"antlered":"Buynuzlu",
+"coil":"Zəncir Qıvrım",
+"sleeper":"Gəmirən",
+"youngshell":"Çanaqlı",
+"youngbox":"Dəmir sandıq",
+"youngstoker":"Soyuq ocaqçı",
+"firemoth":"Pas pərvanəsi",
+"youngstag":"Buynuzlu",
+"youngjaw":"Bataq Ağız",
+"brood":"Balalar",
+"pup":"Gəmirən",
+"flit":"Cırıq Qanad",
+"nighteater":"Udan Gecə",
+"nightbrood":"Ana Gecə",
+"nightveil":"Örtən Gecə",
+"leechling":"İşıq zəlisi",
+"snuffer":"Söndürən",
+"coldeel":"Soyuq ilanbalığı",
+"wickthief":"Fitil oğrusu",
+"siltcrab":"Lil xərçəngi",
+"turnkey":"Zindançı",
+"cagebird":"Qəfəs quşu",
+"chainhound":"Zəncirli tazı",
+"rustmoth":"Pas pərvanəsi",
+"strongbox":"Dəmir sandıq",
+"tallier":"Hesabçı",
+"hangsack":"Asılı çuval",
+"sackling":"Çuvalcıq",
+"sootmonk":"Qurum rahibi",
+"smokechild":"Tüstü uşaq",
+"stoker":"Soyuq ocaqçı",
+"giltrat":"Zərli siçovul",
+"warden":"Qəfəs gözətçisi",
+"inmate":"Qəfəsdəki",
+"lefthand":"Sol əl",
+"righthand":"Sağ əl",
+"chainloom":"Zəncir dəzgahı",
+"greatcage":"Böyük qəfəs",
+"houndmaster":"Tazılar ağası",
+"kennelhound":"Damdakı tazı",
+"coldfurnace":"Soyuq kürə",
+"frostmote":"Şaxta zərrəsi",
+"redstork":"Qırmızı leylək",
+"windkite":"Külək çərpələngi",
+"longeye":"Uzun göz",
+"roofbeast":"Dam vəhşisi",
+"emptyknight":"Boş cəngavər",
+"glassboar":"Şüşə qaban",
+"moonmoth":"Ay pərvanəsi",
+"bellhusk":"Zəng qabığı",
+"mourner":"Yas tutan",
+"fallenstar":"Düşmüş ulduz",
+"elderowl":"Qoca bayquş",
+"middleowl":"Yuxulu bayquş",
+"youngowl":"Cavan bayquş",
+"starclock":"Ulduz saatı",
+"blindmoon":"Kor ay",
+"duskkeeper":"Toran keşikçisi",
+"dawnkeeper":"Dan keşikçisi",
+"glassqueen":"Şüşə mələkə",
+"darklamp":"Qara çıraqçı",
+"firstdark":"İlk qaranlıq",
+"nightling":"Gecəcik",
+"ferryman":"Batmış bərəçi"
+},
+"got":{
+"polish":"Kart cilalandı: {{name}}",
+"coins_one":"{{count}} sikkə",
+"coins_other":"{{count}} sikkə",
+"vial":"Flakon tapdınız: {{name}}",
+"cut":"Dəstinizdən çıxdı: {{name}}.",
+"losekeep":"İtirdiniz: {{name}}."
+},
+"over":{
+"first":"İlk işıq yandı",
+"firstLine":"Amma qüllə daha çox ucadır.",
+"second":"Daha uca, daha parlaq",
+"secondLine":"İndi yolunuzu özünüz seçirsiniz. Kartlarınızdan biri də sizinlə gəlir.",
+"third":"Yolu tanıyırsınız",
+"thirdLine":"Gecə ən yuxarıda gözləyir.",
+"higher":"Daha yuxarı",
+"title":"İlk ekran",
+"again":"Yenidən qalx",
+"won":"Böyük çıraq yanır",
+"wonLine":"Dan işığı qüllə boyu aşağı yayılır.",
+"lost":"Fənər sönür",
+"lessonLost":"Yuxarı yol hələ açıqdır. Bir də yoxlayın.",
+"fourthLost":"Bütöv qüllə gözləyir.",
+"by":"{{foe}} sizi yıxdı: {{n}} zərər, {{held}} qorundu.",
+"floors":"Qalxılan mərtəbələr: {{n}}",
+"light":"Ən böyük şölə: {{n}}",
+"top":"Zirvəyə çatdınız",
+"life":"Qalan can: {{n}}",
+"quick_one":"{{count}} növbədə",
+"quick_other":"{{count}} növbədə",
+"newBest":"İndiyədək ən yaxşı qalxışınız!",
+"toBest":"Ən yaxşı nəticənizə {{n}} xal qalıb.",
+"sparks":"Yuxarı aparılan köz: {{n}}",
+"deeds":"Yeni əməllər",
+"end":{
+"wick":"Wick köhnə fənəri qarmağından asır. Bu gecə aşağıdakı hər küçədə bir işıq var.",
+"mora":"Pərvanələr hamısı birdən havalanır və ilk dəfə səhərə doğru uçur.",
+"tobin":"Tobin böyük zəngi bir dəfə çalır. Çox aşağılardan zənglər bir-bir cavab verir.",
+"isolde":"Isolde çırağın təzə şüşəsinə nəfəsini üfürür, günəş oradan rəng-rəng süzülür."
+}
+},
+"day":{
+"title":"Günün qülləsi",
+"once":"Gündə bir cəhd",
+"of":"Başlanıb: {{day}}",
+"climb":"Bugünkü qülləyə",
+"done":"Bu gün {{score}} xal topladınız.",
+"yesterday":"Dünənin birincisi: {{name}}, {{score}}"
+},
+"week":{
+"none":"Bu həftə hələ qalxan olmayıb. Birinci siz ola bilərsiniz.",
+"title":"Bu həftə",
+"fresh":"Bazar ertəsi yenidən başlayır",
+"together_one":"Bu həftə birlikdə {{count}} mərtəbə qalxmısınız.",
+"together_other":"Bu həftə birlikdə {{count}} mərtəbə qalxmısınız."
+},
+"records":{
+"title":"Qalxışlarınız",
+"best":"Ən yaxşı",
+"last":"Günün qülləsi də daxil, son xallarınız.",
+"runs":"Qalxışlar",
+"wins":"Zirvəyə çatma",
+"more":"Ad və nəticələr",
+"nameless":"Adımı sıralamada göstərmə",
+"clear":"Nəticələrimi sil",
+"clearSure":"Hamısını və indiki qalxışınızı silmək üçün yenə basın"
+},
+"menu":{
+"title":"Menyu",
+"music":"Musiqi",
+"sure":"Oynana bilən kart qalanda növbəni bitirməzdən əvvəl soruş",
+"fast":"Hər şey daha sürətli",
+"leave":"İlk ekrana keç",
+"give":"Bu qalxışdan əl çək",
+"giveLine":"Qalxış burada bitir. İndiyədək yığılan xal qalır.",
+"giveLesson":"Qalxış burada bitir. Heç nə itmir.",
+"giveUp":"Əl çək"
+},
+"help":{
+"title":"Necə oynanır",
+"embers":"Qırmızı alovlanmadan sonra {{n}} və ya daha az canı qalan düşmən yanıb sönür.",
+"lantern":"Oynadığınız hər kart öz rəngində bir alov yandırır. Bütün yerlər yananda fənər şölələnir: qırmızı bütün düşmənləri yandırır, mavi sizi qoruyur, qızılı kart çəkir və yağ verir. Bir rəngin sırası nə qədər uzundursa, o qədər güclüdür, ən çoxu beşə qədər."
+},
+"act":{
+"1":"Batmış mərtəbələr",
+"2":"Asılı qəfəslər",
+"3":"Açıq tac",
+"4":"Gecənin içi",
+"floor":"{{name}} · mərtəbə {{n}}",
+"n":"Hissə {{n}}"
+},
+"hero":{
+"wick":{
+"name":"Wick",
+"line":"Çıraqçı. Bir rəngin alovlarını bir böyük şölədə birləşdirir."
+},
+"mora":{
+"name":"Mora",
+"line":"Pərvanə baxıcısı. Kiçik bir işığı sönməyə qoymur, pərvanələri onunla dişləyir."
+},
+"tobin":{
+"name":"Tobin",
+"line":"Zəngçi. Zəngləri indi asır, hamısını bir anda endirir."
+},
+"isolde":{
+"name":"Isolde",
+"line":"Şüşə ustası. Şüşə qabığı qalır və onu sındıranı kəsir. Bəlkə də əvvəl özü sındırar."
+}
+},
+"say":{
+"plus":"{{n}} ({{what}} başına +{{a}})",
+"per":"{{what}} başına {{a}}",
+"if":"{{if}}: {{do}}",
+"ifAlso":"Həmçinin {{if}}: {{do}}",
+"repeated":"{{n}} dəfə: {{do}}",
+"else":"Yoxsa: {{do}}",
+"when":"Yalnız {{if}}.",
+"on":"{{on}}: {{do}}",
+"every":"{{on}}, hər {{n}} dəfədən bir: {{do}}",
+"onceTurn":"{{on}}, növbədə bir dəfə: {{do}}",
+"always":"Döyüş boyu. {{do}}",
+"held":"Növbə bitəndə əldədirsə: {{do}}",
+"next":"Növbəti növbə: {{do}}",
+"toll_one":"{{count}} növbədən sonra zəng çalınır: {{do}}",
+"toll_other":"{{count}} növbədən sonra zəng çalınır: {{do}}",
+"all":"hamısı",
+"onceFight":"{{on}}, döyüşdə bir dəfə: {{do}}",
+"uses_one":"{{on}}, yalnız {{count}} dəfə: {{do}}",
+"uses_other":"{{on}}, yalnız {{count}} dəfə: {{do}}",
+"onIf":"{{on}}, {{if}}",
+"each":"{{what}} başına: {{do}}"
+},
+"count":{
+"r":"qırmızı alov",
+"s":"mavi alov",
+"a":"qızılı alov",
+"p":"ağ alov",
+"k":"kölgə alovu",
+"lit":"yanan alov",
+"room":"fənərdəki boş yer",
+"hand":"əldəki kart",
+"draw":"çəkmə dəstindəki kart",
+"spent":"artıq işlənmiş kart",
+"burnt":"yanmış kart",
+"x":"xərclənən yağ",
+"wound":"üzərindəki yara",
+"dim":"üzərindəki solğunluq",
+"smoulder":"üzərindəki közərmə",
+"guard":"qalxan",
+"might":"güc",
+"oil":"qalan yağ",
+"shone":"bu növbədəki şölə",
+"blazes":"bu döyüşdəki şölə",
+"played":"bu növbədə ondan əvvəl oynanan kart",
+"red":"bu növbədə oynanan qırmızı kart",
+"blue":"bu növbədə oynanan mavi kart",
+"gold":"bu növbədə oynanan qızılı kart",
+"foes":"ayaqda olan düşmən",
+"hurt":"bu döyüşdəki can itkisi",
+"gone":"əskik on can",
+"turn":"bu döyüşdə keçən növbə",
+"deck":"dəstdəki kart",
+"moths":"pərvanə",
+"glass":"şüşə",
+"tolls":"asılı zəng",
+"keeps":"yadigar"
+},
+"cond":{
+"joined":"eyni rəngdə {{n}} alov yan-yanadırsa",
+"last":"son alovun rəngi {{color}} olsa",
+"will":"düşmən vurmağa hazırlaşırsa",
+"half":"canınız yarı və ya daha azdırsa",
+"atleast":"{{what}}: {{n}} və ya çox",
+"below":"{{what}}: < {{n}}",
+"none":"heç {{what}} yoxdursa",
+"blazed":"bu növbədə fənər şölələnibsə",
+"few":{
+"r":"yanan qırmızı alovların sayı {{n}} həddindən azdırsa",
+"s":"yanan mavi alovların sayı {{n}} həddindən azdırsa",
+"a":"yanan qızılı alovların sayı {{n}} həddindən azdırsa",
+"p":"yanan ağ alovların sayı {{n}} həddindən azdırsa",
+"k":"yanan kölgə alovlarının sayı {{n}} həddindən azdırsa",
+"lit":"yanan alovların sayı {{n}} həddindən azdırsa",
+"hand":"əldəki kartların sayı {{n}} həddindən azdırsa",
+"draw":"çəkmə dəstində kartların sayı {{n}} həddindən azdırsa",
+"spent":"artıq işlənmiş kartların sayı {{n}} həddindən azdırsa",
+"burnt":"yanmış kartların sayı {{n}} həddindən azdırsa",
+"wound":"düşmənin yarası {{n}} həddindən azdırsa",
+"dim":"düşmənin solğunluğu {{n}} növbədən azdırsa",
+"smoulder":"düşmənin közərməsi {{n}} həddindən azdırsa",
+"guard":"qalxanınız {{n}} həddindən azdırsa",
+"might":"gücünüz {{n}} həddindən azdırsa",
+"oil":"qalan yağınız {{n}} həddindən azdırsa",
+"shone":"fənər bu növbədə {{n}} dəfədən az şölələnibsə",
+"blazes":"fənər bu döyüşdə {{n}} dəfədən az şölələnibsə",
+"played":"bu növbədə ondan əvvəl {{n}} kartdan az oynamısınızsa",
+"red":"bu növbədə {{n}} qırmızı kartdan az oynamısınızsa",
+"blue":"bu növbədə {{n}} mavi kartdan az oynamısınızsa",
+"gold":"bu növbədə {{n}} qızılı kartdan az oynamısınızsa",
+"foes":"ayaqda yalnız bir düşmən varsa",
+"hurt":"bu döyüşdə {{n}} dəfədən az can itirmisinizsə",
+"turn":"növbələrin sayı {{n}} həddindən azdırsa",
+"deck":"dəstinizdə {{n}} kartdan az varsa",
+"moths":"{{n}} pərvanədən az varsa",
+"glass":"{{n}} şüşədən az varsa",
+"tolls":"{{n}} zəngdən az asılıbsa"
+},
+"no":{
+"r":"qırmızı alov yanmırsa",
+"s":"mavi alov yanmırsa",
+"a":"qızılı alov yanmırsa",
+"p":"ağ alov yanmırsa",
+"k":"kölgə alovu yanmırsa",
+"lit":"heç bir alov yanmırsa",
+"hand":"əliniz boşdursa",
+"draw":"çəkmə dəsti boşdursa",
+"spent":"heç bir işlənmiş kart yoxdursa",
+"burnt":"heç bir kart yanmayıbsa",
+"wound":"düşmənin yarası yoxdursa",
+"dim":"düşmən solğun deyilsə",
+"smoulder":"düşmən közərmirsə",
+"guard":"qalxanınız yoxdursa",
+"might":"gücünüz yoxdursa",
+"oil":"yağınız qalmayıbsa",
+"shone":"fənər bu növbədə şölələnməyibsə",
+"blazes":"fənər bu döyüşdə şölələnməyibsə",
+"played":"bu növbənin birinci kartıdırsa",
+"red":"bu növbədə qırmızı kart oynamamısınızsa",
+"blue":"bu növbədə mavi kart oynamamısınızsa",
+"gold":"bu növbədə qızılı kart oynamamısınızsa",
+"foes":"ayaqda düşmən yoxdursa",
+"hurt":"bu döyüşdə can itirməmisinizsə",
+"turn":"döyüş başlamayıbsa",
+"deck":"dəstiniz boşdursa",
+"moths":"pərvanəniz yoxdursa",
+"glass":"şüşəniz yoxdursa",
+"tolls":"asılı zəng yoxdursa"
+},
+"at":{
+"r":"ən azı {{count}} qırmızı alov yanırsa",
+"s":"ən azı {{count}} mavi alov yanırsa",
+"a":"ən azı {{count}} qızılı alov yanırsa",
+"p":"ən azı {{count}} ağ alov yanırsa",
+"k":"ən azı {{count}} kölgə alovu yanırsa",
+"lit":"ən azı {{count}} alov yanırsa",
+"hand":"əlinizdə hələ ən azı {{count}} kart varsa",
+"draw":"çəkmə dəstində ən azı {{count}} kart varsa",
+"spent":"ən azı {{count}} işlənmiş kart varsa",
+"burnt":"ən azı {{count}} kart yanıbsa",
+"wound":"düşməndə ən azı {{count}} yara varsa",
+"dim":"düşmən ən azı {{count}} növbə solğundursa",
+"smoulder":"düşmənin közərməsi ən azı {{count}} olsa",
+"guard":"ən azı {{count}} qalxanınız varsa",
+"might":"ən azı {{count}} gücünüz varsa",
+"oil":"ən azı {{count}} yağınız qalıbsa",
+"shone":"fənər bu növbədə ən azı {{count}} dəfə şölələnibsə",
+"blazes":"fənər bu döyüşdə ən azı {{count}} dəfə şölələnibsə",
+"played":"bu növbədə ondan əvvəl ən azı {{count}} kart oynamısınızsa",
+"red":"bu növbədə ən azı {{count}} qırmızı kart oynamısınızsa",
+"blue":"bu növbədə ən azı {{count}} mavi kart oynamısınızsa",
+"gold":"bu növbədə ən azı {{count}} qızılı kart oynamısınızsa",
+"foes":"ayaqda ən azı {{count}} düşmən varsa",
+"hurt":"bu döyüşdə ən azı {{count}} dəfə can itirmisinizsə",
+"turn":"növbələrin sayı ən azı {{count}} olsa",
+"deck":"dəstinizdə ən azı {{count}} kart varsa",
+"moths":"ən azı {{count}} pərvanəniz varsa",
+"glass":"ən azı {{count}} şüşəniz varsa",
+"tolls":"ən azı {{count}} zəng asılıbsa"
+},
+"one":{
+"r":"qırmızı alov yanırsa",
+"s":"mavi alov yanırsa",
+"a":"qızılı alov yanırsa",
+"p":"ağ alov yanırsa",
+"k":"kölgə alovu yanırsa",
+"lit":"alov yanırsa",
+"hand":"əlinizdə hələ kart varsa",
+"draw":"çəkmə dəstində kart varsa",
+"spent":"artıq işlənmiş kart varsa",
+"burnt":"yanmış kart varsa",
+"wound":"düşməndə yara varsa",
+"dim":"düşmən solğundursa",
+"smoulder":"düşmən közərirsə",
+"guard":"qalxanınız varsa",
+"might":"gücünüz varsa",
+"oil":"yağınız qalıbsa",
+"shone":"fənər bu növbədə şölələnibsə",
+"blazes":"fənər bu döyüşdə şölələnibsə",
+"played":"bu növbədə ondan əvvəl kart oynamısınızsa",
+"red":"bu növbədə qırmızı kart oynamısınızsa",
+"blue":"bu növbədə mavi kart oynamısınızsa",
+"gold":"bu növbədə qızılı kart oynamısınızsa",
+"foes":"ayaqda düşmən varsa",
+"hurt":"bu döyüşdə can itirmisinizsə",
+"turn":"döyüş başlayıbsa",
+"deck":"dəstinizdə kart varsa",
+"moths":"pərvanəniz varsa",
+"glass":"şüşəniz varsa",
+"tolls":"asılı zəng varsa"
+}
+},
+"on":{
+"fight":"Döyüş başlayanda",
+"turn":"Növbəniz başlayanda",
+"end":"Növbəniz bitəndə",
+"play":"Kart oynayanda",
+"play_r":"Qırmızı kart oynayanda",
+"play_s":"Mavi kart oynayanda",
+"play_a":"Qızılı kart oynayanda",
+"shine":"Fənər şölələnəndə",
+"whole":"Dörd və ya daha çox bitişik alov şölələnəndə",
+"hurt":"Can itirəndə",
+"held":"Zərbəni tam saxlayanda",
+"kill":"Düşmən yıxılanda",
+"burnt":"Kart yananda",
+"shuffle":"İşlənmiş kartlar qarışdırılanda",
+"wounded":"Düşməni yaralayanda",
+"guarded":"Qalxan alanda",
+"drink":"Flakon işlədəndə",
+"ring":"Zəng çalınanda",
+"shattered":"Şüşəniz sınanda",
+"won":"Döyüş qazanılanda",
+"shine_r":"Qırmızı şölələnəndə",
+"shine_s":"Mavi şölələnəndə",
+"shine_a":"Qızılı şölələnəndə",
+"take":"Onu götürəndə",
+"floor":"Hər mərtəbədə",
+"rest":"Dincəlmə yerinə çatanda",
+"shop":"Dükana çatanda",
+"event":"Qəribə bir şeyə rast gələndə",
+"chest":"Sandıq açanda",
+"polish":"Kart cilalayanda",
+"card":"Dəstinizə kart qoşulanda",
+"boss":"Baş düşmən yıxılanda"
+},
+"climb":{
+"tower":"Bütöv qüllə",
+"full":"Qısa qüllə"
+},
+"own":{
+"title":"Öz yolum",
+"line":"Qalxışı istədiyiniz kimi qurun. Sıralamada sayılmır.",
+"seed":"Qüllənin nömrəsi",
+"any":"istənilən",
+"go":"Öz yolum: mərtəbə {{floor}}/{{all}}"
+},
+"more":{
+"oil_one":"Hər növbədə {{count}} yağ artıq.",
+"oil_other":"Hər növbədə {{count}} yağ artıq.",
+"oilLess":"Hər növbədə {{n}} yağ az.",
+"hand_one":"Hər növbədə {{count}} kart artıq.",
+"hand_other":"Hər növbədə {{count}} kart artıq.",
+"handLess_one":"Hər növbədə {{count}} kart az.",
+"handLess_other":"Hər növbədə {{count}} kart az.",
+"first_one":"Döyüşün ilk növbəsində {{count}} kart artıq.",
+"first_other":"Döyüşün ilk növbəsində {{count}} kart artıq.",
+"size":"Fənər {{n}} alov artıq tutur.",
+"sizeLess":"Fənər {{n}} alov az tutur.",
+"long":"İki və ya daha çox bitişik {{color}} alov biri də varmış kimi yanır.",
+"long3":"Bitişik üç alov dörd alov kimi yanır.",
+"blaze":"Fənərin qırmızısı və mavisi {{n}}% güclü yanır.",
+"blazeLess":"Fənərin qırmızısı və mavisi {{n}}% zəif yanır.",
+"blazeOf":"Fənər şölələnəndə {{color}} alovlar {{n}}% güclü yanır.",
+"blazeOfLess":"Fənər şölələnəndə {{color}} alovlar {{n}}% zəif yanır.",
+"offer_one":"Döyüşdən sonra seçim {{count}} kart çoxdur.",
+"offer_other":"Döyüşdən sonra seçim {{count}} kart çoxdur.",
+"offerLess_one":"Döyüşdən sonra seçim {{count}} kart azdır.",
+"offerLess_other":"Döyüşdən sonra seçim {{count}} kart azdır.",
+"vials_one":"{{count}} flakonluq yer artıq.",
+"vials_other":"{{count}} flakonluq yer artıq.",
+"vialsLess":"{{n}} flakonluq yer az.",
+"price":"Dükanlar {{n}}% bahadır.",
+"priceLess":"Dükanlar {{n}}% ucuzdur.",
+"rest":"Dincəlmək tam canınızın {{n}}%-i qədər çox bərpa edir.",
+"restLess":"Dincəlmək tam canınızın {{n}}%-i qədər az bərpa edir.",
+"coins":"{{n}}% çox sikkə tapırsınız.",
+"coinsLess":"{{n}}% az sikkə tapırsınız.",
+"keepguard":"Növbəniz başlayanda ən çoxu {{n}} qalxan qalır.",
+"keepoil":"İşlətmədiyiniz yağ qalır.",
+"keephand":"Oynamadığınız kartlar əlinizdə qalır.",
+"glassmost":"{{n}} şüşə artıq saxlaya bilərsiniz.",
+"nodraw":"Növbəniz ərzində kart çəkə bilməzsiniz.",
+"norest":"Dincəlmə yerində “Dincəl” seçmək olmur.",
+"noshop":"Dükanlar sizə bağlıdır.",
+"nopolish":"Dincəlmə yerində kart cilalaya bilməzsiniz.",
+"nocoins":"Daha sikkə tapmırsınız.",
+"noheal":"Canınız bərpa oluna bilməz.",
+"foehp":"Düşmənlərin canı {{n}}% çoxdur.",
+"foehpLess":"Düşmənlərin canı {{n}}% azdır.",
+"foemight":"Düşmənlər {{n}} artıq vurur.",
+"foemightLess":"Düşmənlər {{n}} az vurur.",
+"revive":"Bir dəfə, yıxılacağınız an, canınızın {{n}}%-i ilə qalxırsınız.",
+"shade":"Hər döyüş bir kölgə alovu ilə başlayır.",
+"cold":"Dincəlmək yoxdur. Əvəzində orada bir yadigar var.",
+"strangers":"Sizə hər qəhrəmanın kartları təklif olunur.",
+"glassmostLess":"{{n}} şüşə az saxlaya bilərsiniz.",
+"two":"Zirvədə iki baş düşmən gözləyir.",
+"wings":"Növbəti mərtəbədə istədiyiniz yerə keçə bilərsiniz.",
+"strong":"Hər hissənin altıncı mərtəbəsindən döyüşlərin yarısı güclü düşmənlərlədir.",
+"threefold":"Seçdiyiniz hər kart üç ədəd gəlir.",
+"hunt":"Adi döyüşlər kart əvəzinə yadigar qoyur.",
+"rares":"Döyüşlərdən sonra yalnız nadir kartlar təklif olunur.",
+"endless":"Qüllə heç vaxt bitmir. Üç hissəsi yenidən gəlir və hər dəfə bütün düşmənlər daha güclü olur."
+},
+"way":{
+"nothing":"Heç nə baş vermir.",
+"hp":"{{n}} can itirirsiniz.",
+"heal":"{{n}} can bərpa olunur.",
+"healall":"Bütün canınız bərpa olunur.",
+"healpart":"Tam canınızın {{n}}%-i bərpa olunur.",
+"most":"Tam canınız {{n}} artır.",
+"mostLess":"Tam canınız {{n}} azalır.",
+"mostpart":"Tam canınız {{n}}%-ə enir.",
+"coins_one":"{{count}} sikkə alırsınız.",
+"coins_other":"{{count}} sikkə alırsınız.",
+"pay_one":"{{count}} sikkə ödəyirsiniz.",
+"pay_other":"{{count}} sikkə ödəyirsiniz.",
+"vials_one":"{{count}} flakon alırsınız.",
+"vials_other":"{{count}} flakon alırsınız.",
+"named":"Bunu alırsınız: {{name}}.",
+"polish_one":"Təsadüfi {{count}} kart cilalanır.",
+"polish_other":"Təsadüfi {{count}} kart cilalanır.",
+"polishall":"Bütün kartlarınız cilalanır.",
+"swap_one":"İlk kartlarınızdan {{count}} ədədi başqa karta çevrilir.",
+"swap_other":"İlk kartlarınızdan {{count}} ədədi başqa kartlara çevrilir.",
+"rare":"Üç nadir kartdan birini seçin.",
+"cards":"Üç kartdan birini seçin.",
+"cards2":"Üç az tapılan kartdan birini seçin.",
+"anycards":"Üç yiyəsiz kartdan birini seçin.",
+"card":"Dəstinizə qoşulur: {{name}}.",
+"keep":"Üç yadigardan birini seçin.",
+"keepBoss":"Baş düşmənin üç yadigarından birini seçin.",
+"gain_one":"Təsadüfi {{count}} yadigar alırsınız.",
+"gain_other":"Təsadüfi {{count}} yadigar alırsınız.",
+"gainBoss":"Baş düşmənin təsadüfi bir yadigarını alırsınız.",
+"losekeep":"Təsadüfi bir yadigar itirirsiniz.",
+"cut_one":"Dəstinizdən {{count}} kart çıxarın.",
+"cut_other":"Dəstinizdən {{count}} kart çıxarın.",
+"choosePolish_one":"Cilalamaq üçün {{count}} kart seçin.",
+"choosePolish_other":"Cilalamaq üçün {{count}} kart seçin.",
+"copy_one":"Dəstinizdən {{count}} kart köçürün.",
+"copy_other":"Dəstinizdən {{count}} kart köçürün.",
+"change_one":"Dəstinizdəki {{count}} kartı başqası ilə dəyişin.",
+"change_other":"Dəstinizdəki {{count}} kartı başqaları ilə dəyişin.",
+"cutburdens":"Bütün yüklər dəstinizdən çıxır.",
+"fight":"Döyüş: {{names}}.",
+"odds":"{{n}}% ehtimalla: {{do}}",
+"oddsElse":"Əks halda: {{do}}",
+"embers_one":"Növbəti döyüş {{count}} ağ alovla başlayır.",
+"embers_other":"Növbəti döyüş {{count}} ağ alovla başlayır.",
+"go":"Görək nə olur.",
+"needCoins":"{{n}} sikkə lazımdır.",
+"needHp":"{{n}} can lazımdır.",
+"needKeeps":"Bir yadigar lazımdır.",
+"needBurdens":"Bir yük lazımdır.",
+"needVials":"Bir flakon lazımdır.",
+"cardMany":"Dəstinizə qoşulur: {{n}} × {{name}}.",
+"draft_one":"Dəstiniz boşdur: {{count}} dəfə üç kartdan birini seçin.",
+"draft_other":"Dəstiniz boşdur: {{count}} dəfə üç kartdan birini seçin.",
+"heap_one":"Dəstiniz təsadüfi {{count}} kartdır.",
+"heap_other":"Dəstiniz təsadüfi {{count}} kartdır."
+},
+"trait":{
+"rage":"Hər şölə ona {{n}} güc verir.",
+"idle":"Növbəniz şöləsiz bitsə, {{n}} güc alır.",
+"hide":"Bir növbənizdə ən çoxu {{n}} can itirir.",
+"shy":"Heç bir zərbə ondan {{n}} candan çox apara bilməz.",
+"shell":"Öz növbəsi başlayanda qalxanı itmir.",
+"split":"Yıxılanda içindən iki kiçiyi çıxır.",
+"wrath":"Başqa düşmən yıxılanda {{n}} güc alır.",
+"last":"Yıxılarkən nəsə edir: {{do}}",
+"flameeater":"Fənərdə {{color}} şölələnəndə hər alov üçün {{n}} can bərpa edir.",
+"count":"Oynadığınız hər {{n}} kartdan sonra: {{do}}"
+},
+"ask":{
+"burn_one":"Yandırmaq üçün {{count}} kart seçin",
+"burn_other":"Yandırmaq üçün {{count}} kart seçin",
+"throw_one":"Atmaq üçün {{count}} kart seçin",
+"throw_other":"Atmaq üçün {{count}} kart seçin",
+"shape":"Bu döyüş üçün cilalanacaq kartı seçin",
+"hand_one":"Əlinizə {{count}} kart götürün",
+"hand_other":"Əlinizə {{count}} kart götürün",
+"top_one":"Çəkmə dəstinin üstünə {{count}} kart qoyun",
+"top_other":"Çəkmə dəstinin üstünə {{count}} kart qoyun",
+"copy_one":"Əlinizə {{count}} kart köçürün",
+"copy_other":"Əlinizə {{count}} kart köçürün",
+"do":"Bunu"
+},
+"spark":{
+"have":"Köz: {{n}}/3"
+},
+"deed":{
+"up-wick":{
+"name":"Çıraqçının yolu",
+"text":"Wick ilə bütöv qüllənin zirvəsinə çatın."
+},
+"up-mora":{
+"name":"Pərvanənin yolu",
+"text":"Mora ilə bütöv qüllənin zirvəsinə çatın."
+},
+"up-tobin":{
+"name":"Zəngin yolu",
+"text":"Tobin ilə bütöv qüllənin zirvəsinə çatın."
+},
+"up-isolde":{
+"name":"Şüşənin yolu",
+"text":"Isolde ilə bütöv qüllənin zirvəsinə çatın."
+},
+"short-top":{
+"name":"Qısa pilləkənlə",
+"text":"Qısa qüllənin zirvəsinə çatın."
+},
+"first-dark":{
+"name":"Kökdəki işıq",
+"text":"Hər üç közü yuxarı aparın və İlk qaranlığa son qoyun."
+},
+"night-5":{
+"name":"Beş gecə",
+"text":"5-ci və ya daha çətin gecədə bütöv qüllənin zirvəsinə çatın."
+},
+"night-10":{
+"name":"On gecə",
+"text":"10-cu və ya daha çətin gecədə bütöv qüllənin zirvəsinə çatın."
+},
+"night-15":{
+"name":"On beş gecə",
+"text":"15-ci və ya daha çətin gecədə bütöv qüllənin zirvəsinə çatın."
+},
+"night-21":{
+"name":"Gecələrin ən uzunu",
+"text":"21-ci gecədə bütöv qüllənin zirvəsinə çatın."
+},
+"boss-1":{
+"name":"Sudan çıxış",
+"text":"Birinci hissənin baş düşmənini məğlub edin."
+},
+"boss-2":{
+"name":"Zəncirlərdən çıxış",
+"text":"İkinci hissənin baş düşmənini məğlub edin."
+},
+"boss-3":{
+"name":"Buludların üstündə",
+"text":"Üçüncü hissənin baş düşmənini məğlub edin."
+},
+"clean-elite":{
+"name":"Cızıq belə yox",
+"text":"Can itirmədən güclü bir düşməni məğlub edin."
+},
+"clean-boss":{
+"name":"Toxunulmaz",
+"text":"Can itirmədən bir baş düşməni məğlub edin."
+},
+"one-turn":{
+"name":"Bir nəfəsə",
+"text":"Döyüşü ilk növbənizdə qazanın."
+},
+"boss-quick":{
+"name":"O oyanmamış",
+"text":"Baş düşməni 4 növbə ərzində məğlub edin."
+},
+"long-fight":{
+"name":"Kim çox dözər",
+"text":"15 növbə çəkən döyüşü qazanın."
+},
+"last-life":{
+"name":"Tükdən asılı",
+"text":"3 və ya daha az canla döyüş qazanın."
+},
+"light-150":{
+"name":"Vadidən görünən",
+"text":"Bir şölə 150 gücündə parlasın."
+},
+"light-400":{
+"name":"İkinci günəş",
+"text":"Bir şölə 400 gücündə parlasın."
+},
+"three-blazes":{
+"name":"Üç dəfə dalbadal",
+"text":"Fənər bir növbədə 3 dəfə şölələnsin."
+},
+"blow-100":{
+"name":"Ağır əl",
+"text":"Bir gedişlə düşməndən 100 can alın."
+},
+"blow-250":{
+"name":"Daş üstə daş qalmadı",
+"text":"Bir gedişlə düşməndən 250 can alın."
+},
+"guard-100":{
+"name":"Divar",
+"text":"Birdən 100 qalxan saxlayın."
+},
+"might-15":{
+"name":"Öküz kimi güclü",
+"text":"Döyüşdə 15 gücünüz olsun."
+},
+"thorns-12":{
+"name":"Toxunma",
+"text":"Döyüşdə 12 tikanınız olsun."
+},
+"played-15":{
+"name":"Cəld barmaqlar",
+"text":"Bir növbədə 15 kart oynayın."
+},
+"hand-10":{
+"name":"İki əl də dolu",
+"text":"Əlinizdə birdən 9 kart tutun."
+},
+"burnt-12":{
+"name":"Hamısını yandır",
+"text":"Bir döyüşdə 12 kart yandırın."
+},
+"lit-6":{
+"name":"Daha uzun fitil",
+"text":"Wick ilə birdən 6 alovunuz yansın."
+},
+"moths-40":{
+"name":"Sürü",
+"text":"İşığın ətrafında 40 pərvanəniz olsun."
+},
+"tolls-5":{
+"name":"Zəng xoru",
+"text":"Birdən 5 zənginiz asılı olsun."
+},
+"glass-30":{
+"name":"Şüşə ev",
+"text":"30 şüşənin arxasında dayanın."
+},
+"smoulder-50":{
+"name":"Yavaş od",
+"text":"Bir düşməndə 50 közərmə yığın."
+},
+"wound-30":{
+"name":"Deşik-deşik",
+"text":"Bir düşmənə 30 yara vurun."
+},
+"small-deck":{
+"name":"Nazik bağlama",
+"text":"15 və ya daha az kartla zirvəyə çatın."
+},
+"big-deck":{
+"name":"Nəyim varsa",
+"text":"40 və ya daha çox kartla zirvəyə çatın."
+},
+"all-polished":{
+"name":"Ləkəsiz",
+"text":"Bütün kartlarınız cilalı halda zirvəyə çatın."
+},
+"no-rare":{
+"name":"Sadə şeylər",
+"text":"Nadir kart olmadan bütöv qüllənin zirvəsinə çatın."
+},
+"burdens-4":{
+"name":"Yükün altında",
+"text":"Dəstinizdə 4 yüklə zirvəyə çatın."
+},
+"full-life":{
+"name":"Səhər kimi təzə",
+"text":"Canınız tam halda zirvəyə çatın."
+},
+"quick-top":{
+"name":"Birnəfəsə yuxarı",
+"text":"60 növbə ərzində bütöv qüllənin zirvəsinə çatın."
+},
+"coins-600":{
+"name":"Ağır ciblər",
+"text":"600 sikkə daşıyın."
+},
+"keeps-20":{
+"name":"Hər qarmaq dolu",
+"text":"20 yadigar daşıyın."
+},
+"runs-10":{
+"name":"Yenidən",
+"text":"10 qalxış bitirin."
+},
+"runs-100":{
+"name":"Yenə yenidən",
+"text":"100 qalxış bitirin."
+},
+"days-7":{
+"name":"Hər axşam",
+"text":"7 gün dalbadal günün qülləsinə qalxın."
+},
+"found-250":{
+"name":"Maraqlı göz",
+"text":"Qüllədə 250 fərqli şeylə qarşılaşın."
+},
+"found-600":{
+"name":"Gizli heç nə yox",
+"text":"Qüllədə 600 fərqli şeylə qarşılaşın."
+},
+"keeps-few":{
+"name":"Boş asılqanlar",
+"text":"4 və ya daha az yadigarla bütöv qüllənin zirvəsinə çatın."
+},
+"coins-none":{
+"name":"Bərəçiyə heç nə",
+"text":"5 və ya daha az sikkə ilə zirvəyə çatın."
+},
+"unpolished":{
+"name":"Necə gəliblərsə",
+"text":"Cilalı kart olmadan zirvəyə çatın."
+},
+"no-red":{
+"name":"Qırmızı alov yox",
+"text":"Bircə qırmızı kart belə olmadan zirvəyə çatın."
+},
+"rares-8":{
+"name":"Bir əl dolusu möcüzə",
+"text":"8 nadir kartla zirvəyə çatın."
+},
+"fell-3":{
+"name":"Hamısı birdən",
+"text":"Bir gedişlə 3 düşməni yıxın."
+},
+"oil-8":{
+"name":"Ağzınacan",
+"text":"Birdən 8 yağınız olsun."
+},
+"dim-8":{
+"name":"Heç kölgəsi də qalmayıb",
+"text":"Bir düşməndə 8 növbə solğunluq yığın."
+},
+"vials-4":{
+"name":"Cingiltili",
+"text":"Birdən 4 flakon daşıyın."
+},
+"most-100":{
+"name":"Mumu qalın",
+"text":"Tam canınız 100 olsun."
+}
+},
+"book":{
+"title":"Kitab",
+"of":"{{n}}/{{all}}",
+"any":"Hər kəsin",
+"burden":"Yüklər və başqaları",
+"did":"Edilib",
+"again":"Buna yenidən qalx",
+"tabs":{
+"cards":"Kartlar",
+"keeps":"Yadigarlar",
+"vials":"Flakonlar",
+"foes":"Düşmənlər",
+"deeds":"Əməllər",
+"past":"Keçmiş qalxışlar"
+},
+"none":{
+"cards":"Hələ bunların heç biri ilə qarşılaşmamısınız.",
+"keeps":"Hələ yadigar tapmamısınız.",
+"vials":"Hələ flakon tapmamısınız.",
+"foes":"Hələ düşmənlə qarşılaşmamısınız.",
+"past":"Hələ arxanızda bir qalxış yoxdur."
+},
+"life":"Can: {{n}}."
+}
 }

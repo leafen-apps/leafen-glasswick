@@ -1,0 +1,262 @@
+{
+ "en": {
+  "vial": {
+   "fire": {
+    "name": "Bottled Fire"
+   },
+   "stone": {
+    "name": "Stone Dust"
+   },
+   "oil": {
+    "name": "Lamp Oil"
+   },
+   "sight": {
+    "name": "Sharp Eye"
+   },
+   "mend": {
+    "name": "New Skin"
+   },
+   "white": {
+    "name": "White Spirit"
+   },
+   "hail": {
+    "name": "Hail in a Jar"
+   },
+   "fog": {
+    "name": "Thick Fog"
+   },
+   "briarsap": {
+    "name": "Briar Sap"
+   },
+   "acid": {
+    "name": "Etching Acid"
+   },
+   "slowfire": {
+    "name": "Slow Fire"
+   },
+   "courage": {
+    "name": "Red Courage"
+   },
+   "rustwater": {
+    "name": "Rust Water"
+   },
+   "bluewater": {
+    "name": "Blue Water"
+   },
+   "redink": {
+    "name": "Red Ink"
+   },
+   "springwater": {
+    "name": "Spring Water"
+   },
+   "matchjar": {
+    "name": "Jar of Matches"
+   },
+   "quicklime": {
+    "name": "Quicklime"
+   },
+   "runnerwax": {
+    "name": "Runner's Wax"
+   },
+   "mothdust": {
+    "name": "Moth Dust"
+   },
+   "bronzewater": {
+    "name": "Bronze Water"
+   },
+   "meltedglass": {
+    "name": "Melted Glass"
+   },
+   "breather": {
+    "name": "Stolen Breath"
+   },
+   "doubledram": {
+    "name": "Double Dram"
+   },
+   "irontonic": {
+    "name": "Iron Tonic"
+   },
+   "silverpolish": {
+    "name": "Silver Polish"
+   },
+   "mirrorwater": {
+    "name": "Mirror Water"
+   },
+   "ashtea": {
+    "name": "Ash Tea"
+   },
+   "liquidgold": {
+    "name": "Liquid Gold"
+   },
+   "midnightoil": {
+    "name": "Midnight Oil"
+   },
+   "nectar": {
+    "name": "Night Nectar"
+   },
+   "echowater": {
+    "name": "Echo Water"
+   },
+   "coolingsalt": {
+    "name": "Cracking Salt"
+   },
+   "lastember": {
+    "name": "Last Ember"
+   },
+   "everoil": {
+    "name": "Unending Oil"
+   },
+   "starwater": {
+    "name": "Star Water"
+   },
+   "sleepdraught": {
+    "name": "Sleeping Draught"
+   },
+   "giantmilk": {
+    "name": "Giant's Milk"
+   },
+   "stormjar": {
+    "name": "Storm Jar"
+   },
+   "redbargain": {
+    "name": "Red Bargain"
+   },
+   "sunjar": {
+    "name": "Jar of Sun"
+   },
+   "sunset": {
+    "name": "Bottled Sunset"
+   }
+  }
+ },
+ "ko": {
+  "vial": {
+   "fire": {
+    "name": "병에 담긴 불"
+   },
+   "stone": {
+    "name": "돌가루"
+   },
+   "oil": {
+    "name": "등잔 기름"
+   },
+   "sight": {
+    "name": "맑은 눈"
+   },
+   "mend": {
+    "name": "새살"
+   },
+   "white": {
+    "name": "흰 넋"
+   },
+   "hail": {
+    "name": "우박 단지"
+   },
+   "fog": {
+    "name": "짙은 안개"
+   },
+   "briarsap": {
+    "name": "가시나무 즙"
+   },
+   "acid": {
+    "name": "녹이는 물"
+   },
+   "slowfire": {
+    "name": "느린 불"
+   },
+   "courage": {
+    "name": "붉은 용기"
+   },
+   "rustwater": {
+    "name": "녹물"
+   },
+   "bluewater": {
+    "name": "푸른 물"
+   },
+   "redink": {
+    "name": "붉은 잉크"
+   },
+   "springwater": {
+    "name": "샘물"
+   },
+   "matchjar": {
+    "name": "성냥 단지"
+   },
+   "quicklime": {
+    "name": "생석회"
+   },
+   "runnerwax": {
+    "name": "달리기 밀랍"
+   },
+   "mothdust": {
+    "name": "나방 가루"
+   },
+   "bronzewater": {
+    "name": "청동 물"
+   },
+   "meltedglass": {
+    "name": "녹은 유리"
+   },
+   "breather": {
+    "name": "훔친 숨"
+   },
+   "doubledram": {
+    "name": "겹잔"
+   },
+   "irontonic": {
+    "name": "쇠 강장제"
+   },
+   "silverpolish": {
+    "name": "은 광약"
+   },
+   "mirrorwater": {
+    "name": "거울 물"
+   },
+   "ashtea": {
+    "name": "재 차"
+   },
+   "liquidgold": {
+    "name": "녹인 금"
+   },
+   "midnightoil": {
+    "name": "한밤 기름"
+   },
+   "nectar": {
+    "name": "밤 꽃꿀"
+   },
+   "echowater": {
+    "name": "메아리 물"
+   },
+   "coolingsalt": {
+    "name": "깨뜨리는 소금"
+   },
+   "lastember": {
+    "name": "마지막 불씨"
+   },
+   "everoil": {
+    "name": "마르지 않는 기름"
+   },
+   "starwater": {
+    "name": "별 물"
+   },
+   "sleepdraught": {
+    "name": "잠드는 물약"
+   },
+   "giantmilk": {
+    "name": "거인의 젖"
+   },
+   "stormjar": {
+    "name": "폭풍 단지"
+   },
+   "redbargain": {
+    "name": "붉은 흥정"
+   },
+   "sunjar": {
+    "name": "햇빛 단지"
+   },
+   "sunset": {
+    "name": "병에 담긴 노을"
+   }
+  }
+ }
+}

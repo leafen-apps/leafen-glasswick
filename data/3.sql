@@ -1,0 +1,22 @@
+ALTER TABLE players ADD COLUMN found TEXT NOT NULL DEFAULT '';
+ALTER TABLE players ADD COLUMN deeds TEXT NOT NULL DEFAULT '';
+CREATE TABLE past (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  person TEXT NOT NULL,
+  ticket TEXT NOT NULL,
+  slot TEXT NOT NULL,
+  seed INTEGER NOT NULL,
+  climb TEXT NOT NULL,
+  hero TEXT NOT NULL,
+  night INTEGER NOT NULL,
+  twists TEXT NOT NULL,
+  score INTEGER NOT NULL,
+  floor INTEGER NOT NULL,
+  won INTEGER NOT NULL,
+  foe TEXT NOT NULL,
+  turns INTEGER NOT NULL,
+  deck TEXT NOT NULL,
+  keeps TEXT NOT NULL,
+  UNIQUE (person, ticket)
+);
+CREATE INDEX past_person ON past (person, id);

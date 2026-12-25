@@ -1,498 +1,2897 @@
 {
-  "name": "Glasswick",
-  "tagline": "Povzpni se na stolp, ki je pogoltnil svetlobo.",
-  "title": {
-    "climb": "Vzpon",
-    "go": "Nadaljuj vzpon",
-    "where": "Nadstropje {{floor}} od {{all}} · življenje {{hp}}",
-    "skip": "Take igre že poznam"
-  },
-  "sound": "Zvok",
-  "close": "Zapri",
-  "back": "Nazaj",
-  "end": "Končaj potezo",
-  "endSure": "Za konec pritisni znova",
-  "you": "Ti",
-  "nameless": "Nekdo",
-  "cut": "Strežnik ni dosegljiv. Poskušam znova.",
-  "waiting": "Čakam na strežnik.",
-  "lost_one": "{{count}} tukajšnja poteza je razveljavljena: igra se je nadaljevala drugje.",
-  "lost_two": "{{count}} tukajšnji potezi sta razveljavljeni: igra se je nadaljevala drugje.",
-  "lost_few": "{{count}} tukajšnje poteze so razveljavljene: igra se je nadaljevala drugje.",
-  "lost_other": "{{count}} tukajšnjih potez je razveljavljenih: igra se je nadaljevala drugje.",
-  "changed": "Stolp se je spremenil. Tvoj vzpon je končan. Točke: {{score}}.",
-  "elsewhere": {
-    "title": "Igraš drugje",
-    "line": "Ta vzpon je odprt na drugem zaslonu.",
-    "here": "Igraj tukaj"
-  },
-  "rekindled": "Svetilka se znova vname. Vstaneš s polovico življenja.",
-  "floor": {
-    "of": "{{n}}/{{all}}"
-  },
-  "color": {
-    "r": "rdeč",
-    "s": "moder",
-    "a": "zlat",
-    "p": "bel"
-  },
-  "press": "Povleci jo navzgor ali jo pritisni še enkrat, da jo odigraš.",
-  "lamp": {
-    "r": "Rdeči plameni: udarijo vse sovražnike za {{n}}.",
-    "rWhole": "Polno vzplamtenje jih oslabi: udarjajo za četrtino šibkeje.",
-    "s": "Modri plameni: obramba {{n}}.",
-    "sWhole": "Polno vzplamtenje udari tudi vse sovražnike za 22.",
-    "a": "Zlati plameni: karte +{{n}}.",
-    "aWhole": "Polno vzplamtenje prinese tudi več olja."
-  },
-  "oil_one": "{{count}} kaplja olja",
-  "oil_two": "{{count}} kaplji olja",
-  "oil_few": "{{count}} kaplje olja",
-  "oil_other": "{{count}} kapelj olja",
-  "pot": "Olje",
-  "pile": {
-    "draw": "Karte za vlečenje",
-    "spent": "Porabljene karte"
-  },
-  "deck": {
-    "title_one": "Tvoj komplet · {{count}} karta",
-    "title_two": "Tvoj komplet · {{count}} karti",
-    "title_few": "Tvoj komplet · {{count}} karte",
-    "title_other": "Tvoj komplet · {{count}} kart",
-    "see_one": "Poglej svoj komplet ({{count}} karta)",
-    "see_two": "Poglej svoj komplet ({{count}} karti)",
-    "see_few": "Poglej svoj komplet ({{count}} karte)",
-    "see_other": "Poglej svoj komplet ({{count}} kart)",
-    "line": "Tapni karto, da jo prebereš."
-  },
-  "hint": {
-    "drag": "Povleci karto na zver.",
-    "guard": "Udarila bo za {{n}}. Modre karte branijo.",
-    "lantern": "Vsaka odigrana karta postane plamen. Pri štirih svetilka vzplamti!",
-    "charge": "Globoko vdihne. V naslednji potezi pride hud udarec.",
-    "oil": "Karte stanejo olje. Vsako potezo dobiš tri kaplje.",
-    "end": "Ni več olja? Končaj potezo. Pridejo nove karte.",
-    "join": "Enake barve druga ob drugi gorijo veliko močneje.",
-    "two": "Karta za dve kaplji prižge dva plamena.",
-    "gold": "Prišla je zlata karta. Zlate stanejo malo in vlečejo nove.",
-    "white": "Bel plamen prevzame barvo sosednjega.",
-    "shade": "Senčni plamen ne naredi nič in loči barve.",
-    "half": "Pogoltnila je tvoje plamene! Prihaja njen najhujši udarec.",
-    "thorns": "Trni: vsak udarec s karto boli tudi tebe.",
-    "dimmed": "Zatemnitev: tvoji udarci so za četrtino šibkejši.",
-    "foeguard": "Modri ščit prvi prestreže udarce.",
-    "might": "Zbira moč. Vsak njen udarec bo močnejši.",
-    "wound": "Ranjenega sovražnika vsak udarec bolj boli.",
-    "vial": "Tapni stekleničko, da jo uporabiš. Ne stane olja.",
-    "dark": "Tema se gosti. Sovražniki so vsako potezo močnejši."
-  },
-  "sign": {
-    "guard": "Obramba prva prestreže udarce. Tvoja izgine, ko se začne tvoja naslednja poteza.",
-    "oil": "Z oljem plačuješ karte. Vsako potezo dobiš tri kaplje; kar ostane, propade.",
-    "might": "Moč se prišteje k vsakemu udarcu.",
-    "wound": "Rana se prišteje k vsakemu udarcu, ki ga dobi ta sovražnik. Vsako potezo se tretjina zaceli.",
-    "dim": "Zatemnitev: toliko potez so udarci za četrtino šibkejši.",
-    "thorns": "Trni: vsak udarec s karto te toliko rani.",
-    "sun": "Vsako vzplamtenje za toliko opeče tudi vse sovražnike.",
-    "halo": "Vsako vzplamtenje da tudi toliko obrambe.",
-    "eye": "Vsako potezo povlečeš toliko kart več.",
-    "white": "Bel plamen prevzame barvo plamena ob sebi.",
-    "shade": "Senčni plamen zasede mesto in loči barve.",
-    "charge": "Globok vdih: v naslednji potezi pride zelo hud udarec."
-  },
-  "plan": {
-    "is": "Kaj bo naredil",
-    "hit": "Udaril bo za {{n}}.",
-    "hits": "Udaril bo za {{n}}, {{times}}-krat.",
-    "guard": "Branil se bo.",
-    "might": "Zbral bo moč.",
-    "dim": "Zatemnil te bo.",
-    "thorns": "Pognal bo trne.",
-    "shade": "V tvojo svetilko bo dal senčni plamen.",
-    "charge": "Globoko vdihne: nato pride zelo hud udarec.",
-    "call": "Poklical bo svoje mladiče.",
-    "none": "Spi."
-  },
-  "do": {
-    "hit": "Udari za {{n}}.",
-    "hitTimes": "Udari za {{n}}, {{times}}-krat.",
-    "hitAll": "Udari vse sovražnike za {{n}}.",
-    "hitAllTimes": "Udari vse sovražnike za {{n}}, {{times}}-krat.",
-    "again": "Če je svetilka v tej potezi vzplamtela, udari še za {{n}}.",
-    "hitwounds": "Udari za {{n}} in še {{a}} za vsako točko rane.",
-    "hitlights": "Udari za {{n}} in še {{a}} za vsak {{color}} plamen.",
-    "guard": "Obramba {{n}}.",
-    "guardlights": "Obramba {{n}} in še {{a}} za vsak {{color}} plamen.",
-    "snuff": "Ugasni zadnji plamen.",
-    "white": "Zadnji plamen postane bel in prevzame barvo sosednjega.",
-    "cleanse": "Senčni plameni postanejo modri.",
-    "now": "Svetilka takoj vzplamti.",
-    "draw_one": "Povleci {{count}} karto.",
-    "draw_two": "Povleci {{count}} karti.",
-    "draw_few": "Povleci {{count}} karte.",
-    "draw_other": "Povleci {{count}} kart.",
-    "oil": "Olje +{{n}}.",
-    "might": "Moč +{{n}}.",
-    "heal": "Življenje +{{n}}.",
-    "wound": "Rana {{n}}.",
-    "woundAll": "Rana {{n}} vsem sovražnikom.",
-    "dim": "Zatemnitev {{count}}.",
-    "dimAll": "Zatemnitev {{count}} vsem sovražnikom.",
-    "add": "Prižgi še en {{color}} plamen.",
-    "copy": "Prižgi še en plamen, enak zadnjemu.",
-    "fill": "Napolni svetilko z zlatimi plameni.",
-    "mightAlways": "Do konca boja moč +{{n}}.",
-    "sunAlways": "Do konca boja vsako vzplamtenje udari tudi vse sovražnike za {{n}}.",
-    "haloAlways": "Do konca boja vsako vzplamtenje da tudi obrambo {{n}}.",
-    "eyeAlways_one": "Do konca boja vsako potezo povleci {{count}} karto več.",
-    "eyeAlways_two": "Do konca boja vsako potezo povleci {{count}} karti več.",
-    "eyeAlways_few": "Do konca boja vsako potezo povleci {{count}} karte več.",
-    "eyeAlways_other": "Do konca boja vsako potezo povleci {{count}} kart več."
-  },
-  "card": {
-    "lights_one": "Prižge {{count}} plamen.",
-    "lights_two": "Prižge {{count}} plamena.",
-    "lights_few": "Prižge {{count}} plamene.",
-    "lights_other": "Prižge {{count}} plamenov.",
-    "once": "Enkrat na boj.",
-    "slash": "Rez",
-    "ward": "Zaščita",
-    "notch": "Zareza",
-    "breath": "Dih",
-    "sweep": "Zamah",
-    "flurry": "Ploha rezov",
-    "heavyblow": "Težek udarec",
-    "spark": "Iskra",
-    "longflame": "Dolgi plamen",
-    "afterglow": "Zadnji sij",
-    "reddawn": "Rdeča zarja",
-    "backdraft": "Povratni žar",
-    "reopen": "Stara rana",
-    "kindle": "Podžig",
-    "emberrain": "Dež žerjavice",
-    "fallingstar": "Utrinek",
-    "quickguard": "Hitra zaščita",
-    "irondoor": "Železna vrata",
-    "mist": "Hladna megla",
-    "deepwell": "Globok zdenec",
-    "bluehour": "Modra ura",
-    "pinchout": "Utrni stenj",
-    "shadowfeast": "Izpij temo",
-    "rime": "Ivje",
-    "moonwater": "Mesečeva voda",
-    "hightide": "Plima",
-    "oildrop": "Zadnja kaplja",
-    "bleach": "Beljenje",
-    "mark": "Znamenje",
-    "whiteflame": "Beli plamen",
-    "echo": "Odmev",
-    "wardrum": "Bojni boben",
-    "clearsight": "Bister pogled",
-    "halo": "Svetniški sij",
-    "sunfire": "Sončni ogenj",
-    "highnoon": "Točno opoldne"
-  },
-  "vial": {
-    "drink": "Uporabi",
-    "aim": "Tapni sovražnika.",
-    "fire": "Ogenj v steklenici",
-    "fireText": "Udari enega sovražnika za 18.",
-    "stone": "Kamniti prah",
-    "stoneText": "Obramba 14.",
-    "oil": "Olje za svetilko",
-    "oilText": "Olje +2.",
-    "sight": "Ostro oko",
-    "sightText": "Povleci 3 karte.",
-    "mend": "Nova koža",
-    "mendText": "Življenje +12.",
-    "white": "Beli špirit",
-    "whiteText": "Prižgi dva bela plamena. Prevzameta barvo sosednjega."
-  },
-  "keeps": "Talismani",
-  "keep": {
-    "title": "Vzemi en talisman",
-    "whetstone": {
-      "name": "Brus",
-      "text": "Vsak boj začneš z močjo 1."
-    },
-    "bluecloak": {
-      "name": "Modri plašč",
-      "text": "Vsak boj začneš z obrambo 8."
-    },
-    "longwick": {
-      "name": "Dolgi stenj",
-      "text": "V prvi potezi boja imaš 1 kapljo olja in 1 karto več."
-    },
-    "smalllantern": {
-      "name": "Majhna svetilka",
-      "text": "V svetilko gredo trije plameni. Trije združeni gorijo kot štirje."
-    },
-    "greatlantern": {
-      "name": "Velika svetilka",
-      "text": "V svetilko gre pet plamenov in vsak boj začne z dvema belima."
-    },
-    "ruby": {
-      "name": "Rdeče steklo",
-      "text": "Dva ali več združenih rdečih plamenov gori, kot da bi bil eden več."
-    },
-    "sapphire": {
-      "name": "Modro steklo",
-      "text": "Dva ali več združenih modrih plamenov gori, kot da bi bil eden več."
-    },
-    "amber": {
-      "name": "Zlato steklo",
-      "text": "Dva ali več združenih zlatih plamenov gori, kot da bi bil eden več."
-    },
-    "bread": {
-      "name": "Temni kruh",
-      "text": "Življenje +5 po vsakem boju."
-    },
-    "needle": {
-      "name": "Vroča igla",
-      "text": "Ko vzplamti rdeča, vsi sovražniki dobijo rano 2. Ranjenega sovražnika vsak udarec bolj boli."
-    },
-    "bell": {
-      "name": "Počeni zvon",
-      "text": "Prvo vzplamtenje v vsaki potezi da obrambo 4."
-    },
-    "whitewax": {
-      "name": "Beli vosek",
-      "text": "Vsak boj začneš z enim belim plamenom. Prevzame barvo sosednjega."
-    }
-  },
-  "place": {
-    "fight": "Boj",
-    "elite": "Močan sovražnik",
-    "event": "Nekaj čudnega",
-    "shop": "Trgovina",
-    "chest": "Zaklad",
-    "rest": "Počivališče",
-    "boss": "Noč"
-  },
-  "map": {
-    "first": "Izberi svojo pot.",
-    "next": "Kam zdaj?",
-    "only": "Kar navzgor."
-  },
-  "cards": {
-    "title": "Vzemi eno karto",
-    "line": "Tapni karto, da jo prebereš.",
-    "take": "Vzemi",
-    "none": "Ne vzemi nobene",
-    "have_one": "Imaš {{count}} karto za {{color}} plamen.",
-    "have_two": "Imaš {{count}} karti za {{color}} plamen.",
-    "have_few": "Imaš {{count}} karte za {{color}} plamen.",
-    "have_other": "Imaš {{count}} kart za {{color}} plamen."
-  },
-  "choose": {
-    "polish": "Zbrusi",
-    "polishLine": "Zbrušena karta je za vedno močnejša.",
-    "cut": "Odstrani",
-    "cutLine": "Z manj kartami se dobre prej vrnejo.",
-    "copy": "Kopiraj",
-    "copyLine": "Dobiš še eno enako karto."
-  },
-  "rest": {
-    "title": "Miren kotiček",
-    "heal": "Počij si",
-    "healText": "Življenje +{{n}}. Imaš {{hp}} od {{most}}.",
-    "polish": "Zbrusi karto",
-    "polishText": "Ena karta postane za vedno močnejša.",
-    "bank": "Zagrni žerjavico",
-    "bankText": "Življenje +{{n}}, naslednji boj pa začneš z dvema belima plamenoma."
-  },
-  "shop": {
-    "title": "Prodajalec sveč",
-    "line": "Tapni karto, da jo prebereš.",
-    "buy": "Kupi za {{n}}",
-    "cut": "Odstrani karto",
-    "cutText": "Vzemi eno karto iz svojega kompleta.",
-    "leave": "Pojdi naprej"
-  },
-  "event": {
-    "well": {
-      "name": "Vodnjak",
-      "line": "Globoko spodaj se nekaj leskeče.",
-      "0": "Splezaj dol",
-      "0Text": "Izgubiš 9 točk življenja. Izberi enega od treh talismanov.",
-      "1": "Napij se",
-      "1Text": "Življenje +14.",
-      "2": "Pojdi mimo",
-      "2Text": "Nič se ne zgodi."
-    },
-    "statue": {
-      "name": "Slepi kip",
-      "line": "Njegove dlani so odprte.",
-      "0": "Položi mu karto v dlani",
-      "0Text": "Odstrani eno karto iz svojega kompleta.",
-      "1": "Vzemi kovance ob njegovih nogah",
-      "1Text": "Dobiš 30 kovancev."
-    },
-    "forge": {
-      "name": "Hladna kovačija",
-      "line": "En ogelj še žari.",
-      "0": "Delaj skrbno",
-      "0Text": "Izberi eno karto za brušenje.",
-      "1": "Razpihaj ogenj",
-      "1Text": "Izgubiš 8 točk življenja. Zbrusita se dve naključni karti."
-    },
-    "peddler": {
-      "name": "Krošnjar",
-      "line": "S krošnje visijo maske.",
-      "0": "Daj leto življenja",
-      "0Text": "Tvoje polno življenje se zmanjša za 6. Izberi eno od treh redkih kart.",
-      "1": "Malo ponesi krošnjo",
-      "1Text": "Dobiš 25 kovancev."
-    },
-    "travellers": {
-      "name": "Popotniki ob ognju",
-      "line": "Naredijo ti prostor.",
-      "0": "Jej z njimi",
-      "0Text": "Tvoje polno življenje se poveča za 6.",
-      "1": "Prosi za zdravilo",
-      "1Text": "Dobiš 2 steklenički."
-    },
-    "mirror": {
-      "name": "Razbito ogledalo",
-      "line": "Tvoja svetilka te gleda.",
-      "0": "Dvigni karto",
-      "0Text": "Kopiraj eno karto iz svojega kompleta.",
-      "1": "Poglej se v oči",
-      "1Text": "Življenje +8."
-    }
-  },
-  "twist": {
-    "title": "Kakšen naj bo vzpon?",
-    "line": "Izberi eno. Velja ves vzpon.",
-    "gift": {
-      "name": "Darilo",
-      "text": "Začneš s talismanom."
-    },
-    "small": {
-      "name": "Majhna svetilka",
-      "text": "Vanjo gredo trije plameni, trije združeni pa gorijo kot štirje."
-    },
-    "great": {
-      "name": "Velika svetilka",
-      "text": "Vanjo gre pet plamenov, začne pa z dvema belima."
-    },
-    "shaded": {
-      "name": "Saje",
-      "text": "Vsak boj se začne s senčnim plamenom. Sovražniki imajo desetino manj življenja."
-    },
-    "thin": {
-      "name": "Tanko življenje",
-      "text": "Imaš največ 42 točk življenja, po vsakem boju pa se ti jih vrne 8."
-    },
-    "bright": {
-      "name": "Svetla noč",
-      "text": "Rdeča in modra vzplamtita za polovico močneje. Sovražniki udarijo za 2 močneje."
-    },
-    "mixed": {
-      "name": "Čudne karte",
-      "text": "Štiri od tvojih prvih kart so druge. Imaš največ 46 točk življenja."
-    },
-    "cold": {
-      "name": "Hladna ognjišča",
-      "text": "Počitka ni. Namesto njega čaka talisman."
-    }
-  },
-  "night": {
-    "0": "Prva noč",
-    "1": "Druga noč",
-    "2": "Tretja noč",
-    "3": "Četrta noč",
-    "0Text": "Najmilejši vzpon.",
-    "1Text": "Močnejši sovražniki. Senčni plameni od 6. nadstropja. Rezultat ×1,3",
-    "2Text": "Sovražniki začnejo z obrambo in udarjajo močneje. Rezultat ×1,65",
-    "3Text": "Tema se zgosti prej. Rezultat ×2"
-  },
-  "foe": {
-    "gnawer": "Glodač",
-    "shellback": "Oklepnik",
-    "ragwing": "Capokrilec",
-    "mirejaw": "Blatna Čeljust",
-    "briar": "Trnjevec",
-    "veil": "Tančica",
-    "antlered": "Rogati",
-    "coil": "Klobčič Verige",
-    "sleeper": "Glodač",
-    "youngjaw": "Blatna Čeljust",
-    "brood": "Mladič",
-    "pup": "Glodač",
-    "flit": "Capokrilec",
-    "nighteater": "Noč Požiralka",
-    "nightbrood": "Noč Mati",
-    "nightveil": "Noč Tančica"
-  },
-  "got": {
-    "polish": "Zbrušena karta: {{name}}",
-    "coins_one": "{{count}} kovanec",
-    "coins_two": "{{count}} kovanca",
-    "coins_few": "{{count}} kovanci",
-    "coins_other": "{{count}} kovancev",
-    "vial": "Najdena steklenička: {{name}}"
-  },
-  "over": {
-    "first": "Prva luč gori",
-    "firstLine": "A stolp sega veliko višje.",
-    "second": "Višje in svetleje",
-    "secondLine": "Zdaj pot navzgor izbiraš ti. Vsak vzpon se začne z novimi kartami.",
-    "third": "Pot že poznaš",
-    "thirdLine": "Čisto na vrhu čaka noč.",
-    "higher": "Pojdi višje",
-    "title": "Začetni zaslon",
-    "again": "Še en vzpon",
-    "won": "Velika luč gori",
-    "wonLine": "Zora se razliva po stolpu navzdol.",
-    "lost": "Svetilka ugasne",
-    "by": "Premaga te {{foe}}. Škoda: {{n}}, ubranjeno: {{held}}.",
-    "floors": "Osvojena nadstropja: {{n}}",
-    "light": "Največje vzplamtenje: {{n}}",
-    "top": "Vrh je dosežen",
-    "life": "Preostalo življenje: {{n}}",
-    "quick_one": "V {{count}} potezi",
-    "quick_two": "V {{count}} potezah",
-    "quick_few": "V {{count}} potezah",
-    "quick_other": "V {{count}} potezah",
-    "newBest": "Tvoj najboljši vzpon doslej!",
-    "toBest": "Točk do rekorda: {{n}}"
-  },
-  "day": {
-    "title": "Stolp dneva",
-    "once": "En poskus na dan",
-    "climb": "Današnji stolp",
-    "done": "Tvoj današnji rezultat: {{score}}",
-    "yesterday": "Prvo mesto včeraj: {{name}}, {{score}}"
-  },
-  "week": {
-    "title": "Ta teden",
-    "fresh": "V ponedeljek se začne znova",
-    "together_one": "Ta teden ste skupaj prešli {{count}} nadstropje.",
-    "together_two": "Ta teden ste skupaj prešli {{count}} nadstropji.",
-    "together_few": "Ta teden ste skupaj prešli {{count}} nadstropja.",
-    "together_other": "Ta teden ste skupaj prešli {{count}} nadstropij."
-  },
-  "records": {
-    "title": "Tvoji vzponi",
-    "best": "Rekord",
-    "runs": "Vzponi",
-    "wins": "Do vrha",
-    "more": "Ime in rezultati",
-    "nameless": "Ne prikazuj mojega imena na lestvicah",
-    "clear": "Izbriši moje rezultate",
-    "clearSure": "Pritisni znova, da izbrišeš vse"
-  },
-  "menu": {
-    "title": "Meni",
-    "sure": "Vprašaj pred koncem poteze, če lahko še igram karto",
-    "leave": "Na začetni zaslon",
-    "give": "Opusti ta vzpon",
-    "giveLine": "Vzpon se tukaj konča. Dosedanji rezultat ostane.",
-    "giveUp": "Opusti"
-  },
-  "help": {
-    "title": "Kako deluje",
-    "lantern": "Vsaka odigrana karta prižge plamen svoje barve. Ko gorijo vsa mesta, svetilka vzplamti: rdeča opeče vse sovražnike, modra te brani, zlata vleče karte in da olje. Daljši ko je niz ene barve, močnejši je."
-  }
+"name":"Glasswick",
+"tagline":"Povzpni se na stolp, ki je pogoltnil svetlobo.",
+"title":{
+"climb":"Vzpon",
+"go":"Nadaljuj vzpon",
+"where":"Nadstropje {{floor}} od {{all}} · življenje {{hp}}",
+"skip":"Take igre že poznam",
+"skipped":"To je kratki stolp. Celi stolp in še trije junaki čakajo na začetnem zaslonu."
+},
+"sound":"Zvok",
+"close":"Zapri",
+"back":"Nazaj",
+"end":"Končaj potezo",
+"endSure":"Za konec pritisni znova",
+"you":"Ti",
+"nameless":"Nekdo",
+"cut":"Strežnik ni dosegljiv. Poskušam znova.",
+"cannot":"Tega vzpona ni mogoče nadaljevati tako, kot je ostal, zato se konča tam, kjer je obstal.",
+"waiting":"Čakam na strežnik.",
+"lost_few":"{{count}} tukajšnje poteze so razveljavljene: igra se je nadaljevala drugje.",
+"lost_one":"{{count}} tukajšnja poteza je razveljavljena: igra se je nadaljevala drugje.",
+"lost_two":"{{count}} tukajšnji potezi sta razveljavljeni: igra se je nadaljevala drugje.",
+"lost_other":"{{count}} tukajšnjih potez je razveljavljenih: igra se je nadaljevala drugje.",
+"changed":"Stolp se je spremenil. Tvoj vzpon je končan. Točke: {{score}}.",
+"changedDay":"Stolp se je spremenil. Nanj se lahko znova povzpneš od začetka.",
+"elsewhere":{
+"title":"Igraš drugje",
+"line":"Ta vzpon je odprt na drugem zaslonu.",
+"here":"Igraj tukaj"
+},
+"rekindled":"Svetilka se znova vname. Vstaneš s polovico življenja.",
+"rekindledLast":"Prižgala se je še enkrat, zadnjič. Še en padec in vzpona je konec.",
+"floor":{
+"of":"{{n}}/{{all}}"
+},
+"color":{
+"r":"rdeč",
+"s":"moder",
+"a":"zlat",
+"p":"bel",
+"k":"senčen",
+"n":"ugasel"
+},
+"press":"Povleci jo navzgor ali jo pritisni še enkrat, da jo odigraš.",
+"lamp":{
+"r":"Rdeči plameni: udarijo vse sovražnike za {{n}}.",
+"rWhole":"Polno vzplamtenje jih oslabi: udarjajo za četrtino šibkeje.",
+"s":"Modri plameni: obramba {{n}}.",
+"sWhole":"Polno vzplamtenje udari tudi vse sovražnike za {{n}}.",
+"a":"Zlati plameni: karte +{{n}}.",
+"aWhole":"Polno vzplamtenje prinese tudi več olja."
+},
+"oil_few":"{{count}} kaplje olja",
+"oil_one":"{{count}} kaplja olja",
+"oil_two":"{{count}} kaplji olja",
+"oil_other":"{{count}} kapelj olja",
+"pot":"Olje",
+"pile":{
+"draw":"Karte za vlečenje",
+"spent":"Porabljene karte",
+"name":{
+"spent":"izmed porabljenih kart",
+"draw":"s kupa za vlečenje",
+"burnt":"iz pepela",
+"hand":"iz roke"
+}
+},
+"deck":{
+"title_few":"Tvoj komplet · {{count}} karte",
+"title_one":"Tvoj komplet · {{count}} karta",
+"title_two":"Tvoj komplet · {{count}} karti",
+"title_other":"Tvoj komplet · {{count}} kart",
+"see_few":"Poglej svoj komplet ({{count}} karte)",
+"see_one":"Poglej svoj komplet ({{count}} karta)",
+"see_two":"Poglej svoj komplet ({{count}} karti)",
+"see_other":"Poglej svoj komplet ({{count}} kart)",
+"line":"Tapni karto, da jo prebereš."
+},
+"hint":{
+"drag":"Povleci karto na zver.",
+"guard":"Udarila bo za {{n}}. Modre karte branijo.",
+"lantern":"Vsaka odigrana karta postane plamen. Ko je svetilka polna, vzplamti!",
+"charge":"Globoko vdihne. V naslednji potezi pride hud udarec.",
+"oil":"Karte stanejo olje. Ročka se vsako potezo znova napolni.",
+"end":"Ni več olja? Končaj potezo. Pridejo nove karte.",
+"join":"Enake barve druga ob drugi gorijo veliko močneje.",
+"two":"Karta za dve kaplji prižge dva plamena.",
+"gold":"Prišla je zlata karta. Zlata prinese več kart ali olja.",
+"white":"Bel plamen prevzame barvo sosednjega.",
+"shade":"Senčni plamen ne naredi nič in loči barve.",
+"half":"Pogoltnila je tvoje plamene! Prihaja njen najhujši udarec.",
+"thorns":"Trni: vsak udarec s karto boli tudi tebe.",
+"dimmed":"Zatemnitev: tvoji udarci so za četrtino šibkejši.",
+"foeguard":"Modri ščit prvi prestreže udarce.",
+"might":"Zbira moč. Vsak njen udarec bo močnejši.",
+"wound":"Ranjenega sovražnika vsak udarec bolj boli.",
+"vial":"Tapni stekleničko, da jo uporabiš. Ne stane olja.",
+"dark":"Tema se gosti. Sovražniki so vsako potezo močnejši.",
+"moths":"Ob koncu poteze pusti plamene goreti: vsak pošlje vse vešče gristi. Vzplamtenje sežge pol vešč.",
+"tolls":"Čez toliko potez se oglasi zvon. Vsako vzplamtenje ga približa.",
+"glass":"Steklo drži za obrambo in ostane. Če ga razbiješ, zadaš silen udarec.",
+"burden":"Breme samo zaseda mesto. V trgovini ga lahko odstraniš.",
+"ask":"Izberi karto.",
+"spark":"Končaj ta boj z vzplamtenjem in ogelj je tvoj. Trije odprejo pot v noč.",
+"foedim":"Zatemnjen je: nekaj časa udarja za četrtino šibkeje."
+},
+"sign":{
+"guard":"Obramba prva prestreže udarce. Tvoja izgine, ko se začne tvoja naslednja poteza.",
+"oil":"Z oljem plačuješ karte. Ročka se vsako potezo znova napolni; kar ostane, propade.",
+"might":"Moč se prišteje k vsakemu udarcu.",
+"wound":"Rana se prišteje k vsakemu udarcu, ki ga dobi ta sovražnik. Vsako potezo se tretjina zaceli.",
+"dim":"Zatemnitev: toliko potez so udarci za četrtino šibkejši.",
+"thorns":"Trni: vsak udarec s karto te toliko rani.",
+"sun":"Vsako vzplamtenje za toliko opeče tudi vse sovražnike.",
+"halo":"Vsako vzplamtenje da tudi toliko obrambe.",
+"eye":"Vsako potezo povlečeš toliko kart več.",
+"white":"Bel plamen prevzame barvo plamena ob sebi.",
+"shade":"Senčni plamen zasede mesto in loči barve.",
+"charge":"Globok vdih: v naslednji potezi pride zelo hud udarec.",
+"surge":"Moč samo za to potezo: rdeče karte in rdeče vzplamtenje udarijo močneje.",
+"firm":"Tvoje obrambne karte branijo za toliko več.",
+"frail":"Krhkost: tvoje karte branijo za četrtino manj.",
+"lamp":"Toliko več olja vsako potezo.",
+"moths":"Vešče. Ko se tvoja poteza konča, vsak goreč plamen pošlje vsako veščo enkrat ugrizniti. Vzplamtenje jih pol sežge, rdeča pa zato udari močneje.",
+"glass":"Steklo. Drži za obrambo in ostane med potezami. Kolikor ga sovražnik razbije, toliko ga poreže.",
+"tolls":"Zvonovi in poteze, dokler se ne oglasijo. Vsako vzplamtenje jih približa za eno. Dva ali več hkrati omami vse sovražnike.",
+"smoulder":"Tlenje: na začetku svoje poteze izgubi toliko življenja, nato je za eno šibkejše.",
+"asleep":"Spi, dokler ga nič ne zadene.",
+"always":"Kaj tvoje karte počnejo do konca tega boja.",
+"count":"Ko odigraš še toliko kart, nekaj naredi."
+},
+"plan":{
+"is":"Kaj bo naredil",
+"hit":"Udaril bo za {{n}}.",
+"hits":"Udaril bo za {{n}}, {{times}}-krat.",
+"guard":"Branil se bo.",
+"might":"Zbral bo moč.",
+"dim":"Zatemnil te bo.",
+"thorns":"Pognal bo trne.",
+"shade":"V tvojo svetilko bo dal senčni plamen.",
+"charge":"Globoko vdihne: nato pride zelo hud udarec.",
+"call":"Poklical bo svoje mladiče.",
+"guardall":"Branil bo vse sovražnike: {{n}}.",
+"mightall":"Vsi sovražniki bodo dobili moč {{n}}.",
+"heal":"Pozdravil se bo za {{n}}.",
+"healall":"Vsi sovražniki se bodo pozdravili za {{n}}.",
+"foul_few":"{{count}} tvoje plamene bo spremenil v senco.",
+"foul_one":"{{count}} tvoj plamen bo spremenil v senco.",
+"foul_two":"{{count}} tvoja plamena bo spremenil v senco.",
+"foul_other":"{{count}} tvojih plamenov bo spremenil v senco.",
+"snuff_few":"Ugasnil bo tvoje zadnje {{count}} plamene.",
+"snuff_one":"Ugasnil bo tvoj zadnji plamen.",
+"snuff_two":"Ugasnil bo tvoja zadnja {{count}} plamena.",
+"snuff_other":"Ugasnil bo tvojih zadnjih {{count}} plamenov.",
+"snuffAll":"Ugasnil bo vso tvojo svetilko.",
+"give_few":"Med tvoje karte bo dal: {{count}} × {{name}}.",
+"give_one":"Med tvoje karte bo dal: {{name}}.",
+"give_two":"Med tvoje karte bo dal: {{count}} × {{name}}.",
+"give_other":"Med tvoje karte bo dal: {{count}} × {{name}}.",
+"steal":"Ukradel bo kovance, največ {{n}}.",
+"frail":"Povzročil ti bo krhkost: tvoje karte branijo za četrtino manj.",
+"chain_few":"V naslednji potezi povlečeš {{count}} karte manj.",
+"chain_one":"V naslednji potezi povlečeš {{count}} karto manj.",
+"chain_two":"V naslednji potezi povlečeš {{count}} karti manj.",
+"chain_other":"V naslednji potezi povlečeš {{count}} kart manj.",
+"cleanse":"Otresel se bo ran.",
+"flee":"Pobegnil bo.",
+"die":"Razpadel bo.",
+"sleep":"Spi, dokler ga nič ne zadene.",
+"guardBy":"Branil se bo: {{n}}.",
+"mightBy":"Zbral bo moč: {{n}}.",
+"dimBy":"Zatemnil te bo: {{n}}.",
+"thornsBy":"Pognal bo trne: {{n}}.",
+"chargeBy":"Globoko vdihne: nato udari za {{n}}."
+},
+"do":{
+"hit":"Udari za {{n}}.",
+"hitTimes":"Udari za {{n}}, {{times}}-krat.",
+"hitAll":"Udari vse sovražnike za {{n}}.",
+"hitAllTimes":"Udari vse sovražnike za {{n}}, {{times}}-krat.",
+"again":"Če je svetilka v tej potezi vzplamtela, udari še za {{n}}.",
+"hitwounds":"Udari za {{n}} in še {{a}} za vsako točko rane.",
+"hitlights":"Udari za {{n}} in še {{a}} za vsak {{color}} plamen.",
+"guard":"Obramba {{n}}.",
+"guardlights":"Obramba {{n}} in še {{a}} za vsak {{color}} plamen.",
+"snuff":"Ugasni zadnji plamen.",
+"white":"Zadnji goreči plamen postane bel in prevzame barvo sosednjega.",
+"cleanse":"Senčni plameni postanejo modri.",
+"now":"Svetilka takoj vzplamti.",
+"draw_few":"Povleci {{count}} karte.",
+"draw_one":"Povleci {{count}} karto.",
+"draw_two":"Povleci {{count}} karti.",
+"draw_other":"Povleci {{count}} kart.",
+"oil":"Olje +{{n}}.",
+"might":"Moč +{{n}}.",
+"heal":"Življenje +{{n}}.",
+"wound":"Rana {{n}}.",
+"woundAll":"Rana {{n}} vsem sovražnikom.",
+"dim":"Zatemnitev {{count}}.",
+"dimAll":"Zatemnitev {{count}} vsem sovražnikom.",
+"add":"Prižgi še en {{color}} plamen.",
+"copy":"Prižgi še en plamen, enak zadnjemu.",
+"fill":"Napolni svetilko z zlatimi plameni.",
+"mightAlways":"Do konca boja moč +{{n}}.",
+"sunAlways":"Do konca boja vsako vzplamtenje udari tudi vse sovražnike za {{n}}.",
+"haloAlways":"Do konca boja vsako vzplamtenje da tudi obrambo {{n}}.",
+"eyeAlways_few":"Do konca boja vsako potezo povleci {{count}} karte več.",
+"eyeAlways_one":"Do konca boja vsako potezo povleci {{count}} karto več.",
+"eyeAlways_two":"Do konca boja vsako potezo povleci {{count}} karti več.",
+"eyeAlways_other":"Do konca boja vsako potezo povleci {{count}} kart več.",
+"hitAny":"Udari naključnega sovražnika za {{n}}.",
+"hitAnyTimes":"Udari naključne sovražnike za {{n}}, {{times}}-krat.",
+"hitLow":"Udari najšibkejšega sovražnika za {{n}}.",
+"hitLowTimes":"Udari najšibkejšega sovražnika za {{n}}, {{times}}-krat.",
+"lose":"Življenje −{{n}}.",
+"mightLess":"Moč −{{n}}.",
+"thorns":"Trni +{{n}}.",
+"surge":"Moč +{{n}} v tej potezi.",
+"firm":"Do konca boja tvoje obrambne karte branijo za {{n}} več.",
+"woundLow":"Rana {{n}} najšibkejšemu sovražniku.",
+"woundAny":"Rana {{n}} naključnemu sovražniku.",
+"dimLow":"Zatemnitev {{n}} najšibkejšemu sovražniku.",
+"dimAny":"Zatemnitev {{n}} naključnemu sovražniku.",
+"smoulder":"Tlenje {{n}}.",
+"smoulderAll":"Tlenje {{n}} vsem sovražnikom.",
+"smoulderAny":"Tlenje {{n}} naključnemu sovražniku.",
+"smoulderLow":"Tlenje {{n}} najšibkejšemu sovražniku.",
+"sap":"Vzemi mu moč: {{n}}.",
+"sapAll":"Vzemi vsem sovražnikom moč: {{n}}.",
+"strip":"Zlomi njegovo obrambo.",
+"stripAll":"Zlomi obrambo vseh sovražnikov.",
+"addMany":"Prižgi še plamene: {{n}} × {{color}}.",
+"fillWith":"Vsako prosto mesto zavzame {{color}} plamen.",
+"snuffMany":"Ugasni zadnje plamene: {{n}}.",
+"snuffAll":"Ugasni vse plamene.",
+"tint":"Vsak {{from}} plamen postane {{color}}.",
+"tintAll":"Vsak plamen postane {{color}}.",
+"stay":"Naslednje vzplamtenje pusti zadnji plamen goreti.",
+"makeHand":"Daj v roko: {{n}} × {{card}}.",
+"makeDraw":"Zamešaj v kup za vlečenje: {{n}} × {{card}}.",
+"makeSpent":"Daj med porabljene karte: {{n}} × {{card}}.",
+"burn_few":"Sežgi {{count}} karte iz roke.",
+"burn_one":"Sežgi {{count}} karto iz roke.",
+"burn_two":"Sežgi {{count}} karti iz roke.",
+"burn_other":"Sežgi {{count}} kart iz roke.",
+"burnAll":"Sežgi vso roko.",
+"burnAny":"Sežgi naključno karto iz roke.",
+"burnColor":"Sežgi vse karte te barve iz roke: {{color}}.",
+"throw_few":"Odvrzi {{count}} karte iz roke.",
+"throw_one":"Odvrzi {{count}} karto iz roke.",
+"throw_two":"Odvrzi {{count}} karti iz roke.",
+"throw_other":"Odvrzi {{count}} kart iz roke.",
+"throwAll":"Odvrzi vso roko.",
+"throwAny":"Odvrzi naključno karto iz roke.",
+"throwColor":"Odvrzi vse karte te barve iz roke: {{color}}.",
+"pickHand":"Vzemi v roko karte {{pile}}: {{n}}.",
+"pickTop":"Položi na vrh kupa za vlečenje karte {{pile}}: {{n}}.",
+"pickCopy":"Kopiraj v roko karte {{pile}}: {{n}}.",
+"shape":"Zbrusi karto v roki za ta boj.",
+"shapeAll":"Zbrusi vso roko za ta boj.",
+"free_few":"Naslednje {{count}} karte v tej potezi ne stanejo nič.",
+"free_one":"Naslednja karta v tej potezi ne stane nič.",
+"free_two":"Naslednji {{count}} karti v tej potezi ne staneta nič.",
+"free_other":"Naslednjih {{count}} kart v tej potezi ne stane nič.",
+"freeColor_few":"Naslednje {{count}} karte v tej potezi (barva: {{color}}) ne stanejo nič.",
+"freeColor_one":"Naslednja karta v tej potezi (barva: {{color}}) ne stane nič.",
+"freeColor_two":"Naslednji {{count}} karti v tej potezi (barva: {{color}}) ne staneta nič.",
+"freeColor_other":"Naslednjih {{count}} kart v tej potezi (barva: {{color}}) ne stane nič.",
+"twice_few":"Naslednje {{count}} karte v tej potezi naredijo vse dvakrat.",
+"twice_one":"Naslednja karta v tej potezi naredi vse dvakrat.",
+"twice_two":"Naslednji {{count}} karti v tej potezi naredita vse dvakrat.",
+"twice_other":"Naslednjih {{count}} kart v tej potezi naredi vse dvakrat.",
+"lampAlways":"Do konca boja vsako potezo olje +{{n}}.",
+"roomAlways":"Do konca boja ima svetilka več mest: +{{n}}.",
+"endturn":"Tvoja poteza se konča.",
+"coins":"Kovanci +{{n}}.",
+"most":"Tvoje polno življenje se poveča za {{n}}.",
+"moth_few":"Prikliči {{count}} vešče.",
+"moth_one":"Prikliči {{count}} veščo.",
+"moth_two":"Prikliči {{count}} vešči.",
+"moth_other":"Prikliči {{count}} vešč.",
+"glass":"Steklo +{{n}}.",
+"shatter":"Razbij svoje steklo: udari za prav toliko.",
+"shatterTimes":"Razbij svoje steklo: udari za prav toliko, {{times}}-krat.",
+"shatterAll":"Razbij svoje steklo: udari vse sovražnike za prav toliko.",
+"shatterAllTimes":"Razbij svoje steklo: udari vse sovražnike za prav toliko, {{times}}-krat.",
+"ring":"Približaj vsak zvon za {{n}}.",
+"bite":"Vsaka vešča ugrizne.",
+"biteTimes":"Vsaka vešča ugrizne {{times}}-krat.",
+"oilLess":"Olje −{{n}}.",
+"firmLess":"Do konca boja tvoje obrambne karte branijo za {{n}} manj.",
+"drawSum":"Povleci karte: {{n}}.",
+"mothSum":"Priklicane vešče: {{n}}.",
+"coinsLess":"Kovanci −{{n}}.",
+"surgeThen":"Moč +{{n}} v tisti potezi.",
+"twiceThen_few":"Naslednje {{count}} karte v tisti potezi naredijo vse dvakrat.",
+"twiceThen_one":"Naslednja karta v tisti potezi naredi vse dvakrat.",
+"twiceThen_two":"Naslednji {{count}} karti v tisti potezi naredita vse dvakrat.",
+"twiceThen_other":"Naslednjih {{count}} kart v tisti potezi naredi vse dvakrat.",
+"freeThen_few":"Naslednje {{count}} karte v tisti potezi ne stanejo nič.",
+"freeThen_one":"Naslednja karta v tisti potezi ne stane nič.",
+"freeThen_two":"Naslednji {{count}} karti v tisti potezi ne staneta nič.",
+"freeThen_other":"Naslednjih {{count}} kart v tisti potezi ne stane nič."
+},
+"card":{
+"lights_few":"Ta karta prižge {{count}} plamene.",
+"lights_one":"Ta karta prižge {{count}} plamen.",
+"lights_two":"Ta karta prižge {{count}} plamena.",
+"lights_other":"Ta karta prižge {{count}} plamenov.",
+"once":"Enkrat na boj.",
+"slash":"Rez",
+"ward":"Zaščita",
+"notch":"Zareza",
+"breath":"Dih",
+"sweep":"Zamah",
+"flurry":"Ploha rezov",
+"heavyblow":"Težek udarec",
+"spark":"Iskra",
+"longflame":"Dolgi plamen",
+"afterglow":"Zadnji sij",
+"reddawn":"Rdeča zarja",
+"backdraft":"Povratni žar",
+"reopen":"Stara rana",
+"kindle":"Podžig",
+"emberrain":"Dež žerjavice",
+"fallingstar":"Utrinek",
+"quickguard":"Hitra zaščita",
+"irondoor":"Železna vrata",
+"mist":"Hladna megla",
+"deepwell":"Globok zdenec",
+"bluehour":"Modra ura",
+"pinchout":"Utrni stenj",
+"shadowfeast":"Izpij temo",
+"rime":"Ivje",
+"moonwater":"Mesečeva voda",
+"hightide":"Plima",
+"oildrop":"Zadnja kaplja",
+"bleach":"Beljenje",
+"mark":"Znamenje",
+"whiteflame":"Beli plamen",
+"echo":"Odmev",
+"wardrum":"Bojni boben",
+"clearsight":"Bister pogled",
+"halo":"Svetniški sij",
+"sunfire":"Sončni ogenj",
+"highnoon":"Točno opoldne",
+"lowcut":"Nizek rez",
+"sidestep":"Korak vstran",
+"rake":"Razgrebi oglje",
+"firstblow":"Prvi udarec",
+"pry":"Vzvod",
+"hookhaul":"Kavelj in poteg",
+"stair":"Obramba stopnic",
+"nightwatch":"Nočna straža",
+"crosslight":"Križna luč",
+"trim":"Prireži stenj",
+"pilot":"Večni plamenček",
+"fuse":"Počasna vžigalna vrvica",
+"burngold":"Sežgi zlato",
+"countfires":"Preštej ognje",
+"finecracks":"Drobne razpoke",
+"pourout":"Izlij vse",
+"patchwork":"Krpanka",
+"lastword":"Zadnja beseda",
+"coldfront":"Hladna fronta",
+"rebuff":"Odboj",
+"stillwater":"Tiha voda",
+"thickcoat":"Debel plašč",
+"redthread":"Rdeča nit",
+"cooldown":"Ohladitev",
+"bellows":"Meh",
+"quickmatch":"Hitra vžigalica",
+"relay":"Podaj naprej",
+"setorder":"Uredi vrsto",
+"opening":"Otvoritev",
+"redtide":"Vse je rdeče",
+"turntide":"Obrni tok",
+"spreading":"Rastoča razpoka",
+"greatfire":"Veliki ogenj",
+"deepwinter":"Globoka zima",
+"unmoved":"Neomajnost",
+"wholeheart":"Celo srce",
+"wildfire":"Divji ogenj",
+"drinkfire":"Izpij ogenj",
+"oldscars":"Stare brazgotine",
+"openhand":"Odprta dlan",
+"goldneedles":"Zlate igle",
+"eveningstar":"Večernica",
+"fleeting":"Če je ne odigraš, zgori.",
+"keeps":"Ostane v roki.",
+"first":"Vedno v tvoji prvi roki.",
+"stuck":"Ni je mogoče odigrati.",
+"unlit":"Ne prižge plamena.",
+"x":"Porabi vse olje.",
+"burden":"Breme",
+"sparehand":"Prosta roka",
+"borrowedoil":"Olje na up",
+"roadsalt":"Cestna sol",
+"darkdeal":"Mračna kupčija",
+"darkstairs":"Dol v temo",
+"whitewash":"Beljenje zidu",
+"swapgoods":"Menjava blaga",
+"sharedsoup":"Skupna juha",
+"longrope":"Dolga vrv",
+"secondlook":"Še en pogled",
+"loosechange":"Drobiž",
+"snowball":"Snežna kepa",
+"tavernbrawl":"Gostilniški pretep",
+"travellight":"Lahka popotnica",
+"restawhile":"Kratek počitek",
+"passcup":"Sveže rezilo",
+"holdcards":"Zadrži vse",
+"ambush":"Izza vrat",
+"walkingsong":"Popotna pesem",
+"wintercoat":"Zimski plašč",
+"fullmoon":"Polna luna",
+"doitagain":"Vse dvakrat",
+"hush":"Tišina",
+"smokesignals":"Dimni signali",
+"biggerlamp":"Še ena polica",
+"oilspring":"Oljni izvir",
+"thickwalls":"Opeka na opeko",
+"throwall":"Vrzi vse",
+"oldfriends":"Iz pepela",
+"shakeoff":"Otresi se",
+"wholepurse":"Do zadnje kaplje",
+"laststand":"S hrbtom ob zidu",
+"sleepinggiant":"Zbudi velikana",
+"northernlights":"Severni sij",
+"emptyhands":"Prazne roke",
+"hedgemaze":"Trnova živa meja",
+"peatfire":"Šotni ogenj",
+"freshair":"Svež zrak",
+"ashes":"Pepel",
+"leadweight":"Svinčena teža",
+"deepsplinter":"Globoka trska",
+"wetwick":"Moker stenj",
+"coldwhisper":"Hladen šepet",
+"shakinghands":"Tresoče roke",
+"leakingcan":"Puščajoča ročka",
+"unpaidbill":"Neplačan račun",
+"baddream":"Hude sanje",
+"deadweight":"Razbit kip",
+"oldgrief":"Stara žalost",
+"shadowstain":"Senčni madež",
+"hunger":"Lakota",
+"creepingrot":"Plazeča gniloba",
+"soot":"Saje",
+"cobweb":"Pajčevina",
+"cinder":"Vroča žlindra",
+"matchhead":"Prižgana vžigalica",
+"dewdrop":"Kaplja rose",
+"goldleaf":"Zlati listič",
+"scald":"Oparina",
+"cloakfold":"Guba plašča",
+"opensleeve":"Odprt rokav",
+"cuphand":"Dlan v skodelico",
+"wingcut":"Rez s krilom",
+"ashsweep":"Pometi pepel",
+"coalpoke":"Dregni v oglje",
+"cinderpinch":"Ščepec žara",
+"doublewick":"Dvojni stenj",
+"shakelamp":"Stresi svetilko",
+"brightedge":"Svetlo rezilo",
+"lowburn":"Tihi plamen",
+"lampswing":"Zamah s svetilko",
+"downlining":"Puhasta podloga",
+"dustveil":"Tančica prahu",
+"wingwall":"Zid iz kril",
+"stillhands":"Mirne roke",
+"heavycloak":"Težek plašč",
+"shutters":"Naoknice",
+"eyedust":"Prah v oči",
+"sugarwater":"Sladka voda",
+"lure":"Majhna vaba",
+"porchlight":"Luč na verandi",
+"sortthrough":"Preberi karte",
+"oilput":"Olje na stran",
+"dampcloth":"Vlažna krpa",
+"unlitblade":"Temno rezilo",
+"pinchwick":"Stisnjen stenj",
+"gnawclean":"Oglodaj do čistega",
+"fanembers":"Razpihaj žar",
+"wingedflame":"Krilati plamen",
+"tallflame":"Visok plamen",
+"moltendrip":"Staljena kaplja",
+"beforeburst":"Preden poči",
+"singedhand":"Osmojena roka",
+"stirash":"Premešaj pepel",
+"singedwing":"Osmojeno krilo",
+"longburn":"Dolgo gorenje",
+"sparkrain":"Dež isker",
+"tippedoil":"Prevrnjeno olje",
+"nestwall":"Gnezdo v zidu",
+"cocoon":"Zapredek",
+"chokedust":"Dušeč prah",
+"nightlight":"Ura pred zoro",
+"bareroom":"Gola soba",
+"nightmilk":"Nočno mleko",
+"steadyhand":"Zanesljiva roka",
+"manywings":"Mnogo kril",
+"warmash":"Topel pepel",
+"mothcharm":"Urok za vešče",
+"goldpollen":"Zlati prah",
+"readbylight":"Branje ob svetilki",
+"sweetsmoke":"Sladek dim",
+"borrowoil":"Izposojeno olje",
+"foundagain":"Spet najdeno",
+"comeback":"Vračajo se",
+"twinpale":"Dva bleda plamena",
+"evenhand":"Enaka roka",
+"darkcall":"Klic v temo",
+"hoodlamp":"Zakrita svetilka",
+"wingstorm":"Vihar kril",
+"wholeblaze":"En velik žar",
+"ashgarden":"Pepelnati vrt",
+"burningwings":"Goreča krila",
+"longnight":"Najdaljša noč",
+"intofire":"Naravnost v ogenj",
+"mothmantle":"Plašč iz vešč",
+"longsleep":"Dolgi spanec",
+"moonfilm":"Mrena na luni",
+"healdust":"Zdravilni prah",
+"mothqueen":"Kraljica vešč",
+"widerlamp":"Širša svetilka",
+"wingbeat":"Zamah kril",
+"twinshadow":"Dvojna senca",
+"steadyoil":"Stalno olje",
+"wholebite":"Luči ugasnejo",
+"keptflame":"Varovani plamen",
+"moonrise":"Lunin vzhod",
+"swing":"Zamah s kijem",
+"brace":"Upri se",
+"handbell":"Ročni zvonček",
+"tug":"Potegni za vrv",
+"deepbell":"Globoki zvon",
+"crackedbell":"Razklani zvon",
+"sheepbells":"Ovčji zvonci",
+"widearc":"Širok lok",
+"ironhead":"Železna glava",
+"backswing":"Povratni zamah",
+"clapper":"Zrahljan kembelj",
+"slowstep":"Počasen korak",
+"waitingblow":"Čakajoči udarec",
+"shoulderin":"Z ramo naprej",
+"muffledbell":"Pridušen zvon",
+"bronzewall":"Bronast zid",
+"widestance":"Pod jarmom",
+"waxrag":"Vosek in krpa",
+"leanin":"Nasloni se vanj",
+"lowhum":"Nizko brnenje",
+"doorsill":"Prag",
+"tinbell":"Pločevinasti zvonček",
+"windchime":"Vetrni zvončki",
+"handoverhand":"Roka za roko",
+"cuppedear":"Napni uho",
+"chalkmark":"Znak s kredo",
+"thinbell":"Tanki zvon",
+"barerope":"Gola vrv",
+"struckbronze":"Udarjeni bron",
+"towerbell":"Stolpni zvon",
+"twinbells":"Zvonova dvojčka",
+"secondblow":"Dokler se opotekajo",
+"nailhail":"Toča žebljev",
+"rustbell":"Rjasti zvon",
+"ropeburn":"Odrgnina od vrvi",
+"pound":"Kar tolci",
+"splinterbell":"Leteče trske",
+"heldhammer":"Še težje",
+"breakframe":"Razbij okvir",
+"coldiron":"Kaljeno železo",
+"eveningbell":"Večerni zvon",
+"countstrokes":"Štej udarce",
+"underbell":"Skrij se v zvon",
+"bellskirt":"Bodičasti rob",
+"ringingears":"Zvonjenje v ušesih",
+"towerwalls":"Debeli zidovi",
+"wetrope":"Mokra vrv",
+"twohands":"Z obema rokama",
+"wearythem":"Utrudi jih",
+"oldknees":"Stara kolena",
+"pullrope":"Obesi se na vrv",
+"bellwatch":"Bdenje ob zvonu",
+"samehour":"Dvakrat je bilo",
+"slowoil":"Oljni zvon",
+"middaybell":"Opoldanski zvon",
+"errand":"Zvonarjeva miš",
+"polishbronze":"Zloščeni bron",
+"lightyoke":"Odloži jarem",
+"moonbell":"Lunin zvon",
+"plumbweight":"Mrtva teža",
+"greatbell":"Véliki zvon",
+"thirteenth":"Zadnji udarec",
+"secondpeal":"Zobje zvona",
+"longpeal":"Dolgo zvonjenje",
+"fullswing":"Poln zamah",
+"swayingyoke":"Zibajoči jarem",
+"fallenbell":"Spusti zvon",
+"bareyoke":"Prazen tram",
+"nightbell":"Nočni zvon",
+"unhurried":"Brez naglice",
+"outsideknock":"Trkanje od zunaj",
+"lullaby":"Počasna uspavanka",
+"stoppedhour":"Ustavljena ura",
+"alltogether":"Vsi naenkrat",
+"tirelesshand":"Neutrudna roka",
+"goldtongue":"Zlati kembelj",
+"castanew":"Ulij znova",
+"goldenhour":"Zlata ura",
+"pipejab":"Sunek s pihalnikom",
+"apron":"Usnjen predpasnik",
+"firstbreath":"Prvi dih",
+"glasstap":"Potrkaj na steklo",
+"knockloose":"Zrahljaj",
+"splinters":"Drobci",
+"glowingend":"Žareči konec",
+"barehands":"Gole roke",
+"swingpipe":"Zamah s pihalnikom",
+"cinderthrow":"Lopata žerjavice",
+"sparkspit":"Pljuskajoče iskre",
+"openstance":"Odprta drža",
+"setdown":"Težka zajemalka",
+"scorchmark":"Ožgani madež",
+"thinpane":"Tanka šipa",
+"gatherglass":"Zajemi steklo",
+"doublewall":"Dvojna stena",
+"startover":"Začni znova",
+"steamcloud":"Oblak pare",
+"lowstool":"Nizek stolček",
+"slowcooling":"Počasno hlajenje",
+"foldedcloth":"Zložena krpa",
+"deepbreath":"Dolg dih",
+"burntfinger":"Opečen prst",
+"feedfurnace":"Nahrani peč",
+"sweepup":"Pometi",
+"handfulsand":"Pest peska",
+"sparkseed":"Seme ognja",
+"quicktap":"Hiter potrk",
+"leanonglass":"Nasloni se na steklo",
+"secondgather":"Drugi zajem",
+"feverblow":"Vročični udarec",
+"openfurnace":"Odprta peč",
+"moltenpour":"Staljeni curek",
+"fancoals":"Razpihaj oglje",
+"fulltoburst":"Tik pred pokom",
+"jaggededge":"Nazobčan rob",
+"feverheat":"Vročica",
+"whitehot":"Belo razžarjeno",
+"brightshards":"Svetle črepinje",
+"sharprim":"Oster rob",
+"bigbubble":"Velik mehur",
+"annealed":"Hladilna peč",
+"safebehind":"Na varnem za steklom",
+"sealcrack":"Zapri razpoko",
+"shelfrow":"Polna polica",
+"quench":"Kaljenje",
+"bluntit":"Otopi krempelj",
+"steadyhands":"Trdne roke",
+"sitdown":"Presedi to",
+"meltagain":"Stali še enkrat",
+"fetchback":"Prinesi nazaj",
+"wincing":"Trzaj bolečine",
+"savebreath":"Varčuj z dihom",
+"eyeforit":"Dobro oko",
+"scrapbucket":"Vedro črepinj",
+"goldrim":"Zlati rob",
+"heatcrack":"Razpoka od vročine",
+"leftglow":"Zadnji sij",
+"clearcast":"Čisto steklo",
+"greatcrash":"Velik tresk",
+"lastheat":"Ostanek vročine",
+"livingfurnace":"Živa peč",
+"blowandbreak":"Pihni in razbij",
+"furnacemouth":"Gobec peči",
+"glassheart":"Stekleno srce",
+"overblown":"Preveč napihnjeno",
+"glasshouse":"Steklena hiša",
+"stainedlight":"Barvna luč",
+"manylayers":"Plast na plast",
+"sistershell":"Dvojna lupina",
+"glassscar":"Steklena brazgotina",
+"neverout":"Nikoli ne ugasne",
+"finework":"Drobno delo",
+"allbreath":"Ves tvoj dih",
+"widemouth":"Široko ustje",
+"ringingshards":"Zveneče črepinje",
+"prismlight":"Razcepljena luč"
+},
+"vial":{
+"drink":"Uporabi",
+"aim":"Tapni sovražnika.",
+"fire":{
+"name":"Ogenj v steklenici"
+},
+"stone":{
+"name":"Kamniti prah"
+},
+"oil":{
+"name":"Olje za svetilko"
+},
+"sight":{
+"name":"Bistro oko"
+},
+"mend":{
+"name":"Nova koža"
+},
+"white":{
+"name":"Beli špirit"
+},
+"auto":"Uporabi se sama, ko bi padec končal vzpon: vstaneš z {{n}} % življenja.",
+"pour":"Zlij proč",
+"full":"Za več stekleničk nimaš prostora.",
+"hail":{
+"name":"Toča v kozarcu"
+},
+"fog":{
+"name":"Gosta megla"
+},
+"briarsap":{
+"name":"Trnov sok"
+},
+"acid":{
+"name":"Kislina za jedkanje"
+},
+"slowfire":{
+"name":"Počasni ogenj"
+},
+"courage":{
+"name":"Rdeči pogum"
+},
+"rustwater":{
+"name":"Rjasta voda"
+},
+"bluewater":{
+"name":"Modra voda"
+},
+"redink":{
+"name":"Rdeče črnilo"
+},
+"springwater":{
+"name":"Izvirska voda"
+},
+"matchjar":{
+"name":"Kozarec vžigalic"
+},
+"quicklime":{
+"name":"Žgano apno"
+},
+"runnerwax":{
+"name":"Tekačev vosek"
+},
+"mothdust":{
+"name":"Prah vešč"
+},
+"bronzewater":{
+"name":"Bronasta voda"
+},
+"meltedglass":{
+"name":"Stopljeno steklo"
+},
+"breather":{
+"name":"Ukradeni dih"
+},
+"doubledram":{
+"name":"Dvojni požirek"
+},
+"irontonic":{
+"name":"Železni tonik"
+},
+"silverpolish":{
+"name":"Loščilo za srebro"
+},
+"mirrorwater":{
+"name":"Zrcalna voda"
+},
+"ashtea":{
+"name":"Pepelni čaj"
+},
+"liquidgold":{
+"name":"Tekoče zlato"
+},
+"midnightoil":{
+"name":"Polnočno olje"
+},
+"nectar":{
+"name":"Nočni nektar"
+},
+"echowater":{
+"name":"Voda odmeva"
+},
+"coolingsalt":{
+"name":"Sol za razpoke"
+},
+"lastember":{
+"name":"Zadnji ogelj"
+},
+"everoil":{
+"name":"Neskončno olje"
+},
+"starwater":{
+"name":"Zvezdna voda"
+},
+"sleepdraught":{
+"name":"Uspavalni napoj"
+},
+"giantmilk":{
+"name":"Velikanovo mleko"
+},
+"stormjar":{
+"name":"Vihar v kozarcu"
+},
+"redbargain":{
+"name":"Rdeča kupčija"
+},
+"sunjar":{
+"name":"Sonce v kozarcu"
+},
+"sunset":{
+"name":"Zahod v steklenici"
+},
+"none":"Prostor za stekleničko. Morda kakšno najdeš na poti."
+},
+"keeps":"Talismani",
+"keep":{
+"title":"Vzemi en talisman",
+"whetstone":{
+"name":"Brusni kamen"
+},
+"bluecloak":{
+"name":"Modri plašč"
+},
+"longwick":{
+"name":"Dolgi stenj"
+},
+"smalllantern":{
+"name":"Majhna svetilka"
+},
+"greatlantern":{
+"name":"Velika svetilka"
+},
+"ruby":{
+"name":"Rdeče steklo"
+},
+"sapphire":{
+"name":"Modro steklo"
+},
+"amber":{
+"name":"Zlato steklo"
+},
+"bread":{
+"name":"Temni kruh"
+},
+"needle":{
+"name":"Vroča igla"
+},
+"bell":{
+"name":"Počeni zvon"
+},
+"whitewax":{
+"name":"Beli vosek"
+},
+"oilcan":{
+"name":"Medeninasta oljenka",
+"text":"Ko prvič v boju vzplamtijo štirje združeni plameni: olje +1 in povleci 1 karto."
+},
+"poker":{
+"name":"Železni grebač",
+"text":"Ko odigraš rdečo karto in gorita dva združena plamena, udari naključnega sovražnika za 3."
+},
+"tongs":{
+"name":"Klešče za žerjavico",
+"text":"Ko vzplamtijo štirje ali več združenih plamenov, prižgi en bel plamen. Prevzame barvo sosednjega."
+},
+"frostkey":{
+"name":"Ledeni ključ",
+"text":"Prvi udarec v vsaki potezi, ki ga tvoja obramba v celoti zadrži, udari vse sovražnike za 6."
+},
+"cellardoor":{
+"name":"Kletna vrata",
+"text":"Na začetku poteze ti ostane do 10 obrambe."
+},
+"matchcase":{
+"name":"Etui za vžigalice",
+"text":"Vsako četrto vzplamtenje da olje +1 in 1 karto."
+},
+"smokering":{
+"name":"Dimni obroček",
+"text":"Drugo in vsako nadaljnje vzplamtenje v potezi udari vse sovražnike za 8."
+},
+"rustnail":{
+"name":"Zarjavel žebelj",
+"text":"Vsak boj se začne z rano 4 vsem sovražnikom."
+},
+"redawl":{
+"name":"Rdeče šilo",
+"text":"Ko v potezi prvič raniš sovražnika, povleci 1 karto."
+},
+"twocord":{
+"name":"Dvobarvna vrvica",
+"text":"Prva modra karta, ki jo v potezi odigraš po rdeči, da moč +3 za to potezo."
+},
+"none":"Pusti jih",
+"sandbag":{
+"name":"Vrečka peska"
+},
+"candleend":{
+"name":"Ostanki sveč"
+},
+"matchtin":{
+"name":"Pločevinka vžigalic"
+},
+"eyedropper":{
+"name":"Kapalka"
+},
+"gatelatch":{
+"name":"Zapah od vrat"
+},
+"burninglens":{
+"name":"Zažigalna leča"
+},
+"honeycomb":{
+"name":"Satovje"
+},
+"snailshell":{
+"name":"Polžja hišica"
+},
+"bluefeather":{
+"name":"Modro pero"
+},
+"saltpouch":{
+"name":"Mošnjiček soli"
+},
+"brassbutton":{
+"name":"Medeninast gumb"
+},
+"copperkettle":{
+"name":"Bakren kotliček"
+},
+"luckypenny":{
+"name":"Čist novčič"
+},
+"sootbrush":{
+"name":"Dimnikarska krtača"
+},
+"tinwhistle":{
+"name":"Pločevinasta piščal"
+},
+"oilskin":{
+"name":"Povoščena kapuca"
+},
+"fishhook":{
+"name":"Ribiški trnek"
+},
+"walkingstick":{
+"name":"Pohodna palica"
+},
+"teatin":{
+"name":"Pločevinka čaja"
+},
+"wickerbasket":{
+"name":"Pletena košara"
+},
+"rustedkey":{
+"name":"Rjast ključ"
+},
+"peddlertoken":{
+"name":"Krošnjarjev žeton"
+},
+"chamois":{
+"name":"Mehko usnje"
+},
+"bedwarmer":{
+"name":"Grelnik za posteljo"
+},
+"damprag":{
+"name":"Vlažna cunja"
+},
+"gildedcomb":{
+"name":"Pozlačen glavnik"
+},
+"coalscuttle":{
+"name":"Vedro za premog"
+},
+"glassstopper":{
+"name":"Brušen zamašek"
+},
+"paperbird":{
+"name":"Papirnata ptica"
+},
+"nightlight":{
+"name":"Nočna lučka"
+},
+"lowcandle":{
+"name":"Pojemajoča sveča"
+},
+"wornboots":{
+"name":"Ponošeni škornji"
+},
+"sewingpin":{
+"name":"Bucike"
+},
+"shieldstrap":{
+"name":"Jermen ščita"
+},
+"pepperpot":{
+"name":"Poprnica"
+},
+"hailstone":{
+"name":"Večna toča"
+},
+"sandtimer":{
+"name":"Peščena ura"
+},
+"quiltlining":{
+"name":"Prešita podloga"
+},
+"tuningfork":{
+"name":"Glasbene vilice"
+},
+"paintedeggs":{
+"name":"Pisani pirhi"
+},
+"bramblecrown":{
+"name":"Robidova krona"
+},
+"fogbottle":{
+"name":"Zarošena šipa"
+},
+"drumstick":{
+"name":"Bobnarska palica"
+},
+"embernail":{
+"name":"Žareč žebelj"
+},
+"herbpouch":{
+"name":"Šop zelišč"
+},
+"toppledcrown":{
+"name":"Prevrnjena krona"
+},
+"snuffbox":{
+"name":"Tobačnica"
+},
+"polishingrag":{
+"name":"Polirni kolut"
+},
+"pavingstone":{
+"name":"Tlakovec"
+},
+"keyring":{
+"name":"Obroč za ključe"
+},
+"rainhat":{
+"name":"Klobuk za dež"
+},
+"tornpage":{
+"name":"Iztrgana stran"
+},
+"waspjar":{
+"name":"Osje gnezdo"
+},
+"emberpot":{
+"name":"Lonec žerjavice"
+},
+"ragshears":{
+"name":"Škarje za cunje"
+},
+"carriedcoal":{
+"name":"Preneseni ogelj"
+},
+"glowingstub":{
+"name":"Tleči ogorek"
+},
+"echoshell":{
+"name":"Školjka odmeva"
+},
+"grindwheel":{
+"name":"Brusilni kolut"
+},
+"standingstone":{
+"name":"Pokončni kamen"
+},
+"chimney":{
+"name":"Visok dimnik"
+},
+"prism":{
+"name":"Prizma"
+},
+"ashurn":{
+"name":"Žara s pepelom"
+},
+"unbrokenmug":{
+"name":"Neokrušen vrček"
+},
+"hiddencandle":{
+"name":"Skrita sveča"
+},
+"runnermedal":{
+"name":"Tekačeva medalja"
+},
+"openedtrap":{
+"name":"Sprožena past"
+},
+"redflint":{
+"name":"Rdeči kremen"
+},
+"deepbowl":{
+"name":"Globoka skleda"
+},
+"goldbalance":{
+"name":"Zlata tehtnica"
+},
+"sunstone":{
+"name":"Sončni kamen"
+},
+"ramshorn":{
+"name":"Ovnov rog"
+},
+"coldiron":{
+"name":"Hladno železo"
+},
+"brokenmirror":{
+"name":"Razbito ogledalo"
+},
+"emptyframe":{
+"name":"Prazen okvir"
+},
+"heavysatchel":{
+"name":"Težka torba"
+},
+"fallencomet":{
+"name":"Padli komet"
+},
+"falsebottom":{
+"name":"Dvojno dno"
+},
+"clockhand":{
+"name":"Urni kazalec"
+},
+"fireflyjar":{
+"name":"Kozarec kresnic"
+},
+"bleachpowder":{
+"name":"Belilno sonce"
+},
+"millwheel":{
+"name":"Mlinsko kolo"
+},
+"strangemap":{
+"name":"Čuden zemljevid"
+},
+"threestrand":{
+"name":"Stenj iz treh niti"
+},
+"bankedstove":{
+"name":"Zagrnjena peč"
+},
+"weathercock":{
+"name":"Vetrni petelin"
+},
+"scarmap":{
+"name":"Pas z zarezami"
+},
+"candleclock":{
+"name":"Ura iz sveče"
+},
+"blackoil":{
+"name":"Črno olje"
+},
+"crackedglobe":{
+"name":"Počena bučka"
+},
+"hollowbook":{
+"name":"Izdolbena knjiga"
+},
+"stoneyoke":{
+"name":"Kamniti jarem"
+},
+"widebrazier":{
+"name":"Široka žerjavnica"
+},
+"keyholelamp":{
+"name":"Ključavnica z lučjo"
+},
+"frozenhearth":{
+"name":"Zamrznjeno ognjišče"
+},
+"sealedheart":{
+"name":"Zapečateno srce"
+},
+"judgescales":{
+"name":"Sodnikovo kladivce"
+},
+"thirstysword":{
+"name":"Žejni meč"
+},
+"raggedsack":{
+"name":"Raztrgana vreča"
+},
+"nailedcrate":{
+"name":"Zabit zaboj"
+},
+"razor":{
+"name":"Brivčeva britev"
+},
+"twinmold":{
+"name":"Dvojni kalup"
+},
+"dyevat":{
+"name":"Kad za barvo"
+},
+"bannedseal":{
+"name":"Izobčenčev pečat"
+},
+"bareflame":{
+"name":"Goli plamen"
+},
+"siegewall":{
+"name":"Stolpni ščit"
+},
+"whitelightning":{
+"name":"Zamrznjena strela"
+},
+"weepingcandle":{
+"name":"Jokajoča sveča"
+},
+"gravedust":{
+"name":"Prah z groba"
+},
+"twofacedmask":{
+"name":"Maska dveh obrazov"
+},
+"bottlebelt":{
+"name":"Pas za stekleničke"
+},
+"drinkinghorn":{
+"name":"Rog za pitje"
+},
+"tallystick":{
+"name":"Rovaš"
+},
+"letterstack":{
+"name":"Sveženj pisem"
+},
+"broom":{
+"name":"Brezova metla"
+},
+"loupe":{
+"name":"Zlatarska lupa"
+},
+"keymold":{
+"name":"Kalup za ključ"
+},
+"coinpress":{
+"name":"Stiskalnica za denar"
+},
+"windupsoldier":{
+"name":"Vojak na navijanje"
+},
+"foldingumbrella":{
+"name":"Zložljiv dežnik"
+},
+"rocketbox":{
+"name":"Škatla raket"
+},
+"oilcask":{
+"name":"Sod olja"
+},
+"parcel":{
+"name":"Zapozneli paket"
+},
+"featherbed":{
+"name":"Pernica"
+},
+"tweezers":{
+"name":"Srebrna pinceta"
+},
+"shadowcup":{
+"name":"Senčni kozarček"
+},
+"blackegg":{
+"name":"Črno jajce"
+},
+"whisperjar":{
+"name":"Šepetajoči kozarec"
+},
+"lastcoin":{
+"name":"Kraljev zadnji kovanec"
+},
+"waxdouble":{
+"name":"Voščeni dvojnik"
+},
+"gianttooth":{
+"name":"Velikanov zob"
+},
+"thornnest":{
+"name":"Trnovo gnezdo"
+},
+"mirrorshard":{
+"name":"Drobec ogledala"
+},
+"dreamingstone":{
+"name":"Sanjajoči kamen"
+},
+"stoppedwatch":{
+"name":"Ustavljena žepna ura"
+},
+"redeye":{
+"name":"Rdeče oko"
+},
+"tameshadow":{
+"name":"Krotka senca"
+},
+"unsentletter":{
+"name":"Neposlano pismo"
+},
+"thiefglove":{
+"name":"Tatova rokavica"
+},
+"frozentear":{
+"name":"Zamrznjena solza"
+},
+"drownedlantern":{
+"name":"Utopljena svetilka"
+},
+"gauzeshade":{
+"name":"Senčnik iz gaze"
+},
+"dustjar":{
+"name":"Kozarec prahu"
+},
+"feltring":{
+"name":"Klobučevinast obroč"
+},
+"papermoth":{
+"name":"Papirnata vešča"
+},
+"brasscomb":{
+"name":"Medeninast glavnik"
+},
+"lampglass":{
+"name":"Počeno steklo svetilke"
+},
+"silverpin":{
+"name":"Srebrna igla"
+},
+"coalscoop":{
+"name":"Lopatka za oglje"
+},
+"widecage":{
+"name":"Široka žična kletka"
+},
+"oldcloak":{
+"name":"Od moljev najeden plašč"
+},
+"yokebell":{
+"name":"Hrastov jarem"
+},
+"ropeglove":{
+"name":"Obrabljena rokavica"
+},
+"beeswax":{
+"name":"Gruda voska"
+},
+"ropeend":{
+"name":"Konec vrvi"
+},
+"bruisebell":{
+"name":"Udrt kravji zvonec"
+},
+"leadclapper":{
+"name":"Svinčeni kembelj"
+},
+"smallgong":{
+"name":"Majhen gong"
+},
+"deafcap":{
+"name":"Klobučevinasta kapa"
+},
+"patientpurse":{
+"name":"Potrpežljiva čutara olja"
+},
+"stormtongue":{
+"name":"Jezik viharja"
+},
+"oldpipe":{
+"name":"Stari pihalnik"
+},
+"scorchedglove":{
+"name":"Ožgana rokavica"
+},
+"glassbeads":{
+"name":"Niz jagod"
+},
+"bluemarble":{
+"name":"Modra frnikola"
+},
+"waterpail":{
+"name":"Vedro za vodo"
+},
+"windowlatch":{
+"name":"Okenski zapah"
+},
+"cinderpan":{
+"name":"Pepelnik peči"
+},
+"thickpane":{
+"name":"Debela šipa"
+},
+"goldhammer":{
+"name":"Zlato kladivce"
+},
+"furnacekey":{
+"name":"Ključ peči"
+}
+},
+"place":{
+"fight":"Boj",
+"elite":"Močan sovražnik",
+"event":"Nekaj čudnega",
+"shop":"Trgovina",
+"chest":"Zaklad",
+"rest":"Počivališče",
+"boss":"Noč"
+},
+"map":{
+"first":"Izberi svojo pot.",
+"next":"Kam zdaj?",
+"only":"Kar navzgor."
+},
+"cards":{
+"title":"Vzemi eno karto",
+"line":"Izberi eno od teh.",
+"bring":"Vzemi eno karto s sabo",
+"trade":"Namesto karte: {{card}}",
+"take":"Vzemi",
+"none":"Ne vzemi nobene",
+"have_few":"Imaš {{count}} karte za {{color}} plamen.",
+"have_one":"Imaš {{count}} karto za {{color}} plamen.",
+"have_two":"Imaš {{count}} karti za {{color}} plamen.",
+"have_other":"Imaš {{count}} kart za {{color}} plamen."
+},
+"choose":{
+"not":"Te karte ni mogoče izbrati.",
+"polish":"Zbrusi",
+"polishLine":"Zbrušena karta je za vedno močnejša.",
+"cut":"Odstrani",
+"cutLine":"Z manj kartami se dobre prej vrnejo.",
+"copy":"Kopiraj",
+"copyLine":"Dobiš še eno enako karto.",
+"change":"Zamenjaj",
+"changeLine":"Spremeni se v drugo, naključno karto.",
+"left_few":"Še {{count}}.",
+"left_one":"Še {{count}}.",
+"left_two":"Še {{count}}.",
+"left_other":"Še {{count}}."
+},
+"rest":{
+"title":"Miren kotiček",
+"heal":"Počij si",
+"healText":"Življenje +{{n}}. Imaš {{hp}} od {{most}}.",
+"polish":"Zbrusi karto",
+"polishText":"Ena karta postane za vedno močnejša.",
+"bank":"Zagrni žerjavico"
+},
+"shop":{
+"title":"Prodajalec sveč",
+"line":"Tapni karto, da jo prebereš.",
+"buy":"Kupi za {{n}}",
+"cut":"Odstrani karto",
+"cutText":"Vzemi eno karto iz svojega kompleta.",
+"leave":"Pojdi naprej"
+},
+"event":{
+"well":{
+"0":"Splezaj dol",
+"1":"Napij se",
+"2":"Pojdi mimo",
+"name":"Vodnjak",
+"line":"Globoko spodaj se nekaj leskeče."
+},
+"statue":{
+"0":"Položi mu karto v dlani",
+"1":"Vzemi kovance ob njegovih nogah",
+"name":"Slepi kip",
+"line":"Njegove dlani so odprte."
+},
+"forge":{
+"0":"Delaj skrbno",
+"1":"Razpihaj ogenj",
+"name":"Hladna kovačija",
+"line":"En ogelj še žari."
+},
+"peddler":{
+"0":"Daj leto življenja",
+"1":"Malo ponesi krošnjo",
+"name":"Krošnjar",
+"line":"S krošnje visijo maske."
+},
+"travellers":{
+"0":"Jej z njimi",
+"1":"Prosi za zdravilo",
+"name":"Popotniki ob ognju",
+"line":"Naredijo ti prostor."
+},
+"mirror":{
+"0":"Dvigni karto",
+"1":"Poglej se v oči",
+"name":"Razbito ogledalo",
+"line":"Tvoja svetilka te gleda."
+},
+"altar":{
+"0":"Sezi noter do rame",
+"1":"Vrzi noter svoje kovance",
+"2":"Pusti, naj gori",
+"name":"Potopljeni oltar",
+"line":"Pod črno vodo gori luč."
+},
+"stillpool":{
+"0":"Lovi z drobtino luči",
+"1":"Zagazi vanj s palico",
+"2":"Obidi ga",
+"name":"Mirni tolmun",
+"line":"Spodaj se obrača nekaj dolgega."
+},
+"ferryman":{
+"0":"Plačaj za suh sedež",
+"1":"Primi za veslo",
+"2":"Pomeri en par",
+"name":"Brodar",
+"line":"Njegov čoln je poln starih čevljev."
+},
+"candlemaker":{
+"0":"Poziraj za voščeno podobo",
+"1":"Daj ji karto, da jo zvije",
+"2":"Premešaj lonec namesto nje",
+"name":"Svečarka",
+"line":"Potrebuje stenj. Kakršen koli."
+},
+"sleepinggiant":{
+"0":"Izpuli majavi zob",
+"1":"Prebrskaj mu žepe",
+"2":"Pojdi po prstih naprej",
+"name":"Speči velikan",
+"line":"Njegovo koleno je bilo videti kot stopnica."
+},
+"wetlibrary":{
+"0":"Posuši eno dobro stran",
+"1":"Zabredi do oddaljenih polic",
+"2":"Zakuri z najbolj suhimi",
+"name":"Potopljena knjižnica",
+"line":"Knjige so se napile vode in odebelile."
+},
+"lostchild":{
+"0":"Pospremi ga domov",
+"1":"Daj mu malo svojega ognja",
+"2":"Odkimaj",
+"name":"Otrok na stopnicah",
+"line":"Nič ne reče, le roko iztegne."
+},
+"smalldoor":{
+"0":"Sedi in jej",
+"1":"Sprejmi, kar ti da",
+"name":"Majhna vrata",
+"line":"Za njimi miza, pogrnjena za dva."
+},
+"wetchest":{
+"0":"Razbij jo",
+"1":"Počasi jo odpiraj",
+"2":"Pusti jo",
+"name":"Nabrekla skrinja",
+"line":"Les se je sam zaprl."
+},
+"leechbarrel":{
+"0":"Pusti jim malo piti",
+"1":"Prevrni ga",
+"2":"Skotali ga po stopnicah",
+"name":"Sod",
+"line":"Brni in na dotik je topel."
+},
+"driftbottle":{
+"0":"Preberi ga",
+"1":"Obdrži steklenico",
+"2":"Napiši odgovor",
+"name":"Plavajoča steklenica",
+"line":"V njej je pismo, imena pa ni."
+},
+"sunkenbell":{
+"0":"Potopi se po svetilko v njem",
+"1":"Enkrat pozvoni",
+"2":"Poslušaj z brega",
+"name":"Potopljeni zvon",
+"line":"Ribe plavajo vanj in iz njega."
+},
+"mossbed":{
+"0":"Spi, dokler se ne zbudiš",
+"1":"Malo zapri oči",
+"2":"Poglej pod njo",
+"name":"Postelja iz mahu",
+"line":"Nekdo je tu dolgo spal."
+},
+"swingingcage":{
+"0":"Obrni ključ",
+"1":"Vzemi samo ključ",
+"2":"Podaj noter svojo vodo",
+"name":"Zibajoča se kletka",
+"line":"Ključ je v ključavnici. Nekaj sedi s hrbtom proti tebi."
+},
+"chainclerk":{
+"0":"Podpiši, kamor pokaže",
+"1":"Plačaj pristojbino",
+"2":"Iztrgaj stran",
+"name":"Pisar verig",
+"line":"Tvoje ime zapiše, še preden ga poveš."
+},
+"furnacemouth":{
+"0":"Vrzi noter karto",
+"1":"Sezi v žerjavico",
+"2":"Nahrani ga s talismanom",
+"name":"Gobec peči",
+"line":"Odpre se, ko prideš blizu."
+},
+"crowcourt":{
+"0":"Sedi na stol",
+"1":"Priznaj krivdo",
+"2":"Zavzemi se za drugega",
+"name":"Vranje sodišče",
+"line":"Dvanajst vran in en prazen stol."
+},
+"mutebell":{
+"0":"Posodi mu svoj glas",
+"1":"Udari ga s pestjo",
+"2":"Obesi nanj svoje breme",
+"3":"Naj ostane tih",
+"name":"Zvon brez kemblja",
+"line":"Rad bi, da ga kdo sliši."
+},
+"chainbridge":{
+"0":"Teci",
+"1":"Plazi se",
+"2":"Podri ga za sabo",
+"name":"Verižni most",
+"line":"Več je lukenj kot verige."
+},
+"coinhammer":{
+"0":"Položi roko zraven",
+"1":"Podenj položi karto",
+"2":"Naolji mu sklepe",
+"name":"Kovaško kladivo",
+"line":"Še vedno vtisne žig v vse, kar mu podložiš."
+},
+"deadletters":{
+"0":"Vzemi tistega",
+"1":"Preberi tujega",
+"2":"Ogrej si roke nad njimi",
+"name":"Zaboj mrtvih pisem",
+"line":"Eno ima tvojo pisavo."
+},
+"stocks":{
+"0":"Izpusti ga",
+"1":"Vprašaj, kam je skril",
+"2":"Vzemi mu škornje",
+"name":"Tat v kladi",
+"line":"Smehlja se z vsemi štirimi zobmi."
+},
+"loosestone":{
+"0":"Izvleci ga",
+"1":"Vzemi, kar dosežeš",
+"name":"Majavi kamen",
+"line":"Za njim že nekaj žveči."
+},
+"sootchoir":{
+"0":"Poj z njimi",
+"1":"Sedi in poslušaj",
+"2":"Upihni jim sveče",
+"name":"Zbor iz saj",
+"line":"Pojejo, ne da bi odprli usta."
+},
+"scales":{
+"0":"Položi nanjo talisman",
+"1":"Položi nanjo leto",
+"2":"Izravnaj jo z roko",
+"name":"Potrpežljiva tehtnica",
+"line":"Ena stran je prazna."
+},
+"humjar":{
+"0":"Vzemi ga s sabo",
+"1":"Razbij ga",
+"2":"Pokrij ga nazaj",
+"name":"Šepetajoči kozarec",
+"line":"Ve, kaj želiš slišati."
+},
+"oilstore":{
+"0":"Napolni vsako steklenico",
+"1":"Vtri ga v svojo palico",
+"2":"Pobriši in prodaj krpe",
+"name":"Skladišče olja",
+"line":"Z vsake police kaplja."
+},
+"starcrumb":{
+"0":"Pojej jo",
+"1":"Zavij jo in vzemi s sabo",
+"2":"Prespi ob njej",
+"name":"Drobtina zvezde",
+"line":"Prežgala je štiri nadstropja."
+},
+"moonbowl":{
+"0":"Izpij luno",
+"1":"Premešaj jo",
+"2":"Umij v njej svojo palico",
+"name":"Luna v skledi",
+"line":"Nad njo ni nobenega okna."
+},
+"stoppedclock":{
+"0":"Snemi jo s stene",
+"1":"Navij jo",
+"2":"Presedi to uro",
+"name":"Ustavljena ura",
+"line":"Oba kazalca kažeta nate."
+},
+"glassgarden":{
+"0":"Utrgaj jokajočo rožo",
+"1":"Počasi hodi med njimi",
+"2":"Zamahni s palico",
+"name":"Stekleni vrt",
+"line":"Nič se tu ni še nikoli upognilo."
+},
+"smallking":{
+"0":"Odpri mu dlan",
+"1":"Izmenjaj darila z njim",
+"2":"Prikloni se in pusti karto",
+"name":"Mali kralj",
+"line":"Krona mu je prevelika. Pest ima še vedno stisnjeno."
+},
+"thorncradle":{
+"0":"Vzemi gnezdo ven",
+"1":"Malo jo zibaj",
+"2":"Stresi kovance iz nje",
+"name":"Zibelka iz trnja",
+"line":"Ziba se, kadar nihče ne gleda."
+},
+"warmegg":{
+"0":"Vzemi manjše",
+"1":"Nasloni se nanj",
+"2":"Potrkaj",
+"name":"Toplo jajce",
+"line":"Visoko je kot ti in sanja."
+},
+"walleye":{
+"0":"Glej ga nazaj",
+"1":"Vprašaj, kaj vidi",
+"2":"Prekrij ga s šalom",
+"name":"Oko v zidu",
+"line":"Odkar si tu, še ni trenilo."
+},
+"whatitsees":{
+"0":"Tisti, ki je hitel",
+"1":"Tisti, ki se je ozrl",
+"2":"Tisti, ki je izpustil",
+"name":"Kar vidi",
+"line":"Trije ti, na treh stopniščih."
+},
+"followshadow":{
+"0":"Nahrani jo",
+"1":"Obrni se in se ji postavi",
+"2":"Pospeši korak",
+"name":"Senca, ki sledi",
+"line":"Ni tvoja. Tvoja je tukaj."
+},
+"lastlamplighter":{
+"0":"Umiri mu roko",
+"1":"Vzemi vžigalico",
+"2":"Prevzemi njegovo stražo",
+"name":"Zadnji prižigalec luči",
+"line":"Ena vžigalica je ostala in roke, ki se tresejo."
+},
+"statueyard":{
+"0":"Odnesi enega",
+"1":"Obriši prah z enega",
+"2":"Postavi se mednje",
+"name":"Dvorišče kipov",
+"line":"Najnovejši je videti presenečen."
+},
+"blindwindow":{
+"0":"Izdolbi košček",
+"1":"Počakaj, da se premakne prvo",
+"2":"Zagrni zaveso",
+"name":"Okno brez zunaj",
+"line":"Nekaj v njem te posnema z zamudo."
+},
+"washstone":{
+"0":"Izperi vse",
+"1":"Speri eno karto do tankega",
+"name":"Perilni kamen",
+"line":"Voda tu teče navzgor."
+},
+"collector":{
+"0":"Plačaj, kolikor reče",
+"1":"Prepiraj se za vsako vrstico",
+"2":"Ponudi raje kri",
+"name":"Izterjevalec",
+"line":"Ima tvoje ime in majhno vrečo."
+},
+"bonesetter":{
+"0":"Naj bo dobro narejeno",
+"1":"Naj vajenec vadi",
+"2":"Podrži jima svetilko",
+"name":"Naravnalec kosti",
+"line":"Miza je čista. Tla niso."
+},
+"oldsong":{
+"0":"Nauči se jo na novo",
+"1":"Brundaj zraven",
+"2":"Zapoj jo po svoje",
+"name":"Tisti, ki zna pesem",
+"line":"Druge kitice ne znaš več."
+},
+"twodoors":{
+"0":"Topla",
+"1":"Hladna",
+"2":"Nobena",
+"name":"Dvoja vrata",
+"line":"Ena so topla. Druga hladna."
+},
+"needleseller":{
+"0":"Zavojček igel",
+"1":"Nekaj proti bolečini",
+"2":"Vdeni ji jih",
+"3":"Pojdi naprej",
+"name":"Prodajalka igel",
+"line":"Vse njene igle kažejo v isto smer."
+},
+"sleepersdream":{
+"0":"Stopi vanje",
+"1":"Prestopi jih",
+"2":"Nežno zbudi spečega",
+"name":"Sanje spečega",
+"line":"Razlile so se po tleh."
+},
+"dreamshallow":{
+"0":"Pojdi globlje",
+"1":"Zbudi se",
+"name":"Do gležnjev",
+"line":"Kovanci so tu iz večera."
+},
+"dreamdeep":{
+"0":"Zadrži dih",
+"1":"Zbudi se",
+"name":"Čez glavo",
+"line":"Nekdo je to hranil zate."
+},
+"breathingstair":{
+"0":"Vzpenjaj se z dihom",
+"1":"Teci med vdihi",
+"2":"Potisni karto pod majavo stopnico",
+"name":"Dihajoče stopnišče",
+"line":"Pod tabo se dviga in spušča."
+}
+},
+"twist":{
+"title":"Kakšen naj bo vzpon?",
+"line":"Izberi eno. Velja ves vzpon.",
+"gift":{
+"name":"Darilo"
+},
+"small":{
+"name":"Majhna svetilka"
+},
+"great":{
+"name":"Velika svetilka"
+},
+"shaded":{
+"name":"Saje"
+},
+"thin":{
+"name":"Tanko življenje"
+},
+"bright":{
+"name":"Svetla noč"
+},
+"mixed":{
+"name":"Čudne karte"
+},
+"cold":{
+"name":"Hladna ognjišča"
+},
+"strangers":{
+"name":"Tujci"
+},
+"wide":{
+"name":"Široka izbira"
+},
+"bargain":{
+"name":"Kupčija"
+},
+"hurried":{
+"name":"V naglici"
+},
+"brittle":{
+"name":"Krhka noč"
+},
+"salve":{
+"name":"Počasno mazilo"
+},
+"sharp":{
+"name":"Nabrušeno"
+},
+"purse":{
+"name":"Polna mošnja"
+},
+"twotops":{
+"name":"Dva na vrhu"
+},
+"hotblood":{
+"name":"Vroča kri"
+},
+"cellar":{
+"name":"Klet stekleničk"
+},
+"market":{
+"name":"Sejemski dan"
+},
+"pack":{
+"name":"Težka culica"
+},
+"thrifty":{
+"name":"Varčen plamen"
+},
+"fullhands":{
+"name":"Polne roke"
+},
+"shutdoors":{
+"name":"Zaprta vrata"
+},
+"rednight":{
+"name":"Rdeča noč"
+},
+"bluenight":{
+"name":"Modra noč"
+},
+"narrow":{
+"name":"Ozka izbira"
+},
+"fellows":{
+"name":"Sopotniki"
+},
+"shortwick":{
+"name":"Kratek stenj"
+},
+"wings":{
+"name":"Krila"
+},
+"strongcompany":{
+"name":"Močna druščina"
+},
+"threes":{
+"name":"Po tri"
+},
+"hunt":{
+"name":"Lov na talismane"
+},
+"treasures":{
+"name":"Sami zakladi"
+},
+"drafted":{
+"name":"Ročno izbrano"
+},
+"heap":{
+"name":"Kup"
+},
+"eggshell":{
+"name":"Jajčna lupina"
+},
+"endless":{
+"name":"Brez vrha"
+}
+},
+"night":{
+"less":"Lažja noč",
+"more":"Težja noč",
+"pick":"Katera noč",
+"name":"Noč {{n}}",
+"gentle":"Najmilejši vzpon.",
+"all":"Velja tudi vse, kar prinesejo prejšnje noči.",
+"adds":{
+"hp":"Sovražniki imajo {{n}} % več življenja.",
+"elite":"Močni sovražniki imajo še {{n}} % več življenja.",
+"boss":"Bossi imajo še {{n}} % več življenja.",
+"hit":"Sovražniki udarjajo za {{n}} močneje.",
+"weary":"Po vsakem bossu se pozdraviš za četrtino manj.",
+"shade":"Od šestega nadstropja vsakega dela se boji začnejo s senčnim plamenom.",
+"poor":"Najdeš {{n}} % manj kovancev.",
+"hard1":"Sovražniki poznajo hujšo zvijačo.",
+"hard2":"Močni sovražniki poznajo hujšo zvijačo.",
+"hard3":"Bossi poznajo hujšo zvijačo.",
+"guard":"Sovražniki začnejo z obrambo {{n}}.",
+"deepens":"Tema se zgosti prej, število potez: {{n}}.",
+"wrath":"Ko sovražnik pade, drugi dobijo moč {{n}}.",
+"cold":"Počitek pozdravi {{n}} % življenja manj.",
+"gust":"Vsake {{n}} poteze veter upihne tvoj zadnji plamen.",
+"spill":"Rdeča in modra v svetilki gorita {{n}} % šibkeje.",
+"soot":"Ko v vzplamtenju gori senčni plamen, se vsak sovražnik pozdravi za {{n}}.",
+"damp":"V prvi potezi boja imaš manj olja: −{{n}}.",
+"gloom":"Proti bossu tvoja svetilka začne s senčnimi plameni: {{n}}."
+}
+},
+"foe":{
+"gnawer":"Glodač",
+"shellback":"Oklepnik",
+"ragwing":"Capokrilec",
+"mirejaw":"Blatna Čeljust",
+"briar":"Trnjevec",
+"veil":"Tančica",
+"antlered":"Rogati",
+"coil":"Klobčič Verige",
+"sleeper":"Glodač",
+"youngshell":"Oklepnik",
+"youngbox":"Železna skrinja",
+"youngstoker":"Hladni kurjač",
+"firemoth":"Rjasta vešča",
+"youngstag":"Rogati",
+"youngjaw":"Blatna Čeljust",
+"brood":"Mladič",
+"pup":"Glodač",
+"flit":"Capokrilec",
+"nighteater":"Noč Požiralka",
+"nightbrood":"Noč Mati",
+"nightveil":"Noč Tančica",
+"leechling":"Svetlobna pijavka",
+"snuffer":"Gasilec luči",
+"coldeel":"Hladna jegulja",
+"wickthief":"Tat stenjev",
+"siltcrab":"Blatna rakovica",
+"turnkey":"Ključar",
+"cagebird":"Ptič iz kletke",
+"chainhound":"Verižni pes",
+"rustmoth":"Rjasta vešča",
+"strongbox":"Železna skrinja",
+"tallier":"Računar",
+"hangsack":"Viseča vreča",
+"sackling":"Vrečica",
+"sootmonk":"Menih iz saj",
+"smokechild":"Dimni otrok",
+"stoker":"Hladni kurjač",
+"giltrat":"Pozlačena podgana",
+"warden":"Čuvaj kletk",
+"inmate":"Zaprti",
+"lefthand":"Leva roka",
+"righthand":"Desna roka",
+"chainloom":"Verižne statve",
+"greatcage":"Velika kletka",
+"houndmaster":"Gospodar psarne",
+"kennelhound":"Pes iz psarne",
+"coldfurnace":"Hladna peč",
+"frostmote":"Drobec ledu",
+"redstork":"Rdeča štorklja",
+"windkite":"Vetrni zmaj",
+"longeye":"Dolgo oko",
+"roofbeast":"Strešna zver",
+"emptyknight":"Prazni vitez",
+"glassboar":"Stekleni merjasec",
+"moonmoth":"Lunina vešča",
+"bellhusk":"Lupina zvona",
+"mourner":"Žalovalec",
+"fallenstar":"Padla zvezda",
+"elderowl":"Stara sova",
+"middleowl":"Zaspana sova",
+"youngowl":"Mlada sova",
+"starclock":"Zvezdna ura",
+"blindmoon":"Slepa luna",
+"duskkeeper":"Čuvaj mraka",
+"dawnkeeper":"Čuvaj zore",
+"glassqueen":"Steklena kraljica",
+"darklamp":"Temni prižigalec",
+"firstdark":"Prva tema",
+"nightling":"Nočni izrodek",
+"ferryman":"Utopljeni brodar"
+},
+"got":{
+"polish":"Zbrušena karta: {{name}}",
+"coins_few":"{{count}} kovanci",
+"coins_one":"{{count}} kovanec",
+"coins_two":"{{count}} kovanca",
+"coins_other":"{{count}} kovancev",
+"vial":"Najdena steklenička: {{name}}",
+"cut":"Komplet zapusti: {{name}}.",
+"losekeep":"Izgubljen talisman: {{name}}."
+},
+"over":{
+"first":"Prva luč gori",
+"firstLine":"A stolp sega veliko višje.",
+"second":"Višje in svetleje",
+"secondLine":"Zdaj pot navzgor izbiraš ti. In ena od tvojih kart gre s tabo.",
+"third":"Pot že poznaš",
+"thirdLine":"Čisto na vrhu čaka noč.",
+"higher":"Pojdi višje",
+"title":"Začetni zaslon",
+"again":"Še en vzpon",
+"won":"Velika luč gori",
+"wonLine":"Zora se razliva po stolpu navzdol.",
+"lost":"Svetilka ugasne",
+"lessonLost":"Pot navzgor je še odprta. Poskusi še enkrat.",
+"fourthLost":"Celi stolp čaka.",
+"by":"Premaga te {{foe}}. Škoda: {{n}}, ubranjeno: {{held}}.",
+"floors":"Osvojena nadstropja: {{n}}",
+"light":"Največje vzplamtenje: {{n}}",
+"top":"Vrh je dosežen",
+"life":"Preostalo življenje: {{n}}",
+"quick_few":"V {{count}} potezah",
+"quick_one":"V {{count}} potezi",
+"quick_two":"V {{count}} potezah",
+"quick_other":"V {{count}} potezah",
+"newBest":"Tvoj najboljši vzpon doslej!",
+"toBest":"Točk do rekorda: {{n}}",
+"sparks":"Oglji, prineseni gor: {{n}}",
+"deeds":"Nova dejanja",
+"end":{
+"wick":"Wick obesi staro svetilko na kavelj. Nocoj v vsaki ulici tam spodaj gori luč.",
+"mora":"Vešče vzletijo vse hkrati in prvič letijo proti jutru.",
+"tobin":"Tobin enkrat udari na veliki zvon. Daleč spodaj mu zvonovi odgovarjajo drug za drugim.",
+"isolde":"Isolde dahne na novo steklo luči in sonce posije skozenj v barvah."
+}
+},
+"day":{
+"title":"Stolp dneva",
+"once":"En poskus na dan",
+"of":"Začeto {{day}}",
+"climb":"Današnji stolp",
+"done":"Tvoj današnji rezultat: {{score}}",
+"yesterday":"Prvo mesto včeraj: {{name}}, {{score}}"
+},
+"week":{
+"none":"Ta teden še ni vzpona. Tvoj je lahko prvi.",
+"title":"Ta teden",
+"fresh":"V ponedeljek se začne znova",
+"together_few":"Ta teden ste skupaj prešli {{count}} nadstropja.",
+"together_one":"Ta teden ste skupaj prešli {{count}} nadstropje.",
+"together_two":"Ta teden ste skupaj prešli {{count}} nadstropji.",
+"together_other":"Ta teden ste skupaj prešli {{count}} nadstropij."
+},
+"records":{
+"title":"Tvoji vzponi",
+"best":"Rekord",
+"last":"Tvoji zadnji rezultati, tudi iz stolpa dneva.",
+"runs":"Vzponi",
+"wins":"Do vrha",
+"more":"Ime in rezultati",
+"nameless":"Ne prikazuj mojega imena na lestvicah",
+"clear":"Izbriši moje rezultate",
+"clearSure":"Pritisni znova, da izbrišeš vse, tudi vzpon, ki poteka"
+},
+"menu":{
+"title":"Meni",
+"music":"Glasba",
+"sure":"Vprašaj pred koncem poteze, če lahko še igram karto",
+"fast":"Vse gre hitreje",
+"leave":"Na začetni zaslon",
+"give":"Opusti ta vzpon",
+"giveLine":"Vzpon se tukaj konča. Dosedanji rezultat ostane.",
+"giveLesson":"Vzpon se tukaj konča. Nič ni izgubljeno.",
+"giveUp":"Opusti"
+},
+"help":{
+"title":"Kako deluje",
+"embers":"Komur rdeči plamen pusti {{n}} življenja ali manj, dogori.",
+"lantern":"Vsaka odigrana karta prižge plamen svoje barve. Ko gorijo vsa mesta, svetilka vzplamti: rdeča opeče vse sovražnike, modra te brani, zlata vleče karte in da olje. Daljši ko je niz ene barve, močnejši je, vse do petih."
+},
+"act":{
+"1":"Potopljena nadstropja",
+"2":"Viseče kletke",
+"3":"Odprta krona",
+"4":"V notranjosti noči",
+"floor":"{{name}} · nadstropje {{n}}",
+"n":"{{n}}. del"
+},
+"hero":{
+"wick":{
+"name":"Wick",
+"line":"Prižigalec luči. Plamene ene barve združi v eno veliko vzplamtenje."
+},
+"mora":{
+"name":"Mora",
+"line":"Varuhinja vešč. Majhni luči ne pusti ugasniti, njene vešče pa ob njej grizejo."
+},
+"tobin":{
+"name":"Tobin",
+"line":"Zvonar. Zvonove obesi zdaj, potem pa vsi padejo v istem trenutku."
+},
+"isolde":{
+"name":"Isolde",
+"line":"Steklopihačica. Njena steklena lupina ostane in poreže vsakogar, ki jo razbije. Včasih jo razbije prva sama."
+}
+},
+"say":{
+"plus":"{{n}} (+{{a}} za {{what}})",
+"per":"{{a}} za {{what}}",
+"if":"Če {{if}}: {{do}}",
+"ifAlso":"In še, če {{if}}: {{do}}",
+"repeated":"{{n}}-krat: {{do}}",
+"else":"Če ne: {{do}}",
+"when":"Samo če {{if}}.",
+"on":"{{on}}: {{do}}",
+"every":"{{on}}, vsakič po {{n}}-krat: {{do}}",
+"onceTurn":"{{on}}, enkrat na potezo: {{do}}",
+"always":"Do konca boja. {{do}}",
+"held":"Če je ob koncu poteze v tvoji roki: {{do}}",
+"next":"Naslednja poteza: {{do}}",
+"toll_few":"Čez {{count}} poteze se oglasi zvon: {{do}}",
+"toll_one":"Čez {{count}} potezo se oglasi zvon: {{do}}",
+"toll_two":"Čez {{count}} potezi se oglasi zvon: {{do}}",
+"toll_other":"Čez {{count}} potez se oglasi zvon: {{do}}",
+"all":"vse",
+"onceFight":"{{on}}, enkrat na boj: {{do}}",
+"uses_few":"{{on}}, samo {{count}}-krat: {{do}}",
+"uses_one":"{{on}}, samo {{count}}-krat: {{do}}",
+"uses_two":"{{on}}, samo {{count}}-krat: {{do}}",
+"uses_other":"{{on}}, samo {{count}}-krat: {{do}}",
+"onIf":"{{on}}, če {{if}}",
+"each":"Za {{what}}: {{do}}"
+},
+"count":{
+"r":"vsak rdeč plamen",
+"s":"vsak moder plamen",
+"a":"vsak zlat plamen",
+"p":"vsak bel plamen",
+"k":"vsak senčni plamen",
+"lit":"vsak goreč plamen",
+"room":"vsako prosto mesto v svetilki",
+"hand":"vsako karto v roki",
+"draw":"vsako karto v kupu za vlečenje",
+"spent":"vsako porabljeno karto",
+"burnt":"vsako sežgano karto",
+"x":"vsako porabljeno kapljo olja",
+"wound":"vsako točko njegove rane",
+"dim":"vsako potezo njegove zatemnitve",
+"smoulder":"vsako točko njegovega tlenja",
+"guard":"vsako točko obrambe",
+"might":"vsako točko moči",
+"oil":"vsako preostalo kapljo olja",
+"shone":"vsako vzplamtenje v tej potezi",
+"blazes":"vsako vzplamtenje v tem boju",
+"played":"vsako karto, odigrano pred njo v tej potezi",
+"red":"vsako rdečo karto, odigrano v tej potezi",
+"blue":"vsako modro karto, odigrano v tej potezi",
+"gold":"vsako zlato karto, odigrano v tej potezi",
+"foes":"vsakega stoječega sovražnika",
+"hurt":"vsako izgubo življenja v tem boju",
+"gone":"vsakih 10 manjkajočih točk življenja",
+"turn":"vsako potezo tega boja",
+"deck":"vsako karto v kompletu",
+"moths":"vsako veščo",
+"glass":"vsako točko stekla",
+"tolls":"vsak viseč zvon",
+"keeps":"vsak talisman"
+},
+"cond":{
+"joined":"so vsaj {{n}} plameni ene barve drug ob drugem",
+"last":"je zadnji plamen {{color}}",
+"will":"bo sovražnik zdaj udaril",
+"half":"imaš največ polovico življenja",
+"atleast":"{{what}}: {{n}} ali več",
+"below":"{{what}}: manj kot {{n}}",
+"none":"manjka {{what}}",
+"blazed":"je svetilka v tej potezi vzplamtela",
+"few":{
+"r":"je rdečih plamenov manj kot {{n}}",
+"s":"je modrih plamenov manj kot {{n}}",
+"a":"je zlatih plamenov manj kot {{n}}",
+"p":"je belih plamenov manj kot {{n}}",
+"k":"je senčnih plamenov manj kot {{n}}",
+"lit":"je plamenov manj kot {{n}}",
+"hand":"je v roki manj kart kot {{n}}",
+"draw":"je v kupu za vlečenje manj kart kot {{n}}",
+"spent":"je porabljenih kart manj kot {{n}}",
+"burnt":"je sežganih kart manj kot {{n}}",
+"wound":"je sovražnikova rana manjša od {{n}}",
+"dim":"je sovražnikova zatemnitev manjša od {{n}}",
+"smoulder":"je sovražnikovo tlenje manjše od {{n}}",
+"guard":"je tvoja obramba manjša od {{n}}",
+"might":"je tvoja moč manjša od {{n}}",
+"oil":"ti ostane manj olja kot {{n}}",
+"shone":"je bilo vzplamtenj v tej potezi manj kot {{n}}",
+"blazes":"je bilo vzplamtenj v tem boju manj kot {{n}}",
+"played":"je kart, odigranih pred njo v tej potezi, manj kot {{n}}",
+"red":"je v tej potezi odigranih rdečih kart manj kot {{n}}",
+"blue":"je v tej potezi odigranih modrih kart manj kot {{n}}",
+"gold":"je v tej potezi odigranih zlatih kart manj kot {{n}}",
+"foes":"stoji samo še en sovražnik",
+"hurt":"je bilo izgub življenja v tem boju manj kot {{n}}",
+"turn":"se {{n}}. poteza še ni začela",
+"deck":"je v kompletu manj kart kot {{n}}",
+"moths":"je vešč manj kot {{n}}",
+"glass":"imaš manj stekla kot {{n}}",
+"tolls":"je visečih zvonov manj kot {{n}}"
+},
+"no":{
+"r":"ne gori noben rdeč plamen",
+"s":"ne gori noben moder plamen",
+"a":"ne gori noben zlat plamen",
+"p":"ne gori noben bel plamen",
+"k":"ne gori noben senčni plamen",
+"lit":"ne gori noben plamen",
+"hand":"je tvoja roka prazna",
+"draw":"je kup za vlečenje prazen",
+"spent":"ni porabljenih kart",
+"burnt":"ni zgorela nobena karta",
+"wound":"sovražnik nima rane",
+"dim":"sovražnik ni zatemnjen",
+"smoulder":"sovražnik ne tli",
+"guard":"nimaš obrambe",
+"might":"nimaš moči",
+"oil":"nimaš več olja",
+"shone":"svetilka v tej potezi še ni vzplamtela",
+"blazes":"svetilka v tem boju še ni vzplamtela",
+"played":"je to prva karta v tej potezi",
+"red":"v tej potezi ni bila odigrana rdeča karta",
+"blue":"v tej potezi ni bila odigrana modra karta",
+"gold":"v tej potezi ni bila odigrana zlata karta",
+"foes":"ne stoji noben sovražnik",
+"hurt":"v tem boju ni bilo izgube življenja",
+"turn":"se boj še ni začel",
+"deck":"je tvoj komplet prazen",
+"moths":"nimaš vešč",
+"glass":"nimaš stekla",
+"tolls":"ne visi noben zvon"
+},
+"at":{
+"r":"je rdečih plamenov vsaj {{count}}",
+"s":"je modrih plamenov vsaj {{count}}",
+"a":"je zlatih plamenov vsaj {{count}}",
+"p":"je belih plamenov vsaj {{count}}",
+"k":"je senčnih plamenov vsaj {{count}}",
+"lit":"je plamenov vsaj {{count}}",
+"hand":"je kart v roki še vedno vsaj {{count}}",
+"draw":"je kart v kupu za vlečenje vsaj {{count}}",
+"spent":"je porabljenih kart vsaj {{count}}",
+"burnt":"je sežganih kart vsaj {{count}}",
+"wound":"je sovražnikova rana vsaj {{count}}",
+"dim":"je sovražnikova zatemnitev vsaj {{count}}",
+"smoulder":"je sovražnikovo tlenje vsaj {{count}}",
+"guard":"je tvoja obramba vsaj {{count}}",
+"might":"je tvoja moč vsaj {{count}}",
+"oil":"ti ostane olja vsaj {{count}}",
+"shone":"je bilo vzplamtenj v tej potezi vsaj {{count}}",
+"blazes":"je bilo vzplamtenj v tem boju vsaj {{count}}",
+"played":"je kart, odigranih pred njo v tej potezi, vsaj {{count}}",
+"red":"je v tej potezi odigranih rdečih kart vsaj {{count}}",
+"blue":"je v tej potezi odigranih modrih kart vsaj {{count}}",
+"gold":"je v tej potezi odigranih zlatih kart vsaj {{count}}",
+"foes":"je stoječih sovražnikov vsaj {{count}}",
+"hurt":"je bilo izgub življenja v tem boju vsaj {{count}}",
+"turn":"je {{count}}. poteza ali poznejša",
+"deck":"je kart v kompletu vsaj {{count}}",
+"moths":"je vešč vsaj {{count}}",
+"glass":"imaš stekla vsaj {{count}}",
+"tolls":"je visečih zvonov vsaj {{count}}"
+},
+"one":{
+"r":"gori rdeč plamen",
+"s":"gori moder plamen",
+"a":"gori zlat plamen",
+"p":"gori bel plamen",
+"k":"gori senčni plamen",
+"lit":"gori kakšen plamen",
+"hand":"imaš v roki še karto",
+"draw":"je v kupu za vlečenje karta",
+"spent":"imaš porabljeno karto",
+"burnt":"je zgorela kakšna karta",
+"wound":"ima sovražnik rano",
+"dim":"je sovražnik zatemnjen",
+"smoulder":"sovražnik tli",
+"guard":"imaš obrambo",
+"might":"imaš moč",
+"oil":"imaš še olje",
+"shone":"je svetilka v tej potezi vzplamtela",
+"blazes":"je svetilka v tem boju vzplamtela",
+"played":"je bila pred njo v tej potezi odigrana karta",
+"red":"je bila v tej potezi odigrana rdeča karta",
+"blue":"je bila v tej potezi odigrana modra karta",
+"gold":"je bila v tej potezi odigrana zlata karta",
+"foes":"stoji kakšen sovražnik",
+"hurt":"je bilo v tem boju kaj izgube življenja",
+"turn":"se je boj začel",
+"deck":"je v kompletu karta",
+"moths":"imaš veščo",
+"glass":"imaš steklo",
+"tolls":"visi zvon"
+}
+},
+"on":{
+"fight":"Ko se boj začne",
+"turn":"Ko se tvoja poteza začne",
+"end":"Ko se tvoja poteza konča",
+"play":"Ko odigraš karto",
+"play_r":"Ko odigraš rdečo karto",
+"play_s":"Ko odigraš modro karto",
+"play_a":"Ko odigraš zlato karto",
+"shine":"Ko svetilka vzplamti",
+"whole":"Ko vzplamtijo štirje ali več združenih plamenov",
+"hurt":"Ko izgubiš življenje",
+"held":"Ko v celoti zadržiš udarec",
+"kill":"Ko sovražnik pade",
+"burnt":"Ko karta zgori",
+"shuffle":"Ko se porabljene karte premešajo",
+"wounded":"Ko raniš sovražnika",
+"guarded":"Ko dobiš obrambo",
+"drink":"Ko uporabiš stekleničko",
+"ring":"Ko se oglasi zvon",
+"shattered":"Ko se tvoje steklo razbije",
+"won":"Ko je boj dobljen",
+"shine_r":"Ko vzplamti rdeča",
+"shine_s":"Ko vzplamti modra",
+"shine_a":"Ko vzplamti zlata",
+"take":"Ko ga vzameš",
+"floor":"V vsakem nadstropju",
+"rest":"Ko prideš na počivališče",
+"shop":"Ko prideš v trgovino",
+"event":"Ko naletiš na nekaj čudnega",
+"chest":"Ko odpreš skrinjo",
+"polish":"Ko zbrusiš karto",
+"card":"Ko karta pride v komplet",
+"boss":"Ko boss pade"
+},
+"climb":{
+"tower":"Celi stolp",
+"full":"Kratki stolp"
+},
+"own":{
+"title":"Po svoje",
+"line":"Vzpon si nastavi po želji. Na lestvicah ne šteje.",
+"seed":"Številka stolpa",
+"any":"poljubna",
+"go":"Po svoje: nadstropje {{floor}} od {{all}}"
+},
+"more":{
+"oil_few":"{{count}} kaplje olja več vsako potezo.",
+"oil_one":"{{count}} kaplja olja več vsako potezo.",
+"oil_two":"{{count}} kaplji olja več vsako potezo.",
+"oil_other":"{{count}} kapelj olja več vsako potezo.",
+"oilLess":"Manj olja vsako potezo: −{{n}}.",
+"hand_few":"{{count}} karte več vsako potezo.",
+"hand_one":"{{count}} karta več vsako potezo.",
+"hand_two":"{{count}} karti več vsako potezo.",
+"hand_other":"{{count}} kart več vsako potezo.",
+"handLess_few":"{{count}} karte manj vsako potezo.",
+"handLess_one":"{{count}} karta manj vsako potezo.",
+"handLess_two":"{{count}} karti manj vsako potezo.",
+"handLess_other":"{{count}} kart manj vsako potezo.",
+"first_few":"{{count}} karte več v prvi potezi boja.",
+"first_one":"{{count}} karta več v prvi potezi boja.",
+"first_two":"{{count}} karti več v prvi potezi boja.",
+"first_other":"{{count}} kart več v prvi potezi boja.",
+"size":"Mesta v svetilki: +{{n}}.",
+"sizeLess":"Mesta v svetilki: −{{n}}.",
+"long":"Dva ali več združenih plamenov (barva: {{color}}) gori, kot da bi bil eden več.",
+"long3":"Trije združeni plameni gorijo kot štirje.",
+"blaze":"Rdeča in modra v svetilki gorita {{n}} % močneje.",
+"blazeLess":"Rdeča in modra v svetilki gorita {{n}} % šibkeje.",
+"blazeOf":"Ob vzplamtenju gori {{color}} plamen {{n}} % močneje.",
+"blazeOfLess":"Ob vzplamtenju gori {{color}} plamen {{n}} % šibkeje.",
+"offer_few":"Po boju {{count}} karte več na izbiro.",
+"offer_one":"Po boju {{count}} karta več na izbiro.",
+"offer_two":"Po boju {{count}} karti več na izbiro.",
+"offer_other":"Po boju {{count}} kart več na izbiro.",
+"offerLess_few":"Po boju {{count}} karte manj na izbiro.",
+"offerLess_one":"Po boju {{count}} karta manj na izbiro.",
+"offerLess_two":"Po boju {{count}} karti manj na izbiro.",
+"offerLess_other":"Po boju {{count}} kart manj na izbiro.",
+"vials_few":"Prostor za {{count}} stekleničke več.",
+"vials_one":"Prostor za {{count}} stekleničko več.",
+"vials_two":"Prostor za {{count}} steklenički več.",
+"vials_other":"Prostor za {{count}} stekleničk več.",
+"vialsLess":"Mesta za stekleničke: −{{n}}.",
+"price":"Trgovine so {{n}} % dražje.",
+"priceLess":"Trgovine so {{n}} % cenejše.",
+"rest":"Počitek pozdravi {{n}} % polnega življenja več.",
+"restLess":"Počitek pozdravi {{n}} % polnega življenja manj.",
+"coins":"Najdeš {{n}} % več kovancev.",
+"coinsLess":"Najdeš {{n}} % manj kovancev.",
+"keepguard":"Na začetku poteze ti ostane do {{n}} obrambe.",
+"keepoil":"Neporabljeno olje ostane.",
+"keephand":"Neodigrane karte ostanejo v roki.",
+"glassmost":"Imaš lahko {{n}} več stekla.",
+"nodraw":"Med svojo potezo ne moreš vleči kart.",
+"norest":"Na počivališču ne moreš izbrati »Počij si«.",
+"noshop":"Trgovine so zate zaprte.",
+"nopolish":"Na počivališču ne moreš brusiti kart.",
+"nocoins":"Ne najdeš več kovancev.",
+"noheal":"Nič te ne more pozdraviti.",
+"foehp":"Sovražniki imajo {{n}} % več življenja.",
+"foehpLess":"Sovražniki imajo {{n}} % manj življenja.",
+"foemight":"Sovražniki udarjajo za {{n}} močneje.",
+"foemightLess":"Sovražniki udarjajo za {{n}} šibkeje.",
+"revive":"Enkrat, namesto da bi padec končal vzpon, vstaneš z {{n}} % življenja.",
+"shade":"Vsak boj se začne s senčnim plamenom.",
+"cold":"Počitka ni. Namesto njega čaka talisman.",
+"strangers":"Ponujajo se ti karte vseh junakov.",
+"glassmostLess":"Imaš lahko {{n}} manj stekla.",
+"two":"Na vrhu čakata dva bossa.",
+"wings":"V naslednjem nadstropju lahko stopiš na katero koli mesto.",
+"strong":"Od šestega nadstropja vsakega dela je polovica bojev z močnimi sovražniki.",
+"threefold":"Vsaka karta, ki jo izbereš, pride trikrat.",
+"hunt":"Navadni boji namesto kart pustijo talisman.",
+"rares":"Po bojih so na izbiro samo redke karte.",
+"endless":"Stolpa ni nikoli konec. Njegovi trije deli pridejo znova in vsakič so vsi sovražniki močnejši."
+},
+"way":{
+"nothing":"Nič se ne zgodi.",
+"hp":"Življenje −{{n}}.",
+"heal":"Življenje +{{n}}.",
+"healall":"Povrne se ti vse življenje.",
+"healpart":"Povrne se ti {{n}} % polnega življenja.",
+"most":"Tvoje polno življenje se poveča za {{n}}.",
+"mostLess":"Tvoje polno življenje se zmanjša za {{n}}.",
+"mostpart":"Tvoje polno življenje pade na {{n}} %.",
+"coins_few":"Dobiš {{count}} kovance.",
+"coins_one":"Dobiš {{count}} kovanec.",
+"coins_two":"Dobiš {{count}} kovanca.",
+"coins_other":"Dobiš {{count}} kovancev.",
+"pay_few":"Plačaš {{count}} kovance.",
+"pay_one":"Plačaš {{count}} kovanec.",
+"pay_two":"Plačaš {{count}} kovanca.",
+"pay_other":"Plačaš {{count}} kovancev.",
+"vials_few":"Dobiš {{count}} stekleničke.",
+"vials_one":"Dobiš {{count}} stekleničko.",
+"vials_two":"Dobiš {{count}} steklenički.",
+"vials_other":"Dobiš {{count}} stekleničk.",
+"named":"Dobiš: {{name}}.",
+"polish_few":"Zbrusijo se {{count}} naključne karte.",
+"polish_one":"Zbrusi se {{count}} naključna karta.",
+"polish_two":"Zbrusita se {{count}} naključni karti.",
+"polish_other":"Zbrusi se {{count}} naključnih kart.",
+"polishall":"Zbrusijo se vse tvoje karte.",
+"swap_few":"{{count}} od tvojih prvih kart se spremenijo v druge.",
+"swap_one":"{{count}} od tvojih prvih kart se spremeni v drugo.",
+"swap_two":"{{count}} od tvojih prvih kart se spremenita v drugi.",
+"swap_other":"{{count}} od tvojih prvih kart se spremeni v druge.",
+"rare":"Izberi eno od treh redkih kart.",
+"cards":"Izberi eno od treh kart.",
+"cards2":"Izberi eno od treh nenavadnih kart.",
+"anycards":"Izberi eno od treh kart, ki niso nikogaršnje.",
+"card":"V komplet pride: {{name}}.",
+"keep":"Izberi enega od treh talismanov.",
+"keepBoss":"Izberi enega od treh talismanov bossa.",
+"gain_few":"Dobiš {{count}} naključne talismane.",
+"gain_one":"Dobiš {{count}} naključni talisman.",
+"gain_two":"Dobiš {{count}} naključna talismana.",
+"gain_other":"Dobiš {{count}} naključnih talismanov.",
+"gainBoss":"Dobiš naključni talisman bossa.",
+"losekeep":"Izgubiš naključni talisman.",
+"cut_few":"Odstrani {{count}} karte iz kompleta.",
+"cut_one":"Odstrani {{count}} karto iz kompleta.",
+"cut_two":"Odstrani {{count}} karti iz kompleta.",
+"cut_other":"Odstrani {{count}} kart iz kompleta.",
+"choosePolish_few":"Izberi {{count}} karte za brušenje.",
+"choosePolish_one":"Izberi {{count}} karto za brušenje.",
+"choosePolish_two":"Izberi {{count}} karti za brušenje.",
+"choosePolish_other":"Izberi {{count}} kart za brušenje.",
+"copy_few":"Kopiraj {{count}} karte iz kompleta.",
+"copy_one":"Kopiraj {{count}} karto iz kompleta.",
+"copy_two":"Kopiraj {{count}} karti iz kompleta.",
+"copy_other":"Kopiraj {{count}} kart iz kompleta.",
+"change_few":"Zamenjaj {{count}} karte iz kompleta za druge.",
+"change_one":"Zamenjaj {{count}} karto iz kompleta za drugo.",
+"change_two":"Zamenjaj {{count}} karti iz kompleta za drugi.",
+"change_other":"Zamenjaj {{count}} kart iz kompleta za druge.",
+"cutburdens":"Vsa bremena zapustijo tvoj komplet.",
+"fight":"Boj: {{names}}.",
+"odds":"Možnost {{n}} od 100: {{do}}",
+"oddsElse":"Sicer: {{do}}",
+"embers_few":"Naslednji boj se začne z belimi plameni: {{count}}.",
+"embers_one":"Naslednji boj se začne z belimi plameni: {{count}}.",
+"embers_two":"Naslednji boj se začne z belimi plameni: {{count}}.",
+"embers_other":"Naslednji boj se začne z belimi plameni: {{count}}.",
+"go":"Poglej, kaj pride.",
+"needCoins":"Potrebni kovanci: {{n}}.",
+"needHp":"Potrebno življenje: {{n}}.",
+"needKeeps":"Potreben je talisman.",
+"needBurdens":"Potrebno je breme.",
+"needVials":"Potrebna je steklenička.",
+"cardMany":"V komplet pride: {{n}} × {{name}}.",
+"draft_one":"Tvoj komplet je prazen: {{count}}-krat izberi eno od treh kart.",
+"draft_two":"Tvoj komplet je prazen: {{count}}-krat izberi eno od treh kart.",
+"draft_few":"Tvoj komplet je prazen: {{count}}-krat izberi eno od treh kart.",
+"draft_other":"Tvoj komplet je prazen: {{count}}-krat izberi eno od treh kart.",
+"heap_one":"Tvoj komplet je {{count}} naključna karta.",
+"heap_two":"Tvoj komplet sta {{count}} naključni karti.",
+"heap_few":"Tvoj komplet so {{count}} naključne karte.",
+"heap_other":"Tvoj komplet je {{count}} naključnih kart."
+},
+"trait":{
+"rage":"Vsako vzplamtenje mu da moč {{n}}.",
+"idle":"Če se tvoja poteza konča brez vzplamtenja, dobi moč {{n}}.",
+"hide":"V eni tvoji potezi izgubi največ {{n}} življenja.",
+"shy":"Noben udarec mu ne vzame več kot {{n}}.",
+"shell":"Njegova obramba na začetku njegove poteze ne izgine.",
+"split":"Ko pade, prideta iz njega dva manjša.",
+"wrath":"Ko pade drug sovražnik, dobi moč {{n}}.",
+"last":"Ko pade, še nekaj naredi: {{do}}",
+"flameeater":"Ko vzplamti {{color}} plamen, se pozdravi za {{n}} za vsakega.",
+"count":"Po vsakih {{n}} odigranih kartah: {{do}}"
+},
+"ask":{
+"burn_few":"Izberi {{count}} karte, ki naj zgorijo",
+"burn_one":"Izberi {{count}} karto, ki naj zgori",
+"burn_two":"Izberi {{count}} karti, ki naj zgorita",
+"burn_other":"Izberi {{count}} kart, ki naj zgorijo",
+"throw_few":"Izberi {{count}} karte, ki jih odvržeš",
+"throw_one":"Izberi {{count}} karto, ki jo odvržeš",
+"throw_two":"Izberi {{count}} karti, ki ju odvržeš",
+"throw_other":"Izberi {{count}} kart, ki jih odvržeš",
+"shape":"Izberi karto, ki jo zbrusiš za ta boj",
+"hand_few":"Vzemi {{count}} karte v roko",
+"hand_one":"Vzemi {{count}} karto v roko",
+"hand_two":"Vzemi {{count}} karti v roko",
+"hand_other":"Vzemi {{count}} kart v roko",
+"top_few":"Položi {{count}} karte na vrh kupa za vlečenje",
+"top_one":"Položi {{count}} karto na vrh kupa za vlečenje",
+"top_two":"Položi {{count}} karti na vrh kupa za vlečenje",
+"top_other":"Položi {{count}} kart na vrh kupa za vlečenje",
+"copy_few":"Kopiraj {{count}} karte v roko",
+"copy_one":"Kopiraj {{count}} karto v roko",
+"copy_two":"Kopiraj {{count}} karti v roko",
+"copy_other":"Kopiraj {{count}} kart v roko",
+"do":"To"
+},
+"spark":{
+"have":"Oglji: {{n}} od 3"
+},
+"deed":{
+"up-wick":{
+"name":"Prižigalčeva pot",
+"text":"Pridi na vrh celega stolpa kot Wick."
+},
+"up-mora":{
+"name":"Pot vešče",
+"text":"Pridi na vrh celega stolpa kot Mora."
+},
+"up-tobin":{
+"name":"Pot zvona",
+"text":"Pridi na vrh celega stolpa kot Tobin."
+},
+"up-isolde":{
+"name":"Pot stekla",
+"text":"Pridi na vrh celega stolpa kot Isolde."
+},
+"short-top":{
+"name":"Po kratkih stopnicah",
+"text":"Pridi na vrh kratkega stolpa."
+},
+"first-dark":{
+"name":"Luč pri korenini",
+"text":"Odnesi vse tri oglje gor in končaj Prvo temo."
+},
+"night-5":{
+"name":"Pet noči",
+"text":"Pridi na vrh celega stolpa v noči 5 ali težji."
+},
+"night-10":{
+"name":"Deset noči",
+"text":"Pridi na vrh celega stolpa v noči 10 ali težji."
+},
+"night-15":{
+"name":"Petnajst noči",
+"text":"Pridi na vrh celega stolpa v noči 15 ali težji."
+},
+"night-21":{
+"name":"Najdaljša noč od vseh",
+"text":"Pridi na vrh celega stolpa v noči 21."
+},
+"boss-1":{
+"name":"Iz vode",
+"text":"Premagaj bossa prvega dela."
+},
+"boss-2":{
+"name":"Iz verig",
+"text":"Premagaj bossa drugega dela."
+},
+"boss-3":{
+"name":"Nad oblaki",
+"text":"Premagaj bossa tretjega dela."
+},
+"clean-elite":{
+"name":"Niti praske",
+"text":"Premagaj močnega sovražnika brez izgube življenja."
+},
+"clean-boss":{
+"name":"Nedotaknjeno",
+"text":"Premagaj bossa brez izgube življenja."
+},
+"one-turn":{
+"name":"V enem dihu",
+"text":"Zmagaj v boju v prvi potezi."
+},
+"boss-quick":{
+"name":"Preden se je zbudil",
+"text":"Premagaj bossa v največ 4 potezah."
+},
+"long-fight":{
+"name":"Kdo zdrži dlje",
+"text":"Zmagaj v boju, ki je trajal 15 potez."
+},
+"last-life":{
+"name":"Za las",
+"text":"Zmagaj v boju z največ 3 točkami življenja."
+},
+"light-150":{
+"name":"Vidno iz doline",
+"text":"Naj eno vzplamtenje zasije za 150."
+},
+"light-400":{
+"name":"Drugo sonce",
+"text":"Naj eno vzplamtenje zasije za 400."
+},
+"three-blazes":{
+"name":"Tri zapored",
+"text":"Naj svetilka v eni potezi vzplamti 3-krat."
+},
+"blow-100":{
+"name":"Težka roka",
+"text":"Z eno akcijo vzemi sovražniku 100 življenja."
+},
+"blow-250":{
+"name":"Nič ne ostane pokonci",
+"text":"Z eno akcijo vzemi sovražniku 250 življenja."
+},
+"guard-100":{
+"name":"Zid",
+"text":"Imej naenkrat obrambo 100."
+},
+"might-15":{
+"name":"Močan kot vol",
+"text":"Imej v boju moč 15."
+},
+"thorns-12":{
+"name":"Ne dotikaj se",
+"text":"Imej v boju trne 12."
+},
+"played-15":{
+"name":"Hitri prsti",
+"text":"Odigraj 15 kart v eni potezi."
+},
+"hand-10":{
+"name":"Polne roke",
+"text":"Imej naenkrat v roki 9 kart."
+},
+"burnt-12":{
+"name":"Sežgi vse",
+"text":"Sežgi 12 kart v enem boju."
+},
+"lit-6":{
+"name":"Daljši stenj",
+"text":"Kot Wick imej naenkrat prižganih 6 plamenov."
+},
+"moths-40":{
+"name":"Roj",
+"text":"Imej okrog luči 40 vešč."
+},
+"tolls-5":{
+"name":"Zvončkljanje",
+"text":"Imej naenkrat 5 visečih zvonov."
+},
+"glass-30":{
+"name":"Steklena hiša",
+"text":"Stoj za steklom z močjo 30."
+},
+"smoulder-50":{
+"name":"Počasni ogenj",
+"text":"Naj sovražnik tli za 50."
+},
+"wound-30":{
+"name":"Kot rešeto",
+"text":"Prizadeni sovražniku rano 30."
+},
+"small-deck":{
+"name":"Tanek sveženj",
+"text":"Pridi na vrh z največ 15 kartami."
+},
+"big-deck":{
+"name":"Vse, kar imam",
+"text":"Pridi na vrh z vsaj 40 kartami."
+},
+"all-polished":{
+"name":"Brez madeža",
+"text":"Pridi na vrh s samimi zbrušenimi kartami."
+},
+"no-rare":{
+"name":"Preproste stvari",
+"text":"Pridi na vrh celega stolpa brez redke karte."
+},
+"burdens-4":{
+"name":"Pod težo",
+"text":"Pridi na vrh s 4 bremeni v kompletu."
+},
+"full-life":{
+"name":"Sveže kot jutro",
+"text":"Pridi na vrh s polnim življenjem."
+},
+"quick-top":{
+"name":"Gor v enem zamahu",
+"text":"Pridi na vrh celega stolpa v največ 60 potezah."
+},
+"coins-600":{
+"name":"Težki žepi",
+"text":"Imej pri sebi 600 kovancev."
+},
+"keeps-20":{
+"name":"Vsak kavelj zaseden",
+"text":"Imej pri sebi 20 talismanov."
+},
+"runs-10":{
+"name":"Še enkrat",
+"text":"Končaj 10 vzponov."
+},
+"runs-100":{
+"name":"In še enkrat",
+"text":"Končaj 100 vzponov."
+},
+"days-7":{
+"name":"Vsak večer",
+"text":"Vzpni se na stolp dneva 7 dni zapored."
+},
+"found-250":{
+"name":"Radovedno oko",
+"text":"Spoznaj v stolpu 250 različnih stvari."
+},
+"found-600":{
+"name":"Nič skritega",
+"text":"Spoznaj v stolpu 600 različnih stvari."
+},
+"keeps-few":{
+"name":"Prazni klini",
+"text":"Pridi na vrh celega stolpa z največ 4 talismani."
+},
+"coins-none":{
+"name":"Nič za brodarja",
+"text":"Pridi na vrh z največ 5 kovanci."
+},
+"unpolished":{
+"name":"Kakršne so prišle",
+"text":"Pridi na vrh brez zbrušene karte."
+},
+"no-red":{
+"name":"Brez rdečega plamena",
+"text":"Pridi na vrh brez ene same rdeče karte."
+},
+"rares-8":{
+"name":"Roka čudes",
+"text":"Pridi na vrh z 8 redkimi kartami."
+},
+"fell-3":{
+"name":"Vsi hkrati",
+"text":"Z eno akcijo podri 3 sovražnike."
+},
+"oil-8":{
+"name":"Do roba",
+"text":"Imej naenkrat 8 kapelj olja."
+},
+"dim-8":{
+"name":"Komaj še senca",
+"text":"Na enega sovražnika naloži zatemnitev 8."
+},
+"vials-4":{
+"name":"Žvenket",
+"text":"Imej pri sebi naenkrat 4 stekleničke."
+},
+"most-100":{
+"name":"Debela sveča",
+"text":"Imej polno življenje 100."
+}
+},
+"book":{
+"title":"Knjiga",
+"of":"{{n}} od {{all}}",
+"any":"Nikogaršnje",
+"burden":"Bremena in drugo",
+"did":"Opravljeno",
+"again":"Povzpni se tod še enkrat",
+"tabs":{
+"cards":"Karte",
+"keeps":"Talismani",
+"vials":"Stekleničke",
+"foes":"Sovražniki",
+"deeds":"Dejanja",
+"past":"Pretekli vzponi"
+},
+"none":{
+"cards":"Nobene od teh še ne poznaš.",
+"keeps":"Nobenega talismana še nimaš v knjigi.",
+"vials":"Nobene stekleničke še nimaš v knjigi.",
+"foes":"Nobenega sovražnika še ne poznaš.",
+"past":"Za tabo še ni nobenega vzpona."
+},
+"life":"Življenje {{n}}."
+}
 }

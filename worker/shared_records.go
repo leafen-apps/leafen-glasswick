@@ -3,7 +3,8 @@
 package main
 
 // Shared by games, with nothing of this one in it: tickets, a person's
-// records, and the week's and the day's rankings.
+// records, and the week's and the day's rankings. A climb is any kind of run
+// that is ranked by itself, a hero whoever it is played with, a night how hard.
 //
 // A run is played on a ticket, which carries the seed the worker chose for it.
 // A screen has a few in hand, so that the next run starts at once and one can
@@ -21,7 +22,7 @@ const (
 	ticketsInHand = 5  // what a screen is given as it opens
 	ticketsKept   = 50 // of one person's, on all their screens; the oldest go first
 	resultsKept   = 10
-	ranked        = 10
+	placesShown   = 10
 )
 
 type ticket struct {
@@ -43,19 +44,35 @@ type board struct {
 }
 
 type result struct {
-	Score int  `json:"score"`
-	Floor int  `json:"floor"`
-	Won   bool `json:"won"`
+	Score int    `json:"score"`
+	Floor int    `json:"floor"`
+	Won   bool   `json:"won"`
+	Climb string `json:"climb"` // which of the climbs it was: each has a ranking of its own
+	Hero  string `json:"hero"`
+	night int
+}
+
+// ranked is what belongs to one climb alone.
+type ranked struct {
+	Best int   `json:"best"`
+	Week board `json:"week"`
+}
+
+// won is how often a hero won, and the highest night it was on.
+type won struct {
+	Wins  int `json:"wins"`
+	Night int `json:"night"`
 }
 
 type records struct {
-	Best     int      `json:"best"`
-	Runs     int      `json:"runs"`
-	Wins     int      `json:"wins"`
-	Last     []result `json:"last"` // the newest first
-	Nameless bool     `json:"nameless"`
-	Week     board    `json:"week"`
-	Together int      `json:"together"` // floors all of them climbed this week
+	ranked                     // of the greatest climb
+	Climbs   map[string]ranked `json:"climbs"` // and of each that is ranked by weeks
+	Heroes   map[string]won    `json:"heroes"`
+	Runs     int               `json:"runs"`
+	Wins     int               `json:"wins"`
+	Last     []result          `json:"last"` // the newest first
+	Nameless bool              `json:"nameless"`
+	Together int               `json:"together"` // floors all of them climbed this week, on any climb
 }
 
 var errTicket = errors.New("no such ticket")
@@ -103,27 +120,24 @@ func ticketSeed(person, name string) (seed uint32, err error) {
 	return seed, nil
 }
 
-// resultSteps keep a checked result, and count it for the week where it is for that.
-func resultSteps(person, name string, of result, forWeek bool) []sqlStep {
-	week, won := weekOf(time.Now()), 0
+// resultSteps keep a checked result, and count it for the week and for its climb.
+func resultSteps(person, name string, of result) []sqlStep {
+	week, won, night := weekOf(time.Now()), 0, 0
 	if of.Won {
-		won = 1
+		won, night = 1, of.night
 	}
 	steps := []sqlStep{
-		sqlExec(`INSERT INTO results (ticket, person, score, floor, won) VALUES (?, ?, ?, ?, ?)`, name, person, of.Score, of.Floor, won),
+		sqlExec(`INSERT INTO results (ticket, person, score, floor, won, climb, hero) VALUES (?, ?, ?, ?, ?, ?, ?)`, name, person, of.Score, of.Floor, won, of.Climb, of.Hero),
 		sqlExec(`DELETE FROM results WHERE person = ? AND id NOT IN
 			(SELECT id FROM results WHERE person = ? ORDER BY id DESC LIMIT ?)`, person, person, resultsKept),
-		sqlExec(`INSERT INTO players (person, best, runs, wins) VALUES (?, ?, 1, ?)
-			ON CONFLICT (person) DO UPDATE SET best = max(best, excluded.best), runs = runs + 1, wins = wins + excluded.wins`, person, of.Score, won),
-		sqlExec(`DELETE FROM weeks WHERE week < ?`, week),
-	}
-	score := of.Score
-	if !forWeek {
-		score = 0
+		sqlExec(`INSERT INTO bests (person, climb, hero, best, runs, wins, night) VALUES (?, ?, ?, ?, 1, ?, ?)
+			ON CONFLICT (person, climb, hero) DO UPDATE SET best = max(best, excluded.best), runs = runs + 1, wins = wins + excluded.wins, night = max(night, excluded.night)`,
+			person, of.Climb, of.Hero, of.Score, won, night),
+		sqlExec(`DELETE FROM weekly WHERE week < ?`, week),
 	}
 	if of.Score > 0 {
-		steps = append(steps, sqlExec(`INSERT INTO weeks (week, person, score, floors) VALUES (?, ?, ?, ?)
-			ON CONFLICT (week, person) DO UPDATE SET score = max(score, excluded.score), floors = floors + excluded.floors`, week, person, score, of.Floor))
+		steps = append(steps, sqlExec(`INSERT INTO weekly (week, climb, person, score, floors) VALUES (?, ?, ?, ?, ?)
+			ON CONFLICT (week, climb, person) DO UPDATE SET score = max(score, excluded.score), floors = floors + excluded.floors`, week, of.Climb, person, of.Score, of.Floor))
 	}
 	return steps
 }
@@ -137,39 +151,58 @@ func leaveNameOut(person string, out bool) error {
 		ON CONFLICT (person) DO UPDATE SET nameless = excluded.nameless`, person, nameless)
 }
 
-func readRecords(person string) (records, error) {
-	now := records{Last: []result{}}
-	found, err := rows(`SELECT best, runs, wins, nameless FROM players WHERE person = ?`, person)
+// readRecords reads a person's own. climbs are those ranked by weeks, the greatest first.
+func readRecords(person string, climbs ...string) (records, error) {
+	now := records{Last: []result{}, Climbs: map[string]ranked{}, Heroes: map[string]won{}}
+	found, err := rows(`SELECT nameless FROM players WHERE person = ?`, person)
 	if err != nil {
 		return now, err
 	}
-	if len(found) == 1 {
-		now.Best, now.Runs, now.Wins, now.Nameless = number(found[0][0]), number(found[0][1]), number(found[0][2]), number(found[0][3]) == 1
+	now.Nameless = len(found) == 1 && number(found[0][0]) == 1
+	if found, err = rows(`SELECT climb, hero, best, runs, wins, night FROM bests WHERE person = ?`, person); err != nil {
+		return now, err
 	}
-	if found, err = rows(`SELECT score, floor, won FROM results WHERE person = ? ORDER BY id DESC`, person); err != nil {
+	best := map[string]int{}
+	for _, row := range found {
+		climb, hero := text(row[0]), text(row[1])
+		best[climb] = max(best[climb], number(row[2]))
+		now.Runs += number(row[3])
+		now.Wins += number(row[4])
+		now.Heroes[hero] = won{now.Heroes[hero].Wins + number(row[4]), max(now.Heroes[hero].Night, number(row[5]))}
+	}
+	if found, err = rows(`SELECT score, floor, won, climb, hero FROM results WHERE person = ? ORDER BY id DESC`, person); err != nil {
 		return now, err
 	}
 	for _, row := range found {
-		now.Last = append(now.Last, result{number(row[0]), number(row[1]), number(row[2]) == 1})
+		now.Last = append(now.Last, result{Score: number(row[0]), Floor: number(row[1]), Won: number(row[2]) == 1, Climb: text(row[3]), Hero: text(row[4])})
 	}
 	week := weekOf(time.Now())
-	if found, err = rows(`SELECT coalesce(sum(floors), 0) FROM weeks WHERE week = ?`, week); err != nil {
+	if found, err = rows(`SELECT coalesce(sum(floors), 0) FROM weekly WHERE week = ?`, week); err != nil {
 		return now, err
 	}
 	now.Together = number(found[0][0])
-	now.Week, err = readBoard(`weeks WHERE week = ? AND score > 0`, week, person)
-	return now, err
+	for at, climb := range climbs {
+		is := ranked{Best: best[climb]}
+		if is.Week, err = readBoard(person, `weekly WHERE week = ? AND climb = ? AND score > 0`, week, climb); err != nil {
+			return now, err
+		}
+		now.Climbs[climb] = is
+		if at == 0 {
+			now.ranked = is
+		}
+	}
+	return now, nil
 }
 
 // readBoard ranks the rows of a table for a week or a day: the first ten and
 // the reader's own. Those with the same score share a place.
-func readBoard(from, when, person string) (board, error) {
+func readBoard(person, from string, when ...any) (board, error) {
 	is := board{First: []placed{}}
 	found, err := rows(`SELECT place, w.person, score, coalesce(nameless, 0), first FROM (
 			SELECT person, score, rank() OVER (ORDER BY score DESC) AS place,
 				row_number() OVER (ORDER BY score DESC, person) AS first
 			FROM `+from+`) w LEFT JOIN players p ON p.person = w.person
-		WHERE first <= ? OR w.person = ? ORDER BY first`, when, ranked, person)
+		WHERE first <= ? OR w.person = ? ORDER BY first`, append(when, placesShown, person)...)
 	if err != nil {
 		return is, err
 	}
@@ -185,7 +218,7 @@ func readBoard(from, when, person string) (board, error) {
 			mine := each
 			is.Mine = &mine
 		}
-		if number(row[4]) <= ranked {
+		if number(row[4]) <= placesShown {
 			is.First = append(is.First, each)
 		}
 	}

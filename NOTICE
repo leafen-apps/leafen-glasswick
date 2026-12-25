@@ -17,8 +17,10 @@ Project Authors (https://github.com/hyper-type/hahmlet), under the SIL Open
 Font License, Version 1.1 (see LICENSES/OFL-1.1-Hahmlet.txt).
 
 The pictures in ui/art/ were made with an AI image model and then cut, sized
-and colored for the game. The signs, the light, the fire and the sounds are
-drawn and played by the code.
+and colored for the game. The signs, the light, the fire and the small sounds
+of the hand are drawn and played by the code. The music and some of the sounds
+in ui/sound were made with AI models from written descriptions, for this game.
+Some sounds in ui/sound are by Kenney (kenney.nl), CC0.
 
 The built worker, workers/main.wasm, holds parts of Go's runtime and standard
 library (https://go.dev), Copyright 2009 The Go Authors, under the BSD 3-Clause

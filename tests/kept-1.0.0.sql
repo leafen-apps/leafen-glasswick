@@ -1,0 +1,23 @@
+-- What three people's towers looked like in 1.0.0, written by its own worker.
+INSERT INTO players (person, best, runs, wins, nameless, learned, met, screen) VALUES ('dana', 3854, 2, 2, 0, 4, 'drag', '26vv608djefyf-30cmdpvrsj7a4');
+INSERT INTO players (person, best, runs, wins, nameless, learned, met, screen) VALUES ('minho', 974, 1, 0, 1, 0, '', '33dcnj104qu75-1c3ukhbgs3ca5');
+INSERT INTO players (person, best, runs, wins, nameless, learned, met, screen) VALUES ('ayla', 0, 0, 0, 0, 1, '', '2ae95rktzzony-c8w6p9e1ure4');
+INSERT INTO tickets (id, ticket, person, seed) VALUES (4, '3dtj9hewcax4j-1pbb77lr7ttqx', 'dana', 2107703096);
+INSERT INTO tickets (id, ticket, person, seed) VALUES (5, '134ziv5zd6n5v-158m344f3wlkv', 'dana', 1201499101);
+INSERT INTO tickets (id, ticket, person, seed) VALUES (7, 'xpe72x5n8l3j-3ob9qutyf7eb5', 'minho', 2560355102);
+INSERT INTO tickets (id, ticket, person, seed) VALUES (8, '2tknt23ske5az-hxi245qkvjjb', 'minho', 1035463093);
+INSERT INTO tickets (id, ticket, person, seed) VALUES (9, 'dopjk1hgbo3y-1dou00ct6qens', 'minho', 1694470001);
+INSERT INTO tickets (id, ticket, person, seed) VALUES (10, '3hl42z6zttc4m-3k67gcatt524d', 'minho', 2531666631);
+INSERT INTO tickets (id, ticket, person, seed) VALUES (13, '3afmh0yvibkh1-jffntl67inxj', 'ayla', 4067836673);
+INSERT INTO tickets (id, ticket, person, seed) VALUES (14, '2498ourdu3oxz-14p9rz1pffx73', 'ayla', 1310005490);
+INSERT INTO tickets (id, ticket, person, seed) VALUES (15, '2n4y2a2a8va99-2o0wh4526quj2', 'ayla', 3399960488);
+INSERT INTO results (id, ticket, person, score, floor, won) VALUES (1, '78wzgsqdm7w0-3ldaiik6mrns3', 'dana', 2702, 10, 1);
+INSERT INTO results (id, ticket, person, score, floor, won) VALUES (2, '1yujxai5q9vsu-ae98s0f0ejsm', 'dana', 3854, 10, 1);
+INSERT INTO results (id, ticket, person, score, floor, won) VALUES (3, '370ki6j7ckpff-2qfa6bxsupy2n', 'minho', 974, 9, 0);
+INSERT INTO weeks (week, person, score, floors) VALUES ('2026-12-21', 'dana', 3854, 20);
+INSERT INTO weeks (week, person, score, floors) VALUES ('2026-12-21', 'minho', 974, 9);
+INSERT INTO days (day, seed, twist) VALUES ('2026-12-24', 4041646756, 'mixed');
+INSERT INTO dailies (day, person, score, floors, done) VALUES ('2026-12-24', 'dana', 0, 0, 0);
+INSERT INTO climbs (person, slot, ticket, seed, climb, night, twist, free, day, rules, moves, score, floors) VALUES ('dana', 'run', '3cvobe7g6mvrw-2s9xjwc26j1lo', 2934946488, 'full', 0, '', 1, '', 1, 'z0 g2 p0 p2 p1.0 p0 e p2 p3 p2 e p0 p0.0 p0.0 p0.0 p2.0 c2 g2 o0 c0 g2 p2.0 p0 p0 p0 e p4 p1 e p0 p0.1 p1.1 e p2.1 p0 c2 g2 p0 p0 p1 e p4 p0.0 p0.0 p0.0 p0 e p1 p3 p0 p2 e p1 p4 p3.0 e p0 p2.0 p1 p1 p1.0 e p1 p0 p1 e p2.0 p0.0 p0.0 k1', 456, 3);
+INSERT INTO climbs (person, slot, ticket, seed, climb, night, twist, free, day, rules, moves, score, floors) VALUES ('dana', 'day', 'day-2026-12-24', 4041646756, 'full', 0, 'mixed', 0, '2026-12-24', 1, 'g0 p3.0 p1.0 e c0 g0 o1 g1 p3 p2 p0 p1 e p1.0 p2.0 e p0 p3.0 c0 g2 p4 p1 p2 e p1.1 p1 p3 p2 e p4.1 p2.1 p2 e p1 p2.0 p2.0 k0 c0 g2 k0', 558, 4);
+INSERT INTO climbs (person, slot, ticket, seed, climb, night, twist, free, day, rules, moves, score, floors) VALUES ('ayla', 'run', '1qmzdwmyoavyb-7zl6p3pmqqgl', 251683240, 'second', 0, '', 0, '', 1, 'p1 p1 p2 e p0 p0.0 p0.0 e p0 p1 p0.0 p1', 214, 1);

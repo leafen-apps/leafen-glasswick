@@ -7,7 +7,10 @@
 // The screen says what a person reads: a refusal here is for whoever works on it.
 package main
 
-import "encoding/json"
+import (
+	"encoding/json"
+	"time"
+)
 
 // act runs an action for a person with an account, and answers what it does.
 func act(input any, does func(person string) (any, error)) int32 {
@@ -30,16 +33,17 @@ func act(input any, does func(person string) (any, error)) int32 {
 //
 //go:wasmexport open
 func open() int32 {
-	return act(&struct{}{}, func(person string) (any, error) { return openScreen(person) })
+	ask := struct{ Today string }{}
+	return act(&ask, func(person string) (any, error) { return openScreen(person, todayOf(time.Now(), ask.Today)) })
 }
 
 // look reads how things stand again. It is in the manifest's reads.
 //
 //go:wasmexport look
 func look() int32 {
-	ask := struct{ Screen string }{}
+	ask := struct{ Screen, Today string }{}
 	return act(&ask, func(person string) (any, error) {
-		now, err := readStanding(person)
+		now, err := readStanding(person, todayOf(time.Now(), ask.Today))
 		if err != nil {
 			return nil, err
 		}
@@ -60,7 +64,7 @@ func save() int32 {
 		if !ask.sound() {
 			return kept{Why: "moves"}, nil
 		}
-		return saveMoves(person, ask)
+		return saved(person, ask)
 	})
 }
 
@@ -81,24 +85,35 @@ func learned() int32 {
 //
 //go:wasmexport name
 func name() int32 {
-	ask := struct{ Out bool }{}
+	ask := struct {
+		Out   bool
+		Today string
+	}{}
 	return act(&ask, func(person string) (any, error) {
 		if err := leaveNameOut(person, ask.Out); err != nil {
 			return nil, err
 		}
-		return readStanding(person)
+		return readStanding(person, todayOf(time.Now(), ask.Today))
 	})
+}
+
+// book reads what the person met, did and climbed. It is in the manifest's reads.
+//
+//go:wasmexport book
+func bookOf() int32 {
+	return act(&struct{}{}, func(person string) (any, error) { return readBook(person) })
 }
 
 // clear deletes the person's own results, and the climbs they are on.
 //
 //go:wasmexport clear
 func clearAll() int32 {
-	return act(&struct{}{}, func(person string) (any, error) {
+	ask := struct{ Today string }{}
+	return act(&ask, func(person string) (any, error) {
 		if err := clearRecords(person); err != nil {
 			return nil, err
 		}
-		return readStanding(person)
+		return readStanding(person, todayOf(time.Now(), ask.Today))
 	})
 }
 

@@ -1,0 +1,1019 @@
+{
+ "en": {
+  "more": {
+   "oil_one": "{{count}} more oil each turn.",
+   "oil_other": "{{count}} more oil each turn.",
+   "oilLess": "{{n}} less oil each turn.",
+   "hand_one": "{{count}} more card each turn.",
+   "hand_other": "{{count}} more cards each turn.",
+   "handLess_one": "{{count}} card fewer each turn.",
+   "handLess_other": "{{count}} cards fewer each turn.",
+   "first_one": "{{count}} more card in the first turn of a fight.",
+   "first_other": "{{count}} more cards in the first turn of a fight.",
+   "size": "The lantern holds {{n}} more.",
+   "sizeLess": "The lantern holds {{n}} less.",
+   "long": "Two or more joined {{color}} flames burn as if one longer.",
+   "long3": "Three joined flames burn like four.",
+   "blaze": "The lantern's red and blue burn {{n}}% stronger.",
+   "blazeLess": "The lantern's red and blue burn {{n}}% weaker.",
+   "blazeOf": "{{color}} burns {{n}}% stronger when the lantern blazes.",
+   "blazeOfLess": "{{color}} burns {{n}}% weaker when the lantern blazes.",
+   "offer_one": "{{count}} more card to choose from after a fight.",
+   "offer_other": "{{count}} more cards to choose from after a fight.",
+   "offerLess_one": "{{count}} card fewer to choose from after a fight.",
+   "offerLess_other": "{{count}} cards fewer to choose from after a fight.",
+   "vials_one": "Room for {{count}} more vial.",
+   "vials_other": "Room for {{count}} more vials.",
+   "vialsLess": "Room for {{n}} vial less.",
+   "price": "Shops are {{n}}% dearer.",
+   "priceLess": "Shops are {{n}}% cheaper.",
+   "rest": "Resting heals {{n}}% more of your full life.",
+   "restLess": "Resting heals {{n}}% less of your full life.",
+   "coins": "You find {{n}}% more coins.",
+   "coinsLess": "You find {{n}}% fewer coins.",
+   "keepguard": "Up to {{n}} guard stays when your turn begins.",
+   "keepoil": "Oil you don't use stays.",
+   "keephand": "Cards you don't play stay in your hand.",
+   "glassmost": "You can hold {{n}} more glass.",
+   "nodraw": "You can draw no cards during your turn.",
+   "norest": "You can't heal at a rest.",
+   "noshop": "Shops are shut to you.",
+   "nopolish": "You can't polish cards at a rest.",
+   "nocoins": "You find no more coins.",
+   "noheal": "You can't be healed.",
+   "foehp": "Foes have {{n}}% more life.",
+   "foehpLess": "Foes have {{n}}% less life.",
+   "foemight": "Foes hit {{n}} harder.",
+   "foemightLess": "Foes hit {{n}} softer.",
+   "revive": "Once, when you would fall, you stand up with {{n}}% of your life.",
+   "shade": "Each fight begins with a shadow flame.",
+   "cold": "There is no rest. A keepsake lies there instead.",
+   "strangers": "Cards of every hero are offered to you.",
+   "glassmostLess": "You can hold {{n}} less glass.",
+   "two": "Two bosses wait at the top.",
+   "wings": "You may step to any place on the next floor.",
+   "strong": "From the sixth floor of each part, half the fights are against strong foes.",
+   "threefold": "Each card you choose comes three times.",
+   "hunt": "Common fights leave a keepsake in place of cards.",
+   "rares": "Only rare cards are offered after fights.",
+   "endless": "The tower never ends. Its three parts come round again, and each time every foe is stronger."
+  },
+  "on": {
+   "shine_r": "When red blazes",
+   "shine_s": "When blue blazes",
+   "shine_a": "When gold blazes",
+   "take": "When you take it",
+   "floor": "On every floor",
+   "rest": "When you come to a rest",
+   "shop": "When you come to a shop",
+   "event": "When you come upon something strange",
+   "chest": "When you open a chest",
+   "polish": "When you polish a card",
+   "card": "When a card joins your deck",
+   "boss": "When a boss falls"
+  },
+  "say": {
+   "onceFight": "{{on}}, once a fight: {{do}}",
+   "uses_one": "{{on}}, only {{count}} time: {{do}}",
+   "uses_other": "{{on}}, only {{count}} times: {{do}}",
+   "onIf": "{{on}}, if {{if}}",
+   "each": "For each {{what}}: {{do}}"
+  },
+  "way": {
+   "nothing": "Nothing happens.",
+   "hp": "Lose {{n}} life.",
+   "heal": "Heal {{n}}.",
+   "healall": "Heal all your life.",
+   "healpart": "Heal {{n}}% of your full life.",
+   "most": "Your full life grows by {{n}}.",
+   "mostLess": "Your full life drops by {{n}}.",
+   "mostpart": "Your full life drops to {{n}}%.",
+   "coins_one": "Gain {{count}} coin.",
+   "coins_other": "Gain {{count}} coins.",
+   "pay_one": "Pay {{count}} coin.",
+   "pay_other": "Pay {{count}} coins.",
+   "vials_one": "Gain {{count}} vial.",
+   "vials_other": "Gain {{count}} vials.",
+   "named": "Gain {{name}}.",
+   "polish_one": "A random card is polished.",
+   "polish_other": "{{count}} random cards are polished.",
+   "polishall": "All your cards are polished.",
+   "swap_one": "{{count}} of your first cards becomes another.",
+   "swap_other": "{{count}} of your first cards become other ones.",
+   "rare": "Choose one of three rare cards.",
+   "cards": "Choose one of three cards.",
+   "cards2": "Choose one of three uncommon cards.",
+   "anycards": "Choose one of three cards that are nobody's.",
+   "card": "{{name}} joins your deck.",
+   "keep": "Choose one of three keepsakes.",
+   "keepBoss": "Choose one of three keepsakes of a boss.",
+   "gain_one": "Gain a random keepsake.",
+   "gain_other": "Gain {{count}} random keepsakes.",
+   "gainBoss": "Gain a keepsake of a boss, by chance.",
+   "losekeep": "Lose a keepsake, by chance.",
+   "cut_one": "Remove {{count}} card from your deck.",
+   "cut_other": "Remove {{count}} cards from your deck.",
+   "choosePolish_one": "Choose {{count}} card to polish.",
+   "choosePolish_other": "Choose {{count}} cards to polish.",
+   "copy_one": "Copy {{count}} card of your deck.",
+   "copy_other": "Copy {{count}} cards of your deck.",
+   "change_one": "Change {{count}} card of your deck for another.",
+   "change_other": "Change {{count}} cards of your deck for others.",
+   "cutburdens": "All burdens leave your deck.",
+   "fight": "Fight: {{names}}.",
+   "odds": "{{n}} in 100: {{do}}",
+   "oddsElse": "Otherwise: {{do}}",
+   "embers_one": "The next fight begins with {{count}} white flame.",
+   "embers_other": "The next fight begins with {{count}} white flames.",
+   "go": "See what comes.",
+   "needCoins": "Needs {{n}} coins.",
+   "needHp": "Needs {{n}} life.",
+   "needKeeps": "Needs a keepsake.",
+   "needBurdens": "Needs a burden.",
+   "needVials": "Needs a vial.",
+   "cardMany": "{{n}} × {{name}} join your deck.",
+   "draft_one": "Your deck is empty: choose one of three cards, {{count}} time.",
+   "draft_other": "Your deck is empty: choose one of three cards, {{count}} times.",
+   "heap_one": "Your deck is {{count}} random card.",
+   "heap_other": "Your deck is {{count}} random cards."
+  },
+  "do": {
+   "bite": "Every moth bites.",
+   "biteTimes": "Every moth bites {{times}} times.",
+   "oilLess": "Lose {{n}} oil.",
+   "firmLess": "Your guard cards guard {{n}} less this fight."
+  },
+  "vial": {
+   "auto": "Is used by itself when you would fall: you stand up with {{n}}% of your life.",
+   "pour": "Pour away",
+   "full": "You have no room for more vials.",
+   "fire": {
+    "name": "Bottled Fire"
+   },
+   "stone": {
+    "name": "Stone Dust"
+   },
+   "oil": {
+    "name": "Lamp Oil"
+   },
+   "sight": {
+    "name": "Sharp Eye"
+   },
+   "mend": {
+    "name": "New Skin"
+   },
+   "white": {
+    "name": "White Spirit"
+   }
+  },
+  "sign": {
+   "surge": "Might for this turn only: your red cards and red blaze hit harder.",
+   "firm": "Your guard cards guard that much more.",
+   "frail": "Frail: your cards guard a quarter less.",
+   "lamp": "That much more oil each turn.",
+   "moths": "Moths. When your turn ends, every flame still lit sends each moth to bite once. A blaze burns half of them, and makes red hit harder.",
+   "glass": "Glass. It holds after guard and stays between turns. What a foe breaks of it cuts that foe as much.",
+   "tolls": "Bells and the turns till they sound. Every blaze brings them one nearer. Two or more at once daze all foes.",
+   "smoulder": "Smoulder: it loses that much life when its turn begins, then one less.",
+   "asleep": "It sleeps till it is hit.",
+   "always": "What your cards do for the rest of this fight.",
+   "count": "After that many more of your cards, it does something."
+  },
+  "plan": {
+   "guardBy": "It will guard itself: {{n}}.",
+   "mightBy": "It will gather might: {{n}}.",
+   "dimBy": "It will dim you: {{n}}.",
+   "thornsBy": "It will grow thorns: {{n}}.",
+   "chargeBy": "It draws a deep breath: next it hits for {{n}}.",
+   "guardall": "It will guard all foes: {{n}}.",
+   "mightall": "All foes will gain {{n}} might.",
+   "heal": "It will heal {{n}}.",
+   "healall": "All foes will heal {{n}}.",
+   "foul_one": "It will turn {{count}} of your flames to shadow.",
+   "foul_other": "It will turn {{count}} of your flames to shadow.",
+   "snuff_one": "It will put out your last flame.",
+   "snuff_other": "It will put out your last {{count}} flames.",
+   "snuffAll": "It will put out your whole lantern.",
+   "give_one": "It will put {{name}} among your cards.",
+   "give_other": "It will put {{count}} × {{name}} among your cards.",
+   "steal": "It will steal up to {{n}} coins.",
+   "frail": "It will make you frail: your cards guard a quarter less.",
+   "chain_one": "You will draw {{count}} card fewer next turn.",
+   "chain_other": "You will draw {{count}} cards fewer next turn.",
+   "cleanse": "It will shake off its wounds.",
+   "flee": "It will run away.",
+   "die": "It will fall apart.",
+   "sleep": "It sleeps till it is hit."
+  },
+  "trait": {
+   "rage": "Every blaze gives it {{n}} might.",
+   "idle": "If your turn ends without a blaze, it gains {{n}} might.",
+   "hide": "It loses at most {{n}} life in one of your turns.",
+   "shy": "No hit takes more than {{n}} from it.",
+   "shell": "Its guard doesn't go when its turn begins.",
+   "split": "When it falls, two smaller ones come out.",
+   "wrath": "When another foe falls, it gains {{n}} might.",
+   "last": "It does something as it falls: {{do}}",
+   "flameeater": "When {{color}} blazes, it heals {{n}} for each flame.",
+   "count": "After every {{n}} cards you play: {{do}}"
+  },
+  "ask": {
+   "burn_one": "Choose {{count}} card to burn away",
+   "burn_other": "Choose {{count}} cards to burn away",
+   "throw_one": "Choose {{count}} card to throw",
+   "throw_other": "Choose {{count}} cards to throw",
+   "shape": "Choose a card to polish for this fight",
+   "hand_one": "Take {{count}} card into your hand",
+   "hand_other": "Take {{count}} cards into your hand",
+   "top_one": "Put {{count}} card on top of your draw pile",
+   "top_other": "Put {{count}} cards on top of your draw pile",
+   "copy_one": "Copy {{count}} card into your hand",
+   "copy_other": "Copy {{count}} cards into your hand",
+   "do": "This one"
+  },
+  "spark": {
+   "have": "Embers: {{n}} of 3"
+  },
+  "act": {
+   "n": "Part {{n}}"
+  },
+  "hint": {
+   "moths": "Leave flames lit when your turn ends: each sends every moth to bite. A blaze burns half your moths.",
+   "tolls": "The bell sounds in that many turns. Every blaze brings it nearer.",
+   "glass": "Glass holds after guard, and it stays. Break it yourself for a great blow.",
+   "burden": "A burden only takes up room. A shop can remove it.",
+   "ask": "Choose a card.",
+   "spark": "End this fight with a blaze, and an ember is yours. Three of them open the way into the night."
+  },
+  "choose": {
+   "change": "Change",
+   "changeLine": "It becomes another card, by chance."
+  },
+  "got": {
+   "cut": "{{name}} left your deck.",
+   "losekeep": "You lost {{name}}."
+  },
+  "keep": {
+   "none": "Leave them"
+  },
+  "over": {
+   "sparks": "Embers carried up: {{n}}",
+   "end": {
+    "wick": "Wick hangs the old lantern on its hook. Tonight every street below has a light.",
+    "mora": "The moths rise all at once, and for the first time they fly toward the morning.",
+    "tobin": "Tobin rings the great bell once. Far below, one bell after another answers.",
+    "isolde": "Isolde breathes on the lamp's new glass, and the sun comes through it in color."
+   }
+  },
+  "lamp": {
+   "sWhole": "A full blaze also hits all foes for {{n}}."
+  },
+  "night": {
+   "name": "Night {{n}}",
+   "gentle": "The gentlest climb.",
+   "adds": {
+    "hp": "Foes have {{n}}% more life.",
+    "elite": "Strong foes have {{n}}% more life still.",
+    "boss": "Bosses have {{n}}% more life still.",
+    "hit": "Foes hit {{n}} harder.",
+    "weary": "You heal a quarter less after each boss.",
+    "shade": "From the sixth floor of each part, fights begin with a shadow flame.",
+    "poor": "You find {{n}}% fewer coins.",
+    "hard1": "Foes know a worse trick.",
+    "hard2": "Strong foes know a worse trick.",
+    "hard3": "The bosses know a worse trick.",
+    "guard": "Foes start with {{n}} guard.",
+    "deepens": "The dark deepens {{n}} turns sooner.",
+    "wrath": "When a foe falls, the others gain {{n}} might.",
+    "cold": "Resting heals {{n}}% less of your full life.",
+    "gust": "Every {{n}} turns a wind blows out your last flame.",
+    "spill": "The lantern's red and blue burn {{n}}% weaker.",
+    "soot": "When a shadow flame burns in a blaze, every foe heals {{n}}.",
+    "damp": "You have {{n}} less oil in the first turn of a fight.",
+    "gloom": "Against a boss your lantern starts with {{n}} shadow flames."
+   }
+  },
+  "twist": {
+   "strangers": {
+    "name": "Strangers"
+   },
+   "wide": {
+    "name": "Wide choice"
+   },
+   "bargain": {
+    "name": "The bargain"
+   },
+   "hurried": {
+    "name": "In a hurry"
+   },
+   "brittle": {
+    "name": "Brittle night"
+   },
+   "salve": {
+    "name": "Slow salve"
+   },
+   "sharp": {
+    "name": "Whetted"
+   },
+   "purse": {
+    "name": "Full purse"
+   },
+   "twotops": {
+    "name": "Two at the top"
+   },
+   "hotblood": {
+    "name": "Hot blood"
+   },
+   "cellar": {
+    "name": "Vial cellar"
+   },
+   "market": {
+    "name": "Market day"
+   },
+   "pack": {
+    "name": "Heavy pack"
+   },
+   "thrifty": {
+    "name": "Thrifty flame"
+   },
+   "fullhands": {
+    "name": "Full hands"
+   },
+   "shutdoors": {
+    "name": "Shut doors"
+   },
+   "rednight": {
+    "name": "Red night"
+   },
+   "bluenight": {
+    "name": "Blue night"
+   },
+   "narrow": {
+    "name": "Narrow choice"
+   },
+   "fellows": {
+    "name": "Fellow travelers"
+   },
+   "shortwick": {
+    "name": "Short wick"
+   },
+   "wings": {
+    "name": "Wings"
+   },
+   "strongcompany": {
+    "name": "Strong company"
+   },
+   "threes": {
+    "name": "In threes"
+   },
+   "hunt": {
+    "name": "Keepsake hunt"
+   },
+   "treasures": {
+    "name": "Only treasures"
+   },
+   "drafted": {
+    "name": "Picked by hand"
+   },
+   "heap": {
+    "name": "The heap"
+   },
+   "eggshell": {
+    "name": "Eggshell"
+   },
+   "endless": {
+    "name": "No top"
+   }
+  },
+  "cond": {
+   "at": {
+    "r": "at least {{count}} red flames are lit",
+    "s": "at least {{count}} blue flames are lit",
+    "a": "at least {{count}} gold flames are lit",
+    "p": "at least {{count}} white flames are lit",
+    "k": "at least {{count}} shadow flames are lit",
+    "lit": "at least {{count}} flames are lit",
+    "hand": "you still hold at least {{count}} cards",
+    "draw": "your draw pile has at least {{count}} cards",
+    "spent": "your used pile has at least {{count}} cards",
+    "burnt": "at least {{count}} cards have burned away",
+    "wound": "the foe has at least {{count}} wounds",
+    "dim": "the foe is dimmed for at least {{count}} turns",
+    "smoulder": "the foe smoulders for at least {{count}}",
+    "guard": "you have at least {{count}} guard",
+    "might": "you have at least {{count}} might",
+    "oil": "you have at least {{count}} oil left",
+    "shone": "the lantern blazed at least {{count}} times this turn",
+    "blazes": "the lantern has blazed at least {{count}} times this fight",
+    "played": "you played at least {{count}} cards before it this turn",
+    "red": "you played at least {{count}} red cards this turn",
+    "blue": "you played at least {{count}} blue cards this turn",
+    "gold": "you played at least {{count}} gold cards this turn",
+    "foes": "at least {{count}} foes stand",
+    "hurt": "you lost life at least {{count}} times this fight",
+    "turn": "it is turn {{count}} or later",
+    "deck": "your deck has at least {{count}} cards",
+    "moths": "you have at least {{count}} moths",
+    "glass": "you have at least {{count}} glass",
+    "tolls": "at least {{count}} bells hang"
+   },
+   "few": {
+    "r": "fewer than {{n}} red flames are lit",
+    "s": "fewer than {{n}} blue flames are lit",
+    "a": "fewer than {{n}} gold flames are lit",
+    "p": "fewer than {{n}} white flames are lit",
+    "k": "fewer than {{n}} shadow flames are lit",
+    "lit": "fewer than {{n}} flames are lit",
+    "hand": "you hold fewer than {{n}} cards",
+    "draw": "your draw pile has fewer than {{n}} cards",
+    "spent": "your used pile has fewer than {{n}} cards",
+    "burnt": "fewer than {{n}} cards have burned away",
+    "wound": "the foe has fewer than {{n}} wounds",
+    "dim": "the foe is dimmed for fewer than {{n}} turns",
+    "smoulder": "the foe smoulders for less than {{n}}",
+    "guard": "you have less than {{n}} guard",
+    "might": "you have less than {{n}} might",
+    "oil": "you have less than {{n}} oil left",
+    "shone": "the lantern blazed fewer than {{n}} times this turn",
+    "blazes": "the lantern has blazed fewer than {{n}} times this fight",
+    "played": "you played fewer than {{n}} cards before it this turn",
+    "red": "you played fewer than {{n}} red cards this turn",
+    "blue": "you played fewer than {{n}} blue cards this turn",
+    "gold": "you played fewer than {{n}} gold cards this turn",
+    "foes": "only one foe stands",
+    "hurt": "you lost life fewer than {{n}} times this fight",
+    "turn": "it is before turn {{n}}",
+    "deck": "your deck has fewer than {{n}} cards",
+    "moths": "you have fewer than {{n}} moths",
+    "glass": "you have less than {{n}} glass",
+    "tolls": "fewer than {{n}} bells hang"
+   },
+   "no": {
+    "r": "no red flame is lit",
+    "s": "no blue flame is lit",
+    "a": "no gold flame is lit",
+    "p": "no white flame is lit",
+    "k": "no shadow flame is lit",
+    "lit": "no flame is lit",
+    "hand": "your hand is empty",
+    "draw": "your draw pile is empty",
+    "spent": "your used pile is empty",
+    "burnt": "no card has burned away",
+    "wound": "the foe has no wound",
+    "dim": "the foe isn't dimmed",
+    "smoulder": "the foe doesn't smoulder",
+    "guard": "you have no guard",
+    "might": "you have no might",
+    "oil": "you have no oil left",
+    "shone": "the lantern hasn't blazed this turn",
+    "blazes": "the lantern hasn't blazed this fight",
+    "played": "it is the first card this turn",
+    "red": "you played no red card this turn",
+    "blue": "you played no blue card this turn",
+    "gold": "you played no gold card this turn",
+    "foes": "no foe stands",
+    "hurt": "you haven't lost life this fight",
+    "turn": "the fight hasn't begun",
+    "deck": "your deck is empty",
+    "moths": "you have no moths",
+    "glass": "you have no glass",
+    "tolls": "no bell hangs"
+   },
+   "will": "the foe is about to hit",
+   "one": {
+    "r": "a red flame is lit",
+    "s": "a blue flame is lit",
+    "a": "a gold flame is lit",
+    "p": "a white flame is lit",
+    "k": "a shadow flame is lit",
+    "lit": "a flame is lit",
+    "hand": "you still hold a card",
+    "draw": "your draw pile has a card",
+    "spent": "your used pile has a card",
+    "burnt": "a card has burned away",
+    "wound": "the foe has a wound",
+    "dim": "the foe is dimmed",
+    "smoulder": "the foe smoulders",
+    "guard": "you have guard",
+    "might": "you have might",
+    "oil": "you have oil left",
+    "shone": "the lantern blazed this turn",
+    "blazes": "the lantern has blazed this fight",
+    "played": "you played a card before it this turn",
+    "red": "you played a red card this turn",
+    "blue": "you played a blue card this turn",
+    "gold": "you played a gold card this turn",
+    "foes": "a foe stands",
+    "hurt": "you lost life this fight",
+    "turn": "the fight has begun",
+    "deck": "your deck has a card",
+    "moths": "you have a moth",
+    "glass": "you have glass",
+    "tolls": "a bell hangs"
+   }
+  },
+  "color": {
+   "k": "shadow",
+   "n": "unlit"
+  },
+  "count": {
+   "keeps": "keepsake"
+  }
+ },
+ "ko": {
+  "more": {
+   "oil_other": "차례마다 기름 {{count}} 더.",
+   "oilLess": "차례마다 기름 {{n}} 덜.",
+   "hand_other": "차례마다 카드 {{count}}장 더.",
+   "handLess_other": "차례마다 카드 {{count}}장 덜.",
+   "first_other": "싸움의 첫 차례에 카드 {{count}}장 더.",
+   "size": "등불 자리가 {{n}} 늘어요.",
+   "sizeLess": "등불 자리가 {{n}} 줄어요.",
+   "long": "둘 이상 이어진 {{color}} 불꽃은 하나 더 긴 것처럼 타올라요.",
+   "long3": "셋 이어진 불꽃이 넷처럼 타올라요.",
+   "blaze": "등불의 붉은 불과 푸른 불이 {{n}}% 세져요.",
+   "blazeLess": "등불의 붉은 불과 푸른 불이 {{n}}% 약해져요.",
+   "blazeOf": "등불이 타오를 때 {{color}} 불이 {{n}}% 세져요.",
+   "blazeOfLess": "등불이 타오를 때 {{color}} 불이 {{n}}% 약해져요.",
+   "offer_other": "싸움 뒤에 고를 카드가 {{count}}장 늘어요.",
+   "offerLess_other": "싸움 뒤에 고를 카드가 {{count}}장 줄어요.",
+   "vials_other": "물약 자리가 {{count}}칸 늘어요.",
+   "vialsLess": "물약 자리가 {{n}}칸 줄어요.",
+   "price": "상점이 {{n}}% 비싸요.",
+   "priceLess": "상점이 {{n}}% 싸요.",
+   "rest": "쉴 때 최대 목숨의 {{n}}%를 더 회복해요.",
+   "restLess": "쉴 때 최대 목숨의 {{n}}%만큼 덜 회복해요.",
+   "coins": "동전을 {{n}}% 더 찾아요.",
+   "coinsLess": "얻는 동전이 {{n}}% 줄어요.",
+   "keepguard": "내 차례가 와도 막기가 {{n}}까지 남아요.",
+   "keepoil": "안 쓴 기름이 남아요.",
+   "keephand": "안 쓴 카드가 손에 남아요.",
+   "glassmost": "유리를 {{n}} 더 쌓을 수 있어요.",
+   "nodraw": "내 차례에는 카드를 더 뽑을 수 없어요.",
+   "norest": "쉼터에서 회복할 수 없어요.",
+   "noshop": "상점이 문을 열어 주지 않아요.",
+   "nopolish": "쉼터에서 카드를 벼릴 수 없어요.",
+   "nocoins": "동전을 더 얻지 못해요.",
+   "noheal": "회복할 수 없어요.",
+   "foehp": "적의 목숨이 {{n}}% 많아요.",
+   "foehpLess": "적의 목숨이 {{n}}% 적어요.",
+   "foemight": "적이 {{n}} 더 세게 때려요.",
+   "foemightLess": "적이 {{n}} 약하게 때려요.",
+   "revive": "쓰러질 때 한 번, 목숨 {{n}}%로 다시 일어나요.",
+   "shade": "싸움마다 그늘 불꽃 하나로 시작해요.",
+   "cold": "쉼터가 없고, 그 자리에 간직품이 있어요.",
+   "strangers": "모든 주인공의 카드가 나와요.",
+   "glassmostLess": "유리를 {{n}} 덜 쌓을 수 있어요.",
+   "two": "꼭대기에 우두머리 둘이 있어요.",
+   "wings": "다음 층의 어느 곳으로든 갈 수 있어요.",
+   "strong": "각 부의 여섯째 층부터 싸움의 절반이 센 적이에요.",
+   "threefold": "고른 카드가 세 장씩 들어와요.",
+   "hunt": "보통 싸움에서 카드 대신 간직품을 얻어요.",
+   "rares": "싸움 뒤에 귀한 카드만 나와요.",
+   "endless": "탑이 끝나지 않아요. 세 부가 다시 돌아오고, 그때마다 적이 모두 세져요."
+  },
+  "on": {
+   "shine_r": "붉은 불이 타오르면",
+   "shine_s": "푸른 불이 타오르면",
+   "shine_a": "금빛 불이 타오르면",
+   "take": "얻는 순간",
+   "floor": "층마다",
+   "rest": "쉼터에 닿으면",
+   "shop": "상점에 닿으면",
+   "event": "뜻밖의 일을 만나면",
+   "chest": "상자를 열면",
+   "polish": "카드를 벼리면",
+   "card": "내 카드가 늘면",
+   "boss": "우두머리가 쓰러지면"
+  },
+  "say": {
+   "onceFight": "{{on}}(싸움마다 한 번) {{do}}",
+   "uses_other": "{{on}}(모두 {{count}}번만) {{do}}",
+   "onIf": "{{on}}, {{if}}",
+   "each": "{{what}}마다 {{do}}"
+  },
+  "way": {
+   "nothing": "아무 일도 없어요.",
+   "hp": "목숨을 {{n}} 잃어요.",
+   "heal": "목숨 {{n}} 회복.",
+   "healall": "목숨을 모두 회복.",
+   "healpart": "최대 목숨의 {{n}}% 회복.",
+   "most": "최대 목숨 +{{n}}.",
+   "mostLess": "최대 목숨 -{{n}}.",
+   "mostpart": "최대 목숨이 {{n}}%로 줄어요.",
+   "coins_other": "동전 {{count}}개를 얻어요.",
+   "pay_other": "동전 {{count}}개를 내요.",
+   "vials_other": "물약 {{count}}개를 얻어요.",
+   "named": "얻는 것: {{name}}.",
+   "polish_other": "아무 카드 {{count}}장이 벼려져요.",
+   "polishall": "지금 가진 카드가 모두 벼려져요.",
+   "swap_other": "첫 카드 {{count}}장이 다른 카드로 바뀌어요.",
+   "rare": "귀한 카드 셋 가운데 하나를 골라요.",
+   "cards": "카드 셋 가운데 하나를 골라요.",
+   "cards2": "드문 카드 셋 가운데 하나를 골라요.",
+   "anycards": "임자 없는 카드 셋 가운데 하나를 골라요.",
+   "card": "내 카드에 들어오는 것: {{name}}.",
+   "keep": "간직품 셋 가운데 하나를 골라요.",
+   "keepBoss": "우두머리의 간직품 셋 가운데 하나를 골라요.",
+   "gain_other": "무작위 간직품 {{count}}개를 얻어요.",
+   "gainBoss": "우두머리의 간직품 하나를 얻어요.",
+   "losekeep": "간직품 하나를 잃어요.",
+   "cut_other": "내 카드에서 {{count}}장을 빼요.",
+   "choosePolish_other": "카드 {{count}}장을 골라 벼려요.",
+   "copy_other": "내 카드 {{count}}장을 똑같이 하나 더 만들어요.",
+   "change_other": "내 카드 {{count}}장을 다른 카드로 바꿔요.",
+   "cutburdens": "짐이 되는 카드가 모두 사라져요.",
+   "fight": "싸움: {{names}}.",
+   "odds": "100번에 {{n}}번: {{do}}",
+   "oddsElse": "그렇지 않으면: {{do}}",
+   "embers_other": "다음 싸움을 흰 불꽃 {{count}}개로 시작해요.",
+   "go": "어떻게 되나 봐요.",
+   "needCoins": "동전 {{n}}개가 있어야 해요.",
+   "needHp": "목숨이 {{n}} 있어야 해요.",
+   "needKeeps": "간직품이 있어야 해요.",
+   "needBurdens": "짐이 되는 카드가 있어야 해요.",
+   "needVials": "물약이 있어야 해요.",
+   "cardMany": "내 카드에 들어오는 것: {{name}} {{n}}장.",
+   "draft_other": "빈손으로 시작해 카드 셋 가운데 하나를 {{count}}번 골라요.",
+   "heap_other": "무작위 카드 {{count}}장으로 시작해요."
+  },
+  "do": {
+   "bite": "나방이 모두 한 번씩 물어요.",
+   "biteTimes": "나방이 모두 {{times}}번씩 물어요.",
+   "oilLess": "기름 -{{n}}.",
+   "firmLess": "이 싸움 내내 카드로 얻는 막기 -{{n}}.",
+   "hitTimes": "피해 {{n}}씩 {{times}}번.",
+   "hitAllTimes": "모든 적에게 피해 {{n}}씩 {{times}}번.",
+   "hitAnyTimes": "적 하나에게 무작위로 피해 {{n}}씩 {{times}}번.",
+   "hitLowTimes": "가장 약해진 적에게 피해 {{n}}씩 {{times}}번."
+  },
+  "vial": {
+   "auto": "쓰러질 때 저절로 쓰여요. 목숨 {{n}}%로 다시 일어나요.",
+   "pour": "쏟아 버리기",
+   "full": "물약을 더 넣을 자리가 없어요.",
+   "fire": {
+    "name": "병에 담긴 불"
+   },
+   "stone": {
+    "name": "돌가루"
+   },
+   "oil": {
+    "name": "등잔 기름"
+   },
+   "sight": {
+    "name": "맑은 눈"
+   },
+   "mend": {
+    "name": "새살"
+   },
+   "white": {
+    "name": "흰 넋"
+   }
+  },
+  "sign": {
+   "surge": "이번 차례에만 느는 힘이에요. 붉은 카드와 붉은 불이 더 세게 때려요.",
+   "firm": "막기 카드가 그만큼 더 막아요.",
+   "frail": "무름: 카드의 막기가 4분의 1 줄어요.",
+   "lamp": "차례마다 기름이 그만큼 더 생겨요.",
+   "moths": "나방. 내 차례가 끝나면 켜져 있는 불꽃마다 나방이 모두 한 번씩 물어요. 타오르면 절반이 타고, 그만큼 붉은 불이 세져요.",
+   "glass": "유리. 막기 다음에 막아 주고 차례가 바뀌어도 남아요. 적이 깬 만큼 그 적이 베여요.",
+   "tolls": "걸어 둔 종과 울릴 때까지 남은 차례. 타오를 때마다 한 차례 가까워져요. 둘 이상 함께 울리면 모든 적이 약해져요.",
+   "smoulder": "그을림: 제 차례가 올 때 그만큼 목숨을 잃고, 하나씩 줄어요.",
+   "asleep": "맞을 때까지 자요.",
+   "always": "내 카드가 이 싸움 내내 하는 일.",
+   "count": "내가 카드를 그만큼 더 내면 무언가를 해요."
+  },
+  "plan": {
+   "guardBy": "스스로를 {{n}}만큼 막아요.",
+   "mightBy": "힘을 {{n}} 모아요.",
+   "dimBy": "나를 {{n}}차례 약하게 해요.",
+   "thornsBy": "가시를 {{n}} 세워요.",
+   "chargeBy": "숨을 깊이 들이마셔요. 다음에 {{n}}만큼 쳐요.",
+   "guardall": "모든 적이 {{n}} 막게 해요.",
+   "mightall": "모든 적의 힘이 {{n}} 늘어요.",
+   "heal": "{{n}} 회복하려 해요.",
+   "healall": "모든 적이 {{n}} 회복하려 해요.",
+   "foul_other": "불꽃 {{count}}개를 그늘로 바꾸려 해요.",
+   "snuff_other": "마지막 불꽃 {{count}}개를 끄려 해요.",
+   "snuffAll": "등불을 통째로 끄려 해요.",
+   "give_other": "내 카드에 {{name}} {{count}}장을 섞으려 해요.",
+   "steal": "동전을 {{n}}개까지 훔치려 해요.",
+   "frail": "나를 무르게 하려 해요. 카드의 막기가 4분의 1 줄어요.",
+   "chain_other": "다음 차례에 카드를 {{count}}장 덜 뽑게 해요.",
+   "cleanse": "상처를 털어 내려 해요.",
+   "flee": "달아나려 해요.",
+   "die": "스스로 무너지려 해요.",
+   "sleep": "맞을 때까지 자요."
+  },
+  "trait": {
+   "rage": "타오를 때마다 힘 +{{n}}.",
+   "idle": "타오르지 않고 차례를 끝내면 힘 +{{n}}.",
+   "hide": "내 한 차례에 목숨을 {{n}}까지만 잃어요.",
+   "shy": "한 번에 {{n}}까지만 맞아요.",
+   "shell": "차례가 와도 막기가 사라지지 않아요.",
+   "split": "쓰러지면 작은 것 둘이 나와요.",
+   "wrath": "다른 적이 쓰러지면 힘 +{{n}}.",
+   "last": "쓰러지면서 하는 일: {{do}}",
+   "flameeater": "{{color}} 불이 타오르면 불꽃마다 {{n}} 회복해요.",
+   "count": "내가 카드를 {{n}}장 낼 때마다: {{do}}"
+  },
+  "ask": {
+   "burn_other": "태워 없앨 카드 {{count}}장을 고르세요",
+   "throw_other": "버릴 카드 {{count}}장을 고르세요",
+   "shape": "이 싸움 동안 벼릴 카드를 고르세요",
+   "hand_other": "손에 넣을 카드 {{count}}장을 고르세요",
+   "top_other": "뽑을 카드 맨 위에 놓을 {{count}}장을 고르세요",
+   "copy_other": "똑같이 만들 카드 {{count}}장을 고르세요",
+   "do": "이 카드로"
+  },
+  "spark": {
+   "have": "불씨 {{n}}/3"
+  },
+  "act": {
+   "n": "{{n}}부"
+  },
+  "hint": {
+   "moths": "차례를 끝낼 때 불꽃을 남겨 두세요. 불꽃마다 나방이 모두 물어요. 타오르면 나방 절반이 타요.",
+   "tolls": "적힌 차례가 지나면 종이 울려요. 타오를 때마다 가까워져요.",
+   "glass": "유리는 막기 다음에 막아 주고, 남아 있어요. 스스로 깨면 크게 때려요.",
+   "burden": "짐은 자리만 차지해요. 상점에서 뺄 수 있어요.",
+   "ask": "카드를 고르세요.",
+   "spark": "등불을 타올려 이 싸움을 끝내면 불씨를 얻어요. 셋을 모으면 밤으로 가는 길이 열려요."
+  },
+  "choose": {
+   "change": "바꾸기",
+   "changeLine": "다른 카드로 바뀌어요. 무엇이 될지는 몰라요."
+  },
+  "got": {
+   "cut": "내 카드에서 나간 것: {{name}}.",
+   "losekeep": "잃은 간직품: {{name}}."
+  },
+  "keep": {
+   "none": "두고 가기"
+  },
+  "over": {
+   "sparks": "가지고 올라온 불씨: {{n}}",
+   "end": {
+    "wick": "위크가 낡은 등불을 고리에 걸어요. 오늘 밤엔 아래 골목마다 불이 켜져요.",
+    "mora": "나방들이 한꺼번에 날아올라, 처음으로 아침을 향해 가요.",
+    "tobin": "토빈이 큰 종을 한 번 울려요. 저 아래에서 종들이 하나둘 대답해요.",
+    "isolde": "이졸데가 새로 만든 등 유리에 입김을 불어요. 햇빛이 색색으로 비쳐 들어요."
+   }
+  },
+  "lamp": {
+   "sWhole": "가득 타오르면 모든 적을 {{n}}만큼 쳐요."
+  },
+  "night": {
+   "name": "밤 {{n}}",
+   "gentle": "가장 순한 탑이에요.",
+   "adds": {
+    "hp": "적의 목숨이 {{n}}% 많아요.",
+    "elite": "센 적의 목숨이 {{n}}% 더 많아요.",
+    "boss": "우두머리의 목숨이 {{n}}% 더 많아요.",
+    "hit": "적이 {{n}} 더 세게 때려요.",
+    "weary": "우두머리를 이긴 뒤 회복이 4분의 1 줄어요.",
+    "shade": "각 부의 여섯째 층부터 그늘 불꽃 하나로 싸움을 시작해요.",
+    "poor": "얻는 동전이 {{n}}% 줄어요.",
+    "hard1": "적이 더 고약한 수를 써요.",
+    "hard2": "센 적이 더 고약한 수를 써요.",
+    "hard3": "우두머리가 더 고약한 수를 써요.",
+    "guard": "적이 막기를 {{n}} 두르고 시작해요.",
+    "deepens": "어둠이 {{n}}차례 일찍 깊어져요.",
+    "wrath": "적이 쓰러지면 남은 적의 힘이 {{n}} 올라요.",
+    "cold": "쉬어도 최대 목숨의 {{n}}%만큼 덜 나아요.",
+    "gust": "{{n}}차례마다 바람이 마지막 불꽃을 꺼요.",
+    "spill": "등불의 붉은 불과 푸른 불이 {{n}}% 약해져요.",
+    "soot": "그늘 불꽃이 함께 타오르면 적이 모두 {{n}} 회복해요.",
+    "damp": "싸움의 첫 차례에 기름이 {{n}} 적어요.",
+    "gloom": "우두머리와 싸울 때 그늘 불꽃 {{n}}개로 시작해요."
+   }
+  },
+  "twist": {
+   "strangers": {
+    "name": "낯선 이들"
+   },
+   "wide": {
+    "name": "넓은 선택"
+   },
+   "bargain": {
+    "name": "흥정"
+   },
+   "hurried": {
+    "name": "서두름"
+   },
+   "brittle": {
+    "name": "무른 밤"
+   },
+   "salve": {
+    "name": "느린 고약"
+   },
+   "sharp": {
+    "name": "벼린 날"
+   },
+   "purse": {
+    "name": "두둑한 주머니"
+   },
+   "twotops": {
+    "name": "꼭대기의 둘"
+   },
+   "hotblood": {
+    "name": "뜨거운 피"
+   },
+   "cellar": {
+    "name": "물약 창고"
+   },
+   "market": {
+    "name": "장날"
+   },
+   "pack": {
+    "name": "무거운 짐"
+   },
+   "thrifty": {
+    "name": "아끼는 불"
+   },
+   "fullhands": {
+    "name": "가득한 손"
+   },
+   "shutdoors": {
+    "name": "닫힌 문"
+   },
+   "rednight": {
+    "name": "붉은 밤"
+   },
+   "bluenight": {
+    "name": "푸른 밤"
+   },
+   "narrow": {
+    "name": "좁은 선택"
+   },
+   "fellows": {
+    "name": "길동무"
+   },
+   "shortwick": {
+    "name": "짧은 심지"
+   },
+   "wings": {
+    "name": "날개"
+   },
+   "strongcompany": {
+    "name": "센 무리"
+   },
+   "threes": {
+    "name": "셋씩"
+   },
+   "hunt": {
+    "name": "간직품 사냥"
+   },
+   "treasures": {
+    "name": "귀한 것만"
+   },
+   "drafted": {
+    "name": "손수 고른 한 벌"
+   },
+   "heap": {
+    "name": "한 무더기"
+   },
+   "eggshell": {
+    "name": "달걀 껍데기"
+   },
+   "endless": {
+    "name": "끝없는 탑"
+   }
+  },
+  "cond": {
+   "at": {
+    "r": "붉은 불꽃이 {{count}}개 이상 켜져 있을 때",
+    "s": "푸른 불꽃이 {{count}}개 이상 켜져 있을 때",
+    "a": "금빛 불꽃이 {{count}}개 이상 켜져 있을 때",
+    "p": "흰 불꽃이 {{count}}개 이상 켜져 있을 때",
+    "k": "그늘 불꽃이 {{count}}개 이상 켜져 있을 때",
+    "lit": "불꽃이 {{count}}개 이상 켜져 있을 때",
+    "hand": "손에 카드가 {{count}}장 이상 있을 때",
+    "draw": "뽑을 카드가 {{count}}장 이상일 때",
+    "spent": "쓴 카드가 {{count}}장 이상일 때",
+    "burnt": "타 버린 카드가 {{count}}장 이상일 때",
+    "wound": "적의 상처가 {{count}} 이상일 때",
+    "dim": "적의 약화가 {{count}} 이상일 때",
+    "smoulder": "적의 그을림이 {{count}} 이상일 때",
+    "guard": "막기가 {{count}} 이상일 때",
+    "might": "힘이 {{count}} 이상일 때",
+    "oil": "기름이 {{count}} 이상 남았을 때",
+    "shone": "이번 차례에 {{count}}번 이상 타올랐을 때",
+    "blazes": "이 싸움에서 {{count}}번 이상 타올랐을 때",
+    "played": "이번 차례에 카드를 {{count}}장 이상 먼저 냈을 때",
+    "red": "이번 차례에 붉은 카드를 {{count}}장 이상 냈을 때",
+    "blue": "이번 차례에 푸른 카드를 {{count}}장 이상 냈을 때",
+    "gold": "이번 차례에 금빛 카드를 {{count}}장 이상 냈을 때",
+    "foes": "적이 {{count}} 이상 서 있을 때",
+    "hurt": "이 싸움에서 {{count}}번 이상 다쳤을 때",
+    "turn": "{{count}}번째 차례부터",
+    "deck": "가진 카드가 {{count}}장 이상일 때",
+    "moths": "나방이 {{count}}마리 이상일 때",
+    "glass": "유리가 {{count}} 이상일 때",
+    "tolls": "걸린 종이 {{count}}개 이상일 때"
+   },
+   "few": {
+    "r": "붉은 불꽃이 {{n}}개보다 적을 때",
+    "s": "푸른 불꽃이 {{n}}개보다 적을 때",
+    "a": "금빛 불꽃이 {{n}}개보다 적을 때",
+    "p": "흰 불꽃이 {{n}}개보다 적을 때",
+    "k": "그늘 불꽃이 {{n}}개보다 적을 때",
+    "lit": "켜진 불꽃이 {{n}}개보다 적을 때",
+    "hand": "손의 카드가 {{n}}장보다 적을 때",
+    "draw": "뽑을 카드가 {{n}}장보다 적을 때",
+    "spent": "쓴 카드가 {{n}}장보다 적을 때",
+    "burnt": "타 버린 카드가 {{n}}장보다 적을 때",
+    "wound": "적의 상처가 {{n}}보다 적을 때",
+    "dim": "적의 약화가 {{n}}보다 적을 때",
+    "smoulder": "적의 그을림이 {{n}}보다 적을 때",
+    "guard": "막기가 {{n}}보다 적을 때",
+    "might": "힘이 {{n}}보다 적을 때",
+    "oil": "기름이 {{n}}보다 적을 때",
+    "shone": "이번 차례에 {{n}}번보다 적게 타올랐을 때",
+    "blazes": "이 싸움에서 {{n}}번보다 적게 타올랐을 때",
+    "played": "이번 차례에 먼저 낸 카드가 {{n}}장보다 적을 때",
+    "red": "이번 차례에 낸 붉은 카드가 {{n}}장보다 적을 때",
+    "blue": "이번 차례에 낸 푸른 카드가 {{n}}장보다 적을 때",
+    "gold": "이번 차례에 낸 금빛 카드가 {{n}}장보다 적을 때",
+    "foes": "적이 하나만 남았을 때",
+    "hurt": "이 싸움에서 다친 것이 {{n}}번보다 적을 때",
+    "turn": "{{n}}번째 차례가 되기 전일 때",
+    "deck": "가진 카드가 {{n}}장보다 적을 때",
+    "moths": "나방이 {{n}}마리보다 적을 때",
+    "glass": "유리가 {{n}}보다 적을 때",
+    "tolls": "걸린 종이 {{n}}개보다 적을 때"
+   },
+   "no": {
+    "r": "붉은 불꽃이 하나도 없을 때",
+    "s": "푸른 불꽃이 하나도 없을 때",
+    "a": "금빛 불꽃이 하나도 없을 때",
+    "p": "흰 불꽃이 하나도 없을 때",
+    "k": "그늘 불꽃이 하나도 없을 때",
+    "lit": "켜진 불꽃이 없을 때",
+    "hand": "손이 비었을 때",
+    "draw": "뽑을 카드가 없을 때",
+    "spent": "쓴 카드가 없을 때",
+    "burnt": "타 버린 카드가 없을 때",
+    "wound": "적에게 상처가 없을 때",
+    "dim": "적에게 약화가 없을 때",
+    "smoulder": "적에게 그을림이 없을 때",
+    "guard": "막기가 없을 때",
+    "might": "힘이 없을 때",
+    "oil": "기름이 없을 때",
+    "shone": "이번 차례에 타오르지 않았을 때",
+    "blazes": "이 싸움에서 아직 타오르지 않았을 때",
+    "played": "이번 차례의 첫 카드일 때",
+    "red": "이번 차례에 붉은 카드를 안 냈을 때",
+    "blue": "이번 차례에 푸른 카드를 안 냈을 때",
+    "gold": "이번 차례에 금빛 카드를 안 냈을 때",
+    "foes": "서 있는 적이 없을 때",
+    "hurt": "이 싸움에서 아직 안 다쳤을 때",
+    "turn": "싸움이 시작되기 전일 때",
+    "deck": "가진 카드가 없을 때",
+    "moths": "나방이 없을 때",
+    "glass": "유리가 없을 때",
+    "tolls": "걸린 종이 없을 때"
+   },
+   "will": "적이 때리려 할 때",
+   "one": {
+    "lit": "불꽃이 켜져 있을 때",
+    "hand": "손에 카드가 남아 있을 때",
+    "draw": "뽑을 카드가 있을 때",
+    "spent": "쓴 카드가 있을 때",
+    "burnt": "타 버린 카드가 있을 때",
+    "wound": "적에게 상처가 있을 때",
+    "dim": "적에게 약화가 있을 때",
+    "smoulder": "적에게 그을림이 있을 때",
+    "guard": "막기가 있을 때",
+    "might": "힘이 있을 때",
+    "oil": "기름이 남았을 때",
+    "shone": "이번 차례에 등불이 타올랐을 때",
+    "blazes": "이 싸움에서 등불이 타올랐을 때",
+    "played": "이번 차례에 먼저 낸 카드가 있을 때",
+    "red": "이번 차례에 붉은 카드를 냈을 때",
+    "blue": "이번 차례에 푸른 카드를 냈을 때",
+    "gold": "이번 차례에 금빛 카드를 냈을 때",
+    "foes": "적이 서 있을 때",
+    "hurt": "이 싸움에서 다쳤을 때",
+    "turn": "싸움이 시작됐을 때",
+    "deck": "가진 카드가 있을 때",
+    "moths": "나방이 있을 때",
+    "glass": "유리가 있을 때",
+    "tolls": "종이 걸려 있을 때",
+    "r": "붉은 불꽃이 켜져 있을 때",
+    "s": "푸른 불꽃이 켜져 있을 때",
+    "a": "금빛 불꽃이 켜져 있을 때",
+    "p": "흰 불꽃이 켜져 있을 때",
+    "k": "그늘 불꽃이 켜져 있을 때"
+   },
+   "last": "마지막 불꽃이 {{color}} 불꽃일 때"
+  },
+  "color": {
+   "k": "그늘",
+   "n": "빛 없는"
+  },
+  "count": {
+   "keeps": "간직품"
+  }
+ }
+}

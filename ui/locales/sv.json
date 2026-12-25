@@ -1,476 +1,2795 @@
 {
-  "name": "Glasswick",
-  "tagline": "Bestig tornet som slukade ljuset.",
-  "title": {
-    "climb": "Klättra",
-    "go": "Fortsätt klättra",
-    "where": "Våning {{floor}} av {{all}} · {{hp}} liv",
-    "skip": "Jag har spelat sådana här spel"
-  },
-  "sound": "Ljud",
-  "close": "Stäng",
-  "back": "Tillbaka",
-  "end": "Avsluta turen",
-  "endSure": "Tryck igen för att avsluta",
-  "you": "Du",
-  "nameless": "Någon",
-  "cut": "Servern går inte att nå. Försöker igen.",
-  "waiting": "Väntar på servern.",
-  "lost_one": "{{count}} drag härifrån togs tillbaka: du spelade vidare någon annanstans.",
-  "lost_other": "{{count}} drag härifrån togs tillbaka: du spelade vidare någon annanstans.",
-  "changed": "Tornet har förändrats. Din klättring slutade på {{score}} poäng.",
-  "elsewhere": {
-    "title": "Du spelar någon annanstans",
-    "line": "Den här klättringen är öppen på en annan skärm.",
-    "here": "Spela här"
-  },
-  "rekindled": "Lyktan tar sig igen. Du reser dig med halva livet.",
-  "floor": {
-    "of": "{{n}}/{{all}}"
-  },
-  "color": {
-    "r": "rött",
-    "s": "blått",
-    "a": "guld",
-    "p": "vitt"
-  },
-  "press": "Dra kortet uppåt eller tryck på det igen för att spela det.",
-  "lamp": {
-    "r": "Röda lågor: {{n}} skada på alla fiender.",
-    "rWhole": "Flammar hela lyktan upp försvagas de: de slår en fjärdedel svagare.",
-    "s": "Blå lågor: {{n}} skydd.",
-    "sWhole": "Flammar hela lyktan upp får alla fiender också 22 skada.",
-    "a": "Gyllene lågor: {{n}} kort till.",
-    "aWhole": "Flammar hela lyktan upp kommer det också mer olja."
-  },
-  "oil_one": "{{count}} olja",
-  "oil_other": "{{count}} olja",
-  "pot": "Olja",
-  "pile": {
-    "draw": "Kort att dra",
-    "spent": "Använda kort"
-  },
-  "deck": {
-    "title_one": "Din kortlek · {{count}} kort",
-    "title_other": "Din kortlek · {{count}} kort",
-    "see_one": "Visa din kortlek ({{count}} kort)",
-    "see_other": "Visa din kortlek ({{count}} kort)",
-    "line": "Tryck på ett kort för att läsa det."
-  },
-  "hint": {
-    "drag": "Dra ett kort till odjuret.",
-    "guard": "Det tänker ge {{n}} skada. Blå kort skyddar.",
-    "lantern": "Varje kort blir en låga. Vid fyra flammar lyktan upp!",
-    "charge": "Det drar djupt efter andan. Snart ett tungt slag.",
-    "oil": "Kort kostar olja. Du får tre droppar per tur.",
-    "end": "Slut på olja? Avsluta turen. Nya kort kommer.",
-    "join": "Samma färg i rad brinner mycket starkare.",
-    "two": "Ett kort som kostar två tänder två lågor.",
-    "gold": "Ett gyllene kort. Guld kostar lite och drar fler.",
-    "white": "En vit låga tar färgen bredvid.",
-    "shade": "En skugglåga gör inget och skiljer färgerna.",
-    "half": "Det slukade dina lågor! Nu kommer dess största slag.",
-    "thorns": "Törnen: när ditt kort slår skadas även du.",
-    "dimmed": "Svaghet: du slår en fjärdedel svagare.",
-    "foeguard": "Den blå skölden tar dina träffar först.",
-    "might": "Det samlar kraft. Varje slag blir tyngre.",
-    "wound": "En sårad fiende skadas mer av träffar.",
-    "vial": "Tryck på flaskan. Den kostar ingen olja.",
-    "dark": "Mörkret djupnar. Fienden växer sig starkare."
-  },
-  "sign": {
-    "guard": "Skydd tar träffar först. Ditt försvinner när din nästa tur börjar.",
-    "oil": "Olja betalar för kort. Du får tre droppar varje tur; det som blir över går förlorat.",
-    "might": "Kraft läggs till varje träff.",
-    "wound": "Sår läggs till varje träff mot den här fienden. En tredjedel läker varje tur.",
-    "dim": "Svaghet: träffar är en fjärdedel svagare i så här många turer.",
-    "thorns": "Törnen: varje träff med ett kort skadar dig så här mycket.",
-    "sun": "Varje gång lyktan flammar upp skadas alla fiender också så här mycket.",
-    "halo": "Varje gång lyktan flammar upp får du också så här mycket skydd.",
-    "eye": "Så här många extra kort drar du varje tur.",
-    "white": "En vit låga tar färgen från lågan bredvid.",
-    "shade": "En skugglåga fyller en plats och skiljer färgerna åt.",
-    "charge": "Djupt andetag: ett mycket tungt slag kommer nästa tur."
-  },
-  "plan": {
-    "is": "Vad det tänker göra",
-    "hit": "Det tänker ge {{n}} skada.",
-    "hits": "Det tänker ge {{n}} skada, {{times}} gånger.",
-    "guard": "Det tänker skydda sig.",
-    "might": "Det tänker samla kraft.",
-    "dim": "Det tänker försvaga dig.",
-    "thorns": "Det tänker resa törnen.",
-    "shade": "Det tänker sätta en skugglåga i din lykta.",
-    "charge": "Det drar djupt efter andan: sedan kommer ett mycket tungt slag.",
-    "call": "Det tänker kalla på sina ungar.",
-    "none": "Det sover."
-  },
-  "do": {
-    "hit": "Ge {{n}} skada.",
-    "hitTimes": "Ge {{n}} skada, {{times}} gånger.",
-    "hitAll": "Ge alla fiender {{n}} skada.",
-    "hitAllTimes": "Ge alla fiender {{n}} skada, {{times}} gånger.",
-    "again": "Om lyktan har flammat upp den här turen, ge {{n}} skada till.",
-    "hitwounds": "Ge {{n}} skada, och {{a}} till för varje sår.",
-    "hitlights": "Ge {{n}} skada, och {{a}} till för varje låga i {{color}}.",
-    "guard": "Få {{n}} skydd.",
-    "guardlights": "Få {{n}} skydd, och {{a}} till för varje låga i {{color}}.",
-    "snuff": "Släck den sista lågan.",
-    "white": "Den sista lågan blir vit och tar färgen bredvid.",
-    "cleanse": "Skugglågor blir blå.",
-    "now": "Lyktan flammar upp nu.",
-    "draw_one": "Dra {{count}} kort.",
-    "draw_other": "Dra {{count}} kort.",
-    "oil": "Få {{n}} olja.",
-    "might": "Få {{n}} kraft.",
-    "heal": "Läk {{n}}.",
-    "wound": "Sår {{n}}.",
-    "woundAll": "Ge alla fiender sår {{n}}.",
-    "dim": "Svaghet {{count}}.",
-    "dimAll": "Ge alla fiender svaghet {{count}}.",
-    "add": "Tänd en låga till i {{color}}.",
-    "copy": "Tänd en låga till, likadan som den sista.",
-    "fill": "Fyll lyktan med gyllene lågor.",
-    "mightAlways": "Hela striden: {{n}} kraft till.",
-    "sunAlways": "Hela striden: varje gång lyktan flammar upp får alla fiender också {{n}} skada.",
-    "haloAlways": "Hela striden: varje gång lyktan flammar upp får du också {{n}} skydd.",
-    "eyeAlways_one": "Hela striden: dra {{count}} kort till varje tur.",
-    "eyeAlways_other": "Hela striden: dra {{count}} kort till varje tur."
-  },
-  "card": {
-    "lights_one": "Tänder {{count}} låga.",
-    "lights_other": "Tänder {{count}} lågor.",
-    "once": "En gång per strid.",
-    "slash": "Hugg",
-    "ward": "Värn",
-    "notch": "Skåra",
-    "breath": "Andetag",
-    "sweep": "Svep",
-    "flurry": "Hugghagel",
-    "heavyblow": "Tungt slag",
-    "spark": "Gnista",
-    "longflame": "Lång låga",
-    "afterglow": "Efterglöd",
-    "reddawn": "Röd gryning",
-    "backdraft": "Bakeld",
-    "reopen": "Gammalt sår",
-    "kindle": "Tända",
-    "emberrain": "Glödregn",
-    "fallingstar": "Stjärnfall",
-    "quickguard": "Snabbt skydd",
-    "irondoor": "Järnport",
-    "mist": "Kall dimma",
-    "deepwell": "Djup brunn",
-    "bluehour": "Blå timme",
-    "pinchout": "Nyp veken",
-    "shadowfeast": "Drick mörkret",
-    "rime": "Rimfrost",
-    "moonwater": "Månvatten",
-    "hightide": "Högvatten",
-    "oildrop": "Sista droppen",
-    "bleach": "Bleka",
-    "mark": "Märke",
-    "whiteflame": "Vit låga",
-    "echo": "Eko",
-    "wardrum": "Stridstrumma",
-    "clearsight": "Klar blick",
-    "halo": "Gloria",
-    "sunfire": "Solbrand",
-    "highnoon": "Middagssol"
-  },
-  "vial": {
-    "drink": "Använd",
-    "aim": "Tryck på en fiende.",
-    "fire": "Eld på flaska",
-    "fireText": "Ge en fiende 18 skada.",
-    "stone": "Stendamm",
-    "stoneText": "Få 14 skydd.",
-    "oil": "Lampolja",
-    "oilText": "Få 2 olja.",
-    "sight": "Skarp blick",
-    "sightText": "Dra 3 kort.",
-    "mend": "Ny hud",
-    "mendText": "Läk 12.",
-    "white": "Vit ande",
-    "whiteText": "Tänd två vita lågor. De tar färgen bredvid."
-  },
-  "keeps": "Minnessaker",
-  "keep": {
-    "title": "Ta en minnessak",
-    "whetstone": {
-      "name": "Bryne",
-      "text": "Börja varje strid med 1 kraft."
-    },
-    "bluecloak": {
-      "name": "Blå mantel",
-      "text": "Börja varje strid med 8 skydd."
-    },
-    "longwick": {
-      "name": "Lång veke",
-      "text": "Under stridens första tur får du 1 olja och 1 kort till."
-    },
-    "smalllantern": {
-      "name": "Liten lykta",
-      "text": "Lyktan rymmer tre lågor. Tre i rad brinner som fyra."
-    },
-    "greatlantern": {
-      "name": "Stor lykta",
-      "text": "Lyktan rymmer fem lågor och börjar varje strid med två vita."
-    },
-    "ruby": {
-      "name": "Rött glas",
-      "text": "Två eller fler röda lågor i rad brinner som om de vore en fler."
-    },
-    "sapphire": {
-      "name": "Blått glas",
-      "text": "Två eller fler blå lågor i rad brinner som om de vore en fler."
-    },
-    "amber": {
-      "name": "Gyllene glas",
-      "text": "Två eller fler gyllene lågor i rad brinner som om de vore en fler."
-    },
-    "bread": {
-      "name": "Mörkt bröd",
-      "text": "Läk 5 efter varje strid."
-    },
-    "needle": {
-      "name": "Het nål",
-      "text": "När rött flammar upp får alla fiender sår 2. En sårad fiende skadas mer av varje träff."
-    },
-    "bell": {
-      "name": "Sprucken klocka",
-      "text": "Första gången lyktan flammar upp varje tur får du 4 skydd."
-    },
-    "whitewax": {
-      "name": "Vitt vax",
-      "text": "Börja varje strid med en vit låga. Den tar färgen bredvid."
-    }
-  },
-  "place": {
-    "fight": "Strid",
-    "elite": "Stark fiende",
-    "event": "Något märkligt",
-    "shop": "Bod",
-    "chest": "Skatt",
-    "rest": "Viloplats",
-    "boss": "Natten"
-  },
-  "map": {
-    "first": "Välj vart du ska gå.",
-    "next": "Vart nu?",
-    "only": "Uppåt."
-  },
-  "cards": {
-    "title": "Ta ett kort",
-    "line": "Tryck på ett kort för att läsa det.",
-    "take": "Ta det",
-    "none": "Ta inget",
-    "have_one": "Du har {{count}} kort i {{color}}.",
-    "have_other": "Du har {{count}} kort i {{color}}."
-  },
-  "choose": {
-    "polish": "Putsa",
-    "polishLine": "Ett putsat kort är starkare för gott.",
-    "cut": "Ta bort",
-    "cutLine": "Med färre kort kommer de bra tillbaka fortare.",
-    "copy": "Kopiera",
-    "copyLine": "Du får ett likadant kort till."
-  },
-  "rest": {
-    "title": "En stilla vrå",
-    "heal": "Vila",
-    "healText": "Läk {{n}}. Du har {{hp}} av {{most}}.",
-    "polish": "Putsa ett kort",
-    "polishText": "Gör ett kort starkare för gott.",
-    "bank": "Täck glöden",
-    "bankText": "Läk {{n}} och börja nästa strid med två vita lågor."
-  },
-  "shop": {
-    "title": "Ljusförsäljaren",
-    "line": "Tryck på ett kort för att läsa det.",
-    "buy": "Köp för {{n}}",
-    "cut": "Ta bort ett kort",
-    "cutText": "Ta ut ett kort ur din kortlek.",
-    "leave": "Gå vidare"
-  },
-  "event": {
-    "well": {
-      "name": "Brunnen",
-      "line": "Något glimmar långt där nere.",
-      "0": "Klättra ner",
-      "0Text": "Förlora 9 liv. Välj en av tre minnessaker.",
-      "1": "Drick",
-      "1Text": "Läk 14.",
-      "2": "Gå förbi",
-      "2Text": "Ingenting händer."
-    },
-    "statue": {
-      "name": "Den blinda statyn",
-      "line": "Dess händer är öppna.",
-      "0": "Lägg ett kort i dess händer",
-      "0Text": "Ta bort ett kort ur din kortlek.",
-      "1": "Ta mynten vid dess fötter",
-      "1Text": "Få 30 mynt."
-    },
-    "forge": {
-      "name": "Den kalla smedjan",
-      "line": "Ett kol glöder ännu.",
-      "0": "Arbeta med omsorg",
-      "0Text": "Välj ett kort att putsa.",
-      "1": "Blås upp elden",
-      "1Text": "Förlora 8 liv. Två slumpvisa kort putsas."
-    },
-    "peddler": {
-      "name": "Gårdfarihandlaren",
-      "line": "Masker hänger från packningen.",
-      "0": "Byt bort ett år",
-      "0Text": "Ditt fulla liv minskar med 6. Välj ett av tre sällsynta kort.",
-      "1": "Bär packningen en stund",
-      "1Text": "Få 25 mynt."
-    },
-    "travellers": {
-      "name": "Resande vid en eld",
-      "line": "De gör plats åt dig.",
-      "0": "Dela deras måltid",
-      "0Text": "Ditt fulla liv ökar med 6.",
-      "1": "Be om medicin",
-      "1Text": "Få 2 flaskor."
-    },
-    "mirror": {
-      "name": "Den spruckna spegeln",
-      "line": "Din lykta ser tillbaka.",
-      "0": "Håll upp ett kort",
-      "0Text": "Kopiera ett kort ur din kortlek.",
-      "1": "Se dig själv i ögonen",
-      "1Text": "Läk 8."
-    }
-  },
-  "twist": {
-    "title": "Hur vill du klättra?",
-    "line": "Välj en sak. Den gäller hela klättringen.",
-    "gift": {
-      "name": "En gåva",
-      "text": "Börja med en minnessak."
-    },
-    "small": {
-      "name": "Liten lykta",
-      "text": "Den rymmer tre lågor, och tre i rad brinner som fyra."
-    },
-    "great": {
-      "name": "Stor lykta",
-      "text": "Den rymmer fem lågor och börjar med två vita."
-    },
-    "shaded": {
-      "name": "Sot",
-      "text": "Varje strid börjar med en skugglåga. Fiender har en tiondel mindre liv."
-    },
-    "thin": {
-      "name": "Skört liv",
-      "text": "Du har högst 42 liv och läker 8 efter varje strid."
-    },
-    "bright": {
-      "name": "Ljus natt",
-      "text": "Rött och blått flammar upp hälften starkare. Fiender ger 2 mer skada."
-    },
-    "mixed": {
-      "name": "Främmande hand",
-      "text": "Fyra av dina första kort är andra. Du har högst 46 liv."
-    },
-    "cold": {
-      "name": "Kalla härdar",
-      "text": "Det finns ingen vila. Där ligger en minnessak i stället."
-    }
-  },
-  "night": {
-    "0": "Första natten",
-    "1": "Andra natten",
-    "2": "Tredje natten",
-    "3": "Fjärde natten",
-    "0Text": "Den mildaste klättringen.",
-    "1Text": "Starkare fiender. Skugglågor från våning 6. Poäng ×1,3",
-    "2Text": "Fiender börjar med skydd och slår hårdare. Poäng ×1,65",
-    "3Text": "Mörkret djupnar tidigare. Poäng ×2"
-  },
-  "foe": {
-    "gnawer": "Gnagare",
-    "shellback": "Skalrygg",
-    "ragwing": "Trasvinge",
-    "mirejaw": "Dygap",
-    "briar": "Törnsnår",
-    "veil": "Slöja",
-    "antlered": "Hornbärare",
-    "coil": "Kedjeorm",
-    "sleeper": "Gnagare",
-    "youngjaw": "Dygap",
-    "brood": "Yngel",
-    "pup": "Gnagare",
-    "flit": "Trasvinge",
-    "nighteater": "Natten Slukaren",
-    "nightbrood": "Natten Modern",
-    "nightveil": "Natten Slöjan"
-  },
-  "got": {
-    "polish": "Kortet har putsats: {{name}}.",
-    "coins_one": "{{count}} mynt",
-    "coins_other": "{{count}} mynt",
-    "vial": "Du hittade en flaska: {{name}}"
-  },
-  "over": {
-    "first": "Det första ljuset är tänt",
-    "firstLine": "Men tornet är mycket högre.",
-    "second": "Högre och ljusare",
-    "secondLine": "Nu väljer du din egen väg upp. Varje klättring börjar med nya kort.",
-    "third": "Du kan vägen",
-    "thirdLine": "Natten väntar allra högst upp.",
-    "higher": "Gå högre",
-    "title": "Startskärm",
-    "again": "Klättra igen",
-    "won": "Den stora lampan brinner",
-    "wonLine": "Gryningen sprider sig nerför tornet.",
-    "lost": "Lyktan slocknar",
-    "by": "{{foe}} fällde dig: {{n}} skada, {{held}} avvärjt.",
-    "floors": "Våningar upp: {{n}}",
-    "light": "Starkaste uppflamning: {{n}}",
-    "top": "Nådde toppen",
-    "life": "Liv kvar: {{n}}",
-    "quick_one": "På {{count}} tur",
-    "quick_other": "På {{count}} turer",
-    "newBest": "Din bästa klättring hittills!",
-    "toBest": "{{n}} poäng kvar till ditt rekord."
-  },
-  "day": {
-    "title": "Dagens torn",
-    "once": "Ett försök om dagen",
-    "climb": "Bestig dagens torn",
-    "done": "I dag nådde du {{score}} poäng.",
-    "yesterday": "Etta i går: {{name}}, {{score}}"
-  },
-  "week": {
-    "title": "Den här veckan",
-    "fresh": "Börjar om varje måndag",
-    "together_one": "Tillsammans klättrade ni {{count}} våning den här veckan.",
-    "together_other": "Tillsammans klättrade ni {{count}} våningar den här veckan."
-  },
-  "records": {
-    "title": "Dina klättringar",
-    "best": "Rekord",
-    "runs": "Klättringar",
-    "wins": "Nått toppen",
-    "more": "Namn och rekord",
-    "nameless": "Visa inte mitt namn i topplistorna",
-    "clear": "Radera mina rekord",
-    "clearSure": "Tryck igen för att radera alla"
-  },
-  "menu": {
-    "title": "Meny",
-    "sure": "Fråga innan en tur avslutas med spelbara kort",
-    "leave": "Till startskärmen",
-    "give": "Ge upp klättringen",
-    "giveLine": "Klättringen slutar här. Dina poäng hittills sparas.",
-    "giveUp": "Ge upp"
-  },
-  "help": {
-    "title": "Så fungerar det",
-    "lantern": "Varje kort du spelar tänder en låga i sin färg. När alla platser är tända flammar lyktan upp: rött bränner alla fiender, blått skyddar dig, guld drar kort och ger olja. Ju längre rad av samma färg, desto starkare."
-  }
+"name":"Glasswick",
+"tagline":"Bestig tornet som slukade ljuset.",
+"title":{
+"climb":"Klättra",
+"go":"Fortsätt klättra",
+"where":"Våning {{floor}} av {{all}} · {{hp}} liv",
+"skip":"Jag har spelat sådana här spel",
+"skipped":"Det här är det korta tornet. Det hela och tre klättrare till väntar på startskärmen."
+},
+"sound":"Ljud",
+"close":"Stäng",
+"back":"Tillbaka",
+"end":"Avsluta turen",
+"endSure":"Tryck igen för att avsluta",
+"you":"Du",
+"nameless":"Någon",
+"cut":"Servern går inte att nå. Försöker igen.",
+"cannot":"Den här klättringen kan inte fortsätta som den lämnades, så den slutar där den stod.",
+"waiting":"Väntar på servern.",
+"lost_one":"{{count}} drag härifrån togs tillbaka: du spelade vidare någon annanstans.",
+"lost_other":"{{count}} drag härifrån togs tillbaka: du spelade vidare någon annanstans.",
+"changed":"Tornet har förändrats. Din klättring slutade på {{score}} poäng.",
+"changedDay":"Tornet har förändrats. Du kan bestiga det igen från början.",
+"elsewhere":{
+"title":"Du spelar någon annanstans",
+"line":"Den här klättringen är öppen på en annan skärm.",
+"here":"Spela här"
+},
+"rekindled":"Lyktan tar sig igen. Du reser dig med halva livet.",
+"rekindledLast":"Den tog sig en gång till, för sista gången. Faller du igen är klättringen över.",
+"floor":{
+"of":"{{n}}/{{all}}"
+},
+"color":{
+"r":"rött",
+"s":"blått",
+"a":"guld",
+"p":"vitt",
+"k":"skugga",
+"n":"grått"
+},
+"press":"Dra kortet uppåt eller tryck på det igen för att spela det.",
+"lamp":{
+"r":"Röda lågor: {{n}} skada på alla fiender.",
+"rWhole":"Flammar hela lyktan upp försvagas de: de slår en fjärdedel svagare.",
+"s":"Blå lågor: {{n}} skydd.",
+"sWhole":"Flammar hela lyktan upp får alla fiender också {{n}} skada.",
+"a":"Gyllene lågor: {{n}} kort till.",
+"aWhole":"Flammar hela lyktan upp kommer det också mer olja."
+},
+"oil_one":"{{count}} olja",
+"oil_other":"{{count}} olja",
+"pot":"Olja",
+"pile":{
+"draw":"Kort att dra",
+"spent":"Använda kort",
+"name":{
+"spent":"dina använda kort",
+"draw":"draghögen",
+"burnt":"askan",
+"hand":"din hand"
+}
+},
+"deck":{
+"title_one":"Din kortlek · {{count}} kort",
+"title_other":"Din kortlek · {{count}} kort",
+"see_one":"Visa din kortlek ({{count}} kort)",
+"see_other":"Visa din kortlek ({{count}} kort)",
+"line":"Tryck på ett kort för att läsa det."
+},
+"hint":{
+"drag":"Dra ett kort till odjuret.",
+"guard":"Det tänker ge {{n}} skada. Blå kort skyddar.",
+"lantern":"Varje kort du spelar blir en låga. När lyktan är full flammar den upp!",
+"charge":"Det drar djupt efter andan. Snart ett tungt slag.",
+"oil":"Kort kostar olja. Kannan fylls på varje tur.",
+"end":"Slut på olja? Avsluta turen. Nya kort kommer.",
+"join":"Samma färg i rad brinner mycket starkare.",
+"two":"Ett kort som kostar två tänder två lågor.",
+"gold":"Ett gyllene kort. Guld ger dig fler kort, eller olja.",
+"white":"En vit låga tar färgen bredvid.",
+"shade":"En skugglåga gör inget och skiljer färgerna.",
+"half":"Det slukade dina lågor! Nu kommer dess största slag.",
+"thorns":"Törnen: när ditt kort slår skadas även du.",
+"dimmed":"Svaghet: du slår en fjärdedel svagare.",
+"foeguard":"Den blå skölden tar dina träffar först.",
+"might":"Det samlar kraft. Varje slag blir tyngre.",
+"wound":"En sårad fiende skadas mer av träffar.",
+"vial":"Tryck på flaskan. Den kostar ingen olja.",
+"dark":"Mörkret djupnar. Fienden växer sig starkare.",
+"moths":"Låt lågor brinna när din tur slutar: för var och en biter varje mal. När lyktan flammar upp brinner hälften av dina malar.",
+"tolls":"Klockan slår om så många turer. Varje gång lyktan flammar upp kommer den närmare.",
+"glass":"Glas håller när skyddet är slut, och det stannar kvar. Krossa det själv för ett väldigt slag.",
+"burden":"En börda tar bara plats. I en bod kan du bli av med den.",
+"ask":"Välj ett kort.",
+"spark":"Avsluta striden med att lyktan flammar upp, så är en glödbit din. Tre av dem öppnar vägen in i natten.",
+"foedim":"Det är försvagat nu: dess slag är en fjärdedel svagare ett tag."
+},
+"sign":{
+"guard":"Skydd tar träffar först. Ditt försvinner när din nästa tur börjar.",
+"oil":"Olja betalar för kort. Kannan fylls på varje tur; det som är kvar i den går förlorat.",
+"might":"Kraft läggs till varje träff.",
+"wound":"Sår läggs till varje träff mot den här fienden. En tredjedel läker varje tur.",
+"dim":"Svaghet: träffar är en fjärdedel svagare i så här många turer.",
+"thorns":"Törnen: varje träff med ett kort skadar dig så här mycket.",
+"sun":"Varje gång lyktan flammar upp skadas alla fiender också så här mycket.",
+"halo":"Varje gång lyktan flammar upp får du också så här mycket skydd.",
+"eye":"Så här många extra kort drar du varje tur.",
+"white":"En vit låga tar färgen från lågan bredvid.",
+"shade":"En skugglåga fyller en plats och skiljer färgerna åt.",
+"charge":"Djupt andetag: ett mycket tungt slag kommer nästa tur.",
+"surge":"Kraft bara den här turen: dina röda kort och röda lågor slår hårdare.",
+"firm":"Dina skyddskort ger så mycket mer skydd.",
+"frail":"Skör: dina kort ger en fjärdedel mindre skydd.",
+"lamp":"Så mycket mer olja varje tur.",
+"moths":"Malar. När din tur slutar biter varje mal en gång för varje låga som ännu brinner. När lyktan flammar upp brinner hälften av dem, och rött slår hårdare.",
+"glass":"Glas. Det håller när skyddet är slut och stannar kvar mellan turerna. Det en fiende krossar av det skär fienden lika mycket.",
+"tolls":"Klockor och turerna tills de slår. Varje gång lyktan flammar upp kommer de en närmare. Två eller fler på en gång försvagar alla fiender.",
+"smoulder":"Pyrande: det förlorar så mycket liv när dess tur börjar, sedan ett mindre.",
+"asleep":"Det sover tills det blir träffat.",
+"always":"Det dina kort gör resten av striden.",
+"count":"Efter så många till av dina kort gör det något."
+},
+"plan":{
+"is":"Vad det tänker göra",
+"hit":"Det tänker ge {{n}} skada.",
+"hits":"Det tänker ge {{n}} skada, {{times}} gånger.",
+"guard":"Det tänker skydda sig.",
+"might":"Det tänker samla kraft.",
+"dim":"Det tänker försvaga dig.",
+"thorns":"Det tänker resa törnen.",
+"shade":"Det tänker sätta en skugglåga i din lykta.",
+"charge":"Det drar djupt efter andan: sedan kommer ett mycket tungt slag.",
+"call":"Det tänker kalla på sina ungar.",
+"guardall":"Det tänker skydda alla fiender: {{n}}.",
+"mightall":"Alla fiender får {{n}} kraft.",
+"heal":"Det tänker läka {{n}}.",
+"healall":"Alla fiender läker {{n}}.",
+"foul_one":"Det tänker göra {{count}} av dina lågor till skugga.",
+"foul_other":"Det tänker göra {{count}} av dina lågor till skugga.",
+"snuff_one":"Det tänker släcka din sista låga.",
+"snuff_other":"Det tänker släcka dina sista {{count}} lågor.",
+"snuffAll":"Det tänker släcka hela din lykta.",
+"give_one":"Det tänker lägga {{name}} bland dina kort.",
+"give_other":"Det tänker lägga {{count}} × {{name}} bland dina kort.",
+"steal":"Det tänker stjäla upp till {{n}} mynt.",
+"frail":"Det tänker göra dig skör: dina kort ger en fjärdedel mindre skydd.",
+"chain_one":"Du drar {{count}} kort färre nästa tur.",
+"chain_other":"Du drar {{count}} kort färre nästa tur.",
+"cleanse":"Det tänker skaka av sig sina sår.",
+"flee":"Det tänker fly.",
+"die":"Det tänker falla sönder.",
+"sleep":"Det sover tills det blir träffat.",
+"guardBy":"Det tänker skydda sig: {{n}}.",
+"mightBy":"Det tänker samla kraft: {{n}}.",
+"dimBy":"Det tänker försvaga dig: {{n}}.",
+"thornsBy":"Det tänker resa törnen: {{n}}.",
+"chargeBy":"Det drar djupt efter andan: sedan ger det {{n}} skada."
+},
+"do":{
+"hit":"Ge {{n}} skada.",
+"hitTimes":"Ge {{n}} skada, {{times}} gånger.",
+"hitAll":"Ge alla fiender {{n}} skada.",
+"hitAllTimes":"Ge alla fiender {{n}} skada, {{times}} gånger.",
+"again":"Om lyktan har flammat upp den här turen, ge {{n}} skada till.",
+"hitwounds":"Ge {{n}} skada, och {{a}} till för varje sår.",
+"hitlights":"Ge {{n}} skada, och {{a}} till för varje låga i {{color}}.",
+"guard":"Få {{n}} skydd.",
+"guardlights":"Få {{n}} skydd, och {{a}} till för varje låga i {{color}}.",
+"snuff":"Släck den sista lågan.",
+"white":"Den sista lågan som redan brinner blir vit och tar färgen bredvid.",
+"cleanse":"Skugglågor blir blå.",
+"now":"Lyktan flammar upp nu.",
+"draw_one":"Dra {{count}} kort.",
+"draw_other":"Dra {{count}} kort.",
+"oil":"Få {{n}} olja.",
+"might":"Få {{n}} kraft.",
+"heal":"Läk {{n}}.",
+"wound":"Sår {{n}}.",
+"woundAll":"Ge alla fiender sår {{n}}.",
+"dim":"Svaghet {{count}}.",
+"dimAll":"Ge alla fiender svaghet {{count}}.",
+"add":"Tänd en låga till i {{color}}.",
+"copy":"Tänd en låga till, likadan som den sista.",
+"fill":"Fyll lyktan med gyllene lågor.",
+"mightAlways":"Hela striden: {{n}} kraft till.",
+"sunAlways":"Hela striden: varje gång lyktan flammar upp får alla fiender också {{n}} skada.",
+"haloAlways":"Hela striden: varje gång lyktan flammar upp får du också {{n}} skydd.",
+"eyeAlways_one":"Hela striden: dra {{count}} kort till varje tur.",
+"eyeAlways_other":"Hela striden: dra {{count}} kort till varje tur.",
+"hitAny":"Ge en slumpvald fiende {{n}} skada.",
+"hitAnyTimes":"Ge slumpvalda fiender {{n}} skada, {{times}} gånger.",
+"hitLow":"Ge den svagaste fienden {{n}} skada.",
+"hitLowTimes":"Ge den svagaste fienden {{n}} skada, {{times}} gånger.",
+"lose":"Förlora {{n}} liv.",
+"mightLess":"Förlora {{n}} kraft.",
+"thorns":"Få {{n}} törnen.",
+"surge":"Få {{n}} kraft den här turen.",
+"firm":"Dina skyddskort ger {{n}} mer skydd den här striden.",
+"woundLow":"Ge den svagaste fienden sår {{n}}.",
+"woundAny":"Ge en slumpvald fiende sår {{n}}.",
+"dimLow":"Ge den svagaste fienden svaghet {{n}}.",
+"dimAny":"Ge en slumpvald fiende svaghet {{n}}.",
+"smoulder":"Pyrande {{n}}.",
+"smoulderAll":"Ge alla fiender pyrande {{n}}.",
+"smoulderAny":"Ge en slumpvald fiende pyrande {{n}}.",
+"smoulderLow":"Ge den svagaste fienden pyrande {{n}}.",
+"sap":"Ta {{n}} kraft från fienden.",
+"sapAll":"Ta {{n}} kraft från alla fiender.",
+"strip":"Bryt fiendens skydd.",
+"stripAll":"Bryt alla fienders skydd.",
+"addMany":"Tänd {{n}} lågor till i {{color}}.",
+"fillWith":"Fyll lyktan med lågor i {{color}}.",
+"snuffMany":"Släck de sista {{n}} lågorna.",
+"snuffAll":"Släck alla lågor.",
+"tint":"Lågor i {{from}} brinner nu i {{color}}.",
+"tintAll":"Alla lågor brinner nu i {{color}}.",
+"stay":"Nästa gång lyktan flammar upp fortsätter den sista lågan att brinna.",
+"makeHand":"Få {{n}} × {{card}} på handen.",
+"makeDraw":"Blanda in {{n}} × {{card}} i draghögen.",
+"makeSpent":"Lägg {{n}} × {{card}} bland dina använda kort.",
+"burn_one":"Bränn {{count}} kort från din hand.",
+"burn_other":"Bränn {{count}} kort från din hand.",
+"burnAll":"Bränn hela din hand.",
+"burnAny":"Bränn ett slumpvalt kort från din hand.",
+"burnColor":"Bränn alla kort i {{color}} från din hand.",
+"throw_one":"Kasta {{count}} kort från din hand.",
+"throw_other":"Kasta {{count}} kort från din hand.",
+"throwAll":"Kasta hela din hand.",
+"throwAny":"Kasta ett slumpvalt kort från din hand.",
+"throwColor":"Kasta alla kort i {{color}} från din hand.",
+"pickHand":"Ta {{n}} kort från {{pile}} till handen.",
+"pickTop":"Lägg {{n}} kort från {{pile}} överst i draghögen.",
+"pickCopy":"Kopiera {{n}} kort från {{pile}} till handen.",
+"shape":"Putsa ett kort på din hand för den här striden.",
+"shapeAll":"Putsa hela din hand för den här striden.",
+"free_one":"Ditt nästa kort den här turen är gratis.",
+"free_other":"Dina {{count}} nästa kort den här turen är gratis.",
+"freeColor_one":"Ditt nästa kort i {{color}} är gratis den här turen.",
+"freeColor_other":"Dina {{count}} nästa kort i {{color}} är gratis den här turen.",
+"twice_one":"Ditt nästa kort den här turen verkar två gånger.",
+"twice_other":"Dina {{count}} nästa kort den här turen verkar två gånger.",
+"lampAlways":"Hela striden: {{n}} olja till varje tur.",
+"roomAlways":"Hela striden: lyktan rymmer {{n}} till.",
+"endturn":"Din tur slutar.",
+"coins":"Få {{n}} mynt.",
+"most":"Ditt fulla liv ökar med {{n}}.",
+"moth_one":"Kalla på {{count}} mal.",
+"moth_other":"Kalla på {{count}} malar.",
+"glass":"Blås {{n}} glas.",
+"shatter":"Krossa ditt glas: ge lika mycket skada.",
+"shatterTimes":"Krossa ditt glas: ge lika mycket skada, {{times}} gånger.",
+"shatterAll":"Krossa ditt glas: ge alla fiender lika mycket skada.",
+"shatterAllTimes":"Krossa ditt glas: ge alla fiender lika mycket skada, {{times}} gånger.",
+"ring":"För varje klocka {{n}} närmare.",
+"bite":"Varje mal biter.",
+"biteTimes":"Varje mal biter {{times}} gånger.",
+"oilLess":"Förlora {{n}} olja.",
+"firmLess":"Dina skyddskort ger {{n}} mindre skydd den här striden.",
+"drawSum":"Dra kort: {{n}}.",
+"mothSum":"Kalla på malar: {{n}}.",
+"coinsLess":"Förlora {{n}} mynt.",
+"surgeThen":"Få {{n}} kraft den turen.",
+"twiceThen_one":"Nästa kort den turen verkar två gånger.",
+"twiceThen_other":"De {{count}} nästa korten den turen verkar två gånger.",
+"freeThen_one":"Nästa kort den turen är gratis.",
+"freeThen_other":"De {{count}} nästa korten den turen är gratis."
+},
+"card":{
+"lights_one":"Tänder {{count}} låga.",
+"lights_other":"Tänder {{count}} lågor.",
+"once":"En gång per strid.",
+"slash":"Hugg",
+"ward":"Värn",
+"notch":"Skåra",
+"breath":"Andetag",
+"sweep":"Svep",
+"flurry":"Hugghagel",
+"heavyblow":"Tungt slag",
+"spark":"Gnista",
+"longflame":"Lång låga",
+"afterglow":"Efterglöd",
+"reddawn":"Röd gryning",
+"backdraft":"Bakeld",
+"reopen":"Gammalt sår",
+"kindle":"Tända",
+"emberrain":"Glödregn",
+"fallingstar":"Stjärnfall",
+"quickguard":"Snabbt skydd",
+"irondoor":"Järnport",
+"mist":"Kall dimma",
+"deepwell":"Djup brunn",
+"bluehour":"Blå timme",
+"pinchout":"Nyp veken",
+"shadowfeast":"Drick mörkret",
+"rime":"Rimfrost",
+"moonwater":"Månvatten",
+"hightide":"Högvatten",
+"oildrop":"Sista droppen",
+"bleach":"Bleka",
+"mark":"Märke",
+"whiteflame":"Vit låga",
+"echo":"Eko",
+"wardrum":"Stridstrumma",
+"clearsight":"Klar blick",
+"halo":"Gloria",
+"sunfire":"Solbrand",
+"highnoon":"Middagssol",
+"lowcut":"Lågt hugg",
+"sidestep":"Sidosteg",
+"rake":"Rör om i glöden",
+"firstblow":"Första slaget",
+"pry":"Bänd upp",
+"hookhaul":"Krok och ryck",
+"stair":"Håll trappan",
+"nightwatch":"Nattvakt",
+"crosslight":"Korsljus",
+"trim":"Putsa veken",
+"pilot":"Pilotlåga",
+"fuse":"Långsam stubin",
+"burngold":"Bränn guldet",
+"countfires":"Räkna eldarna",
+"finecracks":"Fina sprickor",
+"pourout":"Häll ut allt",
+"patchwork":"Lappverk",
+"lastword":"Sista ordet",
+"coldfront":"Kallfront",
+"rebuff":"Studsa tillbaka",
+"stillwater":"Stilla vatten",
+"thickcoat":"Tjock rock",
+"redthread":"Röd tråd",
+"cooldown":"Svalna",
+"bellows":"Blåsbälg",
+"quickmatch":"Snabb tändsticka",
+"relay":"Skicka vidare",
+"setorder":"Ställ i ordning",
+"opening":"Öppningsdrag",
+"redtide":"Allt är rött",
+"turntide":"Vänd strömmen",
+"spreading":"Växande spricka",
+"greatfire":"Stor eld",
+"deepwinter":"Djup vinter",
+"unmoved":"Orubblig",
+"wholeheart":"Helt hjärta",
+"wildfire":"Löpeld",
+"drinkfire":"Drick elden",
+"oldscars":"Gamla ärr",
+"openhand":"Öppen hand",
+"goldneedles":"Guldnålar",
+"eveningstar":"Aftonstjärna",
+"fleeting":"Brinner upp om du inte spelar det.",
+"keeps":"Stannar på din hand.",
+"first":"Alltid på din första hand.",
+"stuck":"Kan inte spelas.",
+"unlit":"Tänder ingen låga.",
+"x":"Förbrukar all din olja.",
+"burden":"Börda",
+"sparehand":"Ledig hand",
+"borrowedoil":"Olja på krita",
+"roadsalt":"Vägsalt",
+"darkdeal":"Mörk affär",
+"darkstairs":"Ner i mörkret",
+"whitewash":"Vitkalk",
+"swapgoods":"Byteshandel",
+"sharedsoup":"Delad soppa",
+"longrope":"Långt rep",
+"secondlook":"Titta igen",
+"loosechange":"Växelmynt",
+"snowball":"Rullande snö",
+"tavernbrawl":"Krogslagsmål",
+"travellight":"Res lätt",
+"restawhile":"Vila en stund",
+"passcup":"Ny egg",
+"holdcards":"Håll fast allt",
+"ambush":"Bakom dörren",
+"walkingsong":"Vandringssång",
+"wintercoat":"Vinterrock",
+"fullmoon":"Fullmåne",
+"doitagain":"En gång till",
+"hush":"Tystnad",
+"smokesignals":"Röksignaler",
+"biggerlamp":"En hylla till",
+"oilspring":"Oljekälla",
+"thickwalls":"Sten på sten",
+"throwall":"Kasta allt",
+"oldfriends":"Ur askan",
+"shakeoff":"Skaka av dig",
+"wholepurse":"Varenda droppe",
+"laststand":"Rygg mot vägg",
+"sleepinggiant":"Väck jätten",
+"northernlights":"Norrsken",
+"emptyhands":"Tomma händer",
+"hedgemaze":"Törnhäck",
+"peatfire":"Torveld",
+"freshair":"Frisk luft",
+"ashes":"Aska",
+"leadweight":"Blytyngd",
+"deepsplinter":"Djup sticka",
+"wetwick":"Blöt veke",
+"coldwhisper":"Kall viskning",
+"shakinghands":"Skakande händer",
+"leakingcan":"Läckande kanna",
+"unpaidbill":"Obetald räkning",
+"baddream":"Ond dröm",
+"deadweight":"Krossad staty",
+"oldgrief":"Gammal sorg",
+"shadowstain":"Skuggfläck",
+"hunger":"Hunger",
+"creepingrot":"Krypande röta",
+"soot":"Sot",
+"cobweb":"Spindelväv",
+"cinder":"Het slagg",
+"matchhead":"Tänd sticka",
+"dewdrop":"Daggdroppe",
+"goldleaf":"Bladguld",
+"scald":"Skållning",
+"cloakfold":"Mantelveck",
+"opensleeve":"Öppen ärm",
+"cuphand":"Kupad hand",
+"wingcut":"Vingsnitt",
+"ashsweep":"Asksopare",
+"coalpoke":"Peta i kolet",
+"cinderpinch":"En nypa glöd",
+"doublewick":"Dubbel veke",
+"shakelamp":"Skaka lampan",
+"brightedge":"Blank egg",
+"lowburn":"Låg eld",
+"lampswing":"Sving med lampan",
+"downlining":"Dunfoder",
+"dustveil":"Dammslöja",
+"wingwall":"Vingmur",
+"stillhands":"Stilla händer",
+"heavycloak":"Tung mantel",
+"shutters":"Fönsterluckor",
+"eyedust":"Damm i ögonen",
+"sugarwater":"Sockervatten",
+"lure":"Litet lockbete",
+"porchlight":"Verandaljus",
+"sortthrough":"Sortera",
+"oilput":"Undanlagd olja",
+"dampcloth":"Fuktig trasa",
+"unlitblade":"Ljuslös klinga",
+"pinchwick":"Nypt veke",
+"gnawclean":"Rengnagd",
+"fanembers":"Fläkta glöden",
+"wingedflame":"Bevingad låga",
+"tallflame":"Hög låga",
+"moltendrip":"Smält droppe",
+"beforeburst":"Innan det brister",
+"singedhand":"Svedd hand",
+"stirash":"Rör i askan",
+"singedwing":"Svedd vinge",
+"longburn":"Lång brand",
+"sparkrain":"Gnistregn",
+"tippedoil":"Vält olja",
+"nestwall":"Bo i muren",
+"cocoon":"Kokong",
+"chokedust":"Kvävande damm",
+"nightlight":"Småtimmar",
+"bareroom":"Kalt rum",
+"nightmilk":"Nattmjölk",
+"steadyhand":"Säker hand",
+"manywings":"Många vingar",
+"warmash":"Varm aska",
+"mothcharm":"Malamulett",
+"goldpollen":"Gyllene pollen",
+"readbylight":"Läs vid lampljus",
+"sweetsmoke":"Söt rök",
+"borrowoil":"Lånad olja",
+"foundagain":"Återfunnet",
+"comeback":"De återvänder",
+"twinpale":"Två bleka lågor",
+"evenhand":"Jämn hand",
+"darkcall":"Rop i mörkret",
+"hoodlamp":"Skymd lampa",
+"wingstorm":"Vingstorm",
+"wholeblaze":"En enda stor låga",
+"ashgarden":"Askträdgård",
+"burningwings":"Brinnande vingar",
+"longnight":"Längsta natten",
+"intofire":"In i elden",
+"mothmantle":"Malmantel",
+"longsleep":"Lång sömn",
+"moonfilm":"Hinna på månen",
+"healdust":"Läkande stoft",
+"mothqueen":"Maldrottning",
+"widerlamp":"Vidare lampa",
+"wingbeat":"Vingslag",
+"twinshadow":"Tvillingskugga",
+"steadyoil":"Jämn olja",
+"wholebite":"Lyset släcks",
+"keptflame":"Sparad låga",
+"moonrise":"Månuppgång",
+"swing":"Klubbslag",
+"brace":"Ta spjärn",
+"handbell":"Handklocka",
+"tug":"Ryck i snöret",
+"deepbell":"Djup klocka",
+"crackedbell":"Kluven klocka",
+"sheepbells":"Fårklockor",
+"widearc":"Vid båge",
+"ironhead":"Järnhuvud",
+"backswing":"Baksving",
+"clapper":"Lös kläpp",
+"slowstep":"Tungt steg",
+"waitingblow":"Väntande slag",
+"shoulderin":"Axeln före",
+"muffledbell":"Dämpad klocka",
+"bronzewall":"Bronsmur",
+"widestance":"Under oket",
+"waxrag":"Vax och trasa",
+"leanin":"Luta dig in",
+"lowhum":"Lågt brummande",
+"doorsill":"Tröskel",
+"tinbell":"Plåtklocka",
+"windchime":"Vindspel",
+"handoverhand":"Hand över hand",
+"cuppedear":"Hand bakom örat",
+"chalkmark":"Kritstreck",
+"thinbell":"Tunn klocka",
+"barerope":"Bart rep",
+"struckbronze":"Slagen brons",
+"towerbell":"Tornklocka",
+"twinbells":"Tvillingklockor",
+"secondblow":"Medan de vacklar",
+"nailhail":"Spikhagel",
+"rustbell":"Rostklocka",
+"ropeburn":"Repbränna",
+"pound":"Fortsätt hamra",
+"splinterbell":"Flygande flisor",
+"heldhammer":"Ännu tyngre",
+"breakframe":"Bräck ramen",
+"coldiron":"Härdat järn",
+"eveningbell":"Aftonklocka",
+"countstrokes":"Räkna slagen",
+"underbell":"Göm dig i klockan",
+"bellskirt":"Taggig kant",
+"ringingears":"Ringande öron",
+"towerwalls":"Tjocka murar",
+"wetrope":"Vått rep",
+"twohands":"Båda händerna",
+"wearythem":"Nöt ner dem",
+"oldknees":"Gamla knän",
+"pullrope":"Häng i repet",
+"bellwatch":"Vaken vid klockan",
+"samehour":"Slaget två gånger",
+"slowoil":"Oljeklocka",
+"middaybell":"Middagsklocka",
+"errand":"Klockmus",
+"polishbronze":"Putsa bronsen",
+"lightyoke":"Lägg ner oket",
+"moonbell":"Månklocka",
+"plumbweight":"Dödvikt",
+"greatbell":"Den stora klockan",
+"thirteenth":"Sista slaget",
+"secondpeal":"Klockans tänder",
+"longpeal":"Lång ringning",
+"fullswing":"Full sving",
+"swayingyoke":"Svajande ok",
+"fallenbell":"Fäll klockan",
+"bareyoke":"Tom bjälke",
+"nightbell":"Nattklocka",
+"unhurried":"Utan brådska",
+"outsideknock":"Knackning utifrån",
+"lullaby":"Långsam vaggvisa",
+"stoppedhour":"Stannad timme",
+"alltogether":"Alla tillsammans",
+"tirelesshand":"Outtröttlig hand",
+"goldtongue":"Gyllene tunga",
+"castanew":"Gjuten på nytt",
+"goldenhour":"Gyllene timme",
+"pipejab":"Pipstöt",
+"apron":"Läderförkläde",
+"firstbreath":"Första andetaget",
+"glasstap":"Knacka på glaset",
+"knockloose":"Slå loss det",
+"splinters":"Skärvor",
+"glowingend":"Glödande ände",
+"barehands":"Bara händer",
+"swingpipe":"Sving med pipan",
+"cinderthrow":"Skyffel med glöd",
+"sparkspit":"Sprakande gnistor",
+"openstance":"Öppen hållning",
+"setdown":"Tung skopa",
+"scorchmark":"Brännmärke",
+"thinpane":"Tunn ruta",
+"gatherglass":"Hämta glas",
+"doublewall":"Dubbel vägg",
+"startover":"Börja om",
+"steamcloud":"Ångmoln",
+"lowstool":"Låg pall",
+"slowcooling":"Långsam svalning",
+"foldedcloth":"Vikt duk",
+"deepbreath":"Lång utandning",
+"burntfinger":"Bränt finger",
+"feedfurnace":"Mata ugnen",
+"sweepup":"Sopa ihop",
+"handfulsand":"En näve sand",
+"sparkseed":"Eldfrö",
+"quicktap":"Snabb knackning",
+"leanonglass":"Luta dig mot det",
+"secondgather":"Andra lagret",
+"feverblow":"Feberblås",
+"openfurnace":"Öppen ugn",
+"moltenpour":"Glödande gjutning",
+"fancoals":"Fläkta kolen",
+"fulltoburst":"Full till bristning",
+"jaggededge":"Taggig egg",
+"feverheat":"Feberhetta",
+"whitehot":"Vitglödande",
+"brightshards":"Blanka skärvor",
+"sharprim":"Vass kant",
+"bigbubble":"Stor bubbla",
+"annealed":"Långsam ugn",
+"safebehind":"Tryggt bakom det",
+"sealcrack":"Laga sprickan",
+"shelfrow":"Full hylla",
+"quench":"Släckhärda",
+"bluntit":"Trubba av klon",
+"steadyhands":"Stadiga händer",
+"sitdown":"Sitt ut det",
+"meltagain":"Smält det igen",
+"fetchback":"Hämta tillbaka",
+"wincing":"Rycka till",
+"savebreath":"Spara på andan",
+"eyeforit":"Gott öga",
+"scrapbucket":"Skärvhink",
+"goldrim":"Guldkant",
+"heatcrack":"Värmespricka",
+"leftglow":"Sista skenet",
+"clearcast":"Klart glas",
+"greatcrash":"Stor krasch",
+"lastheat":"Sista hettan",
+"livingfurnace":"Levande ugn",
+"blowandbreak":"Blås och bryt",
+"furnacemouth":"Ugnens gap",
+"glassheart":"Glashjärta",
+"overblown":"Överblåst",
+"glasshouse":"Glashus",
+"stainedlight":"Färgat ljus",
+"manylayers":"Lager på lager",
+"sistershell":"Tvillingskal",
+"glassscar":"Glasärr",
+"neverout":"Slocknar aldrig",
+"finework":"Fint arbete",
+"allbreath":"All din luft",
+"widemouth":"Vid mun",
+"ringingshards":"Klingande skärvor",
+"prismlight":"Brutet ljus"
+},
+"vial":{
+"drink":"Använd",
+"aim":"Tryck på en fiende.",
+"fire":{
+"name":"Eld på flaska"
+},
+"stone":{
+"name":"Stendamm"
+},
+"oil":{
+"name":"Lampolja"
+},
+"sight":{
+"name":"Skarpt öga"
+},
+"mend":{
+"name":"Ny hud"
+},
+"white":{
+"name":"Vit ande"
+},
+"auto":"Verkar av sig själv när du skulle falla: du reser dig med {{n}} % av ditt liv.",
+"pour":"Häll ut",
+"full":"Du har inte plats för fler flaskor.",
+"hail":{
+"name":"Hagel på burk"
+},
+"fog":{
+"name":"Tjock dimma"
+},
+"briarsap":{
+"name":"Törnsaft"
+},
+"acid":{
+"name":"Etsande syra"
+},
+"slowfire":{
+"name":"Långsam eld"
+},
+"courage":{
+"name":"Rött mod"
+},
+"rustwater":{
+"name":"Rostvatten"
+},
+"bluewater":{
+"name":"Blått vatten"
+},
+"redink":{
+"name":"Rött bläck"
+},
+"springwater":{
+"name":"Källvatten"
+},
+"matchjar":{
+"name":"Burk med stickor"
+},
+"quicklime":{
+"name":"Bränd kalk"
+},
+"runnerwax":{
+"name":"Löparvax"
+},
+"mothdust":{
+"name":"Malstoft"
+},
+"bronzewater":{
+"name":"Bronsvatten"
+},
+"meltedglass":{
+"name":"Smält glas"
+},
+"breather":{
+"name":"Stulen andning"
+},
+"doubledram":{
+"name":"Dubbel sup"
+},
+"irontonic":{
+"name":"Järntonikum"
+},
+"silverpolish":{
+"name":"Silverputs"
+},
+"mirrorwater":{
+"name":"Spegelvatten"
+},
+"ashtea":{
+"name":"Askte"
+},
+"liquidgold":{
+"name":"Flytande guld"
+},
+"midnightoil":{
+"name":"Midnattsolja"
+},
+"nectar":{
+"name":"Nattnektar"
+},
+"echowater":{
+"name":"Ekovatten"
+},
+"coolingsalt":{
+"name":"Sprängsalt"
+},
+"lastember":{
+"name":"Sista glöden"
+},
+"everoil":{
+"name":"Oändlig olja"
+},
+"starwater":{
+"name":"Stjärnvatten"
+},
+"sleepdraught":{
+"name":"Sömndryck"
+},
+"giantmilk":{
+"name":"Jättemjölk"
+},
+"stormjar":{
+"name":"Storm på burk"
+},
+"redbargain":{
+"name":"Röd affär"
+},
+"sunjar":{
+"name":"Sol på burk"
+},
+"sunset":{
+"name":"Solnedgång på flaska"
+},
+"none":"En plats för en flaska. Kanske hittar du några på vägen."
+},
+"keeps":"Minnessaker",
+"keep":{
+"title":"Ta en minnessak",
+"whetstone":{
+"name":"Sliphjul"
+},
+"bluecloak":{
+"name":"Blå mantel"
+},
+"longwick":{
+"name":"Lång veke"
+},
+"smalllantern":{
+"name":"Liten lykta"
+},
+"greatlantern":{
+"name":"Stor lykta"
+},
+"ruby":{
+"name":"Rött glas"
+},
+"sapphire":{
+"name":"Blått glas"
+},
+"amber":{
+"name":"Gyllene glas"
+},
+"bread":{
+"name":"Mörkt bröd"
+},
+"needle":{
+"name":"Het nål"
+},
+"bell":{
+"name":"Sprucken klocka"
+},
+"whitewax":{
+"name":"Vitt vax"
+},
+"oilcan":{
+"name":"Oljekanna av mässing",
+"text":"Första gången varje strid som fyra förenade lågor flammar upp får du 1 olja och drar 1 kort."
+},
+"poker":{
+"name":"Eldgaffel",
+"text":"När du har spelat ett rött kort och två förenade lågor brinner, ge en slumpvald fiende 3 skada."
+},
+"tongs":{
+"name":"Glödtång",
+"text":"När fyra eller fler förenade lågor flammar upp, tänd en vit låga. Den tar färgen bredvid."
+},
+"frostkey":{
+"name":"Frostnyckel",
+"text":"Det första slaget varje tur som ditt skydd håller helt ger alla fiender 6 skada."
+},
+"cellardoor":{
+"name":"Källardörr",
+"text":"Upp till 10 av ditt skydd stannar kvar när din tur börjar."
+},
+"matchcase":{
+"name":"Tändsticksask",
+"text":"Var fjärde gång lyktan flammar upp får du 1 olja och 1 kort."
+},
+"smokering":{
+"name":"Rökring",
+"text":"När lyktan flammar upp för andra gången i en tur, och varje gång därefter, får alla fiender 8 skada."
+},
+"rustnail":{
+"name":"Rostig spik",
+"text":"Varje strid börjar med sår 4 på alla fiender."
+},
+"redawl":{
+"name":"Röd syl",
+"text":"Första gången varje tur du sårar en fiende drar du 1 kort."
+},
+"twocord":{
+"name":"Tvåfärgat snöre",
+"text":"Det första blå kortet efter ett rött ger varje tur 3 kraft för den turen."
+},
+"none":"Låt dem ligga",
+"sandbag":{
+"name":"Liten sandsäck"
+},
+"candleend":{
+"name":"Ljusstumpar"
+},
+"matchtin":{
+"name":"Tändsticksburk"
+},
+"eyedropper":{
+"name":"Ögonpipett"
+},
+"gatelatch":{
+"name":"Grindhake"
+},
+"burninglens":{
+"name":"Brännglas"
+},
+"honeycomb":{
+"name":"Vaxkaka"
+},
+"snailshell":{
+"name":"Snigelskal"
+},
+"bluefeather":{
+"name":"Blå fjäder"
+},
+"saltpouch":{
+"name":"Saltpung"
+},
+"brassbutton":{
+"name":"Mässingsknapp"
+},
+"copperkettle":{
+"name":"Kopparkittel"
+},
+"luckypenny":{
+"name":"Ren slant"
+},
+"sootbrush":{
+"name":"Sotarborste"
+},
+"tinwhistle":{
+"name":"Plåtvissla"
+},
+"oilskin":{
+"name":"Oljehuva"
+},
+"fishhook":{
+"name":"Fiskekrok"
+},
+"walkingstick":{
+"name":"Vandringsstav"
+},
+"teatin":{
+"name":"Teburk"
+},
+"wickerbasket":{
+"name":"Flätad korg"
+},
+"rustedkey":{
+"name":"Rostig nyckel"
+},
+"peddlertoken":{
+"name":"Handlarens pollett"
+},
+"chamois":{
+"name":"Mjukt läder"
+},
+"bedwarmer":{
+"name":"Sängvärmare"
+},
+"damprag":{
+"name":"Fuktig lapp"
+},
+"gildedcomb":{
+"name":"Förgylld kam"
+},
+"coalscuttle":{
+"name":"Kolhink"
+},
+"glassstopper":{
+"name":"Slipad propp"
+},
+"paperbird":{
+"name":"Pappersfågel"
+},
+"nightlight":{
+"name":"Nattlampa"
+},
+"lowcandle":{
+"name":"Fladdrande ljus"
+},
+"wornboots":{
+"name":"Slitna stövlar"
+},
+"sewingpin":{
+"name":"Knappnålar"
+},
+"shieldstrap":{
+"name":"Sköldrem"
+},
+"pepperpot":{
+"name":"Pepparkar"
+},
+"hailstone":{
+"name":"Evigt hagelkorn"
+},
+"sandtimer":{
+"name":"Timglas"
+},
+"quiltlining":{
+"name":"Vadderat foder"
+},
+"tuningfork":{
+"name":"Stämgaffel"
+},
+"paintedeggs":{
+"name":"Målade ägg"
+},
+"bramblecrown":{
+"name":"Törnekrona"
+},
+"fogbottle":{
+"name":"Immig ruta"
+},
+"drumstick":{
+"name":"Trumpinne"
+},
+"embernail":{
+"name":"Glödande spik"
+},
+"herbpouch":{
+"name":"Knippe örter"
+},
+"toppledcrown":{
+"name":"Vält krona"
+},
+"snuffbox":{
+"name":"Snusdosa"
+},
+"polishingrag":{
+"name":"Polerskiva"
+},
+"pavingstone":{
+"name":"Gatsten"
+},
+"keyring":{
+"name":"Nyckelring"
+},
+"rainhat":{
+"name":"Regnhatt"
+},
+"tornpage":{
+"name":"Utriven sida"
+},
+"waspjar":{
+"name":"Getingbo"
+},
+"emberpot":{
+"name":"Glödkruka"
+},
+"ragshears":{
+"name":"Trassax"
+},
+"carriedcoal":{
+"name":"Medburet kol"
+},
+"glowingstub":{
+"name":"Glödande stump"
+},
+"echoshell":{
+"name":"Ekosnäcka"
+},
+"grindwheel":{
+"name":"Slipsten"
+},
+"standingstone":{
+"name":"Rest sten"
+},
+"chimney":{
+"name":"Hög skorsten"
+},
+"prism":{
+"name":"Prisma"
+},
+"ashurn":{
+"name":"Askurna"
+},
+"unbrokenmug":{
+"name":"Hel mugg"
+},
+"hiddencandle":{
+"name":"Gömt ljus"
+},
+"runnermedal":{
+"name":"Löparmedalj"
+},
+"openedtrap":{
+"name":"Utlöst fälla"
+},
+"redflint":{
+"name":"Röd flinta"
+},
+"deepbowl":{
+"name":"Djup skål"
+},
+"goldbalance":{
+"name":"Guldvåg"
+},
+"sunstone":{
+"name":"Solsten"
+},
+"ramshorn":{
+"name":"Vädurshorn"
+},
+"coldiron":{
+"name":"Kallt järn"
+},
+"brokenmirror":{
+"name":"Krossad spegel"
+},
+"emptyframe":{
+"name":"Tom ram"
+},
+"heavysatchel":{
+"name":"Tung väska"
+},
+"fallencomet":{
+"name":"Fallen komet"
+},
+"falsebottom":{
+"name":"Dubbelbotten"
+},
+"clockhand":{
+"name":"Klockvisare"
+},
+"fireflyjar":{
+"name":"Burk med eldflugor"
+},
+"bleachpowder":{
+"name":"Blekande sol"
+},
+"millwheel":{
+"name":"Kvarnhjul"
+},
+"strangemap":{
+"name":"Sällsam karta"
+},
+"threestrand":{
+"name":"Tresträngad veke"
+},
+"bankedstove":{
+"name":"Täckt spis"
+},
+"weathercock":{
+"name":"Vindflöjel"
+},
+"scarmap":{
+"name":"Bälte med hack"
+},
+"candleclock":{
+"name":"Ljusur"
+},
+"blackoil":{
+"name":"Svart olja"
+},
+"crackedglobe":{
+"name":"Sprucken lampkupa"
+},
+"hollowbook":{
+"name":"Ihålig bok"
+},
+"stoneyoke":{
+"name":"Stenok"
+},
+"widebrazier":{
+"name":"Brett fyrfat"
+},
+"keyholelamp":{
+"name":"Nyckelhålslampa"
+},
+"frozenhearth":{
+"name":"Frusen härd"
+},
+"sealedheart":{
+"name":"Förseglat hjärta"
+},
+"judgescales":{
+"name":"Domarklubba"
+},
+"thirstysword":{
+"name":"Törstigt svärd"
+},
+"raggedsack":{
+"name":"Trasig säck"
+},
+"nailedcrate":{
+"name":"Igenspikad låda"
+},
+"razor":{
+"name":"Rakkniv"
+},
+"twinmold":{
+"name":"Tvillingform"
+},
+"dyevat":{
+"name":"Färgkar"
+},
+"bannedseal":{
+"name":"Den fredlöses sigill"
+},
+"bareflame":{
+"name":"Naken låga"
+},
+"siegewall":{
+"name":"Tornsköld"
+},
+"whitelightning":{
+"name":"Frusen blixt"
+},
+"weepingcandle":{
+"name":"Gråtande ljus"
+},
+"gravedust":{
+"name":"Gravdamm"
+},
+"twofacedmask":{
+"name":"Mask med två ansikten"
+},
+"bottlebelt":{
+"name":"Flaskbälte"
+},
+"drinkinghorn":{
+"name":"Dryckeshorn"
+},
+"tallystick":{
+"name":"Karvstock"
+},
+"letterstack":{
+"name":"Trave brev"
+},
+"broom":{
+"name":"Björkkvast"
+},
+"loupe":{
+"name":"Juvelerarlupp"
+},
+"keymold":{
+"name":"Nyckelform"
+},
+"coinpress":{
+"name":"Myntpress"
+},
+"windupsoldier":{
+"name":"Uppdragbar soldat"
+},
+"foldingumbrella":{
+"name":"Hopfällbart paraply"
+},
+"rocketbox":{
+"name":"Låda raketer"
+},
+"oilcask":{
+"name":"Oljefat"
+},
+"parcel":{
+"name":"Försenat paket"
+},
+"featherbed":{
+"name":"Dunbädd"
+},
+"tweezers":{
+"name":"Silverpincett"
+},
+"shadowcup":{
+"name":"Skuggbägare"
+},
+"blackegg":{
+"name":"Svart ägg"
+},
+"whisperjar":{
+"name":"Viskande burk"
+},
+"lastcoin":{
+"name":"Kungens sista mynt"
+},
+"waxdouble":{
+"name":"Vaxdubbelgångare"
+},
+"gianttooth":{
+"name":"Jättetand"
+},
+"thornnest":{
+"name":"Törnbo"
+},
+"mirrorshard":{
+"name":"Spegelskärva"
+},
+"dreamingstone":{
+"name":"Drömmande sten"
+},
+"stoppedwatch":{
+"name":"Stannat fickur"
+},
+"redeye":{
+"name":"Rött öga"
+},
+"tameshadow":{
+"name":"Tam skugga"
+},
+"unsentletter":{
+"name":"Osänt brev"
+},
+"thiefglove":{
+"name":"Tjuvens handske"
+},
+"frozentear":{
+"name":"Frusen tår"
+},
+"drownedlantern":{
+"name":"Dränkt lykta"
+},
+"gauzeshade":{
+"name":"Gasskärm"
+},
+"dustjar":{
+"name":"Burk med damm"
+},
+"feltring":{
+"name":"Filtring"
+},
+"papermoth":{
+"name":"Pappersmal"
+},
+"brasscomb":{
+"name":"Mässingskam"
+},
+"lampglass":{
+"name":"Sprucket lampglas"
+},
+"silverpin":{
+"name":"Silvernål"
+},
+"coalscoop":{
+"name":"Kolskyffel"
+},
+"widecage":{
+"name":"Vid trådbur"
+},
+"oldcloak":{
+"name":"Maläten mantel"
+},
+"yokebell":{
+"name":"Ok av ek"
+},
+"ropeglove":{
+"name":"Sliten handske"
+},
+"beeswax":{
+"name":"Klump bivax"
+},
+"ropeend":{
+"name":"Repstump"
+},
+"bruisebell":{
+"name":"Bucklig koskälla"
+},
+"leadclapper":{
+"name":"Blykläpp"
+},
+"smallgong":{
+"name":"Liten gonggong"
+},
+"deafcap":{
+"name":"Filtmössa"
+},
+"patientpurse":{
+"name":"Tålig oljeflaska"
+},
+"stormtongue":{
+"name":"Stormkläpp"
+},
+"oldpipe":{
+"name":"Gammal blåspipa"
+},
+"scorchedglove":{
+"name":"Svedd handske"
+},
+"glassbeads":{
+"name":"Pärlband"
+},
+"bluemarble":{
+"name":"Blå kula"
+},
+"waterpail":{
+"name":"Vattenhink"
+},
+"windowlatch":{
+"name":"Fönsterhake"
+},
+"cinderpan":{
+"name":"Slaggpanna"
+},
+"thickpane":{
+"name":"Tjock ruta"
+},
+"goldhammer":{
+"name":"Guldhammare"
+},
+"furnacekey":{
+"name":"Ugnsnyckel"
+}
+},
+"place":{
+"fight":"Strid",
+"elite":"Stark fiende",
+"event":"Något märkligt",
+"shop":"Bod",
+"chest":"Skatt",
+"rest":"Viloplats",
+"boss":"Natten"
+},
+"map":{
+"first":"Välj vart du ska gå.",
+"next":"Vart nu?",
+"only":"Uppåt."
+},
+"cards":{
+"title":"Ta ett kort",
+"line":"Välj ett av de här.",
+"bring":"Ta med ett kort",
+"trade":"I stället för: {{card}}",
+"take":"Ta det",
+"none":"Ta inget",
+"have_one":"Du har {{count}} kort i {{color}}.",
+"have_other":"Du har {{count}} kort i {{color}}."
+},
+"choose":{
+"not":"Det här kortet kan inte väljas.",
+"polish":"Putsa",
+"polishLine":"Ett putsat kort är starkare för gott.",
+"cut":"Ta bort",
+"cutLine":"Med färre kort kommer de bra tillbaka fortare.",
+"copy":"Kopiera",
+"copyLine":"Du får ett likadant kort till.",
+"change":"Byt",
+"changeLine":"Det blir ett annat, slumpvalt kort.",
+"left_one":"{{count}} kvar.",
+"left_other":"{{count}} kvar."
+},
+"rest":{
+"title":"En stilla vrå",
+"heal":"Vila",
+"healText":"Läk {{n}}. Du har {{hp}} av {{most}}.",
+"polish":"Putsa ett kort",
+"polishText":"Gör ett kort starkare för gott.",
+"bank":"Täck elden"
+},
+"shop":{
+"title":"Ljusförsäljaren",
+"line":"Tryck på ett kort för att läsa det.",
+"buy":"Köp för {{n}}",
+"cut":"Ta bort ett kort",
+"cutText":"Ta ut ett kort ur din kortlek.",
+"leave":"Gå vidare"
+},
+"event":{
+"well":{
+"0":"Klättra ner",
+"1":"Drick",
+"2":"Gå förbi",
+"name":"Brunnen",
+"line":"Något glimmar långt där nere."
+},
+"statue":{
+"0":"Lägg ett kort i dess händer",
+"1":"Ta mynten vid dess fötter",
+"name":"Den blinda statyn",
+"line":"Dess händer är öppna."
+},
+"forge":{
+"0":"Arbeta med omsorg",
+"1":"Blås upp elden",
+"name":"Den kalla smedjan",
+"line":"Ett kol glöder ännu."
+},
+"peddler":{
+"0":"Byt bort ett år",
+"1":"Bär packningen en stund",
+"name":"Gårdfarihandlaren",
+"line":"Masker hänger från packningen."
+},
+"travellers":{
+"0":"Dela deras måltid",
+"1":"Be om medicin",
+"name":"Resande vid en eld",
+"line":"De gör plats åt dig."
+},
+"mirror":{
+"0":"Håll upp ett kort",
+"1":"Se dig själv i ögonen",
+"name":"Den spruckna spegeln",
+"line":"Din lykta ser tillbaka."
+},
+"altar":{
+"0":"Sträck in armen till axeln",
+"1":"Släpp i dina mynt",
+"2":"Låt det brinna",
+"name":"Det sjunkna altaret",
+"line":"Ett ljus brinner under det svarta vattnet."
+},
+"stillpool":{
+"0":"Fiska med en smula ljus",
+"1":"Vada ut med din stav",
+"2":"Gå runt",
+"name":"Den stilla dammen",
+"line":"Något långt vänder sig där nere."
+},
+"ferryman":{
+"0":"Betala för en torr plats",
+"1":"Ta en åra",
+"2":"Prova ett par",
+"name":"Färjkarlen",
+"line":"Hans båt är full av gamla skor."
+},
+"candlemaker":{
+"0":"Sitt still för en vaxbild",
+"1":"Ge henne ett kort att rulla",
+"2":"Rör i grytan åt henne",
+"name":"Ljusstöperskan",
+"line":"Hon behöver en veke. Vilken som helst."
+},
+"sleepinggiant":{
+"0":"Dra ut den lösa tanden",
+"1":"Sök igenom hans fickor",
+"2":"Smyg vidare",
+"name":"Den sovande jätten",
+"line":"Du tog hans knä för ett trappsteg."
+},
+"wetlibrary":{
+"0":"Torka en bra sida",
+"1":"Vada till hyllorna längst bort",
+"2":"Bränn de torraste för värmens skull",
+"name":"Det dränkta biblioteket",
+"line":"Böckerna har svällt av vattnet."
+},
+"lostchild":{
+"0":"Följ det hem",
+"1":"Ge det lite av din eld",
+"2":"Skaka på huvudet",
+"name":"Barnet i trappan",
+"line":"Det säger inget och sträcker fram en hand."
+},
+"smalldoor":{
+"0":"Sätt dig och ät",
+"1":"Ta emot det du får",
+"name":"Den lilla dörren",
+"line":"Bakom den står ett bord dukat för två."
+},
+"wetchest":{
+"0":"Bryt upp den",
+"1":"Arbeta långsamt med den",
+"2":"Låt den vara",
+"name":"Den svullna kistan",
+"line":"Träet har stängt sig självt."
+},
+"leechbarrel":{
+"0":"Låt dem dricka lite",
+"1":"Välta den",
+"2":"Rulla den nerför trappan",
+"name":"Tunnan",
+"line":"Den surrar och är varm att ta på."
+},
+"driftbottle":{
+"0":"Läs brevet",
+"1":"Behåll flaskan",
+"2":"Skriv ett svar",
+"name":"Den drivande flaskan",
+"line":"Det ligger ett brev i den, och inget namn."
+},
+"sunkenbell":{
+"0":"Dyk efter lyktan där inne",
+"1":"Ring en gång",
+"2":"Lyssna från stranden",
+"name":"Den sjunkna klockan",
+"line":"Fiskar simmar in och ut ur den."
+},
+"mossbed":{
+"0":"Sov tills du vaknar",
+"1":"Vila ögonen",
+"2":"Titta under den",
+"name":"Bädden av mossa",
+"line":"Någon har sovit här länge."
+},
+"swingingcage":{
+"0":"Vrid om nyckeln",
+"1":"Ta bara nyckeln",
+"2":"Räck in ditt vatten",
+"name":"Den svängande buren",
+"line":"Nyckeln sitter i låset. Något sitter med ryggen mot dig."
+},
+"chainclerk":{
+"0":"Skriv under där han pekar",
+"1":"Betala avgiften",
+"2":"Riv ut sidan",
+"name":"Kedjornas skrivare",
+"line":"Han skriver ditt namn innan du säger det."
+},
+"furnacemouth":{
+"0":"Kasta in ett kort",
+"1":"Grip in bland kolen",
+"2":"Mata det med en minnessak",
+"name":"Ugnens gap",
+"line":"Det öppnar sig när du kommer nära."
+},
+"crowcourt":{
+"0":"Sätt dig på stolen",
+"1":"Erkänn dig skyldig",
+"2":"Tala för någon annan",
+"name":"Kråkornas domstol",
+"line":"Tolv kråkor och en tom stol."
+},
+"mutebell":{
+"0":"Låna den din röst",
+"1":"Slå på den med knytnäven",
+"2":"Häng din börda på den",
+"3":"Låt den tiga",
+"name":"Klockan utan kläpp",
+"line":"Den vill gärna höras."
+},
+"chainbridge":{
+"0":"Spring",
+"1":"Kryp",
+"2":"Hugg av den bakom dig",
+"name":"Kedjebron",
+"line":"Den har fler hål än kedja."
+},
+"coinhammer":{
+"0":"Lägg handen intill",
+"1":"Lägg ett kort under den",
+"2":"Smörj dess leder",
+"name":"Mynthammaren",
+"line":"Den präglar ännu allt som läggs under den."
+},
+"deadletters":{
+"0":"Ta det",
+"1":"Läs en främlings",
+"2":"Värm händerna över dem",
+"name":"Lådan med döda brev",
+"line":"Ett av dem har din handstil."
+},
+"stocks":{
+"0":"Släpp honom",
+"1":"Fråga var han gömde det",
+"2":"Ta hans stövlar",
+"name":"Tjuven i stocken",
+"line":"Han ler med alla sina fyra tänder."
+},
+"loosestone":{
+"0":"Dra ut den",
+"1":"Ta det du når",
+"name":"Den lösa stenen",
+"line":"Något bakom den tuggar redan."
+},
+"sootchoir":{
+"0":"Sjung med dem",
+"1":"Sätt dig och lyssna",
+"2":"Blås ut deras ljus",
+"name":"Sotkören",
+"line":"De sjunger utan att öppna munnen."
+},
+"scales":{
+"0":"Lägg dit en minnessak",
+"1":"Lägg dit ett år",
+"2":"Jämna ut den med handen",
+"name":"Den tåliga vågen",
+"line":"Ena skålen är tom."
+},
+"humjar":{
+"0":"Ta med dig den",
+"1":"Krossa den",
+"2":"Sätt på locket igen",
+"name":"Den viskande burken",
+"line":"Den vet vad du vill höra."
+},
+"oilstore":{
+"0":"Fyll varenda flaska",
+"1":"Gnid in den i din stav",
+"2":"Torka upp och sälj trasorna",
+"name":"Oljeförrådet",
+"line":"Varenda hylla droppar."
+},
+"starcrumb":{
+"0":"Ät den",
+"1":"Svep in den och ta den med dig",
+"2":"Sov bredvid den",
+"name":"En smula av en stjärna",
+"line":"Den har bränt hål genom fyra våningar."
+},
+"moonbowl":{
+"0":"Drick månen",
+"1":"Rör om i den",
+"2":"Tvätta din stav i den",
+"name":"Månen i en skål",
+"line":"Det finns inget fönster ovanför."
+},
+"stoppedclock":{
+"0":"Ta ner den från väggen",
+"1":"Dra upp den",
+"2":"Vänta ut timmen",
+"name":"Klockan som stannat",
+"line":"Båda visarna pekar på dig."
+},
+"glassgarden":{
+"0":"Plocka den gråtande blomman",
+"1":"Gå långsamt emellan",
+"2":"Sving din stav",
+"name":"Glasträdgården",
+"line":"Inget här har någonsin böjt sig."
+},
+"smallking":{
+"0":"Öppna hans hand",
+"1":"Byt gåvor med honom",
+"2":"Buga och lämna ett kort",
+"name":"Den lilla kungen",
+"line":"Hans krona är för stor. Hans hand är ännu sluten."
+},
+"thorncradle":{
+"0":"Lyft ut boet",
+"1":"Vagga den en stund",
+"2":"Skaka loss mynten",
+"name":"Törnevaggan",
+"line":"Den vaggar när ingen ser på."
+},
+"warmegg":{
+"0":"Ta ett mindre",
+"1":"Luta dig mot det",
+"2":"Knacka",
+"name":"Det varma ägget",
+"line":"Det är lika högt som du, och det drömmer."
+},
+"walleye":{
+"0":"Stirra tillbaka",
+"1":"Fråga vad det ser",
+"2":"Häng din halsduk över det",
+"name":"Ögat i väggen",
+"line":"Det har inte blinkat sedan du kom in."
+},
+"whatitsees":{
+"0":"Den som skyndade sig",
+"1":"Den som såg sig om",
+"2":"Den som släppte taget",
+"name":"Vad det ser",
+"line":"Tre av dig, i tre trappor."
+},
+"followshadow":{
+"0":"Mata den",
+"1":"Vänd dig om och möt den",
+"2":"Gå fortare",
+"name":"Skuggan som följer efter",
+"line":"Det är inte din. Din är här."
+},
+"lastlamplighter":{
+"0":"Håll hans hand stilla",
+"1":"Ta tändstickan",
+"2":"Ta över hans vakt",
+"name":"Den siste lykttändaren",
+"line":"En sticka kvar, och händer som skakar."
+},
+"statueyard":{
+"0":"Bär ut en",
+"1":"Damma av en",
+"2":"Ställ dig bland dem",
+"name":"Statyernas gård",
+"line":"Den nyaste ser förvånad ut."
+},
+"blindwindow":{
+"0":"Bänd loss en bit",
+"1":"Vänta tills det går först",
+"2":"Dra för gardinen",
+"name":"Fönstret utan utsida",
+"line":"Något i det härmar dig lite för sent."
+},
+"washstone":{
+"0":"Tvätta bort allt",
+"1":"Tvätta ett kort tunt",
+"name":"Tvättstenen",
+"line":"Vattnet rinner uppåt här."
+},
+"collector":{
+"0":"Betala vad han säger",
+"1":"Bestrid varenda rad",
+"2":"Erbjud blod i stället",
+"name":"Indrivaren",
+"line":"Han har ditt namn, och en liten väska."
+},
+"bonesetter":{
+"0":"Få det väl gjort",
+"1":"Låt lärlingen öva",
+"2":"Håll lampan åt dem",
+"name":"Kotknackaren",
+"line":"Bordet är rent. Golvet är det inte."
+},
+"oldsong":{
+"0":"Lär dig den på nytt",
+"1":"Nynna med",
+"2":"Sjung den på ditt eget vis",
+"name":"Den som kan sången",
+"line":"Du har glömt andra versen."
+},
+"twodoors":{
+"0":"Den varma",
+"1":"Den kalla",
+"2":"Ingen av dem",
+"name":"Två dörrar",
+"line":"En är varm. En är kall."
+},
+"needleseller":{
+"0":"Ett brev nålar",
+"1":"Något mot smärtan",
+"2":"Trä dem åt henne",
+"3":"Gå vidare",
+"name":"Nålförsäljerskan",
+"line":"Alla hennes nålar pekar åt samma håll."
+},
+"sleepersdream":{
+"0":"Kliv in",
+"1":"Kliv över den",
+"2":"Väck den sovande varsamt",
+"name":"Den sovandes dröm",
+"line":"Den har runnit ut över golvet."
+},
+"dreamshallow":{
+"0":"Gå djupare",
+"1":"Vakna",
+"name":"Till anklarna",
+"line":"Mynten här är gjorda av kväll."
+},
+"dreamdeep":{
+"0":"Håll andan",
+"1":"Vakna",
+"name":"Över huvudet",
+"line":"Någon har sparat det här åt dig."
+},
+"breathingstair":{
+"0":"Gå upp med andetaget",
+"1":"Spring mellan andetagen",
+"2":"Stick in ett kort under det lösa steget",
+"name":"Trappan som andas",
+"line":"Den höjer och sänker sig under dig."
+}
+},
+"twist":{
+"title":"Hur vill du klättra?",
+"line":"Välj en sak. Den gäller hela klättringen.",
+"gift":{
+"name":"En gåva"
+},
+"small":{
+"name":"Liten lykta"
+},
+"great":{
+"name":"Stor lykta"
+},
+"shaded":{
+"name":"Sot"
+},
+"thin":{
+"name":"Skört liv"
+},
+"bright":{
+"name":"Ljus natt"
+},
+"mixed":{
+"name":"Främmande hand"
+},
+"cold":{
+"name":"Kalla härdar"
+},
+"strangers":{
+"name":"Främlingar"
+},
+"wide":{
+"name":"Stort urval"
+},
+"bargain":{
+"name":"Köpslaget"
+},
+"hurried":{
+"name":"Bråttom"
+},
+"brittle":{
+"name":"Spröd natt"
+},
+"salve":{
+"name":"Långsam salva"
+},
+"sharp":{
+"name":"Slipad"
+},
+"purse":{
+"name":"Full pung"
+},
+"twotops":{
+"name":"Två på toppen"
+},
+"hotblood":{
+"name":"Hett blod"
+},
+"cellar":{
+"name":"Flaskkällaren"
+},
+"market":{
+"name":"Marknadsdag"
+},
+"pack":{
+"name":"Tung packning"
+},
+"thrifty":{
+"name":"Sparsam låga"
+},
+"fullhands":{
+"name":"Fulla händer"
+},
+"shutdoors":{
+"name":"Stängda dörrar"
+},
+"rednight":{
+"name":"Röd natt"
+},
+"bluenight":{
+"name":"Blå natt"
+},
+"narrow":{
+"name":"Litet urval"
+},
+"fellows":{
+"name":"Reskamrater"
+},
+"shortwick":{
+"name":"Kort veke"
+},
+"wings":{
+"name":"Vingar"
+},
+"strongcompany":{
+"name":"Starkt sällskap"
+},
+"threes":{
+"name":"Tre av varje"
+},
+"hunt":{
+"name":"Jakt på minnessaker"
+},
+"treasures":{
+"name":"Bara skatter"
+},
+"drafted":{
+"name":"Handplockat"
+},
+"heap":{
+"name":"Högen"
+},
+"eggshell":{
+"name":"Äggskal"
+},
+"endless":{
+"name":"Utan topp"
+}
+},
+"night":{
+"less":"En lättare natt",
+"more":"En svårare natt",
+"pick":"Vilken natt",
+"name":"Natt {{n}}",
+"gentle":"Den mildaste klättringen.",
+"all":"Allt som nätterna före den här för med sig följer med.",
+"adds":{
+"hp":"Fiender har {{n}} % mer liv.",
+"elite":"Starka fiender har ytterligare {{n}} % mer liv.",
+"boss":"Bossarna har ytterligare {{n}} % mer liv.",
+"hit":"Fiender slår {{n}} hårdare.",
+"weary":"Du läker en fjärdedel mindre efter varje boss.",
+"shade":"Från sjätte våningen i varje del börjar strider med en skugglåga.",
+"poor":"Du hittar {{n}} % färre mynt.",
+"hard1":"Fiender kan ett värre knep.",
+"hard2":"Starka fiender kan ett värre knep.",
+"hard3":"Bossarna kan ett värre knep.",
+"guard":"Fiender börjar med {{n}} skydd.",
+"deepens":"Mörkret djupnar {{n}} turer tidigare.",
+"wrath":"När en fiende faller får de andra {{n}} kraft.",
+"cold":"Vila läker {{n}} % mindre av ditt liv.",
+"gust":"Var {{n}}:e tur blåser en vind ut din sista låga.",
+"spill":"Lyktans röda och blå lågor brinner {{n}} % svagare.",
+"soot":"När en skugglåga brinner med då lyktan flammar upp läker varje fiende {{n}}.",
+"damp":"Du har {{n}} olja mindre i stridens första tur.",
+"gloom":"Mot en boss börjar din lykta med {{n}} skugglågor."
+}
+},
+"foe":{
+"gnawer":"Gnagare",
+"shellback":"Skalrygg",
+"ragwing":"Trasvinge",
+"mirejaw":"Dygap",
+"briar":"Törnsnår",
+"veil":"Slöja",
+"antlered":"Hornbärare",
+"coil":"Kedjeorm",
+"sleeper":"Gnagare",
+"youngshell":"Skalrygg",
+"youngbox":"Järnkista",
+"youngstoker":"Kall eldare",
+"firemoth":"Rostmal",
+"youngstag":"Hornbärare",
+"youngjaw":"Dygap",
+"brood":"Yngel",
+"pup":"Gnagare",
+"flit":"Trasvinge",
+"nighteater":"Natten Slukaren",
+"nightbrood":"Natten Modern",
+"nightveil":"Natten Slöjan",
+"leechling":"Ljusigel",
+"snuffer":"Ljussläckare",
+"coldeel":"Kall ål",
+"wickthief":"Vektjuv",
+"siltcrab":"Slamkrabba",
+"turnkey":"Vaktknekt",
+"cagebird":"Burfågel",
+"chainhound":"Kedjehund",
+"rustmoth":"Rostmal",
+"strongbox":"Järnkista",
+"tallier":"Räknaren",
+"hangsack":"Hängsäck",
+"sackling":"Säckunge",
+"sootmonk":"Sotmunk",
+"smokechild":"Rökbarn",
+"stoker":"Kall eldare",
+"giltrat":"Förgylld råtta",
+"warden":"Burväktare",
+"inmate":"Den i buren",
+"lefthand":"Vänster hand",
+"righthand":"Höger hand",
+"chainloom":"Kedjevävstol",
+"greatcage":"Den stora buren",
+"houndmaster":"Kennelherren",
+"kennelhound":"Kennelhund",
+"coldfurnace":"Den kalla ugnen",
+"frostmote":"Frostkorn",
+"redstork":"Röd stork",
+"windkite":"Vinddrake",
+"longeye":"Långöga",
+"roofbeast":"Takbest",
+"emptyknight":"Tom riddare",
+"glassboar":"Glasvildsvin",
+"moonmoth":"Månmal",
+"bellhusk":"Klockskal",
+"mourner":"Sörjande",
+"fallenstar":"Fallen stjärna",
+"elderowl":"Gammal uggla",
+"middleowl":"Dåsig uggla",
+"youngowl":"Ung uggla",
+"starclock":"Stjärnur",
+"blindmoon":"Den blinda månen",
+"duskkeeper":"Skymningens väktare",
+"dawnkeeper":"Gryningens väktare",
+"glassqueen":"Glasdrottningen",
+"darklamp":"Mörk lykttändare",
+"firstdark":"Det första mörkret",
+"nightling":"Nattyngel",
+"ferryman":"Drunknad färjkarl"
+},
+"got":{
+"polish":"Kortet har putsats: {{name}}.",
+"coins_one":"{{count}} mynt",
+"coins_other":"{{count}} mynt",
+"vial":"Du hittade en flaska: {{name}}",
+"cut":"{{name}} har lämnat din kortlek.",
+"losekeep":"Du förlorade {{name}}."
+},
+"over":{
+"first":"Det första ljuset är tänt",
+"firstLine":"Men tornet är mycket högre.",
+"second":"Högre och ljusare",
+"secondLine":"Nu väljer du din egen väg upp. Och ett av dina kort följer med.",
+"third":"Du kan vägen",
+"thirdLine":"Natten väntar allra högst upp.",
+"higher":"Gå högre",
+"title":"Startskärm",
+"again":"Klättra igen",
+"won":"Den stora lampan brinner",
+"wonLine":"Gryningen sprider sig nerför tornet.",
+"lost":"Lyktan slocknar",
+"lessonLost":"Vägen upp är ännu öppen. Försök en gång till.",
+"fourthLost":"Hela tornet väntar.",
+"by":"{{foe}} fällde dig: {{n}} skada, {{held}} avvärjt.",
+"floors":"Våningar upp: {{n}}",
+"light":"Starkaste uppflamning: {{n}}",
+"top":"Nådde toppen",
+"life":"Liv kvar: {{n}}",
+"quick_one":"På {{count}} tur",
+"quick_other":"På {{count}} turer",
+"newBest":"Din bästa klättring hittills!",
+"toBest":"{{n}} poäng kvar till ditt rekord.",
+"sparks":"Glödbitar burna upp: {{n}}",
+"deeds":"Nya bragder",
+"end":{
+"wick":"Wick hänger den gamla lyktan på sin krok. I natt lyser det på varenda gata där nere.",
+"mora":"Malarna lyfter alla på en gång, och för första gången flyger de mot morgonen.",
+"tobin":"Tobin slår ett enda slag i den stora klockan. Långt där nere svarar den ena klockan efter den andra.",
+"isolde":"Isolde andas på lampans nya glas, och solen faller igenom i alla färger."
+}
+},
+"day":{
+"title":"Dagens torn",
+"once":"Ett försök om dagen",
+"of":"Påbörjad {{day}}",
+"climb":"Bestig dagens torn",
+"done":"I dag nådde du {{score}} poäng.",
+"yesterday":"Etta i går: {{name}}, {{score}}"
+},
+"week":{
+"none":"Ingen har klättrat den här veckan än. Du kan bli den första.",
+"title":"Den här veckan",
+"fresh":"Börjar om varje måndag",
+"together_one":"Tillsammans klättrade ni {{count}} våning den här veckan.",
+"together_other":"Tillsammans klättrade ni {{count}} våningar den här veckan."
+},
+"records":{
+"title":"Dina klättringar",
+"best":"Rekord",
+"last":"Dina senaste poäng, även från dagens torn.",
+"runs":"Klättringar",
+"wins":"Nått toppen",
+"more":"Namn och rekord",
+"nameless":"Visa inte mitt namn i topplistorna",
+"clear":"Radera mina rekord",
+"clearSure":"Tryck igen för att radera alla, även klättringen du är mitt i"
+},
+"menu":{
+"title":"Meny",
+"music":"Musik",
+"sure":"Fråga innan en tur avslutas med spelbara kort",
+"fast":"Allt går fortare",
+"leave":"Till startskärmen",
+"give":"Ge upp klättringen",
+"giveLine":"Klättringen slutar här. Dina poäng hittills sparas.",
+"giveLesson":"Klättringen slutar här. Inget går förlorat.",
+"giveUp":"Ge upp"
+},
+"help":{
+"title":"Så fungerar det",
+"embers":"Den som en röd uppflamning lämnar med {{n}} liv eller mindre brinner ut.",
+"lantern":"Varje kort du spelar tänder en låga i sin färg. När alla platser är tända flammar lyktan upp: rött bränner alla fiender, blått skyddar dig, guld drar kort och ger olja. Ju längre rad av samma färg, desto starkare, upp till fem."
+},
+"act":{
+"1":"De dränkta våningarna",
+"2":"De hängande burarna",
+"3":"Den öppna kronan",
+"4":"Inne i natten",
+"floor":"{{name}} · våning {{n}}",
+"n":"Del {{n}}"
+},
+"hero":{
+"wick":{
+"name":"Wick",
+"line":"Lykttändaren. Förenar lågor av samma färg till en enda stor flamma."
+},
+"mora":{
+"name":"Mora",
+"line":"Malvårdaren. Håller ett litet ljus brinnande, och vid det biter hennes malar."
+},
+"tobin":{
+"name":"Tobin",
+"line":"Klockaren. Hänger upp klockor nu och låter alla falla i samma ögonblick."
+},
+"isolde":{
+"name":"Isolde",
+"line":"Glasblåserska. Hennes skal av glas stannar kvar och skär den som bryter det. Kanske bryter hon det själv först."
+}
+},
+"say":{
+"plus":"{{n}} (+{{a}} per {{what}})",
+"per":"{{a}} per {{what}}",
+"if":"Om {{if}}: {{do}}",
+"ifAlso":"Dessutom, om {{if}}: {{do}}",
+"repeated":"{{n}} gånger: {{do}}",
+"else":"Annars: {{do}}",
+"when":"Bara om {{if}}.",
+"on":"{{on}}: {{do}}",
+"every":"{{on}}, en gång av {{n}}: {{do}}",
+"onceTurn":"{{on}}, en gång per tur: {{do}}",
+"always":"Hela striden. {{do}}",
+"held":"På handen när turen slutar: {{do}}",
+"next":"Nästa tur: {{do}}",
+"toll_one":"Om {{count}} tur slår klockan: {{do}}",
+"toll_other":"Om {{count}} turer slår klockan: {{do}}",
+"all":"alla",
+"onceFight":"{{on}}, en gång per strid: {{do}}",
+"uses_one":"{{on}}, bara {{count}} gång: {{do}}",
+"uses_other":"{{on}}, bara {{count}} gånger: {{do}}",
+"onIf":"{{on}}, om {{if}}",
+"each":"Per {{what}}: {{do}}"
+},
+"count":{
+"r":"röd låga",
+"s":"blå låga",
+"a":"gyllene låga",
+"p":"vit låga",
+"k":"skugglåga",
+"lit":"tänd låga",
+"room":"ledig plats i lyktan",
+"hand":"kort på handen",
+"draw":"kort i draghögen",
+"spent":"använt kort",
+"burnt":"bränt kort",
+"x":"förbrukad olja",
+"wound":"sår på fienden",
+"dim":"tur fienden är försvagad",
+"smoulder":"pyrande på fienden",
+"guard":"skydd",
+"might":"kraft",
+"oil":"olja kvar",
+"shone":"uppflamning den här turen",
+"blazes":"uppflamning den här striden",
+"played":"kort spelat före det den här turen",
+"red":"rött kort spelat den här turen",
+"blue":"blått kort spelat den här turen",
+"gold":"gyllene kort spelat den här turen",
+"foes":"fiende som står",
+"hurt":"gång du förlorat liv den här striden",
+"gone":"10 liv du saknar",
+"turn":"tur i den här striden",
+"deck":"kort i din kortlek",
+"moths":"mal",
+"glass":"glas",
+"tolls":"hängande klocka",
+"keeps":"minnessak"
+},
+"cond":{
+"joined":"{{n}} lågor av samma färg brinner sida vid sida",
+"last":"den sista lågan brinner i {{color}}",
+"will":"fienden är på väg att slå",
+"half":"du har högst halva ditt liv",
+"atleast":"{{what}}: {{n}} eller mer",
+"below":"{{what}}: under {{n}}",
+"none":"{{what}}: ingen",
+"blazed":"lyktan har flammat upp den här turen",
+"few":{
+"r":"färre än {{n}} röda lågor brinner",
+"s":"färre än {{n}} blå lågor brinner",
+"a":"färre än {{n}} gyllene lågor brinner",
+"p":"färre än {{n}} vita lågor brinner",
+"k":"färre än {{n}} skugglågor brinner",
+"lit":"färre än {{n}} lågor brinner",
+"hand":"du har färre än {{n}} kort på handen",
+"draw":"draghögen har färre än {{n}} kort",
+"spent":"du har färre än {{n}} använda kort",
+"burnt":"färre än {{n}} kort har brunnit",
+"wound":"fienden har färre än {{n}} sår",
+"dim":"fienden är försvagad i färre än {{n}} turer",
+"smoulder":"fienden pyr för mindre än {{n}}",
+"guard":"du har mindre än {{n}} skydd",
+"might":"du har mindre än {{n}} kraft",
+"oil":"du har mindre än {{n}} olja kvar",
+"shone":"lyktan har flammat upp färre än {{n}} gånger den här turen",
+"blazes":"lyktan har flammat upp färre än {{n}} gånger den här striden",
+"played":"du har spelat färre än {{n}} kort före det den här turen",
+"red":"du har spelat färre än {{n}} röda kort den här turen",
+"blue":"du har spelat färre än {{n}} blå kort den här turen",
+"gold":"du har spelat färre än {{n}} gyllene kort den här turen",
+"foes":"bara en fiende står",
+"hurt":"du har förlorat liv färre än {{n}} gånger den här striden",
+"turn":"tur {{n}} inte har börjat",
+"deck":"din kortlek har färre än {{n}} kort",
+"moths":"du har färre än {{n}} malar",
+"glass":"du har mindre än {{n}} glas",
+"tolls":"färre än {{n}} klockor hänger"
+},
+"no":{
+"r":"ingen röd låga brinner",
+"s":"ingen blå låga brinner",
+"a":"ingen gyllene låga brinner",
+"p":"ingen vit låga brinner",
+"k":"ingen skugglåga brinner",
+"lit":"ingen låga brinner",
+"hand":"din hand är tom",
+"draw":"draghögen är tom",
+"spent":"du inte har några använda kort",
+"burnt":"inget kort har brunnit",
+"wound":"fienden inte har något sår",
+"dim":"fienden inte är försvagad",
+"smoulder":"fienden inte pyr",
+"guard":"du inte har något skydd",
+"might":"du inte har någon kraft",
+"oil":"du inte har någon olja kvar",
+"shone":"lyktan inte har flammat upp den här turen",
+"blazes":"lyktan inte har flammat upp den här striden",
+"played":"det är det första kortet den här turen",
+"red":"du inte har spelat något rött kort den här turen",
+"blue":"du inte har spelat något blått kort den här turen",
+"gold":"du inte har spelat något gyllene kort den här turen",
+"foes":"ingen fiende står",
+"hurt":"du inte har förlorat liv den här striden",
+"turn":"striden inte har börjat",
+"deck":"din kortlek är tom",
+"moths":"du inte har några malar",
+"glass":"du inte har något glas",
+"tolls":"ingen klocka hänger"
+},
+"at":{
+"r":"minst {{count}} röda lågor brinner",
+"s":"minst {{count}} blå lågor brinner",
+"a":"minst {{count}} gyllene lågor brinner",
+"p":"minst {{count}} vita lågor brinner",
+"k":"minst {{count}} skugglågor brinner",
+"lit":"minst {{count}} lågor brinner",
+"hand":"du ännu har minst {{count}} kort på handen",
+"draw":"draghögen har minst {{count}} kort",
+"spent":"du har minst {{count}} använda kort",
+"burnt":"minst {{count}} kort har brunnit",
+"wound":"fienden har minst {{count}} sår",
+"dim":"fienden är försvagad i minst {{count}} turer",
+"smoulder":"fienden pyr för minst {{count}}",
+"guard":"du har minst {{count}} skydd",
+"might":"du har minst {{count}} kraft",
+"oil":"du har minst {{count}} olja kvar",
+"shone":"lyktan har flammat upp minst {{count}} gånger den här turen",
+"blazes":"lyktan har flammat upp minst {{count}} gånger den här striden",
+"played":"du har spelat minst {{count}} kort före det den här turen",
+"red":"du har spelat minst {{count}} röda kort den här turen",
+"blue":"du har spelat minst {{count}} blå kort den här turen",
+"gold":"du har spelat minst {{count}} gyllene kort den här turen",
+"foes":"minst {{count}} fiender står",
+"hurt":"du har förlorat liv minst {{count}} gånger den här striden",
+"turn":"det är tur {{count}} eller senare",
+"deck":"din kortlek har minst {{count}} kort",
+"moths":"du har minst {{count}} malar",
+"glass":"du har minst {{count}} glas",
+"tolls":"minst {{count}} klockor hänger"
+},
+"one":{
+"r":"en röd låga brinner",
+"s":"en blå låga brinner",
+"a":"en gyllene låga brinner",
+"p":"en vit låga brinner",
+"k":"en skugglåga brinner",
+"lit":"en låga brinner",
+"hand":"du ännu har ett kort på handen",
+"draw":"draghögen har ett kort",
+"spent":"du har ett använt kort",
+"burnt":"ett kort har brunnit",
+"wound":"fienden har ett sår",
+"dim":"fienden är försvagad",
+"smoulder":"fienden pyr",
+"guard":"du har skydd",
+"might":"du har kraft",
+"oil":"du har olja kvar",
+"shone":"lyktan har flammat upp den här turen",
+"blazes":"lyktan har flammat upp den här striden",
+"played":"du har spelat ett kort före det den här turen",
+"red":"du har spelat ett rött kort den här turen",
+"blue":"du har spelat ett blått kort den här turen",
+"gold":"du har spelat ett gyllene kort den här turen",
+"foes":"en fiende står",
+"hurt":"du har förlorat liv den här striden",
+"turn":"striden har börjat",
+"deck":"din kortlek har ett kort",
+"moths":"du har en mal",
+"glass":"du har glas",
+"tolls":"en klocka hänger"
+}
+},
+"on":{
+"fight":"När en strid börjar",
+"turn":"När din tur börjar",
+"end":"När din tur slutar",
+"play":"När du spelar ett kort",
+"play_r":"När du spelar ett rött kort",
+"play_s":"När du spelar ett blått kort",
+"play_a":"När du spelar ett gyllene kort",
+"shine":"När lyktan flammar upp",
+"whole":"När fyra eller fler förenade lågor flammar upp",
+"hurt":"När du förlorar liv",
+"held":"När du avvärjer ett helt slag",
+"kill":"När en fiende faller",
+"burnt":"När ett kort brinner upp",
+"shuffle":"När dina använda kort blandas",
+"wounded":"När du sårar en fiende",
+"guarded":"När du får skydd",
+"drink":"När du använder en flaska",
+"ring":"När en klocka slår",
+"shattered":"När ditt glas går sönder",
+"won":"När striden är vunnen",
+"shine_r":"När rött flammar upp",
+"shine_s":"När blått flammar upp",
+"shine_a":"När guld flammar upp",
+"take":"När du tar den",
+"floor":"På varje våning",
+"rest":"När du kommer till en viloplats",
+"shop":"När du kommer till en bod",
+"event":"När du stöter på något märkligt",
+"chest":"När du öppnar en kista",
+"polish":"När du putsar ett kort",
+"card":"När ett kort läggs i din kortlek",
+"boss":"När en boss faller"
+},
+"climb":{
+"tower":"Hela tornet",
+"full":"Det korta tornet"
+},
+"own":{
+"title":"Min egen väg",
+"line":"Ställ in klättringen som du vill. Den räknas inte i topplistorna.",
+"seed":"Tornets nummer",
+"any":"valfritt",
+"go":"Min egen väg: våning {{floor}} av {{all}}"
+},
+"more":{
+"oil_one":"{{count}} olja till varje tur.",
+"oil_other":"{{count}} olja till varje tur.",
+"oilLess":"{{n}} olja mindre varje tur.",
+"hand_one":"{{count}} kort till varje tur.",
+"hand_other":"{{count}} kort till varje tur.",
+"handLess_one":"{{count}} kort färre varje tur.",
+"handLess_other":"{{count}} kort färre varje tur.",
+"first_one":"{{count}} kort till i stridens första tur.",
+"first_other":"{{count}} kort till i stridens första tur.",
+"size":"Lyktan rymmer {{n}} till.",
+"sizeLess":"Lyktan rymmer {{n}} färre.",
+"long":"Två eller fler förenade lågor i {{color}} brinner som om de vore en till.",
+"long3":"Tre förenade lågor brinner som fyra.",
+"blaze":"Lyktans röda och blå lågor brinner {{n}} % starkare.",
+"blazeLess":"Lyktans röda och blå lågor brinner {{n}} % svagare.",
+"blazeOf":"När lyktan flammar upp brinner {{color}} {{n}} % starkare.",
+"blazeOfLess":"När lyktan flammar upp brinner {{color}} {{n}} % svagare.",
+"offer_one":"{{count}} kort till att välja bland efter en strid.",
+"offer_other":"{{count}} kort till att välja bland efter en strid.",
+"offerLess_one":"{{count}} kort färre att välja bland efter en strid.",
+"offerLess_other":"{{count}} kort färre att välja bland efter en strid.",
+"vials_one":"Plats för {{count}} flaska till.",
+"vials_other":"Plats för {{count}} flaskor till.",
+"vialsLess":"Plats för {{n}} flaska mindre.",
+"price":"Bodar är {{n}} % dyrare.",
+"priceLess":"Bodar är {{n}} % billigare.",
+"rest":"Vila läker {{n}} % mer av ditt fulla liv.",
+"restLess":"Vila läker {{n}} % mindre av ditt fulla liv.",
+"coins":"Du hittar {{n}} % fler mynt.",
+"coinsLess":"Du hittar {{n}} % färre mynt.",
+"keepguard":"Upp till {{n}} skydd stannar kvar när din tur börjar.",
+"keepoil":"Olja du inte använder stannar kvar.",
+"keephand":"Kort du inte spelar stannar på din hand.",
+"glassmost":"Du kan bära {{n}} mer glas.",
+"nodraw":"Du kan inte dra kort under din tur.",
+"norest":"Du kan inte välja ”Vila” på en viloplats.",
+"noshop":"Bodarna är stängda för dig.",
+"nopolish":"Du kan inte putsa kort på en viloplats.",
+"nocoins":"Du hittar inga fler mynt.",
+"noheal":"Du kan inte läkas.",
+"foehp":"Fiender har {{n}} % mer liv.",
+"foehpLess":"Fiender har {{n}} % mindre liv.",
+"foemight":"Fiender slår {{n}} hårdare.",
+"foemightLess":"Fiender slår {{n}} mjukare.",
+"revive":"En gång, när du skulle falla, reser du dig med {{n}} % av ditt liv.",
+"shade":"Varje strid börjar med en skugglåga.",
+"cold":"Det finns ingen vila. I stället ligger där en minnessak.",
+"strangers":"Du erbjuds kort från alla hjältar.",
+"glassmostLess":"Du kan bära {{n}} mindre glas.",
+"two":"Två bossar väntar på toppen.",
+"wings":"Du får gå till vilken plats som helst på nästa våning.",
+"strong":"Från sjätte våningen i varje del är hälften av striderna mot starka fiender.",
+"threefold":"Varje kort du väljer får du i tre exemplar.",
+"hunt":"Vanliga strider ger en minnessak i stället för kort.",
+"rares":"Efter strider erbjuds du bara sällsynta kort.",
+"endless":"Tornet tar aldrig slut. Dess tre delar kommer tillbaka om och om igen, och för varje gång är alla fiender starkare."
+},
+"way":{
+"nothing":"Inget händer.",
+"hp":"Förlora {{n}} liv.",
+"heal":"Läk {{n}}.",
+"healall":"Läk hela ditt liv.",
+"healpart":"Läk {{n}} % av ditt fulla liv.",
+"most":"Ditt fulla liv ökar med {{n}}.",
+"mostLess":"Ditt fulla liv minskar med {{n}}.",
+"mostpart":"Ditt fulla liv sjunker till {{n}} %.",
+"coins_one":"Få {{count}} mynt.",
+"coins_other":"Få {{count}} mynt.",
+"pay_one":"Betala {{count}} mynt.",
+"pay_other":"Betala {{count}} mynt.",
+"vials_one":"Få {{count}} flaska.",
+"vials_other":"Få {{count}} flaskor.",
+"named":"Du får: {{name}}.",
+"polish_one":"{{count}} slumpvalt kort putsas.",
+"polish_other":"{{count}} slumpvalda kort putsas.",
+"polishall":"Alla dina kort putsas.",
+"swap_one":"{{count}} av dina första kort blir ett annat.",
+"swap_other":"{{count}} av dina första kort blir andra.",
+"rare":"Välj ett av tre sällsynta kort.",
+"cards":"Välj ett av tre kort.",
+"cards2":"Välj ett av tre ovanliga kort.",
+"anycards":"Välj ett av tre kort som inte är någons.",
+"card":"{{name}} läggs i din kortlek.",
+"keep":"Välj en av tre minnessaker.",
+"keepBoss":"Välj en av tre minnessaker från en boss.",
+"gain_one":"Få {{count}} slumpvald minnessak.",
+"gain_other":"Få {{count}} slumpvalda minnessaker.",
+"gainBoss":"Få en slumpvald minnessak från en boss.",
+"losekeep":"Förlora en slumpvald minnessak.",
+"cut_one":"Ta bort {{count}} kort ur din kortlek.",
+"cut_other":"Ta bort {{count}} kort ur din kortlek.",
+"choosePolish_one":"Välj {{count}} kort att putsa.",
+"choosePolish_other":"Välj {{count}} kort att putsa.",
+"copy_one":"Kopiera {{count}} kort ur din kortlek.",
+"copy_other":"Kopiera {{count}} kort ur din kortlek.",
+"change_one":"Byt {{count}} kort i din kortlek mot ett annat.",
+"change_other":"Byt {{count}} kort i din kortlek mot andra.",
+"cutburdens":"Alla bördor försvinner ur din kortlek.",
+"fight":"Strid: {{names}}.",
+"odds":"{{n}} av 100: {{do}}",
+"oddsElse":"Annars: {{do}}",
+"embers_one":"Nästa strid börjar med {{count}} vit låga.",
+"embers_other":"Nästa strid börjar med {{count}} vita lågor.",
+"go":"Se vad som kommer.",
+"needCoins":"Kräver {{n}} mynt.",
+"needHp":"Kräver {{n}} liv.",
+"needKeeps":"Kräver en minnessak.",
+"needBurdens":"Kräver en börda.",
+"needVials":"Kräver en flaska.",
+"cardMany":"{{n}} × {{name}} läggs i din kortlek.",
+"draft_one":"Din kortlek är tom: välj ett av tre kort, {{count}} gång.",
+"draft_other":"Din kortlek är tom: välj ett av tre kort, {{count}} gånger.",
+"heap_one":"Din kortlek är {{count}} slumpvalt kort.",
+"heap_other":"Din kortlek är {{count}} slumpvalda kort."
+},
+"trait":{
+"rage":"Varje gång lyktan flammar upp får det {{n}} kraft.",
+"idle":"Slutar din tur utan att lyktan flammat upp får det {{n}} kraft.",
+"hide":"Det förlorar högst {{n}} liv under en av dina turer.",
+"shy":"Inget slag tar mer än {{n}} från det.",
+"shell":"Dess skydd försvinner inte när dess tur börjar.",
+"split":"När det faller kommer två mindre ut.",
+"wrath":"När en annan fiende faller får det {{n}} kraft.",
+"last":"Det gör något när det faller: {{do}}",
+"flameeater":"När {{color}} flammar upp läker det {{n}} för varje låga.",
+"count":"Varje gång du har spelat {{n}} kort: {{do}}"
+},
+"ask":{
+"burn_one":"Välj {{count}} kort att bränna",
+"burn_other":"Välj {{count}} kort att bränna",
+"throw_one":"Välj {{count}} kort att kasta",
+"throw_other":"Välj {{count}} kort att kasta",
+"shape":"Välj ett kort att putsa för den här striden",
+"hand_one":"Ta {{count}} kort till handen",
+"hand_other":"Ta {{count}} kort till handen",
+"top_one":"Lägg {{count}} kort överst i draghögen",
+"top_other":"Lägg {{count}} kort överst i draghögen",
+"copy_one":"Kopiera {{count}} kort till handen",
+"copy_other":"Kopiera {{count}} kort till handen",
+"do":"Det här"
+},
+"spark":{
+"have":"Glödbitar: {{n}} av 3"
+},
+"deed":{
+"up-wick":{
+"name":"Lykttändarens väg",
+"text":"Nå toppen av hela tornet med Wick."
+},
+"up-mora":{
+"name":"Malens väg",
+"text":"Nå toppen av hela tornet med Mora."
+},
+"up-tobin":{
+"name":"Klockans väg",
+"text":"Nå toppen av hela tornet med Tobin."
+},
+"up-isolde":{
+"name":"Glasets väg",
+"text":"Nå toppen av hela tornet med Isolde."
+},
+"short-top":{
+"name":"Den korta trappan",
+"text":"Nå toppen av det korta tornet."
+},
+"first-dark":{
+"name":"Ljus vid roten",
+"text":"Bär upp alla tre glödbitarna och gör slut på Det första mörkret."
+},
+"night-5":{
+"name":"Fem nätter",
+"text":"Nå toppen av hela tornet på natt 5 eller svårare."
+},
+"night-10":{
+"name":"Tio nätter",
+"text":"Nå toppen av hela tornet på natt 10 eller svårare."
+},
+"night-15":{
+"name":"Femton nätter",
+"text":"Nå toppen av hela tornet på natt 15 eller svårare."
+},
+"night-21":{
+"name":"Den allra längsta natten",
+"text":"Nå toppen av hela tornet på natt 21."
+},
+"boss-1":{
+"name":"Upp ur vattnet",
+"text":"Besegra bossen i första delen."
+},
+"boss-2":{
+"name":"Ut ur kedjorna",
+"text":"Besegra bossen i andra delen."
+},
+"boss-3":{
+"name":"Ovan molnen",
+"text":"Besegra bossen i tredje delen."
+},
+"clean-elite":{
+"name":"Inte en skråma",
+"text":"Besegra en stark fiende utan att förlora liv."
+},
+"clean-boss":{
+"name":"Orörd",
+"text":"Besegra en boss utan att förlora liv."
+},
+"one-turn":{
+"name":"I ett enda andetag",
+"text":"Vinn en strid under din första tur."
+},
+"boss-quick":{
+"name":"Innan det vaknade",
+"text":"Besegra en boss på högst 4 turer."
+},
+"long-fight":{
+"name":"Den som höll ut",
+"text":"Vinn en strid som varade i 15 turer."
+},
+"last-life":{
+"name":"På håret",
+"text":"Vinn en strid med högst 3 liv kvar."
+},
+"light-150":{
+"name":"Synlig från dalen",
+"text":"Låt lyktan flamma upp med 150 på en gång."
+},
+"light-400":{
+"name":"En andra sol",
+"text":"Låt lyktan flamma upp med 400 på en gång."
+},
+"three-blazes":{
+"name":"Tre i rad",
+"text":"Låt lyktan flamma upp 3 gånger på en tur."
+},
+"blow-100":{
+"name":"Tung hand",
+"text":"Ta 100 liv från en fiende med ett enda drag."
+},
+"blow-250":{
+"name":"Inget kvar som står",
+"text":"Ta 250 liv från en fiende med ett enda drag."
+},
+"guard-100":{
+"name":"Muren",
+"text":"Ha 100 skydd på en gång."
+},
+"might-15":{
+"name":"Stark som en oxe",
+"text":"Ha 15 kraft i en strid."
+},
+"thorns-12":{
+"name":"Rör ej",
+"text":"Ha 12 törnen i en strid."
+},
+"played-15":{
+"name":"Kvicka fingrar",
+"text":"Spela 15 kort på en tur."
+},
+"hand-10":{
+"name":"Händerna fulla",
+"text":"Ha 9 kort på handen på en gång."
+},
+"burnt-12":{
+"name":"Bränn alltihop",
+"text":"Bränn 12 kort i en strid."
+},
+"lit-6":{
+"name":"En längre veke",
+"text":"Ha som Wick 6 lågor tända på en gång."
+},
+"moths-40":{
+"name":"Svärmen",
+"text":"Ha 40 malar kring ljuset."
+},
+"tolls-5":{
+"name":"Klockspel",
+"text":"Ha 5 klockor hängande på en gång."
+},
+"glass-30":{
+"name":"Glashuset",
+"text":"Stå bakom 30 glas."
+},
+"smoulder-50":{
+"name":"Pyreld",
+"text":"Låt en fiende pyra för 50."
+},
+"wound-30":{
+"name":"Rena sållet",
+"text":"Ge en fiende 30 sår."
+},
+"small-deck":{
+"name":"Ett tunt knyte",
+"text":"Nå en topp med högst 15 kort."
+},
+"big-deck":{
+"name":"Allt jag äger",
+"text":"Nå en topp med minst 40 kort."
+},
+"all-polished":{
+"name":"Fläckfri",
+"text":"Nå en topp med alla kort putsade."
+},
+"no-rare":{
+"name":"Enkla ting",
+"text":"Nå toppen av hela tornet utan ett sällsynt kort."
+},
+"burdens-4":{
+"name":"Under bördan",
+"text":"Nå en topp med 4 bördor i din kortlek."
+},
+"full-life":{
+"name":"Pigg som morgonen",
+"text":"Nå en topp med hela livet kvar."
+},
+"quick-top":{
+"name":"Upp i ett svep",
+"text":"Nå toppen av hela tornet på högst 60 turer."
+},
+"coins-600":{
+"name":"Tunga fickor",
+"text":"Bär 600 mynt."
+},
+"keeps-20":{
+"name":"Varje krok full",
+"text":"Bär 20 minnessaker."
+},
+"runs-10":{
+"name":"Igen",
+"text":"Slutför 10 klättringar."
+},
+"runs-100":{
+"name":"Och igen",
+"text":"Slutför 100 klättringar."
+},
+"days-7":{
+"name":"Varje kväll",
+"text":"Bestig dagens torn 7 dagar i rad."
+},
+"found-250":{
+"name":"Ett nyfiket öga",
+"text":"Möt 250 olika ting i tornet."
+},
+"found-600":{
+"name":"Inget dolt",
+"text":"Möt 600 olika ting i tornet."
+},
+"keeps-few":{
+"name":"Tomma krokar",
+"text":"Nå toppen av hela tornet med högst 4 minnessaker."
+},
+"coins-none":{
+"name":"Inget till färjkarlen",
+"text":"Nå toppen med högst 5 mynt."
+},
+"unpolished":{
+"name":"Som de kom",
+"text":"Nå toppen utan något putsat kort."
+},
+"no-red":{
+"name":"Ingen röd låga",
+"text":"Nå toppen utan ett enda rött kort."
+},
+"rares-8":{
+"name":"En hand full av under",
+"text":"Nå toppen med 8 sällsynta kort."
+},
+"fell-3":{
+"name":"Alla på en gång",
+"text":"Fäll 3 fiender med ett enda drag."
+},
+"oil-8":{
+"name":"Bräddfull",
+"text":"Ha 8 olja på en gång."
+},
+"dim-8":{
+"name":"Knappt en skugga",
+"text":"Samla 8 svaghet på en fiende."
+},
+"vials-4":{
+"name":"Klirr",
+"text":"Bär 4 flaskor på en gång."
+},
+"most-100":{
+"name":"Tjock av vax",
+"text":"Ha ett fullt liv på 100."
+}
+},
+"book":{
+"title":"Boken",
+"of":"{{n}} av {{all}}",
+"any":"Allas",
+"burden":"Bördor och annat",
+"did":"Gjort",
+"again":"Klättra den här igen",
+"tabs":{
+"cards":"Kort",
+"keeps":"Minnessaker",
+"vials":"Flaskor",
+"foes":"Fiender",
+"deeds":"Bragder",
+"past":"Tidigare klättringar"
+},
+"none":{
+"cards":"Du har inte mött någon av de här än.",
+"keeps":"Du har inte hittat någon minnessak än.",
+"vials":"Du har inte hittat någon flaska än.",
+"foes":"Du har inte mött någon fiende än.",
+"past":"Ingen klättring ligger bakom dig än."
+},
+"life":"{{n}} liv."
+}
 }

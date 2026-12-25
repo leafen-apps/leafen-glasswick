@@ -22,7 +22,7 @@
     },
     async words({ language: other = language }) {
       const words = await read(other);
-      return { ok: true, language: words ? other : "en", dir: "ltr", words: words ?? {}, english: await read("en") };
+      return { ok: true, language: words ? other : "en", dir: words && /^(ar|fa|he|ur)/.test(other) ? "rtl" : "ltr", words: words ?? {}, english: await read("en") };
     },
     remember({ key, text }) { localStorage.setItem(name(key), text); return { ok: true, kept: true }; },
     recall({ key }) { return { ok: true, text: localStorage.getItem(name(key)) ?? undefined }; },

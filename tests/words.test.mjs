@@ -33,3 +33,11 @@ for (const code of wanted) test(code, () => {
   }
   assert.deepEqual(wrong, []);
 });
+test("English and Korean say what worker/tower/words says, which is written over them", () => {
+  const from = new URL("../worker/tower/words/", import.meta.url), wrong = [];
+  for (const name of readdirSync(from)) for (const [code, words] of Object.entries(JSON.parse(readFileSync(new URL(name, from), "utf8")))) {
+    const own = new Map(flat(read(code)));
+    for (const [key, word] of flat(words)) if (own.get(key) !== word) wrong.push(`${name}: ${code} ${key}`);
+  }
+  assert.deepEqual(wrong, []);
+});

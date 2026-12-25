@@ -1,476 +1,2795 @@
 {
-  "name": "Glasswick",
-  "tagline": "Climb the tower that swallowed the light.",
-  "title": {
-    "climb": "Climb",
-    "go": "Keep climbing",
-    "where": "Floor {{floor}} of {{all}} · {{hp}} life",
-    "skip": "I've played games like this"
-  },
-  "sound": "Sound",
-  "close": "Close",
-  "back": "Back",
-  "end": "End turn",
-  "endSure": "Press again to end",
-  "you": "You",
-  "nameless": "Someone",
-  "cut": "Can't reach the server. Trying again.",
-  "waiting": "Waiting for the server.",
-  "lost_one": "{{count}} move made here was undone: you played on elsewhere.",
-  "lost_other": "{{count}} moves made here were undone: you played on elsewhere.",
-  "changed": "The tower has changed. Your climb ended with {{score}} points.",
-  "elsewhere": {
-    "title": "You're playing elsewhere",
-    "line": "This climb is open on another screen.",
-    "here": "Play here"
-  },
-  "rekindled": "The lantern catches again. You rise with half your life.",
-  "floor": {
-    "of": "{{n}}/{{all}}"
-  },
-  "color": {
-    "r": "red",
-    "s": "blue",
-    "a": "gold",
-    "p": "white"
-  },
-  "press": "Drag it up or press it again to play it.",
-  "lamp": {
-    "r": "Red flames: hit all foes for {{n}}.",
-    "rWhole": "A full blaze weakens them: they hit a quarter softer.",
-    "s": "Blue flames: guard {{n}}.",
-    "sWhole": "A full blaze also hits all foes for 22.",
-    "a": "Gold flames: {{n}} more cards.",
-    "aWhole": "A full blaze also brings more oil."
-  },
-  "oil_one": "{{count}} oil",
-  "oil_other": "{{count}} oil",
-  "pot": "Oil",
-  "pile": {
-    "draw": "Cards to draw",
-    "spent": "Used cards"
-  },
-  "deck": {
-    "title_one": "Your deck · {{count}} card",
-    "title_other": "Your deck · {{count}} cards",
-    "see_one": "See your deck ({{count}} card)",
-    "see_other": "See your deck ({{count}} cards)",
-    "line": "Tap a card to read it."
-  },
-  "hint": {
-    "drag": "Drag a card onto the beast.",
-    "guard": "It is about to hit for {{n}}. Blue cards block.",
-    "lantern": "Each card you play becomes a flame. At four, the lantern blazes!",
-    "charge": "It draws a deep breath. A heavy blow comes next turn.",
-    "oil": "Cards cost oil. You get three drops each turn.",
-    "end": "Out of oil? End your turn. New cards come next turn.",
-    "join": "Same colors side by side burn far stronger.",
-    "two": "A card that costs two lights two flames.",
-    "gold": "A gold card came. Gold costs little and draws more.",
-    "white": "A white flame takes the color beside it.",
-    "shade": "A shadow flame does nothing and parts your colors.",
-    "half": "It swallowed your flames! Its biggest blow is coming.",
-    "thorns": "Thorns: each hit from a card hurts you back.",
-    "dimmed": "You are dimmed: your hits are a quarter weaker.",
-    "foeguard": "The blue shield takes your hits first.",
-    "might": "It gathers might. Every hit it makes will grow.",
-    "wound": "A wounded foe takes more from every hit.",
-    "vial": "Tap a vial to use it. It costs no oil.",
-    "dark": "The dark deepens. Foes grow stronger every turn."
-  },
-  "sign": {
-    "guard": "Guard takes hits first. Yours is gone when your next turn begins.",
-    "oil": "Oil pays for cards. You get three drops each turn; what is left is lost.",
-    "might": "Might is added to every hit.",
-    "wound": "Wound is added to every hit this foe takes. A third fades each turn.",
-    "dim": "Dimmed: hits are a quarter weaker for this many turns.",
-    "thorns": "Thorns: every hit from a card hurts you by this much.",
-    "sun": "Every blaze also burns all foes by this much.",
-    "halo": "Every blaze also gives this much guard.",
-    "eye": "You draw this many more cards each turn.",
-    "white": "A white flame takes the color of the flame beside it.",
-    "shade": "A shadow flame fills a place and parts the colors.",
-    "charge": "A deep breath: a very heavy blow comes next turn."
-  },
-  "plan": {
-    "is": "What it will do",
-    "hit": "It will hit for {{n}}.",
-    "hits": "It will hit for {{n}}, {{times}} times.",
-    "guard": "It will guard itself.",
-    "might": "It will gather might.",
-    "dim": "It will dim you.",
-    "thorns": "It will grow thorns.",
-    "shade": "It will put a shadow flame in your lantern.",
-    "charge": "It draws a deep breath: a very heavy blow comes next.",
-    "call": "It will call its young.",
-    "none": "It is asleep."
-  },
-  "do": {
-    "hit": "Hit for {{n}}.",
-    "hitTimes": "Hit for {{n}}, {{times}} times.",
-    "hitAll": "Hit all foes for {{n}}.",
-    "hitAllTimes": "Hit all foes for {{n}}, {{times}} times.",
-    "again": "If the lantern blazed this turn, hit for {{n}} more.",
-    "hitwounds": "Hit for {{n}}, and {{a}} more for each wound.",
-    "hitlights": "Hit for {{n}}, and {{a}} more for each {{color}} flame.",
-    "guard": "Guard {{n}}.",
-    "guardlights": "Guard {{n}}, and {{a}} more for each {{color}} flame.",
-    "snuff": "Put out the last flame.",
-    "white": "The last flame turns white and takes the color beside it.",
-    "cleanse": "Shadow flames turn blue.",
-    "now": "The lantern blazes now.",
-    "draw_one": "Draw {{count}} card.",
-    "draw_other": "Draw {{count}} cards.",
-    "oil": "Gain {{n}} oil.",
-    "might": "Gain {{n}} might.",
-    "heal": "Heal {{n}}.",
-    "wound": "Wound {{n}}.",
-    "woundAll": "Wound all foes {{n}}.",
-    "dim": "Dim for {{count}}.",
-    "dimAll": "Dim all foes for {{count}}.",
-    "add": "Light one more {{color}} flame.",
-    "copy": "Light one more flame like the last one.",
-    "fill": "Fill the lantern with gold flames.",
-    "mightAlways": "All fight long, {{n}} more might.",
-    "sunAlways": "All fight long, every blaze also hits all foes for {{n}}.",
-    "haloAlways": "All fight long, every blaze also gives {{n}} guard.",
-    "eyeAlways_one": "All fight long, draw {{count}} more card each turn.",
-    "eyeAlways_other": "All fight long, draw {{count}} more cards each turn."
-  },
-  "card": {
-    "lights_one": "Lights {{count}} flame.",
-    "lights_other": "Lights {{count}} flames.",
-    "once": "Once a fight.",
-    "slash": "Slash",
-    "ward": "Ward",
-    "notch": "Notch",
-    "breath": "Breath",
-    "sweep": "Sweep",
-    "flurry": "Flurry",
-    "heavyblow": "Heavy Blow",
-    "spark": "Spark",
-    "longflame": "Long Flame",
-    "afterglow": "Afterglow",
-    "reddawn": "Red Dawn",
-    "backdraft": "Backdraft",
-    "reopen": "Old Wound",
-    "kindle": "Kindle",
-    "emberrain": "Rain of Embers",
-    "fallingstar": "Falling Star",
-    "quickguard": "Quick Guard",
-    "irondoor": "Iron Door",
-    "mist": "Cold Mist",
-    "deepwell": "Deep Well",
-    "bluehour": "Blue Hour",
-    "pinchout": "Pinch Out",
-    "shadowfeast": "Drink the Dark",
-    "rime": "Rime",
-    "moonwater": "Moon Water",
-    "hightide": "High Tide",
-    "oildrop": "Last Drop",
-    "bleach": "Bleach",
-    "mark": "Mark",
-    "whiteflame": "White Flame",
-    "echo": "Echo",
-    "wardrum": "War Drum",
-    "clearsight": "Clear Sight",
-    "halo": "Halo",
-    "sunfire": "Sunfire",
-    "highnoon": "High Noon"
-  },
-  "vial": {
-    "drink": "Use",
-    "aim": "Tap a foe.",
-    "fire": "Bottled Fire",
-    "fireText": "Hit one foe for 18.",
-    "stone": "Stone Dust",
-    "stoneText": "Guard 14.",
-    "oil": "Lamp Oil",
-    "oilText": "Gain 2 oil.",
-    "sight": "Sharp Eye",
-    "sightText": "Draw 3 cards.",
-    "mend": "New Skin",
-    "mendText": "Heal 12.",
-    "white": "White Spirit",
-    "whiteText": "Light two white flames. They take the color beside them."
-  },
-  "keeps": "Keepsakes",
-  "keep": {
-    "title": "Take one keepsake",
-    "whetstone": {
-      "name": "Whetstone",
-      "text": "Start each fight with 1 might."
-    },
-    "bluecloak": {
-      "name": "Blue Cloak",
-      "text": "Start each fight with 8 guard."
-    },
-    "longwick": {
-      "name": "Long Wick",
-      "text": "In the first turn of a fight, 1 more oil and 1 more card."
-    },
-    "smalllantern": {
-      "name": "Small Lantern",
-      "text": "The lantern holds three flames. Three joined burn like four."
-    },
-    "greatlantern": {
-      "name": "Great Lantern",
-      "text": "The lantern holds five flames, and starts each fight with two white ones."
-    },
-    "ruby": {
-      "name": "Red Glass",
-      "text": "Two or more joined red flames burn as if one longer."
-    },
-    "sapphire": {
-      "name": "Blue Glass",
-      "text": "Two or more joined blue flames burn as if one longer."
-    },
-    "amber": {
-      "name": "Gold Glass",
-      "text": "Two or more joined gold flames burn as if one longer."
-    },
-    "bread": {
-      "name": "Dark Bread",
-      "text": "Heal 5 after each fight."
-    },
-    "needle": {
-      "name": "Hot Needle",
-      "text": "When red blazes, wound all foes 2. A wounded foe takes more from every hit."
-    },
-    "bell": {
-      "name": "Cracked Bell",
-      "text": "The first blaze of each turn gives 4 guard."
-    },
-    "whitewax": {
-      "name": "White Wax",
-      "text": "Start each fight with one white flame. It takes the color beside it."
-    }
-  },
-  "place": {
-    "fight": "Fight",
-    "elite": "Strong foe",
-    "event": "Something strange",
-    "shop": "Shop",
-    "chest": "Treasure",
-    "rest": "Resting place",
-    "boss": "The night"
-  },
-  "map": {
-    "first": "Choose where to go.",
-    "next": "Where next?",
-    "only": "Up you go."
-  },
-  "cards": {
-    "title": "Take one card",
-    "line": "Tap a card to read it.",
-    "take": "Take it",
-    "none": "Take none",
-    "have_one": "You have {{count}} {{color}} card.",
-    "have_other": "You have {{count}} {{color}} cards."
-  },
-  "choose": {
-    "polish": "Polish",
-    "polishLine": "A polished card is stronger for good.",
-    "cut": "Remove",
-    "cutLine": "Fewer cards bring the good ones back sooner.",
-    "copy": "Copy",
-    "copyLine": "You get one more of the same card."
-  },
-  "rest": {
-    "title": "A quiet corner",
-    "heal": "Rest",
-    "healText": "Heal {{n}}. You have {{hp}} of {{most}}.",
-    "polish": "Polish a card",
-    "polishText": "Make one card stronger for good.",
-    "bank": "Bank the embers",
-    "bankText": "Heal {{n}}, and start the next fight with two white flames."
-  },
-  "shop": {
-    "title": "The candle seller",
-    "line": "Tap a card to read it.",
-    "buy": "Buy for {{n}}",
-    "cut": "Remove a card",
-    "cutText": "Take one card out of your deck.",
-    "leave": "Move on"
-  },
-  "event": {
-    "well": {
-      "name": "The well",
-      "line": "Something glints far below.",
-      "0": "Climb down",
-      "0Text": "Lose 9 life. Choose one of three keepsakes.",
-      "1": "Drink",
-      "1Text": "Heal 14.",
-      "2": "Walk past",
-      "2Text": "Nothing happens."
-    },
-    "statue": {
-      "name": "The blind statue",
-      "line": "Its hands are open.",
-      "0": "Lay a card in its hands",
-      "0Text": "Remove one card from your deck.",
-      "1": "Take the coins at its feet",
-      "1Text": "Gain 30 coins."
-    },
-    "forge": {
-      "name": "The cold forge",
-      "line": "One coal still glows.",
-      "0": "Work with care",
-      "0Text": "Choose one card to polish.",
-      "1": "Blow the fire high",
-      "1Text": "Lose 8 life. Two cards, by chance, are polished."
-    },
-    "peddler": {
-      "name": "The peddler",
-      "line": "Masks hang from the pack.",
-      "0": "Trade a year",
-      "0Text": "Your full life drops by 6. Choose one of three rare cards.",
-      "1": "Carry the pack a while",
-      "1Text": "Gain 25 coins."
-    },
-    "travellers": {
-      "name": "Travellers at a fire",
-      "line": "They make room for you.",
-      "0": "Share their meal",
-      "0Text": "Your full life grows by 6.",
-      "1": "Ask for medicine",
-      "1Text": "Gain 2 vials."
-    },
-    "mirror": {
-      "name": "The broken mirror",
-      "line": "Your lantern looks back.",
-      "0": "Hold up a card",
-      "0Text": "Copy one card of your deck.",
-      "1": "Look into your own eyes",
-      "1Text": "Heal 8."
-    }
-  },
-  "twist": {
-    "title": "How will you climb?",
-    "line": "Choose one. It lasts the whole climb.",
-    "gift": {
-      "name": "A gift",
-      "text": "Start with a keepsake."
-    },
-    "small": {
-      "name": "Small lantern",
-      "text": "It holds three flames, and three joined burn like four."
-    },
-    "great": {
-      "name": "Great lantern",
-      "text": "It holds five flames, and starts with two white ones."
-    },
-    "shaded": {
-      "name": "Soot",
-      "text": "Each fight starts with a shadow flame. Foes have a tenth less life."
-    },
-    "thin": {
-      "name": "Thin life",
-      "text": "You have 42 life at most, and heal 8 after each fight."
-    },
-    "bright": {
-      "name": "Bright night",
-      "text": "Red and blue blaze half again as strong. Foes hit 2 harder."
-    },
-    "mixed": {
-      "name": "Strange hand",
-      "text": "Four of your first cards are other ones. You have 46 life at most."
-    },
-    "cold": {
-      "name": "Cold hearths",
-      "text": "There is no rest. A keepsake lies there instead."
-    }
-  },
-  "night": {
-    "0": "First night",
-    "1": "Second night",
-    "2": "Third night",
-    "3": "Fourth night",
-    "0Text": "The gentlest climb.",
-    "1Text": "Stronger foes. Shadow flames from floor 6. Score ×1.3",
-    "2Text": "Foes start with guard and hit harder. Score ×1.65",
-    "3Text": "The dark deepens sooner. Score ×2"
-  },
-  "foe": {
-    "gnawer": "Gnawer",
-    "shellback": "Shellback",
-    "ragwing": "Ragwing",
-    "mirejaw": "Mirejaw",
-    "briar": "Briar",
-    "veil": "Veil",
-    "antlered": "Antlered One",
-    "coil": "Chain Coil",
-    "sleeper": "Gnawer",
-    "youngjaw": "Mirejaw",
-    "brood": "Brood",
-    "pup": "Gnawer",
-    "flit": "Ragwing",
-    "nighteater": "Night the Eater",
-    "nightbrood": "Night the Mother",
-    "nightveil": "Night the Veil"
-  },
-  "got": {
-    "polish": "{{name}} is polished.",
-    "coins_one": "{{count}} coin",
-    "coins_other": "{{count}} coins",
-    "vial": "You found a vial: {{name}}"
-  },
-  "over": {
-    "first": "The first light is lit",
-    "firstLine": "But the tower goes much higher.",
-    "second": "Higher, and brighter",
-    "secondLine": "Now you choose your own way up. Each climb begins with fresh cards.",
-    "third": "You know the way",
-    "thirdLine": "The night waits at the very top.",
-    "higher": "Go higher",
-    "title": "First screen",
-    "again": "Climb again",
-    "won": "The great lamp burns",
-    "wonLine": "Dawn spreads down the tower.",
-    "lost": "The lantern goes out",
-    "by": "{{foe}} brought you down: {{n}} damage, {{held}} blocked.",
-    "floors": "Floors climbed: {{n}}",
-    "light": "Greatest blaze: {{n}}",
-    "top": "Reached the top",
-    "life": "Life left: {{n}}",
-    "quick_one": "In {{count}} turn",
-    "quick_other": "In {{count}} turns",
-    "newBest": "Your best climb yet!",
-    "toBest": "{{n}} points to your best."
-  },
-  "day": {
-    "title": "Tower of the day",
-    "once": "One try a day",
-    "climb": "Climb today's tower",
-    "done": "Today you reached {{score}} points.",
-    "yesterday": "First yesterday: {{name}}, {{score}}"
-  },
-  "week": {
-    "title": "This week",
-    "fresh": "Starts anew on Monday",
-    "together_one": "Together you climbed {{count}} floor this week.",
-    "together_other": "Together you climbed {{count}} floors this week."
-  },
-  "records": {
-    "title": "Your climbs",
-    "best": "Best",
-    "runs": "Climbs",
-    "wins": "Reached the top",
-    "more": "Name and records",
-    "nameless": "Leave my name out of the rankings",
-    "clear": "Delete my records",
-    "clearSure": "Press again to delete them all"
-  },
-  "menu": {
-    "title": "Menu",
-    "sure": "Ask before ending a turn with playable cards",
-    "leave": "Go to the first screen",
-    "give": "Give up this climb",
-    "giveLine": "The climb ends here. Your score so far is kept.",
-    "giveUp": "Give up"
-  },
-  "help": {
-    "title": "How it works",
-    "lantern": "Every card you play lights a flame of its color. When all places are lit, the lantern blazes: red burns all foes, blue guards you, gold draws cards and gives oil. The longer a run of one color, the stronger."
-  }
+"name":"Glasswick",
+"tagline":"Climb the tower that swallowed the light.",
+"title":{
+"climb":"Climb",
+"go":"Keep climbing",
+"where":"Floor {{floor}} of {{all}} · {{hp}} life",
+"skip":"I've played games like this",
+"skipped":"This is the short tower. The whole one and three more climbers wait on the first screen."
+},
+"sound":"Sound",
+"close":"Close",
+"back":"Back",
+"end":"End turn",
+"endSure":"Press again to end",
+"you":"You",
+"nameless":"Someone",
+"cut":"Can't reach the server. Trying again.",
+"cannot":"This climb can't go on as it was left, so it ends where it stood.",
+"waiting":"Waiting for the server.",
+"lost_one":"{{count}} move made here was undone: you played on elsewhere.",
+"lost_other":"{{count}} moves made here were undone: you played on elsewhere.",
+"changed":"The tower has changed. Your climb ended with {{score}} points.",
+"changedDay":"The tower has changed. You can climb it again from the start.",
+"elsewhere":{
+"title":"You're playing elsewhere",
+"line":"This climb is open on another screen.",
+"here":"Play here"
+},
+"rekindled":"The lantern catches again. You rise with half your life.",
+"rekindledLast":"It caught once more, for the last time. Fall again, and the climb is over.",
+"floor":{
+"of":"{{n}}/{{all}}"
+},
+"color":{
+"r":"red",
+"s":"blue",
+"a":"gold",
+"p":"white",
+"k":"shadow",
+"n":"unlit"
+},
+"press":"Drag it up or press it again to play it.",
+"lamp":{
+"r":"Red flames: hit all foes for {{n}}.",
+"rWhole":"A full blaze weakens them: they hit a quarter softer.",
+"s":"Blue flames: guard {{n}}.",
+"sWhole":"A full blaze also hits all foes for {{n}}.",
+"a":"Gold flames: {{n}} more cards.",
+"aWhole":"A full blaze also brings more oil."
+},
+"oil_one":"{{count}} oil",
+"oil_other":"{{count}} oil",
+"pot":"Oil",
+"pile":{
+"draw":"Cards to draw",
+"spent":"Used cards",
+"name":{
+"spent":"your used pile",
+"draw":"your draw pile",
+"burnt":"the ashes",
+"hand":"your hand"
+}
+},
+"deck":{
+"title_one":"Your deck · {{count}} card",
+"title_other":"Your deck · {{count}} cards",
+"see_one":"See your deck ({{count}} card)",
+"see_other":"See your deck ({{count}} cards)",
+"line":"Tap a card to read it."
+},
+"hint":{
+"drag":"Drag a card onto the beast.",
+"guard":"It is about to hit for {{n}}. Blue cards block.",
+"lantern":"Each card you play becomes a flame. When the lantern is full, it blazes!",
+"charge":"It draws a deep breath. A heavy blow comes next turn.",
+"oil":"Cards cost oil. The can fills again each turn.",
+"end":"Out of oil? End your turn. New cards come next turn.",
+"join":"Same colors side by side burn far stronger.",
+"two":"A card that costs two lights two flames.",
+"gold":"A gold card came. Gold brings you more cards, or oil.",
+"white":"A white flame takes the color beside it.",
+"shade":"A shadow flame does nothing and parts your colors.",
+"half":"It swallowed your flames! Its biggest blow is coming.",
+"thorns":"Thorns: each hit from a card hurts you back.",
+"dimmed":"You are dimmed: your hits are a quarter weaker.",
+"foeguard":"The blue shield takes your hits first.",
+"might":"It gathers might. Every hit it makes will grow.",
+"wound":"A wounded foe takes more from every hit.",
+"vial":"Tap a vial to use it. It costs no oil.",
+"dark":"The dark deepens. Foes grow stronger every turn.",
+"moths":"Leave flames lit when your turn ends: each sends every moth to bite. A blaze burns half your moths.",
+"tolls":"The bell sounds in that many turns. Every blaze brings it nearer.",
+"glass":"Glass holds after guard, and it stays. Break it yourself for a great blow.",
+"burden":"A burden only takes up room. A shop can remove it.",
+"ask":"Choose a card.",
+"spark":"End this fight with a blaze, and an ember is yours. Three of them open the way into the night.",
+"foedim":"It is dim now: its hits are a quarter weaker for a while."
+},
+"sign":{
+"guard":"Guard takes hits first. Yours is gone when your next turn begins.",
+"oil":"Oil pays for cards. The can fills again each turn; what is left in it is lost.",
+"might":"Might is added to every hit.",
+"wound":"Wound is added to every hit this foe takes. A third fades each turn.",
+"dim":"Dimmed: hits are a quarter weaker for this many turns.",
+"thorns":"Thorns: every hit from a card hurts you by this much.",
+"sun":"Every blaze also burns all foes by this much.",
+"halo":"Every blaze also gives this much guard.",
+"eye":"You draw this many more cards each turn.",
+"white":"A white flame takes the color of the flame beside it.",
+"shade":"A shadow flame fills a place and parts the colors.",
+"charge":"A deep breath: a very heavy blow comes next turn.",
+"surge":"Might for this turn only: your red cards and red blaze hit harder.",
+"firm":"Your guard cards guard that much more.",
+"frail":"Frail: your cards guard a quarter less.",
+"lamp":"That much more oil each turn.",
+"moths":"Moths. When your turn ends, every flame still lit sends each moth to bite once. A blaze burns half of them, and makes red hit harder.",
+"glass":"Glass. It holds after guard and stays between turns. What a foe breaks of it cuts that foe as much.",
+"tolls":"Bells and the turns till they sound. Every blaze brings them one nearer. Two or more at once daze all foes.",
+"smoulder":"Smoulder: it loses that much life when its turn begins, then one less.",
+"asleep":"It sleeps till it is hit.",
+"always":"What your cards do for the rest of this fight.",
+"count":"After that many more of your cards, it does something."
+},
+"plan":{
+"is":"What it will do",
+"hit":"It will hit for {{n}}.",
+"hits":"It will hit for {{n}}, {{times}} times.",
+"guard":"It will guard itself.",
+"might":"It will gather might.",
+"dim":"It will dim you.",
+"thorns":"It will grow thorns.",
+"shade":"It will put a shadow flame in your lantern.",
+"charge":"It draws a deep breath: a very heavy blow comes next.",
+"call":"It will call its young.",
+"guardall":"It will guard all foes: {{n}}.",
+"mightall":"All foes will gain {{n}} might.",
+"heal":"It will heal {{n}}.",
+"healall":"All foes will heal {{n}}.",
+"foul_one":"It will turn {{count}} of your flames to shadow.",
+"foul_other":"It will turn {{count}} of your flames to shadow.",
+"snuff_one":"It will put out your last flame.",
+"snuff_other":"It will put out your last {{count}} flames.",
+"snuffAll":"It will put out your whole lantern.",
+"give_one":"It will put {{name}} among your cards.",
+"give_other":"It will put {{count}} × {{name}} among your cards.",
+"steal":"It will steal up to {{n}} coins.",
+"frail":"It will make you frail: your cards guard a quarter less.",
+"chain_one":"You will draw {{count}} card fewer next turn.",
+"chain_other":"You will draw {{count}} cards fewer next turn.",
+"cleanse":"It will shake off its wounds.",
+"flee":"It will run away.",
+"die":"It will fall apart.",
+"sleep":"It sleeps till it is hit.",
+"guardBy":"It will guard itself: {{n}}.",
+"mightBy":"It will gather might: {{n}}.",
+"dimBy":"It will dim you: {{n}}.",
+"thornsBy":"It will grow thorns: {{n}}.",
+"chargeBy":"It draws a deep breath: next it hits for {{n}}."
+},
+"do":{
+"hit":"Hit for {{n}}.",
+"hitTimes":"Hit for {{n}}, {{times}} times.",
+"hitAll":"Hit all foes for {{n}}.",
+"hitAllTimes":"Hit all foes for {{n}}, {{times}} times.",
+"again":"If the lantern blazed this turn, hit for {{n}} more.",
+"hitwounds":"Hit for {{n}}, and {{a}} more for each wound.",
+"hitlights":"Hit for {{n}}, and {{a}} more for each {{color}} flame.",
+"guard":"Guard {{n}}.",
+"guardlights":"Guard {{n}}, and {{a}} more for each {{color}} flame.",
+"snuff":"Put out the last flame.",
+"white":"The last flame already lit turns white and takes the color beside it.",
+"cleanse":"Shadow flames turn blue.",
+"now":"The lantern blazes now.",
+"draw_one":"Draw {{count}} card.",
+"draw_other":"Draw {{count}} cards.",
+"oil":"Gain {{n}} oil.",
+"might":"Gain {{n}} might.",
+"heal":"Heal {{n}}.",
+"wound":"Wound {{n}}.",
+"woundAll":"Wound all foes {{n}}.",
+"dim":"Dim for {{count}}.",
+"dimAll":"Dim all foes for {{count}}.",
+"add":"Light one more {{color}} flame.",
+"copy":"Light one more flame like the last one.",
+"fill":"Fill the lantern with gold flames.",
+"mightAlways":"All fight long, {{n}} more might.",
+"sunAlways":"All fight long, every blaze also hits all foes for {{n}}.",
+"haloAlways":"All fight long, every blaze also gives {{n}} guard.",
+"eyeAlways_one":"All fight long, draw {{count}} more card each turn.",
+"eyeAlways_other":"All fight long, draw {{count}} more cards each turn.",
+"hitAny":"Hit a foe by chance for {{n}}.",
+"hitAnyTimes":"Hit foes by chance for {{n}}, {{times}} times.",
+"hitLow":"Hit the weakest foe for {{n}}.",
+"hitLowTimes":"Hit the weakest foe for {{n}}, {{times}} times.",
+"lose":"Lose {{n}} life.",
+"mightLess":"Lose {{n}} might.",
+"thorns":"Gain {{n}} thorns.",
+"surge":"Gain {{n}} might this turn.",
+"firm":"Your guard cards guard {{n}} more this fight.",
+"woundLow":"Wound the weakest foe {{n}}.",
+"woundAny":"Wound a foe by chance {{n}}.",
+"dimLow":"Dim the weakest foe for {{n}}.",
+"dimAny":"Dim a foe by chance for {{n}}.",
+"smoulder":"Smoulder {{n}}.",
+"smoulderAll":"All foes smoulder {{n}}.",
+"smoulderAny":"A foe by chance smoulders {{n}}.",
+"smoulderLow":"The weakest foe smoulders {{n}}.",
+"sap":"Take {{n}} might from it.",
+"sapAll":"Take {{n}} might from all foes.",
+"strip":"Break its guard.",
+"stripAll":"Break the guard of all foes.",
+"addMany":"Light {{n}} more {{color}} flames.",
+"fillWith":"Fill the lantern with {{color}} flames.",
+"snuffMany":"Put out the last {{n}} flames.",
+"snuffAll":"Put out all flames.",
+"tint":"{{from}} flames turn {{color}}.",
+"tintAll":"All flames turn {{color}}.",
+"stay":"The next blaze leaves the last flame lit.",
+"makeHand":"Put {{n}} × {{card}} in your hand.",
+"makeDraw":"Shuffle {{n}} × {{card}} into your draw pile.",
+"makeSpent":"Put {{n}} × {{card}} in your used pile.",
+"burn_one":"Burn away {{count}} card in your hand.",
+"burn_other":"Burn away {{count}} cards in your hand.",
+"burnAll":"Burn away your hand.",
+"burnAny":"Burn away a card in your hand, by chance.",
+"burnColor":"Burn away all {{color}} cards in your hand.",
+"throw_one":"Throw {{count}} card from your hand.",
+"throw_other":"Throw {{count}} cards from your hand.",
+"throwAll":"Throw your hand.",
+"throwAny":"Throw a card from your hand, by chance.",
+"throwColor":"Throw all {{color}} cards in your hand.",
+"pickHand":"Take {{n}} from {{pile}} into your hand.",
+"pickTop":"Put {{n}} from {{pile}} on top of your draw pile.",
+"pickCopy":"Copy {{n}} from {{pile}} into your hand.",
+"shape":"Polish a card in your hand for this fight.",
+"shapeAll":"Polish your whole hand for this fight.",
+"free_one":"Your next card this turn costs nothing.",
+"free_other":"Your next {{count}} cards this turn cost nothing.",
+"freeColor_one":"Your next {{color}} card this turn costs nothing.",
+"freeColor_other":"Your next {{count}} {{color}} cards this turn cost nothing.",
+"twice_one":"Your next card this turn does all twice.",
+"twice_other":"Your next {{count}} cards this turn do all twice.",
+"lampAlways":"All fight long, {{n}} more oil each turn.",
+"roomAlways":"All fight long, the lantern holds {{n}} more.",
+"endturn":"Your turn ends.",
+"coins":"Gain {{n}} coins.",
+"most":"Your full life grows by {{n}}.",
+"moth_one":"Call {{count}} moth.",
+"moth_other":"Call {{count}} moths.",
+"glass":"Blow {{n}} glass.",
+"shatter":"Break your glass: hit for as much.",
+"shatterTimes":"Break your glass: hit for as much, {{times}} times.",
+"shatterAll":"Break your glass: hit all foes for as much.",
+"shatterAllTimes":"Break your glass: hit all foes for as much, {{times}} times.",
+"ring":"Bring every bell {{n}} nearer.",
+"bite":"Every moth bites.",
+"biteTimes":"Every moth bites {{times}} times.",
+"oilLess":"Lose {{n}} oil.",
+"firmLess":"Your guard cards guard {{n}} less this fight.",
+"drawSum":"Draw {{n}}.",
+"mothSum":"Moths called: {{n}}.",
+"coinsLess":"Lose {{n}} coins.",
+"surgeThen":"Gain {{n}} might that turn.",
+"twiceThen_one":"The next card that turn does all twice.",
+"twiceThen_other":"The next {{count}} cards that turn do all twice.",
+"freeThen_one":"The next card that turn costs nothing.",
+"freeThen_other":"The next {{count}} cards that turn cost nothing."
+},
+"card":{
+"lights_one":"This card lights {{count}} flame.",
+"lights_other":"This card lights {{count}} flames.",
+"once":"Once a fight.",
+"slash":"Slash",
+"ward":"Ward",
+"notch":"Notch",
+"breath":"Breath",
+"sweep":"Sweep",
+"flurry":"Flurry",
+"heavyblow":"Heavy Blow",
+"spark":"Spark",
+"longflame":"Long Flame",
+"afterglow":"Afterglow",
+"reddawn":"Red Dawn",
+"backdraft":"Backdraft",
+"reopen":"Old Wound",
+"kindle":"Kindle",
+"emberrain":"Rain of Embers",
+"fallingstar":"Falling Star",
+"quickguard":"Quick Guard",
+"irondoor":"Iron Door",
+"mist":"Cold Mist",
+"deepwell":"Deep Well",
+"bluehour":"Blue Hour",
+"pinchout":"Pinch Out",
+"shadowfeast":"Drink the Dark",
+"rime":"Rime",
+"moonwater":"Moon Water",
+"hightide":"High Tide",
+"oildrop":"Last Drop",
+"bleach":"Bleach",
+"mark":"Mark",
+"whiteflame":"White Flame",
+"echo":"Echo",
+"wardrum":"War Drum",
+"clearsight":"Clear Sight",
+"halo":"Halo",
+"sunfire":"Sunfire",
+"highnoon":"High Noon",
+"lowcut":"Low Cut",
+"sidestep":"Side Step",
+"rake":"Rake the Coals",
+"firstblow":"First Blow",
+"pry":"Pry Open",
+"hookhaul":"Hook and Haul",
+"stair":"Hold the Stair",
+"nightwatch":"Night Watch",
+"crosslight":"Cross Light",
+"trim":"Trim the Wick",
+"pilot":"Pilot Light",
+"fuse":"Slow Fuse",
+"burngold":"Burn the Gold",
+"countfires":"Count the Fires",
+"finecracks":"Fine Cracks",
+"pourout":"Pour It All",
+"patchwork":"Patchwork",
+"lastword":"Last Word",
+"coldfront":"Cold Front",
+"rebuff":"Bounce Back",
+"stillwater":"Still Water",
+"thickcoat":"Thick Coat",
+"redthread":"Red Thread",
+"cooldown":"Cool Down",
+"bellows":"Bellows",
+"quickmatch":"Quick Match",
+"relay":"Pass It On",
+"setorder":"Set in Order",
+"opening":"Opening Move",
+"redtide":"All Is Red",
+"turntide":"Turn the Tide",
+"spreading":"Spreading Crack",
+"greatfire":"Great Fire",
+"deepwinter":"Deep Winter",
+"unmoved":"Unmoved",
+"wholeheart":"Whole Heart",
+"wildfire":"Wildfire",
+"drinkfire":"Drink the Fire",
+"oldscars":"Old Scars",
+"openhand":"Open Hand",
+"goldneedles":"Gold Needles",
+"eveningstar":"Evening Star",
+"fleeting":"Burns away if not played.",
+"keeps":"Stays in your hand.",
+"first":"Always in your first hand.",
+"stuck":"Can't be played.",
+"unlit":"Lights no flame.",
+"x":"Spends all your oil.",
+"burden":"Burden",
+"sparehand":"Spare Hand",
+"borrowedoil":"Oil on Credit",
+"roadsalt":"Road Salt",
+"darkdeal":"Dark Bargain",
+"darkstairs":"Down the Dark",
+"whitewash":"Whitewash",
+"swapgoods":"Swap Goods",
+"sharedsoup":"Shared Soup",
+"longrope":"Long Rope",
+"secondlook":"Look Again",
+"loosechange":"Loose Change",
+"snowball":"Rolling Snow",
+"tavernbrawl":"Tavern Brawl",
+"travellight":"Travel Light",
+"restawhile":"Rest a While",
+"passcup":"Fresh Edge",
+"holdcards":"Hold Everything",
+"ambush":"From Behind the Door",
+"walkingsong":"Walking Song",
+"wintercoat":"Winter Coat",
+"fullmoon":"Full Moon",
+"doitagain":"Twice Over",
+"hush":"Hush",
+"smokesignals":"Smoke Signals",
+"biggerlamp":"One More Shelf",
+"oilspring":"Oil Spring",
+"thickwalls":"Brick by Brick",
+"throwall":"Throw Everything",
+"oldfriends":"Out of the Ashes",
+"shakeoff":"Dust Off",
+"wholepurse":"Every Last Drop",
+"laststand":"Back to the Wall",
+"sleepinggiant":"Wake the Giant",
+"northernlights":"Northern Lights",
+"emptyhands":"Empty Hands",
+"hedgemaze":"Thorn Hedge",
+"peatfire":"Peat Fire",
+"freshair":"Fresh Air",
+"ashes":"Ashes",
+"leadweight":"Lead Weight",
+"deepsplinter":"Deep Splinter",
+"wetwick":"Wet Wick",
+"coldwhisper":"Cold Whisper",
+"shakinghands":"Shaking Hands",
+"leakingcan":"Leaking Can",
+"unpaidbill":"Unpaid Bill",
+"baddream":"Bad Dream",
+"deadweight":"Broken Statue",
+"oldgrief":"Old Grief",
+"shadowstain":"Shadow Stain",
+"hunger":"Hunger",
+"creepingrot":"Creeping Rot",
+"soot":"Soot",
+"cobweb":"Cobweb",
+"cinder":"Hot Cinder",
+"matchhead":"Struck Match",
+"dewdrop":"Dewdrop",
+"goldleaf":"Gold Leaf",
+"scald":"Scald",
+"cloakfold":"Cloak Fold",
+"opensleeve":"Open Sleeve",
+"cuphand":"Cupped Hand",
+"wingcut":"Wing Cut",
+"ashsweep":"Ash Sweep",
+"coalpoke":"Poke the Coal",
+"cinderpinch":"Pinch of Cinders",
+"doublewick":"Double Wick",
+"shakelamp":"Shake the Lamp",
+"brightedge":"Bright Edge",
+"lowburn":"Low Burn",
+"lampswing":"Swing the Lamp",
+"downlining":"Down Lining",
+"dustveil":"Dust Veil",
+"wingwall":"Wall of Wings",
+"stillhands":"Still Hands",
+"heavycloak":"Heavy Cloak",
+"shutters":"Shutters",
+"eyedust":"Dust in the Eyes",
+"sugarwater":"Sugar Water",
+"lure":"Little Lure",
+"porchlight":"Porch Light",
+"sortthrough":"Sort Through",
+"oilput":"Oil Put By",
+"dampcloth":"Damp Cloth",
+"unlitblade":"Unlit Blade",
+"pinchwick":"Pinched Wick",
+"gnawclean":"Gnaw Clean",
+"fanembers":"Fan the Embers",
+"wingedflame":"Winged Flame",
+"tallflame":"Tall Flame",
+"moltendrip":"Molten Drip",
+"beforeburst":"Before It Bursts",
+"singedhand":"Singed Hand",
+"stirash":"Stir the Ash",
+"singedwing":"Singed Wing",
+"longburn":"Long Burn",
+"sparkrain":"Rain of Sparks",
+"tippedoil":"Tipped Oil",
+"nestwall":"Nest in the Wall",
+"cocoon":"Cocoon",
+"chokedust":"Choking Dust",
+"nightlight":"Small Hours",
+"bareroom":"Bare Room",
+"nightmilk":"Night Milk",
+"steadyhand":"Steady Hand",
+"manywings":"Many Wings",
+"warmash":"Warm Ash",
+"mothcharm":"Moth Charm",
+"goldpollen":"Gold Pollen",
+"readbylight":"Read by Lamplight",
+"sweetsmoke":"Sweet Smoke",
+"borrowoil":"Borrowed Oil",
+"foundagain":"Found Again",
+"comeback":"They Come Back",
+"twinpale":"Twin Pale Flames",
+"evenhand":"Even Hand",
+"darkcall":"Call in the Dark",
+"hoodlamp":"Hooded Lamp",
+"wingstorm":"Wing Storm",
+"wholeblaze":"One Great Blaze",
+"ashgarden":"Ash Garden",
+"burningwings":"Burning Wings",
+"longnight":"Longest Night",
+"intofire":"Into the Fire",
+"mothmantle":"Moth Mantle",
+"longsleep":"Long Sleep",
+"moonfilm":"Film on the Moon",
+"healdust":"Healing Dust",
+"mothqueen":"Moth Queen",
+"widerlamp":"Wider Lamp",
+"wingbeat":"Wingbeat",
+"twinshadow":"Twin Shadow",
+"steadyoil":"Steady Oil",
+"wholebite":"Lights Out",
+"keptflame":"Kept Flame",
+"moonrise":"Moonrise",
+"swing":"Mallet Swing",
+"brace":"Dig In",
+"handbell":"Hand Bell",
+"tug":"Tug the Cord",
+"deepbell":"Deep Bell",
+"crackedbell":"Split Bell",
+"sheepbells":"Sheep Bells",
+"widearc":"Wide Arc",
+"ironhead":"Iron Head",
+"backswing":"Back Swing",
+"clapper":"Loose Clapper",
+"slowstep":"Slow Step",
+"waitingblow":"Waiting Blow",
+"shoulderin":"Shoulder In",
+"muffledbell":"Muffled Bell",
+"bronzewall":"Bronze Wall",
+"widestance":"Under the Yoke",
+"waxrag":"Wax and Rag",
+"leanin":"Lean In",
+"lowhum":"Low Hum",
+"doorsill":"Door Sill",
+"tinbell":"Tin Bell",
+"windchime":"Wind Chime",
+"handoverhand":"Hand Over Hand",
+"cuppedear":"Cupped Ear",
+"chalkmark":"Chalk Mark",
+"thinbell":"Thin Bell",
+"barerope":"Bare Rope",
+"struckbronze":"Struck Bronze",
+"towerbell":"Tower Bell",
+"twinbells":"Twin Bells",
+"secondblow":"While They Reel",
+"nailhail":"Hail of Nails",
+"rustbell":"Rust Bell",
+"ropeburn":"Rope Burn",
+"pound":"Keep Pounding",
+"splinterbell":"Flying Splinters",
+"heldhammer":"Heavier Still",
+"breakframe":"Break the Frame",
+"coldiron":"Quenched Iron",
+"eveningbell":"Evening Bell",
+"countstrokes":"Count the Strokes",
+"underbell":"Hide in the Bell",
+"bellskirt":"Spiked Rim",
+"ringingears":"Ringing Ears",
+"towerwalls":"Thick Walls",
+"wetrope":"Wet Rope",
+"twohands":"Both Hands",
+"wearythem":"Wear Them Down",
+"oldknees":"Old Knees",
+"pullrope":"Hang on the Rope",
+"bellwatch":"Awake at the Bell",
+"samehour":"Struck Twice",
+"slowoil":"Oil Bell",
+"middaybell":"Midday Bell",
+"errand":"Bell Mouse",
+"polishbronze":"Polish the Bronze",
+"lightyoke":"Set the Yoke Down",
+"moonbell":"Moon Bell",
+"plumbweight":"Dead Weight",
+"greatbell":"The Great Bell",
+"thirteenth":"Last Stroke",
+"secondpeal":"Teeth of the Bell",
+"longpeal":"Long Peal",
+"fullswing":"Full Swing",
+"swayingyoke":"Swaying Yoke",
+"fallenbell":"Drop the Bell",
+"bareyoke":"Empty Beam",
+"nightbell":"Night Bell",
+"unhurried":"Unhurried",
+"outsideknock":"Knock From Outside",
+"lullaby":"Slow Lullaby",
+"stoppedhour":"Stopped Hour",
+"alltogether":"All Together",
+"tirelesshand":"Tireless Hand",
+"goldtongue":"Golden Tongue",
+"castanew":"Cast Anew",
+"goldenhour":"Golden Hour",
+"pipejab":"Pipe Jab",
+"apron":"Leather Apron",
+"firstbreath":"First Breath",
+"glasstap":"Tap the Glass",
+"knockloose":"Knock It Loose",
+"splinters":"Splinters",
+"glowingend":"Glowing End",
+"barehands":"Bare Hands",
+"swingpipe":"Swing the Pipe",
+"cinderthrow":"Shovel of Embers",
+"sparkspit":"Spitting Sparks",
+"openstance":"Open Stance",
+"setdown":"Heavy Ladle",
+"scorchmark":"Scorch Mark",
+"thinpane":"Thin Pane",
+"gatherglass":"Gather Glass",
+"doublewall":"Double Wall",
+"startover":"Start Over",
+"steamcloud":"Steam Cloud",
+"lowstool":"Low Stool",
+"slowcooling":"Slow Cooling",
+"foldedcloth":"Folded Cloth",
+"deepbreath":"Long Breath",
+"burntfinger":"Burnt Finger",
+"feedfurnace":"Feed the Furnace",
+"sweepup":"Sweep Up",
+"handfulsand":"Handful of Sand",
+"sparkseed":"Seed of Fire",
+"quicktap":"Quick Tap",
+"leanonglass":"Lean on It",
+"secondgather":"Second Gather",
+"feverblow":"Fever Blow",
+"openfurnace":"Open Furnace",
+"moltenpour":"Molten Pour",
+"fancoals":"Fan the Coals",
+"fulltoburst":"Full to Burst",
+"jaggededge":"Jagged Edge",
+"feverheat":"Fever Heat",
+"whitehot":"White Hot",
+"brightshards":"Bright Shards",
+"sharprim":"Sharp Rim",
+"bigbubble":"Big Bubble",
+"annealed":"Slow Oven",
+"safebehind":"Safe Behind It",
+"sealcrack":"Seal the Crack",
+"shelfrow":"Full Shelf",
+"quench":"Quench",
+"bluntit":"Blunt the Claw",
+"steadyhands":"Steady Hands",
+"sitdown":"Sit It Out",
+"meltagain":"Melt It Again",
+"fetchback":"Fetch It Back",
+"wincing":"Wince",
+"savebreath":"Save Your Breath",
+"eyeforit":"Good Eye",
+"scrapbucket":"Scrap Bucket",
+"goldrim":"Gold Rim",
+"heatcrack":"Heat Crack",
+"leftglow":"Last Glow",
+"clearcast":"Clear Glass",
+"greatcrash":"Great Crash",
+"lastheat":"Last of the Heat",
+"livingfurnace":"Living Furnace",
+"blowandbreak":"Blow and Break",
+"furnacemouth":"Furnace Mouth",
+"glassheart":"Glass Heart",
+"overblown":"Overblown",
+"glasshouse":"Glass House",
+"stainedlight":"Stained Light",
+"manylayers":"Layer on Layer",
+"sistershell":"Twin Shell",
+"glassscar":"Glass Scar",
+"neverout":"Never Goes Out",
+"finework":"Fine Work",
+"allbreath":"All Your Breath",
+"widemouth":"Wide Mouth",
+"ringingshards":"Ringing Shards",
+"prismlight":"Split Light"
+},
+"vial":{
+"drink":"Use",
+"aim":"Tap a foe.",
+"fire":{
+"name":"Bottled Fire"
+},
+"stone":{
+"name":"Stone Dust"
+},
+"oil":{
+"name":"Lamp Oil"
+},
+"sight":{
+"name":"Sharp Eye"
+},
+"mend":{
+"name":"New Skin"
+},
+"white":{
+"name":"White Spirit"
+},
+"auto":"Is used by itself when you would fall: you stand up with {{n}}% of your life.",
+"pour":"Pour away",
+"full":"You have no room for more vials.",
+"hail":{
+"name":"Hail in a Jar"
+},
+"fog":{
+"name":"Thick Fog"
+},
+"briarsap":{
+"name":"Briar Sap"
+},
+"acid":{
+"name":"Etching Acid"
+},
+"slowfire":{
+"name":"Slow Fire"
+},
+"courage":{
+"name":"Red Courage"
+},
+"rustwater":{
+"name":"Rust Water"
+},
+"bluewater":{
+"name":"Blue Water"
+},
+"redink":{
+"name":"Red Ink"
+},
+"springwater":{
+"name":"Spring Water"
+},
+"matchjar":{
+"name":"Jar of Matches"
+},
+"quicklime":{
+"name":"Quicklime"
+},
+"runnerwax":{
+"name":"Runner's Wax"
+},
+"mothdust":{
+"name":"Moth Dust"
+},
+"bronzewater":{
+"name":"Bronze Water"
+},
+"meltedglass":{
+"name":"Melted Glass"
+},
+"breather":{
+"name":"Stolen Breath"
+},
+"doubledram":{
+"name":"Double Dram"
+},
+"irontonic":{
+"name":"Iron Tonic"
+},
+"silverpolish":{
+"name":"Silver Polish"
+},
+"mirrorwater":{
+"name":"Mirror Water"
+},
+"ashtea":{
+"name":"Ash Tea"
+},
+"liquidgold":{
+"name":"Liquid Gold"
+},
+"midnightoil":{
+"name":"Midnight Oil"
+},
+"nectar":{
+"name":"Night Nectar"
+},
+"echowater":{
+"name":"Echo Water"
+},
+"coolingsalt":{
+"name":"Cracking Salt"
+},
+"lastember":{
+"name":"Last Ember"
+},
+"everoil":{
+"name":"Unending Oil"
+},
+"starwater":{
+"name":"Star Water"
+},
+"sleepdraught":{
+"name":"Sleeping Draught"
+},
+"giantmilk":{
+"name":"Giant's Milk"
+},
+"stormjar":{
+"name":"Storm Jar"
+},
+"redbargain":{
+"name":"Red Bargain"
+},
+"sunjar":{
+"name":"Jar of Sun"
+},
+"sunset":{
+"name":"Bottled Sunset"
+},
+"none":"A place for a vial. You may find some on the way."
+},
+"keeps":"Keepsakes",
+"keep":{
+"title":"Take one keepsake",
+"whetstone":{
+"name":"Grindstone"
+},
+"bluecloak":{
+"name":"Blue Cloak"
+},
+"longwick":{
+"name":"Long Wick"
+},
+"smalllantern":{
+"name":"Small Lantern"
+},
+"greatlantern":{
+"name":"Great Lantern"
+},
+"ruby":{
+"name":"Red Glass"
+},
+"sapphire":{
+"name":"Blue Glass"
+},
+"amber":{
+"name":"Gold Glass"
+},
+"bread":{
+"name":"Dark Bread"
+},
+"needle":{
+"name":"Hot Needle"
+},
+"bell":{
+"name":"Cracked Bell"
+},
+"whitewax":{
+"name":"White Wax"
+},
+"oilcan":{
+"name":"Brass Oil Can",
+"text":"The first time each fight that four joined flames blaze, gain 1 oil and draw 1 card."
+},
+"poker":{
+"name":"Iron Poker",
+"text":"After you play a red card, if two joined flames are lit, hit a foe by chance for 3."
+},
+"tongs":{
+"name":"Ember Tongs",
+"text":"When four or more joined flames blaze, light one white flame. It takes the color beside it."
+},
+"frostkey":{
+"name":"Frost Key",
+"text":"The first hit each turn that your guard holds whole hits all foes for 6."
+},
+"cellardoor":{
+"name":"Cellar Door",
+"text":"Up to 10 of your guard stays when your turn begins."
+},
+"matchcase":{
+"name":"Match Case",
+"text":"Every fourth blaze gives 1 oil and 1 card."
+},
+"smokering":{
+"name":"Smoke Ring",
+"text":"The second and each later blaze of a turn hits all foes for 8."
+},
+"rustnail":{
+"name":"Rusty Nail",
+"text":"Each fight begins with all foes wounded 4."
+},
+"redawl":{
+"name":"Red Awl",
+"text":"The first time each turn that you wound a foe, draw 1 card."
+},
+"twocord":{
+"name":"Two-Color Cord",
+"text":"The first blue card you play after a red one each turn gives 3 might for that turn."
+},
+"none":"Leave them",
+"sandbag":{
+"name":"Small Sandbag"
+},
+"candleend":{
+"name":"Candle Ends"
+},
+"matchtin":{
+"name":"Tin of Matches"
+},
+"eyedropper":{
+"name":"Eye Dropper"
+},
+"gatelatch":{
+"name":"Gate Latch"
+},
+"burninglens":{
+"name":"Burning Lens"
+},
+"honeycomb":{
+"name":"Honeycomb"
+},
+"snailshell":{
+"name":"Snail Shell"
+},
+"bluefeather":{
+"name":"Blue Feather"
+},
+"saltpouch":{
+"name":"Salt Pouch"
+},
+"brassbutton":{
+"name":"Brass Button"
+},
+"copperkettle":{
+"name":"Copper Kettle"
+},
+"luckypenny":{
+"name":"Clean Penny"
+},
+"sootbrush":{
+"name":"Chimney Brush"
+},
+"tinwhistle":{
+"name":"Tin Whistle"
+},
+"oilskin":{
+"name":"Oilskin Hood"
+},
+"fishhook":{
+"name":"Fish Hook"
+},
+"walkingstick":{
+"name":"Walking Stick"
+},
+"teatin":{
+"name":"Tea Tin"
+},
+"wickerbasket":{
+"name":"Wicker Basket"
+},
+"rustedkey":{
+"name":"Rusted Key"
+},
+"peddlertoken":{
+"name":"Peddler's Token"
+},
+"chamois":{
+"name":"Soft Leather"
+},
+"bedwarmer":{
+"name":"Bed Warmer"
+},
+"damprag":{
+"name":"Damp Rag"
+},
+"gildedcomb":{
+"name":"Gilded Comb"
+},
+"coalscuttle":{
+"name":"Coal Scuttle"
+},
+"glassstopper":{
+"name":"Cut Stopper"
+},
+"paperbird":{
+"name":"Paper Bird"
+},
+"nightlight":{
+"name":"Night Light"
+},
+"lowcandle":{
+"name":"Guttering Candle"
+},
+"wornboots":{
+"name":"Worn Boots"
+},
+"sewingpin":{
+"name":"Sewing Pins"
+},
+"shieldstrap":{
+"name":"Shield Strap"
+},
+"pepperpot":{
+"name":"Pepper Pot"
+},
+"hailstone":{
+"name":"Everlasting Hailstone"
+},
+"sandtimer":{
+"name":"Sand Timer"
+},
+"quiltlining":{
+"name":"Quilted Lining"
+},
+"tuningfork":{
+"name":"Tuning Fork"
+},
+"paintedeggs":{
+"name":"Painted Eggs"
+},
+"bramblecrown":{
+"name":"Bramble Crown"
+},
+"fogbottle":{
+"name":"Fogged Pane"
+},
+"drumstick":{
+"name":"Drumstick"
+},
+"embernail":{
+"name":"Ember Nail"
+},
+"herbpouch":{
+"name":"Bundle of Herbs"
+},
+"toppledcrown":{
+"name":"Toppled Crown"
+},
+"snuffbox":{
+"name":"Snuffbox"
+},
+"polishingrag":{
+"name":"Polishing Wheel"
+},
+"pavingstone":{
+"name":"Paving Stone"
+},
+"keyring":{
+"name":"Key Ring"
+},
+"rainhat":{
+"name":"Rain Hat"
+},
+"tornpage":{
+"name":"Torn Page"
+},
+"waspjar":{
+"name":"Wasp Nest"
+},
+"emberpot":{
+"name":"Ember Pot"
+},
+"ragshears":{
+"name":"Rag Shears"
+},
+"carriedcoal":{
+"name":"Carried Coal"
+},
+"glowingstub":{
+"name":"Glowing Stub"
+},
+"echoshell":{
+"name":"Echo Shell"
+},
+"grindwheel":{
+"name":"Grinding Wheel"
+},
+"standingstone":{
+"name":"Standing Stone"
+},
+"chimney":{
+"name":"Tall Chimney"
+},
+"prism":{
+"name":"Prism"
+},
+"ashurn":{
+"name":"Ash Urn"
+},
+"unbrokenmug":{
+"name":"Unchipped Mug"
+},
+"hiddencandle":{
+"name":"Hidden Candle"
+},
+"runnermedal":{
+"name":"Runner's Medal"
+},
+"openedtrap":{
+"name":"Sprung Trap"
+},
+"redflint":{
+"name":"Red Flint"
+},
+"deepbowl":{
+"name":"Deep Bowl"
+},
+"goldbalance":{
+"name":"Gold Balance"
+},
+"sunstone":{
+"name":"Sunstone"
+},
+"ramshorn":{
+"name":"Ram's Horn"
+},
+"coldiron":{
+"name":"Cold Iron"
+},
+"brokenmirror":{
+"name":"Broken Mirror"
+},
+"emptyframe":{
+"name":"Empty Frame"
+},
+"heavysatchel":{
+"name":"Heavy Satchel"
+},
+"fallencomet":{
+"name":"Fallen Comet"
+},
+"falsebottom":{
+"name":"False Bottom"
+},
+"clockhand":{
+"name":"Clock Hand"
+},
+"fireflyjar":{
+"name":"Firefly Jar"
+},
+"bleachpowder":{
+"name":"Bleaching Sun"
+},
+"millwheel":{
+"name":"Mill Wheel"
+},
+"strangemap":{
+"name":"Strange Map"
+},
+"threestrand":{
+"name":"Three-Strand Wick"
+},
+"bankedstove":{
+"name":"Banked Stove"
+},
+"weathercock":{
+"name":"Weathercock"
+},
+"scarmap":{
+"name":"Notched Belt"
+},
+"candleclock":{
+"name":"Candle Clock"
+},
+"blackoil":{
+"name":"Black Oil"
+},
+"crackedglobe":{
+"name":"Cracked Globe"
+},
+"hollowbook":{
+"name":"Hollow Book"
+},
+"stoneyoke":{
+"name":"Stone Yoke"
+},
+"widebrazier":{
+"name":"Wide Brazier"
+},
+"keyholelamp":{
+"name":"Keyhole Lamp"
+},
+"frozenhearth":{
+"name":"Frozen Hearth"
+},
+"sealedheart":{
+"name":"Sealed Heart"
+},
+"judgescales":{
+"name":"Judge's Gavel"
+},
+"thirstysword":{
+"name":"Thirsty Sword"
+},
+"raggedsack":{
+"name":"Ragged Sack"
+},
+"nailedcrate":{
+"name":"Nailed Crate"
+},
+"razor":{
+"name":"Barber's Razor"
+},
+"twinmold":{
+"name":"Twin Mold"
+},
+"dyevat":{
+"name":"Dye Vat"
+},
+"bannedseal":{
+"name":"Outlaw's Seal"
+},
+"bareflame":{
+"name":"Bare Flame"
+},
+"siegewall":{
+"name":"Tower Shield"
+},
+"whitelightning":{
+"name":"Frozen Lightning"
+},
+"weepingcandle":{
+"name":"Weeping Candle"
+},
+"gravedust":{
+"name":"Grave Dust"
+},
+"twofacedmask":{
+"name":"Two-Faced Mask"
+},
+"bottlebelt":{
+"name":"Bottle Belt"
+},
+"drinkinghorn":{
+"name":"Drinking Horn"
+},
+"tallystick":{
+"name":"Tally Stick"
+},
+"letterstack":{
+"name":"Stack of Letters"
+},
+"broom":{
+"name":"Birch Broom"
+},
+"loupe":{
+"name":"Jeweler's Loupe"
+},
+"keymold":{
+"name":"Key Mold"
+},
+"coinpress":{
+"name":"Coin Press"
+},
+"windupsoldier":{
+"name":"Wind-up Soldier"
+},
+"foldingumbrella":{
+"name":"Folding Umbrella"
+},
+"rocketbox":{
+"name":"Box of Rockets"
+},
+"oilcask":{
+"name":"Oil Cask"
+},
+"parcel":{
+"name":"Late Parcel"
+},
+"featherbed":{
+"name":"Feather Bed"
+},
+"tweezers":{
+"name":"Silver Tweezers"
+},
+"shadowcup":{
+"name":"Shadow Cup"
+},
+"blackegg":{
+"name":"Black Egg"
+},
+"whisperjar":{
+"name":"Whispering Jar"
+},
+"lastcoin":{
+"name":"King's Last Coin"
+},
+"waxdouble":{
+"name":"Wax Double"
+},
+"gianttooth":{
+"name":"Giant's Tooth"
+},
+"thornnest":{
+"name":"Nest of Thorns"
+},
+"mirrorshard":{
+"name":"Mirror Shard"
+},
+"dreamingstone":{
+"name":"Dreaming Stone"
+},
+"stoppedwatch":{
+"name":"Stopped Watch"
+},
+"redeye":{
+"name":"Red Eye"
+},
+"tameshadow":{
+"name":"Tame Shadow"
+},
+"unsentletter":{
+"name":"Unsent Letter"
+},
+"thiefglove":{
+"name":"Thief's Glove"
+},
+"frozentear":{
+"name":"Frozen Tear"
+},
+"drownedlantern":{
+"name":"Drowned Lantern"
+},
+"gauzeshade":{
+"name":"Gauze Shade"
+},
+"dustjar":{
+"name":"Jar of Dust"
+},
+"feltring":{
+"name":"Felt Ring"
+},
+"papermoth":{
+"name":"Paper Moth"
+},
+"brasscomb":{
+"name":"Brass Comb"
+},
+"lampglass":{
+"name":"Cracked Lamp Glass"
+},
+"silverpin":{
+"name":"Silver Pin"
+},
+"coalscoop":{
+"name":"Coal Scoop"
+},
+"widecage":{
+"name":"Wide Wire Cage"
+},
+"oldcloak":{
+"name":"Moth-Eaten Cloak"
+},
+"yokebell":{
+"name":"Oak Yoke"
+},
+"ropeglove":{
+"name":"Worn Glove"
+},
+"beeswax":{
+"name":"Lump of Beeswax"
+},
+"ropeend":{
+"name":"Rope End"
+},
+"bruisebell":{
+"name":"Dented Cowbell"
+},
+"leadclapper":{
+"name":"Lead Clapper"
+},
+"smallgong":{
+"name":"Small Gong"
+},
+"deafcap":{
+"name":"Felt Cap"
+},
+"patientpurse":{
+"name":"Patient Oil Flask"
+},
+"stormtongue":{
+"name":"Storm Tongue"
+},
+"oldpipe":{
+"name":"Old Blowpipe"
+},
+"scorchedglove":{
+"name":"Scorched Glove"
+},
+"glassbeads":{
+"name":"String of Beads"
+},
+"bluemarble":{
+"name":"Blue Marble"
+},
+"waterpail":{
+"name":"Water Pail"
+},
+"windowlatch":{
+"name":"Window Latch"
+},
+"cinderpan":{
+"name":"Cinder Pan"
+},
+"thickpane":{
+"name":"Thick Pane"
+},
+"goldhammer":{
+"name":"Gold Hammer"
+},
+"furnacekey":{
+"name":"Furnace Key"
+}
+},
+"place":{
+"fight":"Fight",
+"elite":"Strong foe",
+"event":"Something strange",
+"shop":"Shop",
+"chest":"Treasure",
+"rest":"Resting place",
+"boss":"The night"
+},
+"map":{
+"first":"Choose where to go.",
+"next":"Where next?",
+"only":"Up you go."
+},
+"cards":{
+"title":"Take one card",
+"line":"Pick one of these.",
+"bring":"Take one card along",
+"trade":"In place of: {{card}}",
+"take":"Take it",
+"none":"Take none",
+"have_one":"You have {{count}} {{color}} card.",
+"have_other":"You have {{count}} {{color}} cards."
+},
+"choose":{
+"not":"This card can't be chosen.",
+"polish":"Polish",
+"polishLine":"A polished card is stronger for good.",
+"cut":"Remove",
+"cutLine":"Fewer cards bring the good ones back sooner.",
+"copy":"Copy",
+"copyLine":"You get one more of the same card.",
+"change":"Change",
+"changeLine":"It becomes another card, by chance.",
+"left_one":"{{count}} to go.",
+"left_other":"{{count}} to go."
+},
+"rest":{
+"title":"A quiet corner",
+"heal":"Rest",
+"healText":"Heal {{n}}. You have {{hp}} of {{most}}.",
+"polish":"Polish a card",
+"polishText":"Make one card stronger for good.",
+"bank":"Bank the fire"
+},
+"shop":{
+"title":"The candle seller",
+"line":"Tap a card to read it.",
+"buy":"Buy for {{n}}",
+"cut":"Remove a card",
+"cutText":"Take one card out of your deck.",
+"leave":"Move on"
+},
+"event":{
+"well":{
+"0":"Climb down",
+"1":"Drink",
+"2":"Walk past",
+"name":"The well",
+"line":"Something glints far below."
+},
+"statue":{
+"0":"Lay a card in its hands",
+"1":"Take the coins at its feet",
+"name":"The blind statue",
+"line":"Its hands are open."
+},
+"forge":{
+"0":"Work with care",
+"1":"Blow the fire high",
+"name":"The cold forge",
+"line":"One coal still glows."
+},
+"peddler":{
+"0":"Trade a year",
+"1":"Carry the pack a while",
+"name":"The peddler",
+"line":"Masks hang from the pack."
+},
+"travellers":{
+"0":"Share their meal",
+"1":"Ask for medicine",
+"name":"Travellers at a fire",
+"line":"They make room for you."
+},
+"mirror":{
+"0":"Hold up a card",
+"1":"Look into your own eyes",
+"name":"The broken mirror",
+"line":"Your lantern looks back."
+},
+"altar":{
+"0":"Reach in to the shoulder",
+"1":"Drop your coins in",
+"2":"Leave it burning",
+"name":"The sunken altar",
+"line":"A light burns under the black water."
+},
+"stillpool":{
+"0":"Fish with a crumb of light",
+"1":"Wade in with your crook",
+"2":"Go around",
+"name":"The still pool",
+"line":"Something long turns over beneath."
+},
+"ferryman":{
+"0":"Pay for a dry seat",
+"1":"Take an oar",
+"2":"Try on a pair",
+"name":"The ferryman",
+"line":"His boat is full of old shoes."
+},
+"candlemaker":{
+"0":"Sit still for a wax likeness",
+"1":"Give her a card to roll",
+"2":"Stir the pot for her",
+"name":"The candle maker",
+"line":"She needs a wick. Any wick."
+},
+"sleepinggiant":{
+"0":"Pull the loose tooth",
+"1":"Go through his pockets",
+"2":"Tiptoe on",
+"name":"The sleeping giant",
+"line":"You took his knee for a stair."
+},
+"wetlibrary":{
+"0":"Dry one good page",
+"1":"Wade to the far shelves",
+"2":"Burn the driest for warmth",
+"name":"The drowned library",
+"line":"The books have grown thick with water."
+},
+"lostchild":{
+"0":"Walk it home",
+"1":"Give it some of your fire",
+"2":"Shake your head",
+"name":"The child on the stair",
+"line":"It says nothing, and holds out a hand."
+},
+"smalldoor":{
+"0":"Sit down and eat",
+"1":"Accept what it gives you",
+"name":"The small door",
+"line":"Behind it, a table laid for two."
+},
+"wetchest":{
+"0":"Break it open",
+"1":"Work at it slowly",
+"2":"Let it be",
+"name":"The swollen chest",
+"line":"The wood has shut itself."
+},
+"leechbarrel":{
+"0":"Let them drink a little",
+"1":"Tip it over",
+"2":"Roll it downstairs",
+"name":"The barrel",
+"line":"It hums, and it is warm to the touch."
+},
+"driftbottle":{
+"0":"Read it",
+"1":"Keep the bottle",
+"2":"Write an answer",
+"name":"The drifting bottle",
+"line":"There is a letter in it, and no name."
+},
+"sunkenbell":{
+"0":"Dive for the lantern inside",
+"1":"Ring it once",
+"2":"Listen from the bank",
+"name":"The sunken bell",
+"line":"Fish swim in and out of it."
+},
+"mossbed":{
+"0":"Sleep till you wake",
+"1":"Rest your eyes",
+"2":"Look under it",
+"name":"The bed of moss",
+"line":"Someone has slept here a long time."
+},
+"swingingcage":{
+"0":"Turn the key",
+"1":"Take only the key",
+"2":"Pass your water through",
+"name":"The swinging cage",
+"line":"The key is in the lock. Something sits with its back to you."
+},
+"chainclerk":{
+"0":"Sign where he points",
+"1":"Pay the fee",
+"2":"Tear out the page",
+"name":"The clerk of chains",
+"line":"He writes your name before you give it."
+},
+"furnacemouth":{
+"0":"Throw a card in",
+"1":"Reach into the coals",
+"2":"Feed it a keepsake",
+"name":"The furnace mouth",
+"line":"It opens when you come near."
+},
+"crowcourt":{
+"0":"Sit in the chair",
+"1":"Plead guilty",
+"2":"Speak for someone else",
+"name":"The court of crows",
+"line":"Twelve crows, and one empty chair."
+},
+"mutebell":{
+"0":"Lend it your voice",
+"1":"Strike it with your fist",
+"2":"Hang your burden on it",
+"3":"Leave it silent",
+"name":"The bell with no tongue",
+"line":"It would like to be heard."
+},
+"chainbridge":{
+"0":"Run",
+"1":"Crawl",
+"2":"Cut it down behind you",
+"name":"The chain bridge",
+"line":"It has more gaps than chain."
+},
+"coinhammer":{
+"0":"Lay your hand near it",
+"1":"Lay a card under it",
+"2":"Oil its joints",
+"name":"The coin hammer",
+"line":"It still stamps whatever is laid under it."
+},
+"deadletters":{
+"0":"Take that one",
+"1":"Read a stranger's",
+"2":"Warm your hands over them",
+"name":"The box of dead letters",
+"line":"One has your handwriting."
+},
+"stocks":{
+"0":"Let him go",
+"1":"Ask where he hid it",
+"2":"Take his boots",
+"name":"The thief in the stocks",
+"line":"He smiles with all four of his teeth."
+},
+"loosestone":{
+"0":"Pull it out",
+"1":"Take what you can reach",
+"name":"The loose stone",
+"line":"Something behind it is already chewing."
+},
+"sootchoir":{
+"0":"Sing with them",
+"1":"Sit and listen",
+"2":"Blow out their candles",
+"name":"The soot choir",
+"line":"They sing without opening their mouths."
+},
+"scales":{
+"0":"Lay a keepsake there",
+"1":"Lay a year there",
+"2":"Even it with your hand",
+"name":"The patient scales",
+"line":"One side is empty."
+},
+"humjar":{
+"0":"Take it with you",
+"1":"Break it",
+"2":"Put the lid back",
+"name":"The whispering jar",
+"line":"It knows what you want to hear."
+},
+"oilstore":{
+"0":"Fill every bottle",
+"1":"Rub it into your crook",
+"2":"Wipe up and sell the rags",
+"name":"The oil store",
+"line":"Every shelf drips."
+},
+"starcrumb":{
+"0":"Eat it",
+"1":"Wrap it and take it along",
+"2":"Sleep beside it",
+"name":"A crumb of a star",
+"line":"It has burned a hole through four floors."
+},
+"moonbowl":{
+"0":"Drink the moon",
+"1":"Stir it",
+"2":"Wash your crook in it",
+"name":"The moon in a bowl",
+"line":"There is no window above it."
+},
+"stoppedclock":{
+"0":"Take it off the wall",
+"1":"Wind it",
+"2":"Sit out the hour",
+"name":"The stopped clock",
+"line":"Both its hands point at you."
+},
+"glassgarden":{
+"0":"Pick the crying flower",
+"1":"Walk between slowly",
+"2":"Swing your crook",
+"name":"The glass garden",
+"line":"Nothing here has ever bent."
+},
+"smallking":{
+"0":"Open his hand",
+"1":"Trade gifts with him",
+"2":"Bow, and leave a card",
+"name":"The small king",
+"line":"His crown is too large. His hand is still closed."
+},
+"thorncradle":{
+"0":"Lift out the nest",
+"1":"Rock it a while",
+"2":"Shake the coins loose",
+"name":"The cradle of thorns",
+"line":"It rocks when no one looks."
+},
+"warmegg":{
+"0":"Take a smaller one",
+"1":"Lean against it",
+"2":"Knock",
+"name":"The warm egg",
+"line":"It is as tall as you, and it is dreaming."
+},
+"walleye":{
+"0":"Stare back",
+"1":"Ask what it sees",
+"2":"Hang your scarf over it",
+"name":"The eye in the wall",
+"line":"It has not blinked since you came in."
+},
+"whatitsees":{
+"0":"The one who hurried",
+"1":"The one who looked back",
+"2":"The one who let go",
+"name":"What it sees",
+"line":"Three of you, on three stairs."
+},
+"followshadow":{
+"0":"Feed it",
+"1":"Turn and face it",
+"2":"Walk faster",
+"name":"The shadow that follows",
+"line":"It is not yours. Yours is here."
+},
+"lastlamplighter":{
+"0":"Steady his hand",
+"1":"Take the match",
+"2":"Stand his watch",
+"name":"The last lamplighter",
+"line":"One match left, and hands that shake."
+},
+"statueyard":{
+"0":"Carry one out",
+"1":"Dust one off",
+"2":"Stand among them",
+"name":"The yard of statues",
+"line":"The newest one looks surprised."
+},
+"blindwindow":{
+"0":"Pry out a piece",
+"1":"Wait for it to go first",
+"2":"Draw the curtain",
+"name":"The window with no outside",
+"line":"Something in it is late in copying you."
+},
+"washstone":{
+"0":"Wash it all away",
+"1":"Wash one card thin",
+"name":"The washing stone",
+"line":"The water here runs upward."
+},
+"collector":{
+"0":"Pay what he says",
+"1":"Argue every line",
+"2":"Offer blood instead",
+"name":"The collector",
+"line":"He has your name, and a small bag."
+},
+"bonesetter":{
+"0":"Have it done well",
+"1":"Let the pupil practise",
+"2":"Hold the lamp for them",
+"name":"The bone setter",
+"line":"The table is clean. The floor isn't."
+},
+"oldsong":{
+"0":"Learn it anew",
+"1":"Hum along",
+"2":"Sing it your own way",
+"name":"The one who knows the song",
+"line":"You have forgotten the second verse."
+},
+"twodoors":{
+"0":"The warm one",
+"1":"The cold one",
+"2":"Neither",
+"name":"Two doors",
+"line":"One is warm. One is cold."
+},
+"needleseller":{
+"0":"A paper of needles",
+"1":"Something for the pain",
+"2":"Thread them for her",
+"3":"Walk on",
+"name":"The needle seller",
+"line":"All her needles point the same way."
+},
+"sleepersdream":{
+"0":"Step in",
+"1":"Step over it",
+"2":"Wake them kindly",
+"name":"The sleeper's dream",
+"line":"It has spilled out over the floor."
+},
+"dreamshallow":{
+"0":"Go deeper",
+"1":"Wake up",
+"name":"Ankle deep",
+"line":"The coins here are made of evening."
+},
+"dreamdeep":{
+"0":"Hold your breath",
+"1":"Wake up",
+"name":"Over your head",
+"line":"Someone has been keeping this for you."
+},
+"breathingstair":{
+"0":"Go up with the breath",
+"1":"Run between breaths",
+"2":"Slip a card under the loose step",
+"name":"The breathing stair",
+"line":"It rises and falls under you."
+}
+},
+"twist":{
+"title":"How will you climb?",
+"line":"Choose one. It lasts the whole climb.",
+"gift":{
+"name":"A gift"
+},
+"small":{
+"name":"Small lantern"
+},
+"great":{
+"name":"Great lantern"
+},
+"shaded":{
+"name":"Soot"
+},
+"thin":{
+"name":"Thin life"
+},
+"bright":{
+"name":"Bright night"
+},
+"mixed":{
+"name":"Strange hand"
+},
+"cold":{
+"name":"Cold hearths"
+},
+"strangers":{
+"name":"Strangers"
+},
+"wide":{
+"name":"Wide choice"
+},
+"bargain":{
+"name":"The bargain"
+},
+"hurried":{
+"name":"In a hurry"
+},
+"brittle":{
+"name":"Brittle night"
+},
+"salve":{
+"name":"Slow salve"
+},
+"sharp":{
+"name":"Whetted"
+},
+"purse":{
+"name":"Full purse"
+},
+"twotops":{
+"name":"Two at the top"
+},
+"hotblood":{
+"name":"Hot blood"
+},
+"cellar":{
+"name":"Vial cellar"
+},
+"market":{
+"name":"Market day"
+},
+"pack":{
+"name":"Heavy pack"
+},
+"thrifty":{
+"name":"Thrifty flame"
+},
+"fullhands":{
+"name":"Full hands"
+},
+"shutdoors":{
+"name":"Shut doors"
+},
+"rednight":{
+"name":"Red night"
+},
+"bluenight":{
+"name":"Blue night"
+},
+"narrow":{
+"name":"Narrow choice"
+},
+"fellows":{
+"name":"Fellow travelers"
+},
+"shortwick":{
+"name":"Short wick"
+},
+"wings":{
+"name":"Wings"
+},
+"strongcompany":{
+"name":"Strong company"
+},
+"threes":{
+"name":"In threes"
+},
+"hunt":{
+"name":"Keepsake hunt"
+},
+"treasures":{
+"name":"Only treasures"
+},
+"drafted":{
+"name":"Picked by hand"
+},
+"heap":{
+"name":"The heap"
+},
+"eggshell":{
+"name":"Eggshell"
+},
+"endless":{
+"name":"No top"
+}
+},
+"night":{
+"less":"An easier night",
+"more":"A harder night",
+"pick":"Which night",
+"name":"Night {{n}}",
+"gentle":"The gentlest climb.",
+"all":"All that the nights before this one bring comes with it.",
+"adds":{
+"hp":"Foes have {{n}}% more life.",
+"elite":"Strong foes have {{n}}% more life still.",
+"boss":"Bosses have {{n}}% more life still.",
+"hit":"Foes hit {{n}} harder.",
+"weary":"You heal a quarter less after each boss.",
+"shade":"From the sixth floor of each part, fights begin with a shadow flame.",
+"poor":"You find {{n}}% fewer coins.",
+"hard1":"Foes know a worse trick.",
+"hard2":"Strong foes know a worse trick.",
+"hard3":"The bosses know a worse trick.",
+"guard":"Foes start with {{n}} guard.",
+"deepens":"The dark deepens {{n}} turns sooner.",
+"wrath":"When a foe falls, the others gain {{n}} might.",
+"cold":"Resting heals {{n}}% less of your full life.",
+"gust":"Every {{n}} turns a wind blows out your last flame.",
+"spill":"The lantern's red and blue burn {{n}}% weaker.",
+"soot":"When a shadow flame burns in a blaze, every foe heals {{n}}.",
+"damp":"You have {{n}} less oil in the first turn of a fight.",
+"gloom":"Against a boss your lantern starts with {{n}} shadow flames."
+}
+},
+"foe":{
+"gnawer":"Gnawer",
+"shellback":"Shellback",
+"ragwing":"Ragwing",
+"mirejaw":"Mirejaw",
+"briar":"Briar",
+"veil":"Veil",
+"antlered":"Antlered One",
+"coil":"Chain Coil",
+"sleeper":"Gnawer",
+"youngshell":"Shellback",
+"youngbox":"Iron Chest",
+"youngstoker":"Cold Stoker",
+"firemoth":"Rust Moth",
+"youngstag":"Antlered One",
+"youngjaw":"Mirejaw",
+"brood":"Brood",
+"pup":"Gnawer",
+"flit":"Ragwing",
+"nighteater":"Night the Eater",
+"nightbrood":"Night the Mother",
+"nightveil":"Night the Veil",
+"leechling":"Light Leech",
+"snuffer":"Snuffer",
+"coldeel":"Cold Eel",
+"wickthief":"Wick Thief",
+"siltcrab":"Silt Crab",
+"turnkey":"Turnkey",
+"cagebird":"Cage Bird",
+"chainhound":"Chain Hound",
+"rustmoth":"Rust Moth",
+"strongbox":"Iron Chest",
+"tallier":"Tally Man",
+"hangsack":"Hanging Sack",
+"sackling":"Sackling",
+"sootmonk":"Soot Monk",
+"smokechild":"Smoke Child",
+"stoker":"Cold Stoker",
+"giltrat":"Gilt Rat",
+"warden":"Cage Warden",
+"inmate":"Caged One",
+"lefthand":"Left Hand",
+"righthand":"Right Hand",
+"chainloom":"Chain Loom",
+"greatcage":"The Great Cage",
+"houndmaster":"The Kennel Lord",
+"kennelhound":"Kennel Hound",
+"coldfurnace":"The Cold Furnace",
+"frostmote":"Frost Mote",
+"redstork":"Red Stork",
+"windkite":"Wind Kite",
+"longeye":"Long Eye",
+"roofbeast":"Roof Beast",
+"emptyknight":"Empty Knight",
+"glassboar":"Glass Boar",
+"moonmoth":"Moon Moth",
+"bellhusk":"Bell Husk",
+"mourner":"Mourner",
+"fallenstar":"Fallen Star",
+"elderowl":"Old Owl",
+"middleowl":"Drowsy Owl",
+"youngowl":"Young Owl",
+"starclock":"Star Clock",
+"blindmoon":"The Blind Moon",
+"duskkeeper":"Keeper of Dusk",
+"dawnkeeper":"Keeper of Dawn",
+"glassqueen":"The Glass Queen",
+"darklamp":"Dark Lamplighter",
+"firstdark":"The First Dark",
+"nightling":"Nightling",
+"ferryman":"Drowned Ferryman"
+},
+"got":{
+"polish":"{{name}} is polished.",
+"coins_one":"{{count}} coin",
+"coins_other":"{{count}} coins",
+"vial":"You found a vial: {{name}}",
+"cut":"{{name}} left your deck.",
+"losekeep":"You lost {{name}}."
+},
+"over":{
+"first":"The first light is lit",
+"firstLine":"But the tower goes much higher.",
+"second":"Higher, and brighter",
+"secondLine":"Now you choose your own way up, and one of your cards comes along.",
+"third":"You know the way",
+"thirdLine":"The night waits at the very top.",
+"higher":"Go higher",
+"title":"First screen",
+"again":"Climb again",
+"won":"The great lamp burns",
+"wonLine":"Dawn spreads down the tower.",
+"lost":"The lantern goes out",
+"lessonLost":"The way up is still open. Try once more.",
+"fourthLost":"The whole tower waits.",
+"by":"{{foe}} brought you down: {{n}} damage, {{held}} blocked.",
+"floors":"Floors climbed: {{n}}",
+"light":"Greatest blaze: {{n}}",
+"top":"Reached the top",
+"life":"Life left: {{n}}",
+"quick_one":"In {{count}} turn",
+"quick_other":"In {{count}} turns",
+"newBest":"Your best climb yet!",
+"toBest":"{{n}} points to your best.",
+"sparks":"Embers carried up: {{n}}",
+"deeds":"New deeds",
+"end":{
+"wick":"Wick hangs the old lantern on its hook. Tonight every street below has a light.",
+"mora":"The moths rise all at once, and for the first time they fly toward the morning.",
+"tobin":"Tobin rings the great bell once. Far below, one bell after another answers.",
+"isolde":"Isolde breathes on the lamp's new glass, and the sun comes through it in color."
+}
+},
+"day":{
+"title":"Tower of the day",
+"once":"One try a day",
+"of":"Begun on {{day}}",
+"climb":"Climb today's tower",
+"done":"Today you reached {{score}} points.",
+"yesterday":"First yesterday: {{name}}, {{score}}"
+},
+"week":{
+"none":"No climb this week yet. Yours could be the first.",
+"title":"This week",
+"fresh":"Starts anew on Monday",
+"together_one":"Together you climbed {{count}} floor this week.",
+"together_other":"Together you climbed {{count}} floors this week."
+},
+"records":{
+"title":"Your climbs",
+"best":"Best",
+"last":"Your last scores, the tower of the day among them.",
+"runs":"Climbs",
+"wins":"Reached the top",
+"more":"Name and records",
+"nameless":"Leave my name out of the rankings",
+"clear":"Delete my records",
+"clearSure":"Press again to delete them all, and the climb you are on"
+},
+"menu":{
+"title":"Menu",
+"music":"Music",
+"sure":"Ask before ending a turn with playable cards",
+"fast":"Everything goes faster",
+"leave":"Go to the first screen",
+"give":"Give up this climb",
+"giveLine":"The climb ends here. Your score so far is kept.",
+"giveLesson":"The climb ends here. Nothing is lost.",
+"giveUp":"Give up"
+},
+"help":{
+"title":"How it works",
+"embers":"Whoever a red blaze leaves with {{n}} life or less burns out.",
+"lantern":"Every card you play lights a flame of its color. When all places are lit, the lantern blazes: red burns all foes, blue guards you, gold draws cards and gives oil. The longer a run of one color, the stronger, up to five."
+},
+"act":{
+"1":"The Drowned Floors",
+"2":"The Hanging Cages",
+"3":"The Open Crown",
+"4":"Inside the Night",
+"floor":"{{name}} · floor {{n}}",
+"n":"Part {{n}}"
+},
+"hero":{
+"wick":{
+"name":"Wick",
+"line":"The lamplighter. Joins flames of one color into one great blaze."
+},
+"mora":{
+"name":"Mora",
+"line":"The moth keeper. Keeps a small light burning, and her moths bite by it."
+},
+"tobin":{
+"name":"Tobin",
+"line":"The bell ringer. Hangs bells now, and lets them all come down in one moment."
+},
+"isolde":{
+"name":"Isolde",
+"line":"Glassblower. Her shell of glass stays, and cuts whoever breaks it. She may break it first."
+}
+},
+"say":{
+"plus":"{{n}} (+{{a}} for each {{what}})",
+"per":"{{a}} for each {{what}}",
+"if":"If {{if}}: {{do}}",
+"ifAlso":"Also, if {{if}}: {{do}}",
+"repeated":"{{n}} times: {{do}}",
+"else":"If not: {{do}}",
+"when":"Only if {{if}}.",
+"on":"{{on}}: {{do}}",
+"every":"{{on}}, every {{n}} times: {{do}}",
+"onceTurn":"{{on}}, once a turn: {{do}}",
+"always":"All fight long. {{do}}",
+"held":"If in your hand when the turn ends: {{do}}",
+"next":"Next turn: {{do}}",
+"toll_one":"In {{count}} turn the bell sounds: {{do}}",
+"toll_other":"In {{count}} turns the bell sounds: {{do}}",
+"all":"all",
+"onceFight":"{{on}}, once a fight: {{do}}",
+"uses_one":"{{on}}, only {{count}} time: {{do}}",
+"uses_other":"{{on}}, only {{count}} times: {{do}}",
+"onIf":"{{on}}, if {{if}}",
+"each":"For each {{what}}: {{do}}"
+},
+"count":{
+"r":"red flame",
+"s":"blue flame",
+"a":"gold flame",
+"p":"white flame",
+"k":"shadow flame",
+"lit":"flame lit",
+"room":"free place in the lantern",
+"hand":"card in hand",
+"draw":"card in your draw pile",
+"spent":"card in your used pile",
+"burnt":"card burned away",
+"x":"oil spent",
+"wound":"wound on it",
+"dim":"turn it is dimmed",
+"smoulder":"smoulder on it",
+"guard":"guard",
+"might":"might",
+"oil":"oil left",
+"shone":"blaze this turn",
+"blazes":"blaze this fight",
+"played":"card played before it this turn",
+"red":"red card played this turn",
+"blue":"blue card played this turn",
+"gold":"gold card played this turn",
+"foes":"foe standing",
+"hurt":"time you lost life this fight",
+"gone":"ten life you miss",
+"turn":"turn of this fight",
+"deck":"card in your deck",
+"moths":"moth",
+"glass":"glass",
+"tolls":"bell hanging",
+"keeps":"keepsake"
+},
+"cond":{
+"joined":"{{n}} flames of one color are side by side",
+"last":"the last flame is {{color}}",
+"will":"the foe is about to hit",
+"half":"you have half your life or less",
+"atleast":"{{what}}: {{n}} or more",
+"below":"{{what}}: fewer than {{n}}",
+"none":"no {{what}}",
+"blazed":"the lantern blazed this turn",
+"few":{
+"r":"fewer than {{n}} red flames are lit",
+"s":"fewer than {{n}} blue flames are lit",
+"a":"fewer than {{n}} gold flames are lit",
+"p":"fewer than {{n}} white flames are lit",
+"k":"fewer than {{n}} shadow flames are lit",
+"lit":"fewer than {{n}} flames are lit",
+"hand":"you hold fewer than {{n}} cards",
+"draw":"your draw pile has fewer than {{n}} cards",
+"spent":"your used pile has fewer than {{n}} cards",
+"burnt":"fewer than {{n}} cards have burned away",
+"wound":"the foe has fewer than {{n}} wounds",
+"dim":"the foe is dimmed for fewer than {{n}} turns",
+"smoulder":"the foe smoulders for less than {{n}}",
+"guard":"you have less than {{n}} guard",
+"might":"you have less than {{n}} might",
+"oil":"you have less than {{n}} oil left",
+"shone":"the lantern blazed fewer than {{n}} times this turn",
+"blazes":"the lantern has blazed fewer than {{n}} times this fight",
+"played":"you played fewer than {{n}} cards before it this turn",
+"red":"you played fewer than {{n}} red cards this turn",
+"blue":"you played fewer than {{n}} blue cards this turn",
+"gold":"you played fewer than {{n}} gold cards this turn",
+"foes":"only one foe stands",
+"hurt":"you lost life fewer than {{n}} times this fight",
+"turn":"it is before turn {{n}}",
+"deck":"your deck has fewer than {{n}} cards",
+"moths":"you have fewer than {{n}} moths",
+"glass":"you have less than {{n}} glass",
+"tolls":"fewer than {{n}} bells hang"
+},
+"no":{
+"r":"no red flame is lit",
+"s":"no blue flame is lit",
+"a":"no gold flame is lit",
+"p":"no white flame is lit",
+"k":"no shadow flame is lit",
+"lit":"no flame is lit",
+"hand":"your hand is empty",
+"draw":"your draw pile is empty",
+"spent":"your used pile is empty",
+"burnt":"no card has burned away",
+"wound":"the foe has no wound",
+"dim":"the foe isn't dimmed",
+"smoulder":"the foe doesn't smoulder",
+"guard":"you have no guard",
+"might":"you have no might",
+"oil":"you have no oil left",
+"shone":"the lantern hasn't blazed this turn",
+"blazes":"the lantern hasn't blazed this fight",
+"played":"it is the first card this turn",
+"red":"you played no red card this turn",
+"blue":"you played no blue card this turn",
+"gold":"you played no gold card this turn",
+"foes":"no foe stands",
+"hurt":"you haven't lost life this fight",
+"turn":"the fight hasn't begun",
+"deck":"your deck is empty",
+"moths":"you have no moths",
+"glass":"you have no glass",
+"tolls":"no bell hangs"
+},
+"at":{
+"r":"at least {{count}} red flames are lit",
+"s":"at least {{count}} blue flames are lit",
+"a":"at least {{count}} gold flames are lit",
+"p":"at least {{count}} white flames are lit",
+"k":"at least {{count}} shadow flames are lit",
+"lit":"at least {{count}} flames are lit",
+"hand":"you still hold at least {{count}} cards",
+"draw":"your draw pile has at least {{count}} cards",
+"spent":"your used pile has at least {{count}} cards",
+"burnt":"at least {{count}} cards have burned away",
+"wound":"the foe has at least {{count}} wounds",
+"dim":"the foe is dimmed for at least {{count}} turns",
+"smoulder":"the foe smoulders for at least {{count}}",
+"guard":"you have at least {{count}} guard",
+"might":"you have at least {{count}} might",
+"oil":"you have at least {{count}} oil left",
+"shone":"the lantern blazed at least {{count}} times this turn",
+"blazes":"the lantern has blazed at least {{count}} times this fight",
+"played":"you played at least {{count}} cards before it this turn",
+"red":"you played at least {{count}} red cards this turn",
+"blue":"you played at least {{count}} blue cards this turn",
+"gold":"you played at least {{count}} gold cards this turn",
+"foes":"at least {{count}} foes stand",
+"hurt":"you lost life at least {{count}} times this fight",
+"turn":"it is turn {{count}} or later",
+"deck":"your deck has at least {{count}} cards",
+"moths":"you have at least {{count}} moths",
+"glass":"you have at least {{count}} glass",
+"tolls":"at least {{count}} bells hang"
+},
+"one":{
+"r":"a red flame is lit",
+"s":"a blue flame is lit",
+"a":"a gold flame is lit",
+"p":"a white flame is lit",
+"k":"a shadow flame is lit",
+"lit":"a flame is lit",
+"hand":"you still hold a card",
+"draw":"your draw pile has a card",
+"spent":"your used pile has a card",
+"burnt":"a card has burned away",
+"wound":"the foe has a wound",
+"dim":"the foe is dimmed",
+"smoulder":"the foe smoulders",
+"guard":"you have guard",
+"might":"you have might",
+"oil":"you have oil left",
+"shone":"the lantern blazed this turn",
+"blazes":"the lantern has blazed this fight",
+"played":"you played a card before it this turn",
+"red":"you played a red card this turn",
+"blue":"you played a blue card this turn",
+"gold":"you played a gold card this turn",
+"foes":"a foe stands",
+"hurt":"you lost life this fight",
+"turn":"the fight has begun",
+"deck":"your deck has a card",
+"moths":"you have a moth",
+"glass":"you have glass",
+"tolls":"a bell hangs"
+}
+},
+"on":{
+"fight":"When a fight begins",
+"turn":"When your turn begins",
+"end":"When your turn ends",
+"play":"When you play a card",
+"play_r":"When you play a red card",
+"play_s":"When you play a blue card",
+"play_a":"When you play a gold card",
+"shine":"When the lantern blazes",
+"whole":"When four or more joined flames blaze",
+"hurt":"When you lose life",
+"held":"When you block a hit whole",
+"kill":"When a foe falls",
+"burnt":"When a card burns away",
+"shuffle":"When your used cards are shuffled",
+"wounded":"When you wound a foe",
+"guarded":"When you gain guard",
+"drink":"When you use a vial",
+"ring":"When a bell sounds",
+"shattered":"When your glass breaks",
+"won":"When the fight is won",
+"shine_r":"When red blazes",
+"shine_s":"When blue blazes",
+"shine_a":"When gold blazes",
+"take":"When you take it",
+"floor":"On every floor",
+"rest":"When you come to a rest",
+"shop":"When you come to a shop",
+"event":"When you come upon something strange",
+"chest":"When you open a chest",
+"polish":"When you polish a card",
+"card":"When a card joins your deck",
+"boss":"When a boss falls"
+},
+"climb":{
+"tower":"The whole tower",
+"full":"The short tower"
+},
+"own":{
+"title":"My own way",
+"line":"Set the climb up as you like. It isn't counted in the rankings.",
+"seed":"Tower number",
+"any":"any",
+"go":"My own way: floor {{floor}} of {{all}}"
+},
+"more":{
+"oil_one":"{{count}} more oil each turn.",
+"oil_other":"{{count}} more oil each turn.",
+"oilLess":"{{n}} less oil each turn.",
+"hand_one":"{{count}} more card each turn.",
+"hand_other":"{{count}} more cards each turn.",
+"handLess_one":"{{count}} card fewer each turn.",
+"handLess_other":"{{count}} cards fewer each turn.",
+"first_one":"{{count}} more card in the first turn of a fight.",
+"first_other":"{{count}} more cards in the first turn of a fight.",
+"size":"The lantern holds {{n}} more.",
+"sizeLess":"The lantern holds {{n}} less.",
+"long":"Two or more joined {{color}} flames burn as if one longer.",
+"long3":"Three joined flames burn like four.",
+"blaze":"The lantern's red and blue burn {{n}}% stronger.",
+"blazeLess":"The lantern's red and blue burn {{n}}% weaker.",
+"blazeOf":"{{color}} burns {{n}}% stronger when the lantern blazes.",
+"blazeOfLess":"{{color}} burns {{n}}% weaker when the lantern blazes.",
+"offer_one":"{{count}} more card to choose from after a fight.",
+"offer_other":"{{count}} more cards to choose from after a fight.",
+"offerLess_one":"{{count}} card fewer to choose from after a fight.",
+"offerLess_other":"{{count}} cards fewer to choose from after a fight.",
+"vials_one":"Room for {{count}} more vial.",
+"vials_other":"Room for {{count}} more vials.",
+"vialsLess":"Room for {{n}} vial less.",
+"price":"Shops are {{n}}% dearer.",
+"priceLess":"Shops are {{n}}% cheaper.",
+"rest":"Resting heals {{n}}% more of your full life.",
+"restLess":"Resting heals {{n}}% less of your full life.",
+"coins":"You find {{n}}% more coins.",
+"coinsLess":"You find {{n}}% fewer coins.",
+"keepguard":"Up to {{n}} guard stays when your turn begins.",
+"keepoil":"Oil you don't use stays.",
+"keephand":"Cards you don't play stay in your hand.",
+"glassmost":"You can hold {{n}} more glass.",
+"nodraw":"You can draw no cards during your turn.",
+"norest":"You can't heal at a rest.",
+"noshop":"Shops are shut to you.",
+"nopolish":"You can't polish cards at a rest.",
+"nocoins":"You find no more coins.",
+"noheal":"You can't be healed.",
+"foehp":"Foes have {{n}}% more life.",
+"foehpLess":"Foes have {{n}}% less life.",
+"foemight":"Foes hit {{n}} harder.",
+"foemightLess":"Foes hit {{n}} softer.",
+"revive":"Once, when you would fall, you stand up with {{n}}% of your life.",
+"shade":"Each fight begins with a shadow flame.",
+"cold":"There is no rest. A keepsake lies there instead.",
+"strangers":"Cards of every hero are offered to you.",
+"glassmostLess":"You can hold {{n}} less glass.",
+"two":"Two bosses wait at the top.",
+"wings":"You may step to any place on the next floor.",
+"strong":"From the sixth floor of each part, half the fights are against strong foes.",
+"threefold":"Each card you choose comes three times.",
+"hunt":"Common fights leave a keepsake in place of cards.",
+"rares":"Only rare cards are offered after fights.",
+"endless":"The tower never ends. Its three parts come round again, and each time every foe is stronger."
+},
+"way":{
+"nothing":"Nothing happens.",
+"hp":"Lose {{n}} life.",
+"heal":"Heal {{n}}.",
+"healall":"Heal all your life.",
+"healpart":"Heal {{n}}% of your full life.",
+"most":"Your full life grows by {{n}}.",
+"mostLess":"Your full life drops by {{n}}.",
+"mostpart":"Your full life drops to {{n}}%.",
+"coins_one":"Gain {{count}} coin.",
+"coins_other":"Gain {{count}} coins.",
+"pay_one":"Pay {{count}} coin.",
+"pay_other":"Pay {{count}} coins.",
+"vials_one":"Gain {{count}} vial.",
+"vials_other":"Gain {{count}} vials.",
+"named":"Gain {{name}}.",
+"polish_one":"A random card is polished.",
+"polish_other":"{{count}} random cards are polished.",
+"polishall":"All your cards are polished.",
+"swap_one":"{{count}} of your first cards becomes another.",
+"swap_other":"{{count}} of your first cards become other ones.",
+"rare":"Choose one of three rare cards.",
+"cards":"Choose one of three cards.",
+"cards2":"Choose one of three uncommon cards.",
+"anycards":"Choose one of three cards that are nobody's.",
+"card":"{{name}} joins your deck.",
+"keep":"Choose one of three keepsakes.",
+"keepBoss":"Choose one of three keepsakes of a boss.",
+"gain_one":"Gain a random keepsake.",
+"gain_other":"Gain {{count}} random keepsakes.",
+"gainBoss":"Gain a keepsake of a boss, by chance.",
+"losekeep":"Lose a keepsake, by chance.",
+"cut_one":"Remove {{count}} card from your deck.",
+"cut_other":"Remove {{count}} cards from your deck.",
+"choosePolish_one":"Choose {{count}} card to polish.",
+"choosePolish_other":"Choose {{count}} cards to polish.",
+"copy_one":"Copy {{count}} card of your deck.",
+"copy_other":"Copy {{count}} cards of your deck.",
+"change_one":"Change {{count}} card of your deck for another.",
+"change_other":"Change {{count}} cards of your deck for others.",
+"cutburdens":"All burdens leave your deck.",
+"fight":"Fight: {{names}}.",
+"odds":"{{n}} in 100: {{do}}",
+"oddsElse":"Otherwise: {{do}}",
+"embers_one":"The next fight begins with {{count}} white flame.",
+"embers_other":"The next fight begins with {{count}} white flames.",
+"go":"See what comes.",
+"needCoins":"Needs {{n}} coins.",
+"needHp":"Needs {{n}} life.",
+"needKeeps":"Needs a keepsake.",
+"needBurdens":"Needs a burden.",
+"needVials":"Needs a vial.",
+"cardMany":"{{n}} × {{name}} join your deck.",
+"draft_one":"Your deck is empty: choose one of three cards, {{count}} time.",
+"draft_other":"Your deck is empty: choose one of three cards, {{count}} times.",
+"heap_one":"Your deck is {{count}} random card.",
+"heap_other":"Your deck is {{count}} random cards."
+},
+"trait":{
+"rage":"Every blaze gives it {{n}} might.",
+"idle":"If your turn ends without a blaze, it gains {{n}} might.",
+"hide":"It loses at most {{n}} life in one of your turns.",
+"shy":"No hit takes more than {{n}} from it.",
+"shell":"Its guard doesn't go when its turn begins.",
+"split":"When it falls, two smaller ones come out.",
+"wrath":"When another foe falls, it gains {{n}} might.",
+"last":"It does something as it falls: {{do}}",
+"flameeater":"When {{color}} blazes, it heals {{n}} for each flame.",
+"count":"After every {{n}} cards you play: {{do}}"
+},
+"ask":{
+"burn_one":"Choose {{count}} card to burn away",
+"burn_other":"Choose {{count}} cards to burn away",
+"throw_one":"Choose {{count}} card to throw",
+"throw_other":"Choose {{count}} cards to throw",
+"shape":"Choose a card to polish for this fight",
+"hand_one":"Take {{count}} card into your hand",
+"hand_other":"Take {{count}} cards into your hand",
+"top_one":"Put {{count}} card on top of your draw pile",
+"top_other":"Put {{count}} cards on top of your draw pile",
+"copy_one":"Copy {{count}} card into your hand",
+"copy_other":"Copy {{count}} cards into your hand",
+"do":"This one"
+},
+"spark":{
+"have":"Embers: {{n}} of 3"
+},
+"deed":{
+"up-wick":{
+"name":"The Lamplighter's Way",
+"text":"Reach the top of the whole tower with Wick."
+},
+"up-mora":{
+"name":"The Moth's Way",
+"text":"Reach the top of the whole tower with Mora."
+},
+"up-tobin":{
+"name":"The Bell's Way",
+"text":"Reach the top of the whole tower with Tobin."
+},
+"up-isolde":{
+"name":"The Glass Way",
+"text":"Reach the top of the whole tower with Isolde."
+},
+"short-top":{
+"name":"By the Short Stair",
+"text":"Reach the top of the short tower."
+},
+"first-dark":{
+"name":"Light at the Root",
+"text":"Carry all three embers up and put an end to the First Dark."
+},
+"night-5":{
+"name":"Five Nights",
+"text":"Reach the top of the whole tower on night 5 or harder."
+},
+"night-10":{
+"name":"Ten Nights",
+"text":"Reach the top of the whole tower on night 10 or harder."
+},
+"night-15":{
+"name":"Fifteen Nights",
+"text":"Reach the top of the whole tower on night 15 or harder."
+},
+"night-21":{
+"name":"The Longest Night of All",
+"text":"Reach the top of the whole tower on night 21."
+},
+"boss-1":{
+"name":"Out of the Water",
+"text":"Beat the boss of the first part."
+},
+"boss-2":{
+"name":"Out of the Chains",
+"text":"Beat the boss of the second part."
+},
+"boss-3":{
+"name":"Above the Clouds",
+"text":"Beat the boss of the third part."
+},
+"clean-elite":{
+"name":"Not a Scratch",
+"text":"Beat a strong foe without losing life."
+},
+"clean-boss":{
+"name":"Untouched",
+"text":"Beat a boss without losing life."
+},
+"one-turn":{
+"name":"In One Breath",
+"text":"Win a fight in your first turn."
+},
+"boss-quick":{
+"name":"Before It Woke",
+"text":"Beat a boss within 4 turns."
+},
+"long-fight":{
+"name":"Outlasted",
+"text":"Win a fight that lasted 15 turns."
+},
+"last-life":{
+"name":"By a Thread",
+"text":"Win a fight with 3 life or less left."
+},
+"light-150":{
+"name":"Seen from the Valley",
+"text":"Let one blaze shine for 150."
+},
+"light-400":{
+"name":"A Second Sun",
+"text":"Let one blaze shine for 400."
+},
+"three-blazes":{
+"name":"Three in a Row",
+"text":"Let the lantern blaze 3 times in one turn."
+},
+"blow-100":{
+"name":"Heavy Hand",
+"text":"Take 100 life from a foe with one move."
+},
+"blow-250":{
+"name":"Nothing Left Standing",
+"text":"Take 250 life from a foe with one move."
+},
+"guard-100":{
+"name":"The Wall",
+"text":"Hold 100 guard at once."
+},
+"might-15":{
+"name":"Strong as an Ox",
+"text":"Have 15 might in a fight."
+},
+"thorns-12":{
+"name":"Don't Touch",
+"text":"Have 12 thorns in a fight."
+},
+"played-15":{
+"name":"Quick Fingers",
+"text":"Play 15 cards in one turn."
+},
+"hand-10":{
+"name":"Both Hands Full",
+"text":"Hold 9 cards at once."
+},
+"burnt-12":{
+"name":"Burn It All",
+"text":"Burn away 12 cards in one fight."
+},
+"lit-6":{
+"name":"A Longer Wick",
+"text":"As Wick, have 6 flames lit at once."
+},
+"moths-40":{
+"name":"The Swarm",
+"text":"Have 40 moths around the light."
+},
+"tolls-5":{
+"name":"Carillon",
+"text":"Have 5 bells hanging at once."
+},
+"glass-30":{
+"name":"The Glass House",
+"text":"Stand behind 30 glass."
+},
+"smoulder-50":{
+"name":"Slow Fire",
+"text":"Let a foe smoulder for 50."
+},
+"wound-30":{
+"name":"Full of Holes",
+"text":"Give a foe 30 wounds."
+},
+"small-deck":{
+"name":"A Thin Bundle",
+"text":"Reach a top with 15 cards or fewer."
+},
+"big-deck":{
+"name":"Everything I Own",
+"text":"Reach a top with 40 cards or more."
+},
+"all-polished":{
+"name":"Spotless",
+"text":"Reach a top with every card polished."
+},
+"no-rare":{
+"name":"Plain Things",
+"text":"Reach the top of the whole tower without a rare card."
+},
+"burdens-4":{
+"name":"Under the Load",
+"text":"Reach a top with 4 burdens in your deck."
+},
+"full-life":{
+"name":"Fresh as Morning",
+"text":"Reach a top with all of your life."
+},
+"quick-top":{
+"name":"Up in One Go",
+"text":"Reach the top of the whole tower within 60 turns."
+},
+"coins-600":{
+"name":"Heavy Pockets",
+"text":"Carry 600 coins."
+},
+"keeps-20":{
+"name":"Every Hook Full",
+"text":"Carry 20 keepsakes."
+},
+"runs-10":{
+"name":"Again",
+"text":"Finish 10 climbs."
+},
+"runs-100":{
+"name":"And Again",
+"text":"Finish 100 climbs."
+},
+"days-7":{
+"name":"Every Evening",
+"text":"Climb the day's tower on 7 days in a row."
+},
+"found-250":{
+"name":"A Curious Eye",
+"text":"Meet 250 different things in the tower."
+},
+"found-600":{
+"name":"Nothing Hidden",
+"text":"Meet 600 different things in the tower."
+},
+"keeps-few":{
+"name":"Empty Pegs",
+"text":"Reach the top of the whole tower with 4 keepsakes or fewer."
+},
+"coins-none":{
+"name":"Nothing for the Ferryman",
+"text":"Reach the top with 5 coins or fewer."
+},
+"unpolished":{
+"name":"As They Came",
+"text":"Reach the top with no polished card."
+},
+"no-red":{
+"name":"No Red Flame",
+"text":"Reach the top without a single red card."
+},
+"rares-8":{
+"name":"A Hand of Wonders",
+"text":"Reach the top with 8 rare cards."
+},
+"fell-3":{
+"name":"All at Once",
+"text":"Bring down 3 foes with one move."
+},
+"oil-8":{
+"name":"Brimming",
+"text":"Hold 8 oil at once."
+},
+"dim-8":{
+"name":"Hardly a Shadow",
+"text":"Pile 8 dimness on one foe."
+},
+"vials-4":{
+"name":"Clinking",
+"text":"Carry 4 vials at once."
+},
+"most-100":{
+"name":"Thick of Wax",
+"text":"Have a greatest life of 100."
+}
+},
+"book":{
+"title":"The book",
+"of":"{{n}} of {{all}}",
+"any":"Anyone's",
+"burden":"Burdens and more",
+"did":"Done",
+"again":"Climb this one again",
+"tabs":{
+"cards":"Cards",
+"keeps":"Keepsakes",
+"vials":"Vials",
+"foes":"Foes",
+"deeds":"Deeds",
+"past":"Past climbs"
+},
+"none":{
+"cards":"You have met none of these yet.",
+"keeps":"You have found no keepsake yet.",
+"vials":"You have found no vial yet.",
+"foes":"You have met no foe yet.",
+"past":"No climb lies behind you yet."
+},
+"life":"Life {{n}}."
+}
 }

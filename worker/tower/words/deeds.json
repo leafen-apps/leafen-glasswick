@@ -1,0 +1,464 @@
+{
+ "en": {
+  "deed": {
+   "up-wick": {
+    "name": "The Lamplighter's Way",
+    "text": "Reach the top of the whole tower with Wick."
+   },
+   "up-mora": {
+    "name": "The Moth's Way",
+    "text": "Reach the top of the whole tower with Mora."
+   },
+   "up-tobin": {
+    "name": "The Bell's Way",
+    "text": "Reach the top of the whole tower with Tobin."
+   },
+   "up-isolde": {
+    "name": "The Glass Way",
+    "text": "Reach the top of the whole tower with Isolde."
+   },
+   "short-top": {
+    "name": "By the Short Stair",
+    "text": "Reach the top of the short tower."
+   },
+   "first-dark": {
+    "name": "Light at the Root",
+    "text": "Carry all three embers up and put an end to the First Dark."
+   },
+   "night-5": {
+    "name": "Five Nights",
+    "text": "Reach the top of the whole tower on night 5 or harder."
+   },
+   "night-10": {
+    "name": "Ten Nights",
+    "text": "Reach the top of the whole tower on night 10 or harder."
+   },
+   "night-15": {
+    "name": "Fifteen Nights",
+    "text": "Reach the top of the whole tower on night 15 or harder."
+   },
+   "night-21": {
+    "name": "The Longest Night of All",
+    "text": "Reach the top of the whole tower on night 21."
+   },
+   "boss-1": {
+    "name": "Out of the Water",
+    "text": "Beat the boss of the first part."
+   },
+   "boss-2": {
+    "name": "Out of the Chains",
+    "text": "Beat the boss of the second part."
+   },
+   "boss-3": {
+    "name": "Above the Clouds",
+    "text": "Beat the boss of the third part."
+   },
+   "clean-elite": {
+    "name": "Not a Scratch",
+    "text": "Beat a strong foe without losing life."
+   },
+   "clean-boss": {
+    "name": "Untouched",
+    "text": "Beat a boss without losing life."
+   },
+   "one-turn": {
+    "name": "In One Breath",
+    "text": "Win a fight in your first turn."
+   },
+   "boss-quick": {
+    "name": "Before It Woke",
+    "text": "Beat a boss within 4 turns."
+   },
+   "long-fight": {
+    "name": "Outlasted",
+    "text": "Win a fight that lasted 15 turns."
+   },
+   "last-life": {
+    "name": "By a Thread",
+    "text": "Win a fight with 3 life or less left."
+   },
+   "light-150": {
+    "name": "Seen from the Valley",
+    "text": "Let one blaze shine for 150."
+   },
+   "light-400": {
+    "name": "A Second Sun",
+    "text": "Let one blaze shine for 400."
+   },
+   "three-blazes": {
+    "name": "Three in a Row",
+    "text": "Let the lantern blaze 3 times in one turn."
+   },
+   "blow-100": {
+    "name": "Heavy Hand",
+    "text": "Take 100 life from a foe with one move."
+   },
+   "blow-250": {
+    "name": "Nothing Left Standing",
+    "text": "Take 250 life from a foe with one move."
+   },
+   "guard-100": {
+    "name": "The Wall",
+    "text": "Hold 100 guard at once."
+   },
+   "might-15": {
+    "name": "Strong as an Ox",
+    "text": "Have 15 might in a fight."
+   },
+   "thorns-12": {
+    "name": "Don't Touch",
+    "text": "Have 12 thorns in a fight."
+   },
+   "played-15": {
+    "name": "Quick Fingers",
+    "text": "Play 15 cards in one turn."
+   },
+   "hand-10": {
+    "name": "Both Hands Full",
+    "text": "Hold 9 cards at once."
+   },
+   "burnt-12": {
+    "name": "Burn It All",
+    "text": "Burn away 12 cards in one fight."
+   },
+   "lit-6": {
+    "name": "A Longer Wick",
+    "text": "As Wick, have 6 flames lit at once."
+   },
+   "moths-40": {
+    "name": "The Swarm",
+    "text": "Have 40 moths around the light."
+   },
+   "tolls-5": {
+    "name": "Carillon",
+    "text": "Have 5 bells hanging at once."
+   },
+   "glass-30": {
+    "name": "The Glass House",
+    "text": "Stand behind 30 glass."
+   },
+   "smoulder-50": {
+    "name": "Slow Fire",
+    "text": "Let a foe smoulder for 50."
+   },
+   "wound-30": {
+    "name": "Full of Holes",
+    "text": "Give a foe 30 wounds."
+   },
+   "small-deck": {
+    "name": "A Thin Bundle",
+    "text": "Reach a top with 15 cards or fewer."
+   },
+   "big-deck": {
+    "name": "Everything I Own",
+    "text": "Reach a top with 40 cards or more."
+   },
+   "all-polished": {
+    "name": "Spotless",
+    "text": "Reach a top with every card polished."
+   },
+   "no-rare": {
+    "name": "Plain Things",
+    "text": "Reach the top of the whole tower without a rare card."
+   },
+   "burdens-4": {
+    "name": "Under the Load",
+    "text": "Reach a top with 4 burdens in your deck."
+   },
+   "full-life": {
+    "name": "Fresh as Morning",
+    "text": "Reach a top with all of your life."
+   },
+   "quick-top": {
+    "name": "Up in One Go",
+    "text": "Reach the top of the whole tower within 60 turns."
+   },
+   "coins-600": {
+    "name": "Heavy Pockets",
+    "text": "Carry 600 coins."
+   },
+   "keeps-20": {
+    "name": "Every Hook Full",
+    "text": "Carry 20 keepsakes."
+   },
+   "runs-10": {
+    "name": "Again",
+    "text": "Finish 10 climbs."
+   },
+   "runs-100": {
+    "name": "And Again",
+    "text": "Finish 100 climbs."
+   },
+   "days-7": {
+    "name": "Every Evening",
+    "text": "Climb the day's tower on 7 days in a row."
+   },
+   "found-250": {
+    "name": "A Curious Eye",
+    "text": "Meet 250 different things in the tower."
+   },
+   "found-600": {
+    "name": "Nothing Hidden",
+    "text": "Meet 600 different things in the tower."
+   }
+  },
+  "book": {
+   "title": "The book",
+   "life": "Life {{n}}.",
+   "of": "{{n}} of {{all}}",
+   "any": "Anyone's",
+   "burden": "Burdens and more",
+   "did": "Done",
+   "again": "Climb this one again",
+   "tabs": {
+    "cards": "Cards",
+    "keeps": "Keepsakes",
+    "vials": "Vials",
+    "foes": "Foes",
+    "deeds": "Deeds",
+    "past": "Past climbs"
+   },
+   "none": {
+    "cards": "You have met none of these yet.",
+    "keeps": "You have found no keepsake yet.",
+    "vials": "You have found no vial yet.",
+    "foes": "You have met no foe yet.",
+    "past": "No climb lies behind you yet."
+   }
+  },
+  "over": {
+   "deeds": "New deeds"
+  }
+ },
+ "ko": {
+  "deed": {
+   "up-wick": {
+    "name": "불 켜는 이의 길",
+    "text": "위크로 긴 탑의 꼭대기에 올라요."
+   },
+   "up-mora": {
+    "name": "나방의 길",
+    "text": "모라로 긴 탑의 꼭대기에 올라요."
+   },
+   "up-tobin": {
+    "name": "종의 길",
+    "text": "토빈으로 긴 탑의 꼭대기에 올라요."
+   },
+   "up-isolde": {
+    "name": "유리의 길",
+    "text": "이졸데로 긴 탑의 꼭대기에 올라요."
+   },
+   "short-top": {
+    "name": "짧은 계단",
+    "text": "짧은 탑의 꼭대기에 올라요."
+   },
+   "first-dark": {
+    "name": "뿌리의 빛",
+    "text": "불씨 셋을 다 가지고 올라가 첫 어둠을 끝내요."
+   },
+   "night-5": {
+    "name": "다섯 밤",
+    "text": "밤 5부터 긴 탑의 꼭대기에 올라요."
+   },
+   "night-10": {
+    "name": "열 밤",
+    "text": "밤 10부터 긴 탑의 꼭대기에 올라요."
+   },
+   "night-15": {
+    "name": "열다섯 밤",
+    "text": "밤 15부터 긴 탑의 꼭대기에 올라요."
+   },
+   "night-21": {
+    "name": "가장 긴 밤의 끝",
+    "text": "밤 21에 긴 탑의 꼭대기에 올라요."
+   },
+   "boss-1": {
+    "name": "물 밖으로",
+    "text": "첫째 부의 우두머리를 이겨요."
+   },
+   "boss-2": {
+    "name": "사슬 밖으로",
+    "text": "둘째 부의 우두머리를 이겨요."
+   },
+   "boss-3": {
+    "name": "구름 위로",
+    "text": "셋째 부의 우두머리를 이겨요."
+   },
+   "clean-elite": {
+    "name": "긁힌 데 없이",
+    "text": "센 적을 목숨을 잃지 않고 이겨요."
+   },
+   "clean-boss": {
+    "name": "손끝도 닿지 않게",
+    "text": "우두머리를 목숨을 잃지 않고 이겨요."
+   },
+   "one-turn": {
+    "name": "한 호흡에",
+    "text": "첫 차례에 싸움을 이겨요."
+   },
+   "boss-quick": {
+    "name": "깨어나기 전에",
+    "text": "우두머리를 4차례 안에 이겨요."
+   },
+   "long-fight": {
+    "name": "끝까지 버틴 쪽",
+    "text": "15차례가 걸린 싸움을 이겨요."
+   },
+   "last-life": {
+    "name": "실낱같은",
+    "text": "목숨이 3 이하로 남은 채 싸움을 이겨요."
+   },
+   "light-150": {
+    "name": "골짜기에서도 보여요",
+    "text": "한 번에 150만큼 타올라요."
+   },
+   "light-400": {
+    "name": "두 번째 해",
+    "text": "한 번에 400만큼 타올라요."
+   },
+   "three-blazes": {
+    "name": "연달아 세 번",
+    "text": "한 차례에 등불을 3번 타올려요."
+   },
+   "blow-100": {
+    "name": "묵직한 손",
+    "text": "한 번에 적의 목숨을 100 깎아요."
+   },
+   "blow-250": {
+    "name": "남은 것이 없어요",
+    "text": "한 번에 적의 목숨을 250 깎아요."
+   },
+   "guard-100": {
+    "name": "벽",
+    "text": "막기를 한꺼번에 100 쌓아요."
+   },
+   "might-15": {
+    "name": "황소의 힘",
+    "text": "한 싸움에서 힘을 15 모아요."
+   },
+   "thorns-12": {
+    "name": "만지지 마세요",
+    "text": "한 싸움에서 가시를 12 둘러요."
+   },
+   "played-15": {
+    "name": "재빠른 손끝",
+    "text": "한 차례에 카드를 15장 내요."
+   },
+   "hand-10": {
+    "name": "두 손 가득",
+    "text": "카드를 한꺼번에 9장 들어요."
+   },
+   "burnt-12": {
+    "name": "다 태워요",
+    "text": "한 싸움에서 카드를 12장 태워 없애요."
+   },
+   "lit-6": {
+    "name": "긴 심지",
+    "text": "위크로 불꽃을 한꺼번에 6개 켜요."
+   },
+   "moths-40": {
+    "name": "나방 떼",
+    "text": "나방을 40마리 모아요."
+   },
+   "tolls-5": {
+    "name": "종소리 가득",
+    "text": "종을 한꺼번에 5개 걸어요."
+   },
+   "glass-30": {
+    "name": "유리 집",
+    "text": "유리를 30 쌓아요."
+   },
+   "smoulder-50": {
+    "name": "느린 불",
+    "text": "적 하나에 그을림을 50 쌓아요."
+   },
+   "wound-30": {
+    "name": "구멍투성이",
+    "text": "적 하나에 상처를 30 내요."
+   },
+   "small-deck": {
+    "name": "가벼운 꾸러미",
+    "text": "카드 15장 이하로 꼭대기에 올라요."
+   },
+   "big-deck": {
+    "name": "가진 것 모두",
+    "text": "카드 40장 이상으로 꼭대기에 올라요."
+   },
+   "all-polished": {
+    "name": "티 하나 없이",
+    "text": "카드를 모두 벼려 꼭대기에 올라요."
+   },
+   "no-rare": {
+    "name": "수수한 것들로",
+    "text": "귀한 카드 없이 긴 탑의 꼭대기에 올라요."
+   },
+   "burdens-4": {
+    "name": "짐을 지고도",
+    "text": "내 카드에 짐이 4장 든 채 꼭대기에 올라요."
+   },
+   "full-life": {
+    "name": "아침처럼 말짱하게",
+    "text": "목숨이 가득한 채 꼭대기에 올라요."
+   },
+   "quick-top": {
+    "name": "단숨에",
+    "text": "60차례 안에 긴 탑의 꼭대기에 올라요."
+   },
+   "coins-600": {
+    "name": "묵직한 주머니",
+    "text": "동전을 600개 지녀요."
+   },
+   "keeps-20": {
+    "name": "고리마다 가득",
+    "text": "간직품을 20개 지녀요."
+   },
+   "runs-10": {
+    "name": "다시 한 번",
+    "text": "10판을 끝까지 해요."
+   },
+   "runs-100": {
+    "name": "또다시",
+    "text": "100판을 끝까지 해요."
+   },
+   "days-7": {
+    "name": "저녁마다",
+    "text": "오늘의 탑을 7일 이어서 올라요."
+   },
+   "found-250": {
+    "name": "궁금한 눈",
+    "text": "탑에서 서로 다른 것 250가지를 만나요."
+   },
+   "found-600": {
+    "name": "숨은 것이 없게",
+    "text": "탑에서 서로 다른 것 600가지를 만나요."
+   }
+  },
+  "book": {
+   "title": "수첩",
+   "life": "목숨 {{n}}.",
+   "of": "{{all}}가지 가운데 {{n}}가지",
+   "any": "누구나",
+   "burden": "짐, 그 밖의 카드",
+   "did": "해냄",
+   "again": "이 탑을 다시 오르기",
+   "tabs": {
+    "cards": "카드",
+    "keeps": "간직품",
+    "vials": "물약",
+    "foes": "적",
+    "deeds": "해낸 일",
+    "past": "지난 탑"
+   },
+   "none": {
+    "cards": "아직 본 카드가 없어요.",
+    "keeps": "아직 찾은 간직품이 없어요.",
+    "vials": "아직 찾은 물약이 없어요.",
+    "foes": "아직 마주친 괴물이 없어요.",
+    "past": "아직 끝낸 탑이 없어요."
+   }
+  },
+  "over": {
+   "deeds": "새로 해낸 일"
+  }
+ }
+}

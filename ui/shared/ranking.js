@@ -7,7 +7,10 @@ export function drawRanking(list, { week, mine }, say) {
     const part = (kind, text) => { const span = document.createElement("span"); span.className = kind; span.textContent = text; return span; };
     line.classList.toggle("mine", each.mine);
     line.classList.toggle("apart", each.apart === true);
-    const name = part("name", each.name || say(each.mine ? "you" : "nameless"));
+    const name = part("name", ""), said = part("said", each.name || say(each.mine ? "you" : "nameless"));
+    name.append(said);
+    // A long name is cut at its own end, whichever way it is written.
+    said.dir = "auto";
     if (each.mine && each.name) name.append(" ", part("tag", say("you")));
     line.append(part("place", each.place), name, part("score", each.score));
     return line;

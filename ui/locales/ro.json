@@ -1,487 +1,2846 @@
 {
-  "name": "Glasswick",
-  "tagline": "Urcă în turnul care a înghițit lumina.",
-  "title": {
-    "climb": "Urcă",
-    "go": "Urcă mai departe",
-    "where": "Etajul {{floor}} din {{all}} · viață {{hp}}",
-    "skip": "Am mai jucat așa ceva"
-  },
-  "sound": "Sunet",
-  "close": "Închide",
-  "back": "Înapoi",
-  "end": "Termină tura",
-  "endSure": "Apasă iar ca să termini",
-  "you": "Tu",
-  "nameless": "Cineva",
-  "cut": "Serverul nu răspunde. Încerc din nou.",
-  "waiting": "Aștept serverul.",
-  "lost_one": "{{count}} mutare făcută aici a fost anulată: ai jucat mai departe în altă parte.",
-  "lost_few": "{{count}} mutări făcute aici au fost anulate: ai jucat mai departe în altă parte.",
-  "lost_other": "{{count}} de mutări făcute aici au fost anulate: ai jucat mai departe în altă parte.",
-  "changed": "Turnul s-a schimbat. Urcușul tău s-a încheiat. Puncte: {{score}}.",
-  "elsewhere": {
-    "title": "Joci în altă parte",
-    "line": "Acest urcuș e deschis pe alt ecran.",
-    "here": "Joacă aici"
-  },
-  "rekindled": "Felinarul prinde iar viață. Te ridici cu jumătate din viață.",
-  "floor": {
-    "of": "{{n}}/{{all}}"
-  },
-  "color": {
-    "r": "roșie",
-    "s": "albastră",
-    "a": "aurie",
-    "p": "albă"
-  },
-  "press": "Trage-o în sus sau apas-o din nou ca s-o joci.",
-  "lamp": {
-    "r": "Flăcări roșii: lovesc toți dușmanii cu {{n}}.",
-    "rWhole": "O văpaie deplină îi slăbește: lovesc cu un sfert mai slab.",
-    "s": "Flăcări albastre: apărare {{n}}.",
-    "sWhole": "O văpaie deplină lovește și toți dușmanii cu 22.",
-    "a": "Flăcări aurii: cărți +{{n}}.",
-    "aWhole": "O văpaie deplină aduce și mai mult ulei."
-  },
-  "oil_one": "{{count}} strop de ulei",
-  "oil_few": "{{count}} stropi de ulei",
-  "oil_other": "{{count}} de stropi de ulei",
-  "pot": "Ulei",
-  "pile": {
-    "draw": "Cărți de tras",
-    "spent": "Cărți folosite"
-  },
-  "deck": {
-    "title_one": "Pachetul tău · {{count}} carte",
-    "title_few": "Pachetul tău · {{count}} cărți",
-    "title_other": "Pachetul tău · {{count}} de cărți",
-    "see_one": "Vezi pachetul ({{count}} carte)",
-    "see_few": "Vezi pachetul ({{count}} cărți)",
-    "see_other": "Vezi pachetul ({{count}} de cărți)",
-    "line": "Atinge o carte ca s-o citești."
-  },
-  "hint": {
-    "drag": "Trage o carte peste fiară.",
-    "guard": "Urmează să lovească cu {{n}}. Cărțile albastre apără.",
-    "lantern": "Fiecare carte jucată devine flacără. La patru, felinarul se învăpăiază!",
-    "charge": "Trage adânc aer în piept. Tura viitoare lovește greu.",
-    "oil": "Cărțile costă ulei. Primești trei stropi pe tură.",
-    "end": "Nu mai ai ulei? Termină tura. Vin cărți noi.",
-    "join": "Aceleași culori alăturate ard mult mai tare.",
-    "two": "O carte de doi stropi aprinde două flăcări.",
-    "gold": "A venit o carte aurie. Costă puțin și trage altele.",
-    "white": "Flacăra albă ia culoarea de lângă ea.",
-    "shade": "Flacăra de umbră nu face nimic și desparte culorile.",
-    "half": "Ți-a înghițit flăcările! Vine cea mai grea lovitură.",
-    "thorns": "Spini: fiecare lovitură cu o carte te rănește și pe tine.",
-    "dimmed": "Pâlpâi: lovești cu un sfert mai slab.",
-    "foeguard": "Scutul albastru primește întâi loviturile.",
-    "might": "Adună putere. Fiecare lovitură a ei va crește.",
-    "wound": "Un dușman rănit simte mai tare orice lovitură.",
-    "vial": "Atinge o fiolă ca s-o folosești. Nu costă ulei.",
-    "dark": "Întunericul se adâncește. Dușmanii cresc cu fiecare tură."
-  },
-  "sign": {
-    "guard": "Apărarea primește întâi loviturile. A ta dispare când începe tura ta următoare.",
-    "oil": "Uleiul plătește cărțile. Primești trei stropi în fiecare tură; ce rămâne se pierde.",
-    "might": "Puterea se adaugă la fiecare lovitură.",
-    "wound": "Rana se adaugă la fiecare lovitură primită de acest dușman. O treime se vindecă în fiecare tură.",
-    "dim": "Pâlpâire: atâtea ture, loviturile sunt cu un sfert mai slabe.",
-    "thorns": "Spini: fiecare lovitură cu o carte te rănește cu atât.",
-    "sun": "Fiecare văpaie arde și toți dușmanii cu atât.",
-    "halo": "Fiecare văpaie dă și atâta apărare.",
-    "eye": "Tragi cu atâtea cărți mai mult în fiecare tură.",
-    "white": "Flacăra albă ia culoarea flăcării de lângă ea.",
-    "shade": "Flacăra de umbră ocupă un loc și desparte culorile.",
-    "charge": "Trage adânc aer în piept: tura viitoare vine o lovitură foarte grea."
-  },
-  "plan": {
-    "is": "Ce va face",
-    "hit": "Va lovi cu {{n}}.",
-    "hits": "Va lovi cu {{n}}, de {{times}} ori.",
-    "guard": "Se va apăra.",
-    "might": "Va aduna putere.",
-    "dim": "Te va face să pâlpâi.",
-    "thorns": "Îi vor crește spini.",
-    "shade": "Îți va pune în felinar o flacără de umbră.",
-    "charge": "Trage adânc aer în piept: urmează o lovitură foarte grea.",
-    "call": "Își va chema puii.",
-    "none": "Doarme."
-  },
-  "do": {
-    "hit": "Lovește cu {{n}}.",
-    "hitTimes": "Lovește cu {{n}}, de {{times}} ori.",
-    "hitAll": "Lovește toți dușmanii cu {{n}}.",
-    "hitAllTimes": "Lovește toți dușmanii cu {{n}}, de {{times}} ori.",
-    "again": "Dacă felinarul s-a învăpăiat tura asta, lovește cu {{n}} în plus.",
-    "hitwounds": "Lovește cu {{n}} și cu încă {{a}} pentru fiecare punct de rană.",
-    "hitlights": "Lovește cu {{n}} și cu încă {{a}} pentru fiecare flacără {{color}}.",
-    "guard": "Apărare {{n}}.",
-    "guardlights": "Apărare {{n}} și încă {{a}} pentru fiecare flacără {{color}}.",
-    "snuff": "Stinge ultima flacără.",
-    "white": "Ultima flacără se face albă și ia culoarea de lângă ea.",
-    "cleanse": "Flăcările de umbră devin albastre.",
-    "now": "Felinarul se învăpăiază acum.",
-    "draw_one": "Trage {{count}} carte.",
-    "draw_few": "Trage {{count}} cărți.",
-    "draw_other": "Trage {{count}} de cărți.",
-    "oil": "Ulei +{{n}}.",
-    "might": "Putere +{{n}}.",
-    "heal": "Viață +{{n}}.",
-    "wound": "Rană {{n}}.",
-    "woundAll": "Rană {{n}} tuturor dușmanilor.",
-    "dim": "Pâlpâire {{count}}.",
-    "dimAll": "Pâlpâire {{count}} tuturor dușmanilor.",
-    "add": "Aprinde încă o flacără {{color}}.",
-    "copy": "Aprinde încă o flacără la fel ca ultima.",
-    "fill": "Umple felinarul cu flăcări aurii.",
-    "mightAlways": "Toată lupta, putere +{{n}}.",
-    "sunAlways": "Toată lupta, fiecare văpaie lovește și toți dușmanii cu {{n}}.",
-    "haloAlways": "Toată lupta, fiecare văpaie dă și apărare {{n}}.",
-    "eyeAlways_one": "Toată lupta, tragi cu {{count}} carte mai mult în fiecare tură.",
-    "eyeAlways_few": "Toată lupta, tragi cu {{count}} cărți mai mult în fiecare tură.",
-    "eyeAlways_other": "Toată lupta, tragi cu {{count}} de cărți mai mult în fiecare tură."
-  },
-  "card": {
-    "lights_one": "Aprinde {{count}} flacără.",
-    "lights_few": "Aprinde {{count}} flăcări.",
-    "lights_other": "Aprinde {{count}} de flăcări.",
-    "once": "O dată pe luptă.",
-    "slash": "Tăietură",
-    "ward": "Pavăză",
-    "notch": "Crestătură",
-    "breath": "Răsuflare",
-    "sweep": "Secerare",
-    "flurry": "Ploaie de tăiș",
-    "heavyblow": "Lovitură grea",
-    "spark": "Scânteie",
-    "longflame": "Flacără lungă",
-    "afterglow": "Licăr târziu",
-    "reddawn": "Zori roșii",
-    "backdraft": "Suflu întors",
-    "reopen": "Rană veche",
-    "kindle": "Ațâțare",
-    "emberrain": "Ploaie de jar",
-    "fallingstar": "Stea căzătoare",
-    "quickguard": "Pavăză iute",
-    "irondoor": "Ușă de fier",
-    "mist": "Ceață rece",
-    "deepwell": "Fântână adâncă",
-    "bluehour": "Ora albastră",
-    "pinchout": "Stinge fitilul",
-    "shadowfeast": "Bea bezna",
-    "rime": "Promoroacă",
-    "moonwater": "Apă de lună",
-    "hightide": "Flux",
-    "oildrop": "Ultimul strop",
-    "bleach": "Albire",
-    "mark": "Semn",
-    "whiteflame": "Flacără albă",
-    "echo": "Ecou",
-    "wardrum": "Tobă de război",
-    "clearsight": "Vedere limpede",
-    "halo": "Halou",
-    "sunfire": "Foc de soare",
-    "highnoon": "Miezul zilei"
-  },
-  "vial": {
-    "drink": "Folosește",
-    "aim": "Atinge un dușman.",
-    "fire": "Foc în sticlă",
-    "fireText": "Lovește un dușman cu 18.",
-    "stone": "Praf de piatră",
-    "stoneText": "Apărare 14.",
-    "oil": "Ulei de lampă",
-    "oilText": "Ulei +2.",
-    "sight": "Ochi ager",
-    "sightText": "Trage 3 cărți.",
-    "mend": "Piele nouă",
-    "mendText": "Viață +12.",
-    "white": "Spirt alb",
-    "whiteText": "Aprinde două flăcări albe. Iau culoarea de lângă ele."
-  },
-  "keeps": "Talismane",
-  "keep": {
-    "title": "Ia un talisman",
-    "whetstone": {
-      "name": "Gresie de ascuțit",
-      "text": "Începi fiecare luptă cu putere 1."
-    },
-    "bluecloak": {
-      "name": "Mantie albastră",
-      "text": "Începi fiecare luptă cu apărare 8."
-    },
-    "longwick": {
-      "name": "Fitil lung",
-      "text": "În prima tură a unei lupte ai 1 strop de ulei și 1 carte în plus."
-    },
-    "smalllantern": {
-      "name": "Felinar mic",
-      "text": "În felinar încap trei flăcări. Trei alăturate ard cât patru."
-    },
-    "greatlantern": {
-      "name": "Felinar mare",
-      "text": "În felinar încap cinci flăcări, iar fiecare luptă începe cu două albe."
-    },
-    "ruby": {
-      "name": "Sticlă roșie",
-      "text": "Două sau mai multe flăcări roșii alăturate ard ca și cum ar fi una în plus."
-    },
-    "sapphire": {
-      "name": "Sticlă albastră",
-      "text": "Două sau mai multe flăcări albastre alăturate ard ca și cum ar fi una în plus."
-    },
-    "amber": {
-      "name": "Sticlă aurie",
-      "text": "Două sau mai multe flăcări aurii alăturate ard ca și cum ar fi una în plus."
-    },
-    "bread": {
-      "name": "Pâine neagră",
-      "text": "Viață +5 după fiecare luptă."
-    },
-    "needle": {
-      "name": "Ac încins",
-      "text": "Când roșul se învăpăiază, toți dușmanii primesc rană 2. Un dușman rănit simte mai tare orice lovitură."
-    },
-    "bell": {
-      "name": "Clopot crăpat",
-      "text": "Prima văpaie din fiecare tură dă apărare 4."
-    },
-    "whitewax": {
-      "name": "Ceară albă",
-      "text": "Începi fiecare luptă cu o flacără albă. Ia culoarea de lângă ea."
-    }
-  },
-  "place": {
-    "fight": "Luptă",
-    "elite": "Dușman puternic",
-    "event": "Ceva ciudat",
-    "shop": "Prăvălie",
-    "chest": "Comoară",
-    "rest": "Loc de odihnă",
-    "boss": "Noaptea"
-  },
-  "map": {
-    "first": "Alege încotro mergi.",
-    "next": "Încotro acum?",
-    "only": "Mai sus."
-  },
-  "cards": {
-    "title": "Ia o carte",
-    "line": "Atinge o carte ca s-o citești.",
-    "take": "Ia-o",
-    "none": "Nu lua niciuna",
-    "have_one": "Ai {{count}} carte cu flacără {{color}}.",
-    "have_few": "Ai {{count}} cărți cu flacără {{color}}.",
-    "have_other": "Ai {{count}} de cărți cu flacără {{color}}."
-  },
-  "choose": {
-    "polish": "Șlefuiește",
-    "polishLine": "O carte șlefuită e mai puternică pentru totdeauna.",
-    "cut": "Scoate",
-    "cutLine": "Cu mai puține cărți, cele bune revin mai repede.",
-    "copy": "Copiază",
-    "copyLine": "Primești încă o carte la fel."
-  },
-  "rest": {
-    "title": "Un colț liniștit",
-    "heal": "Odihnește-te",
-    "healText": "Viață +{{n}}. Ai {{hp}} din {{most}}.",
-    "polish": "Șlefuiește o carte",
-    "polishText": "O carte devine mai puternică definitiv.",
-    "bank": "Învelește jarul",
-    "bankText": "Viață +{{n}}, iar lupta următoare începe cu două flăcări albe."
-  },
-  "shop": {
-    "title": "Vânzătorul de lumânări",
-    "line": "Atinge o carte ca s-o citești.",
-    "buy": "Cumpără cu {{n}}",
-    "cut": "Scoate o carte",
-    "cutText": "Scoate o carte din pachetul tău.",
-    "leave": "Mergi mai departe"
-  },
-  "event": {
-    "well": {
-      "name": "Fântâna",
-      "line": "Ceva licărește departe, în adânc.",
-      "0": "Coboară",
-      "0Text": "Pierzi 9 puncte de viață. Alege unul din trei talismane.",
-      "1": "Bea",
-      "1Text": "Viață +14.",
-      "2": "Treci pe lângă",
-      "2Text": "Nu se întâmplă nimic."
-    },
-    "statue": {
-      "name": "Statuia oarbă",
-      "line": "Are palmele deschise.",
-      "0": "Pune-i o carte în palme",
-      "0Text": "Scoate o carte din pachetul tău.",
-      "1": "Ia monedele de la picioarele ei",
-      "1Text": "Primești 30 de monede."
-    },
-    "forge": {
-      "name": "Fierăria rece",
-      "line": "Un cărbune încă mocnește.",
-      "0": "Lucrează cu grijă",
-      "0Text": "Alege o carte de șlefuit.",
-      "1": "Ațâță focul",
-      "1Text": "Pierzi 8 puncte de viață. Două cărți la întâmplare sunt șlefuite."
-    },
-    "peddler": {
-      "name": "Negustorul ambulant",
-      "line": "Din boccea atârnă măști.",
-      "0": "Dă un an din viață",
-      "0Text": "Viața ta deplină scade cu 6. Alege una din trei cărți rare.",
-      "1": "Cară-i o vreme bocceaua",
-      "1Text": "Primești 25 de monede."
-    },
-    "travellers": {
-      "name": "Drumeți lângă foc",
-      "line": "Îți fac loc lângă ei.",
-      "0": "Mănâncă împreună cu ei",
-      "0Text": "Viața ta deplină crește cu 6.",
-      "1": "Cere un leac",
-      "1Text": "Primești 2 fiole."
-    },
-    "mirror": {
-      "name": "Oglinda spartă",
-      "line": "Felinarul tău te privește.",
-      "0": "Ridică o carte",
-      "0Text": "Copiază o carte din pachetul tău.",
-      "1": "Privește-te în ochi",
-      "1Text": "Viață +8."
-    }
-  },
-  "twist": {
-    "title": "Cum vrei să urci?",
-    "line": "Alege una. Ține tot urcușul.",
-    "gift": {
-      "name": "Un dar",
-      "text": "Începi cu un talisman."
-    },
-    "small": {
-      "name": "Felinar mic",
-      "text": "În el încap trei flăcări, iar trei alăturate ard cât patru."
-    },
-    "great": {
-      "name": "Felinar mare",
-      "text": "În el încap cinci flăcări și începe cu două albe."
-    },
-    "shaded": {
-      "name": "Funingine",
-      "text": "Fiecare luptă începe cu o flacără de umbră. Dușmanii au cu o zecime mai puțină viață."
-    },
-    "thin": {
-      "name": "Viață firavă",
-      "text": "Ai cel mult 42 de puncte de viață și recapeți 8 după fiecare luptă."
-    },
-    "bright": {
-      "name": "Noapte luminoasă",
-      "text": "Văpaia roșie și cea albastră sunt cu jumătate mai puternice. Dușmanii lovesc cu 2 mai tare."
-    },
-    "mixed": {
-      "name": "Cărți străine",
-      "text": "Patru dintre primele tale cărți sunt altele. Ai cel mult 46 de puncte de viață."
-    },
-    "cold": {
-      "name": "Vetre reci",
-      "text": "Nu există odihnă. În locul ei te așteaptă un talisman."
-    }
-  },
-  "night": {
-    "0": "Prima noapte",
-    "1": "A doua noapte",
-    "2": "A treia noapte",
-    "3": "A patra noapte",
-    "0Text": "Cel mai blând urcuș.",
-    "1Text": "Dușmani mai puternici. Flăcări de umbră de la etajul 6. Scor ×1,3",
-    "2Text": "Dușmanii încep cu apărare și lovesc mai tare. Scor ×1,65",
-    "3Text": "Întunericul se adâncește mai devreme. Scor ×2"
-  },
-  "foe": {
-    "gnawer": "Rozătorul",
-    "shellback": "Carapacea",
-    "ragwing": "Aripă-Zdreanță",
-    "mirejaw": "Gura Mlaștinii",
-    "briar": "Mărăcinele",
-    "veil": "Vălul",
-    "antlered": "Încornoratul",
-    "coil": "Colacul de Lanț",
-    "sleeper": "Rozătorul",
-    "youngjaw": "Gura Mlaștinii",
-    "brood": "Puiul",
-    "pup": "Rozătorul",
-    "flit": "Aripă-Zdreanță",
-    "nighteater": "Noaptea Mâncătoare",
-    "nightbrood": "Noaptea Mamă",
-    "nightveil": "Noaptea Văl"
-  },
-  "got": {
-    "polish": "Carte șlefuită: {{name}}",
-    "coins_one": "{{count}} monedă",
-    "coins_few": "{{count}} monede",
-    "coins_other": "{{count}} de monede",
-    "vial": "Ai găsit o fiolă: {{name}}"
-  },
-  "over": {
-    "first": "Prima lumină arde",
-    "firstLine": "Dar turnul urcă mult mai sus.",
-    "second": "Mai sus și mai luminos",
-    "secondLine": "Acum tu îți alegi drumul în sus. Fiecare urcuș începe cu cărți noi.",
-    "third": "Știi drumul",
-    "thirdLine": "Noaptea așteaptă chiar în vârf.",
-    "higher": "Urcă mai sus",
-    "title": "Primul ecran",
-    "again": "Urcă din nou",
-    "won": "Marea lampă arde",
-    "wonLine": "Zorii coboară de-a lungul turnului.",
-    "lost": "Felinarul se stinge",
-    "by": "{{foe}} te-a doborât: daune {{n}}, oprite {{held}}.",
-    "floors": "Etaje urcate: {{n}}",
-    "light": "Cea mai mare văpaie: {{n}}",
-    "top": "Ai ajuns în vârf",
-    "life": "Viață rămasă: {{n}}",
-    "quick_one": "În {{count}} tură",
-    "quick_few": "În {{count}} ture",
-    "quick_other": "În {{count}} de ture",
-    "newBest": "Cel mai bun urcuș al tău!",
-    "toBest": "Puncte până la record: {{n}}"
-  },
-  "day": {
-    "title": "Turnul zilei",
-    "once": "O încercare pe zi",
-    "climb": "Turnul de azi",
-    "done": "Scorul tău de azi: {{score}}",
-    "yesterday": "Primul loc ieri: {{name}}, {{score}}"
-  },
-  "week": {
-    "title": "Săptămâna aceasta",
-    "fresh": "Începe din nou luni",
-    "together_one": "Împreună ați urcat {{count}} etaj săptămâna aceasta.",
-    "together_few": "Împreună ați urcat {{count}} etaje săptămâna aceasta.",
-    "together_other": "Împreună ați urcat {{count}} de etaje săptămâna aceasta."
-  },
-  "records": {
-    "title": "Urcușurile tale",
-    "best": "Record",
-    "runs": "Urcușuri",
-    "wins": "În vârf",
-    "more": "Nume și recorduri",
-    "nameless": "Nu-mi arăta numele în clasamente",
-    "clear": "Șterge recordurile mele",
-    "clearSure": "Apasă din nou ca să le ștergi pe toate"
-  },
-  "menu": {
-    "title": "Meniu",
-    "sure": "Întreabă înainte să termin tura cu cărți de jucat",
-    "leave": "Mergi la primul ecran",
-    "give": "Renunță la acest urcuș",
-    "giveLine": "Urcușul se încheie aici. Scorul de până acum rămâne.",
-    "giveUp": "Renunță"
-  },
-  "help": {
-    "title": "Cum funcționează",
-    "lantern": "Fiecare carte jucată aprinde o flacără de culoarea ei. Când toate locurile ard, felinarul se învăpăiază: roșul arde toți dușmanii, albastrul te apără, auriul trage cărți și dă ulei. Cu cât șirul unei culori e mai lung, cu atât e mai puternic."
-  }
+"name":"Glasswick",
+"tagline":"Urcă în turnul care a înghițit lumina.",
+"title":{
+"climb":"Urcă",
+"go":"Urcă mai departe",
+"where":"Etajul {{floor}} din {{all}} · viață {{hp}}",
+"skip":"Am mai jucat așa ceva",
+"skipped":"Acesta e turnul scurt. Turnul întreg și încă trei cățărători te așteaptă pe primul ecran."
+},
+"sound":"Sunet",
+"close":"Închide",
+"back":"Înapoi",
+"end":"Termină tura",
+"endSure":"Apasă iar ca să termini",
+"you":"Tu",
+"nameless":"Cineva",
+"cut":"Serverul nu răspunde. Încerc din nou.",
+"cannot":"Urcușul nu mai poate continua așa cum a rămas, deci se încheie acolo unde era.",
+"waiting":"Aștept serverul.",
+"lost_few":"{{count}} mutări făcute aici au fost anulate: ai jucat mai departe în altă parte.",
+"lost_one":"{{count}} mutare făcută aici a fost anulată: ai jucat mai departe în altă parte.",
+"lost_other":"{{count}} de mutări făcute aici au fost anulate: ai jucat mai departe în altă parte.",
+"changed":"Turnul s-a schimbat. Urcușul tău s-a încheiat. Puncte: {{score}}.",
+"changedDay":"Turnul s-a schimbat. Îl poți urca din nou de la început.",
+"elsewhere":{
+"title":"Joci în altă parte",
+"line":"Acest urcuș e deschis pe alt ecran.",
+"here":"Joacă aici"
+},
+"rekindled":"Felinarul prinde iar viață. Te ridici cu jumătate din viață.",
+"rekindledLast":"A mai prins viață o dată, ultima. Dacă mai cazi, urcușul s-a sfârșit.",
+"floor":{
+"of":"{{n}}/{{all}}"
+},
+"color":{
+"r":"roșie",
+"s":"albastră",
+"a":"aurie",
+"p":"albă",
+"k":"de umbră",
+"n":"fără flacără"
+},
+"press":"Trage-o în sus sau apas-o din nou ca s-o joci.",
+"lamp":{
+"r":"Flăcări roșii: lovesc toți dușmanii cu {{n}}.",
+"rWhole":"O văpaie deplină îi slăbește: lovesc cu un sfert mai slab.",
+"s":"Flăcări albastre: apărare {{n}}.",
+"sWhole":"O văpaie deplină lovește și toți dușmanii cu {{n}}.",
+"a":"Flăcări aurii: cărți +{{n}}.",
+"aWhole":"O văpaie deplină aduce și mai mult ulei."
+},
+"oil_few":"{{count}} stropi de ulei",
+"oil_one":"{{count}} strop de ulei",
+"oil_other":"{{count}} de stropi de ulei",
+"pot":"Ulei",
+"pile":{
+"draw":"Cărți de tras",
+"spent":"Cărți folosite",
+"name":{
+"spent":"din cărțile folosite",
+"draw":"din teancul de tras",
+"burnt":"din cenușă",
+"hand":"din mână"
+}
+},
+"deck":{
+"title_few":"Pachetul tău · {{count}} cărți",
+"title_one":"Pachetul tău · {{count}} carte",
+"title_other":"Pachetul tău · {{count}} de cărți",
+"see_few":"Vezi pachetul ({{count}} cărți)",
+"see_one":"Vezi pachetul ({{count}} carte)",
+"see_other":"Vezi pachetul ({{count}} de cărți)",
+"line":"Atinge o carte ca s-o citești."
+},
+"hint":{
+"drag":"Trage o carte peste fiară.",
+"guard":"Urmează să lovească cu {{n}}. Cărțile albastre apără.",
+"lantern":"Fiecare carte jucată devine flacără. Când felinarul e plin, se învăpăiază!",
+"charge":"Trage adânc aer în piept. Tura viitoare lovește greu.",
+"oil":"Cărțile costă ulei. Bidonul se umple din nou în fiecare tură.",
+"end":"Nu mai ai ulei? Termină tura. Vin cărți noi.",
+"join":"Aceleași culori alăturate ard mult mai tare.",
+"two":"O carte de doi stropi aprinde două flăcări.",
+"gold":"A venit o carte aurie. Auriul aduce alte cărți sau ulei.",
+"white":"Flacăra albă ia culoarea de lângă ea.",
+"shade":"Flacăra de umbră nu face nimic și desparte culorile.",
+"half":"Ți-a înghițit flăcările! Vine cea mai grea lovitură.",
+"thorns":"Spini: fiecare lovitură cu o carte te rănește și pe tine.",
+"dimmed":"Pâlpâi: lovești cu un sfert mai slab.",
+"foeguard":"Scutul albastru primește întâi loviturile.",
+"might":"Adună putere. Fiecare lovitură a ei va crește.",
+"wound":"Un dușman rănit simte mai tare orice lovitură.",
+"vial":"Atinge o fiolă ca s-o folosești. Nu costă ulei.",
+"dark":"Întunericul se adâncește. Dușmanii cresc cu fiecare tură.",
+"moths":"Lasă flăcări aprinse la sfârșitul turei: fiecare îți trimite toate moliile să muște. O văpaie arde jumătate din ele.",
+"tolls":"Clopotul sună peste atâtea ture. Fiecare văpaie îl aduce mai aproape.",
+"glass":"Sticla ține după ce cade apărarea și rămâne. Sparge-o tu, pentru o lovitură mare.",
+"burden":"O povară doar ocupă loc. Într-o prăvălie poți scăpa de ea.",
+"ask":"Alege o carte.",
+"spark":"Încheie lupta aceasta cu o văpaie și primești un tăciune. Trei tăciuni deschid drumul în noapte.",
+"foedim":"Acum pâlpâie: o vreme, lovește cu un sfert mai slab."
+},
+"sign":{
+"guard":"Apărarea primește întâi loviturile. A ta dispare când începe tura ta următoare.",
+"oil":"Uleiul plătește cărțile. Bidonul se umple din nou în fiecare tură; ce rămâne în el se pierde.",
+"might":"Puterea se adaugă la fiecare lovitură.",
+"wound":"Rana se adaugă la fiecare lovitură primită de acest dușman. O treime se vindecă în fiecare tură.",
+"dim":"Pâlpâire: atâtea ture, loviturile sunt cu un sfert mai slabe.",
+"thorns":"Spini: fiecare lovitură cu o carte te rănește cu atât.",
+"sun":"Fiecare văpaie arde și toți dușmanii cu atât.",
+"halo":"Fiecare văpaie dă și atâta apărare.",
+"eye":"Tragi cu atâtea cărți mai mult în fiecare tură.",
+"white":"Flacăra albă ia culoarea flăcării de lângă ea.",
+"shade":"Flacăra de umbră ocupă un loc și desparte culorile.",
+"charge":"Trage adânc aer în piept: tura viitoare vine o lovitură foarte grea.",
+"surge":"Putere doar pentru tura asta: cărțile roșii și văpaia roșie lovesc mai tare.",
+"firm":"Cărțile tale de apărare apără cu atât mai mult.",
+"frail":"Șubrezire: cărțile tale apără cu un sfert mai puțin.",
+"lamp":"Cu atât mai mult ulei în fiecare tură.",
+"moths":"Molii. Când se termină tura ta, fiecare flacără încă aprinsă le trimite pe toate să muște o dată. O văpaie arde jumătate din ele, iar roșul lovește mai tare datorită lor.",
+"glass":"Sticlă. Ține după ce cade apărarea și rămâne de la o tură la alta. Cât sparge un dușman din ea, atât îl taie.",
+"tolls":"Clopotele și turele rămase până sună. Fiecare văpaie le apropie cu una. Două sau mai multe deodată îi amețesc pe toți dușmanii.",
+"smoulder":"Mocnire: pierde atâta viață când îi începe tura, apoi cu unu mai puțin.",
+"asleep":"Doarme până e lovit.",
+"always":"Ce fac cărțile tale până la sfârșitul acestei lupte.",
+"count":"După încă atâtea cărți de-ale tale, face ceva."
+},
+"plan":{
+"is":"Ce va face",
+"hit":"Va lovi cu {{n}}.",
+"hits":"Va lovi cu {{n}}, de {{times}} ori.",
+"guard":"Se va apăra.",
+"might":"Va aduna putere.",
+"dim":"Te va face să pâlpâi.",
+"thorns":"Îi vor crește spini.",
+"shade":"Îți va pune în felinar o flacără de umbră.",
+"charge":"Trage adânc aer în piept: urmează o lovitură foarte grea.",
+"call":"Își va chema puii.",
+"guardall":"Va apăra toți dușmanii: {{n}}.",
+"mightall":"Toți dușmanii vor primi putere +{{n}}.",
+"heal":"Se va vindeca: {{n}}.",
+"healall":"Toți dușmanii se vor vindeca: {{n}}.",
+"foul_few":"Va preface în umbră {{count}} flăcări de-ale tale.",
+"foul_one":"Va preface în umbră {{count}} flacără de-a ta.",
+"foul_other":"Va preface în umbră {{count}} de flăcări de-ale tale.",
+"snuff_few":"Îți va stinge ultimele {{count}} flăcări.",
+"snuff_one":"Îți va stinge ultima flacără.",
+"snuff_other":"Îți va stinge ultimele {{count}} de flăcări.",
+"snuffAll":"Îți va stinge tot felinarul.",
+"give_few":"Îți va strecura printre cărți: {{count}} × {{name}}.",
+"give_one":"Îți va strecura printre cărți: {{name}}.",
+"give_other":"Îți va strecura printre cărți: {{count}} × {{name}}.",
+"steal":"Îți va fura monede, cel mult {{n}}.",
+"frail":"Te va șubrezi: cărțile tale apără cu un sfert mai puțin.",
+"chain_few":"Tura viitoare tragi cu {{count}} cărți mai puțin.",
+"chain_one":"Tura viitoare tragi cu {{count}} carte mai puțin.",
+"chain_other":"Tura viitoare tragi cu {{count}} de cărți mai puțin.",
+"cleanse":"Își va scutura rănile.",
+"flee":"Va fugi.",
+"die":"Se va destrăma.",
+"sleep":"Doarme până e lovit.",
+"guardBy":"Se va apăra: {{n}}.",
+"mightBy":"Va aduna putere: {{n}}.",
+"dimBy":"Te va face să pâlpâi: {{n}}.",
+"thornsBy":"Îi vor crește spini: {{n}}.",
+"chargeBy":"Trage adânc aer în piept: apoi lovește cu {{n}}."
+},
+"do":{
+"hit":"Lovește cu {{n}}.",
+"hitTimes":"Lovește cu {{n}}, de {{times}} ori.",
+"hitAll":"Lovește toți dușmanii cu {{n}}.",
+"hitAllTimes":"Lovește toți dușmanii cu {{n}}, de {{times}} ori.",
+"again":"Dacă felinarul s-a învăpăiat tura asta, lovește cu {{n}} în plus.",
+"hitwounds":"Lovește cu {{n}} și cu încă {{a}} pentru fiecare punct de rană.",
+"hitlights":"Lovește cu {{n}} și cu încă {{a}} pentru fiecare flacără {{color}}.",
+"guard":"Apărare {{n}}.",
+"guardlights":"Apărare {{n}} și încă {{a}} pentru fiecare flacără {{color}}.",
+"snuff":"Stinge ultima flacără.",
+"white":"Ultima flacără deja aprinsă se face albă și ia culoarea de lângă ea.",
+"cleanse":"Flăcările de umbră devin albastre.",
+"now":"Felinarul se învăpăiază acum.",
+"draw_few":"Trage {{count}} cărți.",
+"draw_one":"Trage {{count}} carte.",
+"draw_other":"Trage {{count}} de cărți.",
+"oil":"Ulei +{{n}}.",
+"might":"Putere +{{n}}.",
+"heal":"Viață +{{n}}.",
+"wound":"Rană {{n}}.",
+"woundAll":"Rană {{n}} tuturor dușmanilor.",
+"dim":"Pâlpâire {{count}}.",
+"dimAll":"Pâlpâire {{count}} tuturor dușmanilor.",
+"add":"Aprinde încă o flacără {{color}}.",
+"copy":"Aprinde încă o flacără la fel ca ultima.",
+"fill":"Umple felinarul cu flăcări aurii.",
+"mightAlways":"Toată lupta, putere +{{n}}.",
+"sunAlways":"Toată lupta, fiecare văpaie lovește și toți dușmanii cu {{n}}.",
+"haloAlways":"Toată lupta, fiecare văpaie dă și apărare {{n}}.",
+"eyeAlways_few":"Toată lupta, tragi cu {{count}} cărți mai mult în fiecare tură.",
+"eyeAlways_one":"Toată lupta, tragi cu {{count}} carte mai mult în fiecare tură.",
+"eyeAlways_other":"Toată lupta, tragi cu {{count}} de cărți mai mult în fiecare tură.",
+"hitAny":"Lovește un dușman la întâmplare cu {{n}}.",
+"hitAnyTimes":"Lovește un dușman la întâmplare cu {{n}}, de {{times}} ori.",
+"hitLow":"Lovește cel mai slab dușman cu {{n}}.",
+"hitLowTimes":"Lovește cel mai slab dușman cu {{n}}, de {{times}} ori.",
+"lose":"Viață −{{n}}.",
+"mightLess":"Putere −{{n}}.",
+"thorns":"Spini +{{n}}.",
+"surge":"Putere +{{n}} tura asta.",
+"firm":"Cărțile tale de apărare apără cu {{n}} mai mult în lupta asta.",
+"woundLow":"Rană {{n}} celui mai slab dușman.",
+"woundAny":"Rană {{n}} unui dușman la întâmplare.",
+"dimLow":"Pâlpâire {{n}} celui mai slab dușman.",
+"dimAny":"Pâlpâire {{n}} unui dușman la întâmplare.",
+"smoulder":"Mocnire {{n}}.",
+"smoulderAll":"Mocnire {{n}} tuturor dușmanilor.",
+"smoulderAny":"Mocnire {{n}} unui dușman la întâmplare.",
+"smoulderLow":"Mocnire {{n}} celui mai slab dușman.",
+"sap":"Ia-i din putere: {{n}}.",
+"sapAll":"Ia din puterea tuturor dușmanilor: {{n}}.",
+"strip":"Sparge-i apărarea.",
+"stripAll":"Sparge apărarea tuturor dușmanilor.",
+"addMany":"Aprinde încă {{n}} flăcări de culoare {{color}}.",
+"fillWith":"Umple felinarul: câte o flacără {{color}} în fiecare loc.",
+"snuffMany":"Stinge ultimele {{n}} flăcări.",
+"snuffAll":"Stinge toate flăcările.",
+"tint":"Fiecare flacără {{from}} devine {{color}}.",
+"tintAll":"Fiecare flacără devine {{color}}.",
+"stay":"Următoarea văpaie lasă aprinsă ultima flacără.",
+"makeHand":"Pune {{n}} × {{card}} în mână.",
+"makeDraw":"Amestecă {{n}} × {{card}} în teancul de tras.",
+"makeSpent":"Pune {{n}} × {{card}} între cărțile folosite.",
+"burn_few":"Arde {{count}} cărți din mână.",
+"burn_one":"Arde {{count}} carte din mână.",
+"burn_other":"Arde {{count}} de cărți din mână.",
+"burnAll":"Arde toată mâna.",
+"burnAny":"Arde o carte din mână, la întâmplare.",
+"burnColor":"Arde fiecare carte {{color}} din mână.",
+"throw_few":"Aruncă {{count}} cărți din mână.",
+"throw_one":"Aruncă {{count}} carte din mână.",
+"throw_other":"Aruncă {{count}} de cărți din mână.",
+"throwAll":"Aruncă toată mâna.",
+"throwAny":"Aruncă o carte din mână, la întâmplare.",
+"throwColor":"Aruncă fiecare carte {{color}} din mână.",
+"pickHand":"Ia {{n}} {{pile}} în mână.",
+"pickTop":"Pune {{n}} {{pile}} deasupra teancului de tras.",
+"pickCopy":"Copiază {{n}} {{pile}} în mână.",
+"shape":"Șlefuiește o carte din mână pentru lupta asta.",
+"shapeAll":"Șlefuiește toată mâna pentru lupta asta.",
+"free_few":"Următoarele tale {{count}} cărți din tura asta nu costă nimic.",
+"free_one":"Următoarea ta carte din tura asta nu costă nimic.",
+"free_other":"Următoarele tale {{count}} de cărți din tura asta nu costă nimic.",
+"freeColor_few":"Următoarele tale {{count}} cărți de culoare {{color}} din tura asta nu costă nimic.",
+"freeColor_one":"Următoarea ta carte {{color}} din tura asta nu costă nimic.",
+"freeColor_other":"Următoarele tale {{count}} de cărți de culoare {{color}} din tura asta nu costă nimic.",
+"twice_few":"Următoarele tale {{count}} cărți din tura asta fac totul de două ori.",
+"twice_one":"Următoarea ta carte din tura asta face totul de două ori.",
+"twice_other":"Următoarele tale {{count}} de cărți din tura asta fac totul de două ori.",
+"lampAlways":"Toată lupta, ulei +{{n}} în fiecare tură.",
+"roomAlways":"Toată lupta, locuri în plus în felinar: {{n}}.",
+"endturn":"Tura ta se termină.",
+"coins":"Monede +{{n}}.",
+"most":"Viața ta deplină crește cu {{n}}.",
+"moth_few":"Cheamă {{count}} molii.",
+"moth_one":"Cheamă {{count}} molie.",
+"moth_other":"Cheamă {{count}} de molii.",
+"glass":"Suflă sticlă: {{n}}.",
+"shatter":"Sparge-ți sticla: lovește cu tot atât.",
+"shatterTimes":"Sparge-ți sticla: lovește cu tot atât, de {{times}} ori.",
+"shatterAll":"Sparge-ți sticla: lovește toți dușmanii cu tot atât.",
+"shatterAllTimes":"Sparge-ți sticla: lovește toți dușmanii cu tot atât, de {{times}} ori.",
+"ring":"Adu fiecare clopot mai aproape cu {{n}}.",
+"bite":"Fiecare molie mușcă.",
+"biteTimes":"Fiecare molie mușcă de {{times}} ori.",
+"oilLess":"Ulei −{{n}}.",
+"firmLess":"Cărțile tale de apărare apără cu {{n}} mai puțin în lupta asta.",
+"drawSum":"Trage cărți: {{n}}.",
+"mothSum":"Molii chemate: {{n}}.",
+"coinsLess":"Monede −{{n}}.",
+"surgeThen":"Putere +{{n}} în acea tură.",
+"twiceThen_few":"Următoarele {{count}} cărți din acea tură fac totul de două ori.",
+"twiceThen_one":"Următoarea carte din acea tură face totul de două ori.",
+"twiceThen_other":"Următoarele {{count}} de cărți din acea tură fac totul de două ori.",
+"freeThen_few":"Următoarele {{count}} cărți din acea tură nu costă nimic.",
+"freeThen_one":"Următoarea carte din acea tură nu costă nimic.",
+"freeThen_other":"Următoarele {{count}} de cărți din acea tură nu costă nimic."
+},
+"card":{
+"lights_few":"Cartea asta aprinde {{count}} flăcări.",
+"lights_one":"Cartea asta aprinde {{count}} flacără.",
+"lights_other":"Cartea asta aprinde {{count}} de flăcări.",
+"once":"O dată pe luptă.",
+"slash":"Tăietură",
+"ward":"Pavăză",
+"notch":"Crestătură",
+"breath":"Răsuflare",
+"sweep":"Secerare",
+"flurry":"Ploaie de tăiș",
+"heavyblow":"Lovitură grea",
+"spark":"Scânteie",
+"longflame":"Flacără lungă",
+"afterglow":"Licăr târziu",
+"reddawn":"Zori roșii",
+"backdraft":"Suflu întors",
+"reopen":"Rană veche",
+"kindle":"Ațâțare",
+"emberrain":"Ploaie de jar",
+"fallingstar":"Stea căzătoare",
+"quickguard":"Pavăză iute",
+"irondoor":"Ușă de fier",
+"mist":"Ceață rece",
+"deepwell":"Fântână adâncă",
+"bluehour":"Ora albastră",
+"pinchout":"Stinge fitilul",
+"shadowfeast":"Bea bezna",
+"rime":"Promoroacă",
+"moonwater":"Apă de lună",
+"hightide":"Flux",
+"oildrop":"Ultimul strop",
+"bleach":"Albire",
+"mark":"Semn",
+"whiteflame":"Flacără albă",
+"echo":"Ecou",
+"wardrum":"Tobă de război",
+"clearsight":"Vedere limpede",
+"halo":"Halou",
+"sunfire":"Foc de soare",
+"highnoon":"Miezul zilei",
+"lowcut":"Tăiș jos",
+"sidestep":"Pas în lături",
+"rake":"Scormonit jarul",
+"firstblow":"Prima lovitură",
+"pry":"Cu ranga",
+"hookhaul":"Agață și trage",
+"stair":"Ține scara",
+"nightwatch":"De strajă",
+"crosslight":"Lumini în cruce",
+"trim":"Taie fitilul",
+"pilot":"Flacără de veghe",
+"fuse":"Fitil lent",
+"burngold":"Arde aurul",
+"countfires":"Numără focurile",
+"finecracks":"Crăpături fine",
+"pourout":"Toarnă tot",
+"patchwork":"Cârpeală",
+"lastword":"Ultimul cuvânt",
+"coldfront":"Front rece",
+"rebuff":"Ricoșeu",
+"stillwater":"Apă lină",
+"thickcoat":"Haină groasă",
+"redthread":"Fir roșu",
+"cooldown":"Răcorire",
+"bellows":"Foale",
+"quickmatch":"Chibrit iute",
+"relay":"Dă mai departe",
+"setorder":"Pune în rând",
+"opening":"Prima mutare",
+"redtide":"Totul e roșu",
+"turntide":"Întoarce mareea",
+"spreading":"Crăpătură vie",
+"greatfire":"Foc mare",
+"deepwinter":"Toi de iarnă",
+"unmoved":"Neclintit",
+"wholeheart":"Inimă întreagă",
+"wildfire":"Pârjol",
+"drinkfire":"Bea focul",
+"oldscars":"Cicatrici vechi",
+"openhand":"Palmă deschisă",
+"goldneedles":"Ace de aur",
+"eveningstar":"Luceafăr",
+"fleeting":"Arde dacă nu e jucată.",
+"keeps":"Rămâne în mână.",
+"first":"Mereu în prima ta mână.",
+"stuck":"Nu poate fi jucată.",
+"unlit":"Nu aprinde nicio flacără.",
+"x":"Consumă tot uleiul.",
+"burden":"Povară",
+"sparehand":"O mână în plus",
+"borrowedoil":"Ulei pe datorie",
+"roadsalt":"Sare de drum",
+"darkdeal":"Târg întunecat",
+"darkstairs":"În jos, în beznă",
+"whitewash":"Spoială albă",
+"swapgoods":"Troc",
+"sharedsoup":"Supă împărțită",
+"longrope":"Frânghie lungă",
+"secondlook":"Mai privește",
+"loosechange":"Mărunțiș",
+"snowball":"Bulgăre",
+"tavernbrawl":"Încăierare",
+"travellight":"Drum ușor",
+"restawhile":"Scurt popas",
+"passcup":"Tăiș proaspăt",
+"holdcards":"Ține tot",
+"ambush":"De după ușă",
+"walkingsong":"Cântec de drum",
+"wintercoat":"Haină de iarnă",
+"fullmoon":"Lună plină",
+"doitagain":"Încă o dată",
+"hush":"Sst",
+"smokesignals":"Semnale de fum",
+"biggerlamp":"Încă un raft",
+"oilspring":"Izvor de ulei",
+"thickwalls":"Cu cărămida",
+"throwall":"Aruncă tot",
+"oldfriends":"Din cenușă",
+"shakeoff":"Scutură-te",
+"wholepurse":"Până la fund",
+"laststand":"Spate în zid",
+"sleepinggiant":"Trezește uriașul",
+"northernlights":"Auroră boreală",
+"emptyhands":"Mâini goale",
+"hedgemaze":"Gard de spini",
+"peatfire":"Foc de turbă",
+"freshair":"Aer curat",
+"ashes":"Cenușă",
+"leadweight":"Greu de plumb",
+"deepsplinter":"Așchie adâncă",
+"wetwick":"Fitil ud",
+"coldwhisper":"Șoaptă rece",
+"shakinghands":"Mâini tremurate",
+"leakingcan":"Bidon spart",
+"unpaidbill":"Datorie veche",
+"baddream":"Vis urât",
+"deadweight":"Statuie spartă",
+"oldgrief":"Durere veche",
+"shadowstain":"Pată de umbră",
+"hunger":"Foame",
+"creepingrot":"Putregai lent",
+"soot":"Negreală",
+"cobweb":"Pânză de păianjen",
+"cinder":"Zgură fierbinte",
+"matchhead":"Chibrit aprins",
+"dewdrop":"Bob de rouă",
+"goldleaf":"Foiță de aur",
+"scald":"Opărire",
+"cloakfold":"Fald de mantie",
+"opensleeve":"Mânecă largă",
+"cuphand":"Mână căuș",
+"wingcut":"Tăiș de aripă",
+"ashsweep":"Mătură cenușa",
+"coalpoke":"Înțeapă jarul",
+"cinderpinch":"Vârf de jar",
+"doublewick":"Fitil dublu",
+"shakelamp":"Scutură lampa",
+"brightedge":"Tăiș sclipitor",
+"lowburn":"Foc mic",
+"lampswing":"Leagănă lampa",
+"downlining":"Căptușeală de puf",
+"dustveil":"Văl de praf",
+"wingwall":"Zid de aripi",
+"stillhands":"Mâini liniștite",
+"heavycloak":"Mantie grea",
+"shutters":"Obloane",
+"eyedust":"Praf în ochi",
+"sugarwater":"Apă cu zahăr",
+"lure":"Mică momeală",
+"porchlight":"Lumina pragului",
+"sortthrough":"Alege pe rând",
+"oilput":"Ulei pus deoparte",
+"dampcloth":"Cârpă umedă",
+"unlitblade":"Tăiș stins",
+"pinchwick":"Fitil ciupit",
+"gnawclean":"Roade tot",
+"fanembers":"Ațâță tăciunii",
+"wingedflame":"Flacără în zbor",
+"tallflame":"Flacără înaltă",
+"moltendrip":"Strop topit",
+"beforeburst":"Înainte să crape",
+"singedhand":"Mână pârlită",
+"stirash":"Răscolește scrum",
+"singedwing":"Aripă pârlită",
+"longburn":"Ardere lungă",
+"sparkrain":"Ploaie de scântei",
+"tippedoil":"Ulei vărsat",
+"nestwall":"Cuib în zid",
+"cocoon":"Cocon",
+"chokedust":"Praf înecăcios",
+"nightlight":"Ceasuri mici",
+"bareroom":"Odaie goală",
+"nightmilk":"Lapte de noapte",
+"steadyhand":"Mână sigură",
+"manywings":"Multe aripi",
+"warmash":"Cenușă caldă",
+"mothcharm":"Amuletă de molie",
+"goldpollen":"Polen de aur",
+"readbylight":"Citit la lampă",
+"sweetsmoke":"Fum dulce",
+"borrowoil":"Ulei împrumutat",
+"foundagain":"Regăsire",
+"comeback":"Se întorc",
+"twinpale":"Palide gemene",
+"evenhand":"Mână dreaptă",
+"darkcall":"Chemare în beznă",
+"hoodlamp":"Lampă acoperită",
+"wingstorm":"Furtună de aripi",
+"wholeblaze":"Un singur rug",
+"ashgarden":"Grădină de scrum",
+"burningwings":"Aripi în flăcări",
+"longnight":"Noapte lungă",
+"intofire":"Drept în foc",
+"mothmantle":"Mantie de molii",
+"longsleep":"Somn lung",
+"moonfilm":"Abur pe lună",
+"healdust":"Praf de leac",
+"mothqueen":"Regina moliilor",
+"widerlamp":"Lampă mai largă",
+"wingbeat":"Bătaie de aripi",
+"twinshadow":"Umbră geamănă",
+"steadyoil":"Ulei statornic",
+"wholebite":"Stingerea",
+"keptflame":"Flacără păstrată",
+"moonrise":"Răsărit de lună",
+"swing":"Lovitură de mai",
+"brace":"Proptire",
+"handbell":"Clopoțel",
+"tug":"Trage de șnur",
+"deepbell":"Clopot adânc",
+"crackedbell":"Clopot despicat",
+"sheepbells":"Tălăngi",
+"widearc":"Arc larg",
+"ironhead":"Cap de fier",
+"backswing":"Lovitură întoarsă",
+"clapper":"Limbă desprinsă",
+"slowstep":"Pas încet",
+"waitingblow":"Lovitură la pândă",
+"shoulderin":"Pune umărul",
+"muffledbell":"Clopot înfundat",
+"bronzewall":"Zid de bronz",
+"widestance":"Sub jug",
+"waxrag":"Ceară și cârpă",
+"leanin":"Lasă-te greu",
+"lowhum":"Zumzet adânc",
+"doorsill":"Pragul ușii",
+"tinbell":"Clopot de tablă",
+"windchime":"Clopoței de vânt",
+"handoverhand":"Mână după mână",
+"cuppedear":"Ureche ciulită",
+"chalkmark":"Semn de cretă",
+"thinbell":"Clopot subțire",
+"barerope":"Funie goală",
+"struckbronze":"Bronz lovit",
+"towerbell":"Clopot de turn",
+"twinbells":"Clopote gemene",
+"secondblow":"Cât se clatină",
+"nailhail":"Ploaie de cuie",
+"rustbell":"Clopot ruginit",
+"ropeburn":"Arsură de funie",
+"pound":"Bate întruna",
+"splinterbell":"Așchii în zbor",
+"heldhammer":"Și mai greu",
+"breakframe":"Sfarmă rama",
+"coldiron":"Fier călit",
+"eveningbell":"Clopot de seară",
+"countstrokes":"Numără bătăile",
+"underbell":"Ascuns în clopot",
+"bellskirt":"Buză cu țepi",
+"ringingears":"Țiuit în urechi",
+"towerwalls":"Ziduri groase",
+"wetrope":"Funie udă",
+"twohands":"Cu două mâini",
+"wearythem":"Istovește-i",
+"oldknees":"Genunchi bătrâni",
+"pullrope":"Atârnă de funie",
+"bellwatch":"Treaz la clopot",
+"samehour":"Bătut de două ori",
+"slowoil":"Clopot de ulei",
+"middaybell":"Clopot de amiază",
+"errand":"Șoarece de turn",
+"polishbronze":"Lustruiește bronz",
+"lightyoke":"Lasă jugul jos",
+"moonbell":"Clopotul lunii",
+"plumbweight":"Greutate moartă",
+"greatbell":"Marele clopot",
+"thirteenth":"Ultima bătaie",
+"secondpeal":"Dinți de clopot",
+"longpeal":"Dangăt lung",
+"fullswing":"Avânt deplin",
+"swayingyoke":"Jug legănat",
+"fallenbell":"Scapă clopotul",
+"bareyoke":"Grindă goală",
+"nightbell":"Clopot de noapte",
+"unhurried":"Fără grabă",
+"outsideknock":"Bate cineva afară",
+"lullaby":"Cântec de leagăn",
+"stoppedhour":"Oră oprită",
+"alltogether":"Toate deodată",
+"tirelesshand":"Mână neobosită",
+"goldtongue":"Limbă de aur",
+"castanew":"Turnat din nou",
+"goldenhour":"Ora de aur",
+"pipejab":"Vârf de țeavă",
+"apron":"Șorț de piele",
+"firstbreath":"Primul suflu",
+"glasstap":"Atinge sticla",
+"knockloose":"Desprinde",
+"splinters":"Așchii",
+"glowingend":"Capăt încins",
+"barehands":"Mâini fără mănuși",
+"swingpipe":"Rotește țeava",
+"cinderthrow":"Lopată de jar",
+"sparkspit":"Stropi de scântei",
+"openstance":"Gardă deschisă",
+"setdown":"Polonic greu",
+"scorchmark":"Urmă de arsură",
+"thinpane":"Geam subțire",
+"gatherglass":"Culege sticla",
+"doublewall":"Perete dublu",
+"startover":"Ia-o de la capăt",
+"steamcloud":"Nor de abur",
+"lowstool":"Scăunel",
+"slowcooling":"Răcire lentă",
+"foldedcloth":"Pânză împăturită",
+"deepbreath":"Suflu lung",
+"burntfinger":"Deget ars",
+"feedfurnace":"Hrănește cuptorul",
+"sweepup":"Mătură cioburile",
+"handfulsand":"Pumn de nisip",
+"sparkseed":"Sămânță de foc",
+"quicktap":"Ciocănit scurt",
+"leanonglass":"Sprijină-te",
+"secondgather":"A doua culegere",
+"feverblow":"Lovitură de febră",
+"openfurnace":"Cuptor deschis",
+"moltenpour":"Sticlă curgătoare",
+"fancoals":"Suflă în cărbuni",
+"fulltoburst":"Gata să plesnească",
+"jaggededge":"Muchie zimțată",
+"feverheat":"Arșiță",
+"whitehot":"Alb de încins",
+"brightshards":"Cioburi lucioase",
+"sharprim":"Buză tăioasă",
+"bigbubble":"Bulă mare",
+"annealed":"Cuptor domol",
+"safebehind":"La adăpost",
+"sealcrack":"Astupă crăpătura",
+"shelfrow":"Raft plin",
+"quench":"Călire",
+"bluntit":"Tocește gheara",
+"steadyhands":"Mâini ferme",
+"sitdown":"Așteaptă să treacă",
+"meltagain":"Topește din nou",
+"fetchback":"Adu înapoi",
+"wincing":"Tresărire",
+"savebreath":"Cruță-ți suflul",
+"eyeforit":"Ochi bun",
+"scrapbucket":"Găleată de cioburi",
+"goldrim":"Buză aurită",
+"heatcrack":"Crăpat de căldură",
+"leftglow":"Ultimul licăr",
+"clearcast":"Sticlă limpede",
+"greatcrash":"Mare zdrăngănit",
+"lastheat":"Restul căldurii",
+"livingfurnace":"Cuptor viu",
+"blowandbreak":"Suflă și sparge",
+"furnacemouth":"Gura cuptorului",
+"glassheart":"Inimă de sticlă",
+"overblown":"Suflat prea mult",
+"glasshouse":"Casă de sticlă",
+"stainedlight":"Lumină de vitraliu",
+"manylayers":"Strat peste strat",
+"sistershell":"Coajă geamănă",
+"glassscar":"Rană de sticlă",
+"neverout":"Nu se stinge",
+"finework":"Lucru fin",
+"allbreath":"Tot suflul tău",
+"widemouth":"Gură largă",
+"ringingshards":"Cioburi cântătoare",
+"prismlight":"Lumină frântă"
+},
+"vial":{
+"drink":"Folosește",
+"aim":"Atinge un dușman.",
+"fire":{
+"name":"Foc în sticlă"
+},
+"stone":{
+"name":"Praf de piatră"
+},
+"oil":{
+"name":"Ulei de lampă"
+},
+"sight":{
+"name":"Ochi ager"
+},
+"mend":{
+"name":"Piele nouă"
+},
+"white":{
+"name":"Spirt alb"
+},
+"auto":"Se folosește singură când ai cădea: te ridici cu {{n}}% din viață.",
+"pour":"Varsă",
+"full":"Nu mai ai loc pentru fiole.",
+"hail":{
+"name":"Grindină la borcan"
+},
+"fog":{
+"name":"Ceață deasă"
+},
+"briarsap":{
+"name":"Sevă de mărăcine"
+},
+"acid":{
+"name":"Acid de gravat"
+},
+"slowfire":{
+"name":"Foc lent"
+},
+"courage":{
+"name":"Curaj roșu"
+},
+"rustwater":{
+"name":"Apă de rugină"
+},
+"bluewater":{
+"name":"Apă albastră"
+},
+"redink":{
+"name":"Cerneală roșie"
+},
+"springwater":{
+"name":"Apă de izvor"
+},
+"matchjar":{
+"name":"Borcan cu chibrituri"
+},
+"quicklime":{
+"name":"Var nestins"
+},
+"runnerwax":{
+"name":"Ceară de alergător"
+},
+"mothdust":{
+"name":"Praf de molie"
+},
+"bronzewater":{
+"name":"Apă de bronz"
+},
+"meltedglass":{
+"name":"Sticlă topită"
+},
+"breather":{
+"name":"Răsuflare furată"
+},
+"doubledram":{
+"name":"Înghițitură dublă"
+},
+"irontonic":{
+"name":"Tonic de fier"
+},
+"silverpolish":{
+"name":"Lustru de argint"
+},
+"mirrorwater":{
+"name":"Apă de oglindă"
+},
+"ashtea":{
+"name":"Ceai de cenușă"
+},
+"liquidgold":{
+"name":"Aur lichid"
+},
+"midnightoil":{
+"name":"Ulei de miez de noapte"
+},
+"nectar":{
+"name":"Nectar de noapte"
+},
+"echowater":{
+"name":"Apă cu ecou"
+},
+"coolingsalt":{
+"name":"Sare care crapă"
+},
+"lastember":{
+"name":"Ultimul tăciune"
+},
+"everoil":{
+"name":"Ulei fără sfârșit"
+},
+"starwater":{
+"name":"Apă de stele"
+},
+"sleepdraught":{
+"name":"Licoare de somn"
+},
+"giantmilk":{
+"name":"Lapte de uriaș"
+},
+"stormjar":{
+"name":"Borcan cu furtună"
+},
+"redbargain":{
+"name":"Târg roșu"
+},
+"sunjar":{
+"name":"Borcan cu soare"
+},
+"sunset":{
+"name":"Asfințit în sticlă"
+},
+"none":"Un loc pentru o fiolă. Poate găsești vreuna pe drum."
+},
+"keeps":"Talismane",
+"keep":{
+"title":"Ia un talisman",
+"whetstone":{
+"name":"Piatră de tocilă"
+},
+"bluecloak":{
+"name":"Mantie albastră"
+},
+"longwick":{
+"name":"Fitil lung"
+},
+"smalllantern":{
+"name":"Felinar mic"
+},
+"greatlantern":{
+"name":"Felinar mare"
+},
+"ruby":{
+"name":"Sticlă roșie"
+},
+"sapphire":{
+"name":"Sticlă albastră"
+},
+"amber":{
+"name":"Sticlă aurie"
+},
+"bread":{
+"name":"Pâine neagră"
+},
+"needle":{
+"name":"Ac încins"
+},
+"bell":{
+"name":"Clopot crăpat"
+},
+"whitewax":{
+"name":"Ceară albă"
+},
+"oilcan":{
+"name":"Bidon de alamă",
+"text":"În fiecare luptă, prima oară când patru flăcări alăturate se învăpăiază, primești ulei +1 și tragi 1 carte."
+},
+"poker":{
+"name":"Vătrai de fier",
+"text":"După ce joci o carte roșie, dacă ard două flăcări alăturate, lovește un dușman la întâmplare cu 3."
+},
+"tongs":{
+"name":"Clește pentru jar",
+"text":"Când se învăpăiază patru sau mai multe flăcări alăturate, aprinde o flacără albă. Ia culoarea de lângă ea."
+},
+"frostkey":{
+"name":"Cheie de ger",
+"text":"Prima lovitură din fiecare tură oprită cu totul de apărarea ta lovește toți dușmanii cu 6."
+},
+"cellardoor":{
+"name":"Ușa pivniței",
+"text":"Când îți începe tura, îți rămâne apărare, cel mult 10."
+},
+"matchcase":{
+"name":"Cutie de chibrituri",
+"text":"Fiecare a patra văpaie dă ulei +1 și 1 carte."
+},
+"smokering":{
+"name":"Inel de fum",
+"text":"A doua văpaie dintr-o tură și fiecare de după ea lovește toți dușmanii cu 8."
+},
+"rustnail":{
+"name":"Cui ruginit",
+"text":"Fiecare luptă începe cu rană 4 pentru toți dușmanii."
+},
+"redawl":{
+"name":"Sulă roșie",
+"text":"Prima oară în fiecare tură când rănești un dușman, trage 1 carte."
+},
+"twocord":{
+"name":"Șnur în două culori",
+"text":"În fiecare tură, prima carte albastră jucată după una roșie dă putere +3 pentru acea tură."
+},
+"none":"Lasă-le",
+"sandbag":{
+"name":"Săculeț de nisip"
+},
+"candleend":{
+"name":"Capete de lumânare"
+},
+"matchtin":{
+"name":"Cutie cu chibrituri"
+},
+"eyedropper":{
+"name":"Pipetă"
+},
+"gatelatch":{
+"name":"Zăvor de poartă"
+},
+"burninglens":{
+"name":"Lentilă arzătoare"
+},
+"honeycomb":{
+"name":"Fagure"
+},
+"snailshell":{
+"name":"Cochilie de melc"
+},
+"bluefeather":{
+"name":"Pană albastră"
+},
+"saltpouch":{
+"name":"Pungă cu sare"
+},
+"brassbutton":{
+"name":"Nasture de alamă"
+},
+"copperkettle":{
+"name":"Ceainic de cupru"
+},
+"luckypenny":{
+"name":"Bănuț curat"
+},
+"sootbrush":{
+"name":"Perie de coșar"
+},
+"tinwhistle":{
+"name":"Fluier de tablă"
+},
+"oilskin":{
+"name":"Glugă ceruită"
+},
+"fishhook":{
+"name":"Cârlig de pescuit"
+},
+"walkingstick":{
+"name":"Toiag de drum"
+},
+"teatin":{
+"name":"Cutie de ceai"
+},
+"wickerbasket":{
+"name":"Coș de răchită"
+},
+"rustedkey":{
+"name":"Cheie ruginită"
+},
+"peddlertoken":{
+"name":"Jetonul negustorului"
+},
+"chamois":{
+"name":"Piele moale"
+},
+"bedwarmer":{
+"name":"Încălzitor de pat"
+},
+"damprag":{
+"name":"Cârpă jilavă"
+},
+"gildedcomb":{
+"name":"Pieptene aurit"
+},
+"coalscuttle":{
+"name":"Găleată de cărbuni"
+},
+"glassstopper":{
+"name":"Dop șlefuit"
+},
+"paperbird":{
+"name":"Pasăre de hârtie"
+},
+"nightlight":{
+"name":"Lampă de veghe"
+},
+"lowcandle":{
+"name":"Lumânare pe sfârșite"
+},
+"wornboots":{
+"name":"Cizme tocite"
+},
+"sewingpin":{
+"name":"Ace cu gămălie"
+},
+"shieldstrap":{
+"name":"Curea de scut"
+},
+"pepperpot":{
+"name":"Piperniță"
+},
+"hailstone":{
+"name":"Grindină veșnică"
+},
+"sandtimer":{
+"name":"Clepsidră"
+},
+"quiltlining":{
+"name":"Căptușeală matlasată"
+},
+"tuningfork":{
+"name":"Diapazon"
+},
+"paintedeggs":{
+"name":"Ouă pictate"
+},
+"bramblecrown":{
+"name":"Coroană de mărăcini"
+},
+"fogbottle":{
+"name":"Geam aburit"
+},
+"drumstick":{
+"name":"Băț de tobă"
+},
+"embernail":{
+"name":"Cui de jar"
+},
+"herbpouch":{
+"name":"Mănunchi de ierburi"
+},
+"toppledcrown":{
+"name":"Coroană răsturnată"
+},
+"snuffbox":{
+"name":"Tabacheră"
+},
+"polishingrag":{
+"name":"Roată de lustruit"
+},
+"pavingstone":{
+"name":"Piatră de pavaj"
+},
+"keyring":{
+"name":"Legătură de chei"
+},
+"rainhat":{
+"name":"Pălărie de ploaie"
+},
+"tornpage":{
+"name":"Pagină ruptă"
+},
+"waspjar":{
+"name":"Cuib de viespi"
+},
+"emberpot":{
+"name":"Oală cu jar"
+},
+"ragshears":{
+"name":"Foarfecă de cârpe"
+},
+"carriedcoal":{
+"name":"Cărbune purtat"
+},
+"glowingstub":{
+"name":"Muc aprins"
+},
+"echoshell":{
+"name":"Scoică cu ecou"
+},
+"grindwheel":{
+"name":"Tocilă"
+},
+"standingstone":{
+"name":"Piatră înălțată"
+},
+"chimney":{
+"name":"Horn înalt"
+},
+"prism":{
+"name":"Prismă"
+},
+"ashurn":{
+"name":"Urnă cu cenușă"
+},
+"unbrokenmug":{
+"name":"Cană neciobită"
+},
+"hiddencandle":{
+"name":"Lumânare ascunsă"
+},
+"runnermedal":{
+"name":"Medalie de alergător"
+},
+"openedtrap":{
+"name":"Capcană declanșată"
+},
+"redflint":{
+"name":"Cremene roșie"
+},
+"deepbowl":{
+"name":"Castron adânc"
+},
+"goldbalance":{
+"name":"Balanță de aur"
+},
+"sunstone":{
+"name":"Piatra soarelui"
+},
+"ramshorn":{
+"name":"Corn de berbec"
+},
+"coldiron":{
+"name":"Fier rece"
+},
+"brokenmirror":{
+"name":"Oglindă spartă"
+},
+"emptyframe":{
+"name":"Ramă goală"
+},
+"heavysatchel":{
+"name":"Traistă grea"
+},
+"fallencomet":{
+"name":"Cometă căzută"
+},
+"falsebottom":{
+"name":"Fund fals"
+},
+"clockhand":{
+"name":"Ac de ceas"
+},
+"fireflyjar":{
+"name":"Borcan cu licurici"
+},
+"bleachpowder":{
+"name":"Soare care albește"
+},
+"millwheel":{
+"name":"Roată de moară"
+},
+"strangemap":{
+"name":"Hartă ciudată"
+},
+"threestrand":{
+"name":"Fitil din trei fire"
+},
+"bankedstove":{
+"name":"Sobă învelită"
+},
+"weathercock":{
+"name":"Cocoș de vânt"
+},
+"scarmap":{
+"name":"Curea cu crestături"
+},
+"candleclock":{
+"name":"Lumânare-ceas"
+},
+"blackoil":{
+"name":"Ulei negru"
+},
+"crackedglobe":{
+"name":"Glob crăpat"
+},
+"hollowbook":{
+"name":"Carte scobită"
+},
+"stoneyoke":{
+"name":"Jug de piatră"
+},
+"widebrazier":{
+"name":"Mangal larg"
+},
+"keyholelamp":{
+"name":"Lampă cu broască"
+},
+"frozenhearth":{
+"name":"Vatră înghețată"
+},
+"sealedheart":{
+"name":"Inimă pecetluită"
+},
+"judgescales":{
+"name":"Ciocanul judecătorului"
+},
+"thirstysword":{
+"name":"Sabie însetată"
+},
+"raggedsack":{
+"name":"Sac zdrențuit"
+},
+"nailedcrate":{
+"name":"Ladă bătută în cuie"
+},
+"razor":{
+"name":"Brici de bărbier"
+},
+"twinmold":{
+"name":"Tipar geamăn"
+},
+"dyevat":{
+"name":"Cadă de vopsit"
+},
+"bannedseal":{
+"name":"Pecetea proscrisului"
+},
+"bareflame":{
+"name":"Flacără goală"
+},
+"siegewall":{
+"name":"Scut-turn"
+},
+"whitelightning":{
+"name":"Fulger înghețat"
+},
+"weepingcandle":{
+"name":"Lumânare care plânge"
+},
+"gravedust":{
+"name":"Țărână de mormânt"
+},
+"twofacedmask":{
+"name":"Mască cu două fețe"
+},
+"bottlebelt":{
+"name":"Brâu cu fiole"
+},
+"drinkinghorn":{
+"name":"Corn de băut"
+},
+"tallystick":{
+"name":"Răboj"
+},
+"letterstack":{
+"name":"Teanc de scrisori"
+},
+"broom":{
+"name":"Mătură de mesteacăn"
+},
+"loupe":{
+"name":"Lupă de bijutier"
+},
+"keymold":{
+"name":"Tipar de cheie"
+},
+"coinpress":{
+"name":"Presă de monede"
+},
+"windupsoldier":{
+"name":"Soldat cu cheiță"
+},
+"foldingumbrella":{
+"name":"Umbrelă pliantă"
+},
+"rocketbox":{
+"name":"Cutie cu artificii"
+},
+"oilcask":{
+"name":"Butoi cu ulei"
+},
+"parcel":{
+"name":"Colet întârziat"
+},
+"featherbed":{
+"name":"Pat de puf"
+},
+"tweezers":{
+"name":"Pensetă de argint"
+},
+"shadowcup":{
+"name":"Cupă de umbră"
+},
+"blackegg":{
+"name":"Ou negru"
+},
+"whisperjar":{
+"name":"Borcan cu șoapte"
+},
+"lastcoin":{
+"name":"Ultimul ban al regelui"
+},
+"waxdouble":{
+"name":"Dublură de ceară"
+},
+"gianttooth":{
+"name":"Dinte de uriaș"
+},
+"thornnest":{
+"name":"Cuib de spini"
+},
+"mirrorshard":{
+"name":"Ciob de oglindă"
+},
+"dreamingstone":{
+"name":"Piatră care visează"
+},
+"stoppedwatch":{
+"name":"Ceas oprit"
+},
+"redeye":{
+"name":"Ochi roșu"
+},
+"tameshadow":{
+"name":"Umbră îmblânzită"
+},
+"unsentletter":{
+"name":"Scrisoare netrimisă"
+},
+"thiefglove":{
+"name":"Mănușă de hoț"
+},
+"frozentear":{
+"name":"Lacrimă înghețată"
+},
+"drownedlantern":{
+"name":"Felinar înecat"
+},
+"gauzeshade":{
+"name":"Abajur de tifon"
+},
+"dustjar":{
+"name":"Borcan cu praf"
+},
+"feltring":{
+"name":"Inel de pâslă"
+},
+"papermoth":{
+"name":"Molie de hârtie"
+},
+"brasscomb":{
+"name":"Pieptene de alamă"
+},
+"lampglass":{
+"name":"Sticlă de lampă crăpată"
+},
+"silverpin":{
+"name":"Ac de argint"
+},
+"coalscoop":{
+"name":"Lopățică de cărbuni"
+},
+"widecage":{
+"name":"Colivie largă"
+},
+"oldcloak":{
+"name":"Mantie roasă de molii"
+},
+"yokebell":{
+"name":"Jug de stejar"
+},
+"ropeglove":{
+"name":"Mănușă tocită"
+},
+"beeswax":{
+"name":"Bucată de ceară"
+},
+"ropeend":{
+"name":"Capăt de funie"
+},
+"bruisebell":{
+"name":"Talangă turtită"
+},
+"leadclapper":{
+"name":"Limbă de plumb"
+},
+"smallgong":{
+"name":"Gong mic"
+},
+"deafcap":{
+"name":"Căciulă de pâslă"
+},
+"patientpurse":{
+"name":"Bidonaș răbdător"
+},
+"stormtongue":{
+"name":"Limba furtunii"
+},
+"oldpipe":{
+"name":"Țeavă veche de suflat"
+},
+"scorchedglove":{
+"name":"Mănușă pârlită"
+},
+"glassbeads":{
+"name":"Șirag de mărgele"
+},
+"bluemarble":{
+"name":"Bilă albastră"
+},
+"waterpail":{
+"name":"Găleată cu apă"
+},
+"windowlatch":{
+"name":"Zăvor de fereastră"
+},
+"cinderpan":{
+"name":"Tavă de cenușă"
+},
+"thickpane":{
+"name":"Geam gros"
+},
+"goldhammer":{
+"name":"Ciocan de aur"
+},
+"furnacekey":{
+"name":"Cheia cuptorului"
+}
+},
+"place":{
+"fight":"Luptă",
+"elite":"Dușman puternic",
+"event":"Ceva ciudat",
+"shop":"Prăvălie",
+"chest":"Comoară",
+"rest":"Loc de odihnă",
+"boss":"Noaptea"
+},
+"map":{
+"first":"Alege încotro mergi.",
+"next":"Încotro acum?",
+"only":"Mai sus."
+},
+"cards":{
+"title":"Ia o carte",
+"line":"Alege una dintre ele.",
+"bring":"Ia o carte cu tine",
+"trade":"În locul cărții: {{card}}",
+"take":"Ia-o",
+"none":"Nu lua niciuna",
+"have_few":"Ai {{count}} cărți cu flacără {{color}}.",
+"have_one":"Ai {{count}} carte cu flacără {{color}}.",
+"have_other":"Ai {{count}} de cărți cu flacără {{color}}."
+},
+"choose":{
+"not":"Această carte nu poate fi aleasă.",
+"polish":"Șlefuiește",
+"polishLine":"O carte șlefuită e mai puternică pentru totdeauna.",
+"cut":"Scoate",
+"cutLine":"Cu mai puține cărți, cele bune revin mai repede.",
+"copy":"Copiază",
+"copyLine":"Primești încă o carte la fel.",
+"change":"Schimbă",
+"changeLine":"Devine altă carte, la întâmplare.",
+"left_few":"Încă {{count}}.",
+"left_one":"Încă {{count}}.",
+"left_other":"Încă {{count}}."
+},
+"rest":{
+"title":"Un colț liniștit",
+"heal":"Odihnește-te",
+"healText":"Viață +{{n}}. Ai {{hp}} din {{most}}.",
+"polish":"Șlefuiește o carte",
+"polishText":"O carte devine mai puternică definitiv.",
+"bank":"Învelește jarul"
+},
+"shop":{
+"title":"Vânzătorul de lumânări",
+"line":"Atinge o carte ca s-o citești.",
+"buy":"Cumpără cu {{n}}",
+"cut":"Scoate o carte",
+"cutText":"Scoate o carte din pachetul tău.",
+"leave":"Mergi mai departe"
+},
+"event":{
+"well":{
+"0":"Coboară",
+"1":"Bea",
+"2":"Treci pe lângă",
+"name":"Fântâna",
+"line":"Ceva licărește departe, în adânc."
+},
+"statue":{
+"0":"Pune-i o carte în palme",
+"1":"Ia monedele de la picioarele ei",
+"name":"Statuia oarbă",
+"line":"Are palmele deschise."
+},
+"forge":{
+"0":"Lucrează cu grijă",
+"1":"Ațâță focul",
+"name":"Fierăria rece",
+"line":"Un cărbune încă mocnește."
+},
+"peddler":{
+"0":"Dă un an din viață",
+"1":"Cară-i o vreme bocceaua",
+"name":"Negustorul ambulant",
+"line":"Din boccea atârnă măști."
+},
+"travellers":{
+"0":"Mănâncă împreună cu ei",
+"1":"Cere un leac",
+"name":"Drumeți lângă foc",
+"line":"Îți fac loc lângă ei."
+},
+"mirror":{
+"0":"Ridică o carte",
+"1":"Privește-te în ochi",
+"name":"Oglinda spartă",
+"line":"Felinarul tău te privește."
+},
+"altar":{
+"0":"Bagă brațul până la umăr",
+"1":"Aruncă-ți monedele",
+"2":"Las-o să ardă",
+"name":"Altarul scufundat",
+"line":"O lumină arde sub apa neagră."
+},
+"stillpool":{
+"0":"Pescuiește cu o firimitură de lumină",
+"1":"Intră în apă cu toiagul",
+"2":"Ocolește",
+"name":"Iazul nemișcat",
+"line":"Ceva lung se răsucește dedesubt."
+},
+"ferryman":{
+"0":"Plătește un loc uscat",
+"1":"Ia o vâslă",
+"2":"Probează o pereche",
+"name":"Luntrașul",
+"line":"Luntrea lui e plină de pantofi vechi."
+},
+"candlemaker":{
+"0":"Pozează pentru un chip de ceară",
+"1":"Dă-i o carte de răsucit",
+"2":"Amestecă-i în oală",
+"name":"Lumânărăreasa",
+"line":"Îi trebuie un fitil. Oricare."
+},
+"sleepinggiant":{
+"0":"Scoate dintele care se clatină",
+"1":"Caută-l prin buzunare",
+"2":"Mergi mai departe pe vârfuri",
+"name":"Uriașul adormit",
+"line":"I-ai luat genunchiul drept treaptă."
+},
+"wetlibrary":{
+"0":"Usucă o pagină bună",
+"1":"Înaintează prin apă spre rafturile din fund",
+"2":"Arde-le pe cele mai uscate, să te încălzești",
+"name":"Biblioteca înecată",
+"line":"Cărțile s-au umflat de apă."
+},
+"lostchild":{
+"0":"Du-l acasă",
+"1":"Dă-i puțin din focul tău",
+"2":"Clatină din cap",
+"name":"Copilul de pe scară",
+"line":"Nu spune nimic și întinde o mână."
+},
+"smalldoor":{
+"0":"Așază-te și mănâncă",
+"1":"Primește ce ți se dă",
+"name":"Ușa cea mică",
+"line":"În spatele ei, o masă pusă pentru doi."
+},
+"wetchest":{
+"0":"Sparge-l",
+"1":"Lucrează la el pe îndelete",
+"2":"Lasă-l în pace",
+"name":"Cufărul umflat",
+"line":"Lemnul s-a închis singur."
+},
+"leechbarrel":{
+"0":"Lasă-le să bea puțin",
+"1":"Răstoarnă-l",
+"2":"Rostogolește-l pe scări în jos",
+"name":"Butoiul",
+"line":"Zumzăie și e cald la atingere."
+},
+"driftbottle":{
+"0":"Citește-o",
+"1":"Păstrează sticla",
+"2":"Scrie un răspuns",
+"name":"Sticla plutitoare",
+"line":"Are înăuntru o scrisoare și niciun nume."
+},
+"sunkenbell":{
+"0":"Scufundă-te după felinarul dinăuntru",
+"1":"Bate-l o dată",
+"2":"Ascultă de pe mal",
+"name":"Clopotul scufundat",
+"line":"Peștii intră și ies din el."
+},
+"mossbed":{
+"0":"Dormi până te trezești",
+"1":"Odihnește-ți ochii",
+"2":"Uită-te dedesubt",
+"name":"Patul de mușchi",
+"line":"Cineva a dormit aici multă vreme."
+},
+"swingingcage":{
+"0":"Răsucește cheia",
+"1":"Ia doar cheia",
+"2":"Dă-i apa ta printre gratii",
+"name":"Colivia care se leagănă",
+"line":"Cheia e în broască. Ceva stă cu spatele la tine."
+},
+"chainclerk":{
+"0":"Semnează unde îți arată",
+"1":"Plătește taxa",
+"2":"Rupe pagina",
+"name":"Grefierul lanțurilor",
+"line":"Îți scrie numele înainte să-l spui."
+},
+"furnacemouth":{
+"0":"Aruncă o carte înăuntru",
+"1":"Bagă mâna în jar",
+"2":"Dă-i un talisman",
+"name":"Gura cuptorului",
+"line":"Se deschide când te apropii."
+},
+"crowcourt":{
+"0":"Așază-te pe scaun",
+"1":"Recunoaște-ți vina",
+"2":"Vorbește pentru altcineva",
+"name":"Tribunalul ciorilor",
+"line":"Douăsprezece ciori și un scaun gol."
+},
+"mutebell":{
+"0":"Împrumută-i vocea ta",
+"1":"Lovește-l cu pumnul",
+"2":"Agață-ți povara de el",
+"3":"Lasă-l în tăcere",
+"name":"Clopotul fără limbă",
+"line":"Ar vrea să fie auzit."
+},
+"chainbridge":{
+"0":"Fugi",
+"1":"Târăște-te",
+"2":"Taie-l în urma ta",
+"name":"Podul de lanțuri",
+"line":"Are mai multe goluri decât lanțuri."
+},
+"coinhammer":{
+"0":"Pune mâna lângă el",
+"1":"Pune o carte sub el",
+"2":"Unge-i încheieturile",
+"name":"Ciocanul de monede",
+"line":"Încă ștanțează orice i se pune dedesubt."
+},
+"deadletters":{
+"0":"Ia-o pe aceea",
+"1":"Citește-o pe a unui străin",
+"2":"Încălzește-ți mâinile deasupra lor",
+"name":"Cutia cu scrisori moarte",
+"line":"Una e scrisă de mâna ta."
+},
+"stocks":{
+"0":"Dă-i drumul",
+"1":"Întreabă-l unde a ascuns-o",
+"2":"Ia-i cizmele",
+"name":"Hoțul din butuci",
+"line":"Zâmbește cu toți cei patru dinți ai lui."
+},
+"loosestone":{
+"0":"Trage-o afară",
+"1":"Ia ce poți ajunge",
+"name":"Piatra slăbită",
+"line":"În spatele ei, ceva deja mestecă."
+},
+"sootchoir":{
+"0":"Cântă cu ei",
+"1":"Așază-te și ascultă",
+"2":"Suflă-le în lumânări",
+"name":"Corul de funingine",
+"line":"Cântă fără să deschidă gura."
+},
+"scales":{
+"0":"Pune acolo un talisman",
+"1":"Pune acolo un an",
+"2":"Cumpănește-o cu mâna",
+"name":"Balanța răbdătoare",
+"line":"Un taler e gol."
+},
+"humjar":{
+"0":"Ia-l cu tine",
+"1":"Sparge-l",
+"2":"Pune capacul la loc",
+"name":"Borcanul cu șoapte",
+"line":"Știe ce vrei să auzi."
+},
+"oilstore":{
+"0":"Umple fiecare sticlă",
+"1":"Unge-ți toiagul cu el",
+"2":"Șterge pe jos și vinde cârpele",
+"name":"Magazia de ulei",
+"line":"Toate rafturile picură."
+},
+"starcrumb":{
+"0":"Mănâncă-o",
+"1":"Învelește-o și ia-o cu tine",
+"2":"Dormi lângă ea",
+"name":"O firimitură de stea",
+"line":"A ars o gaură prin patru etaje."
+},
+"moonbowl":{
+"0":"Bea luna",
+"1":"Amestec-o",
+"2":"Spală-ți toiagul în ea",
+"name":"Luna într-un castron",
+"line":"Deasupra nu e nicio fereastră."
+},
+"stoppedclock":{
+"0":"Ia-l de pe perete",
+"1":"Întoarce-l",
+"2":"Așteaptă să treacă ora",
+"name":"Ceasul oprit",
+"line":"Amândouă limbile arată spre tine."
+},
+"glassgarden":{
+"0":"Culege floarea care plânge",
+"1":"Mergi încet printre ele",
+"2":"Rotește-ți toiagul",
+"name":"Grădina de sticlă",
+"line":"Nimic de aici nu s-a îndoit vreodată."
+},
+"smallking":{
+"0":"Desfă-i mâna",
+"1":"Schimbă daruri cu el",
+"2":"Înclină-te și lasă o carte",
+"name":"Regele cel mic",
+"line":"Coroana îi e prea mare. Mâna îi e încă strânsă."
+},
+"thorncradle":{
+"0":"Scoate cuibul",
+"1":"Leagănă-l o vreme",
+"2":"Scutură până cad monedele",
+"name":"Leagănul de spini",
+"line":"Se leagănă când nu se uită nimeni."
+},
+"warmegg":{
+"0":"Ia unul mai mic",
+"1":"Reazemă-te de el",
+"2":"Ciocănește",
+"name":"Oul cald",
+"line":"E înalt cât tine și visează."
+},
+"walleye":{
+"0":"Privește-l înapoi",
+"1":"Întreabă-l ce vede",
+"2":"Acoperă-l cu fularul tău",
+"name":"Ochiul din zid",
+"line":"N-a clipit de când ai intrat."
+},
+"whatitsees":{
+"0":"Cel grăbit",
+"1":"Cel care a privit înapoi",
+"2":"Cel care a dat drumul",
+"name":"Ce vede",
+"line":"De trei ori tu, pe trei scări."
+},
+"followshadow":{
+"0":"Hrănește-o",
+"1":"Întoarce-te și înfrunt-o",
+"2":"Grăbește pasul",
+"name":"Umbra care te urmează",
+"line":"Nu e a ta. A ta e aici."
+},
+"lastlamplighter":{
+"0":"Ține-i mâna să nu tremure",
+"1":"Ia chibritul",
+"2":"Stai de veghe în locul lui",
+"name":"Ultimul lampagiu",
+"line":"Un chibrit rămas și mâini care tremură."
+},
+"statueyard":{
+"0":"Ia una cu tine",
+"1":"Șterge una de praf",
+"2":"Rămâi în picioare printre ele",
+"name":"Curtea statuilor",
+"line":"Cea mai nouă pare mirată."
+},
+"blindwindow":{
+"0":"Desprinde o bucată",
+"1":"Așteaptă să plece întâi celălalt",
+"2":"Trage perdeaua",
+"name":"Fereastra fără afară",
+"line":"Ceva din ea te imită cu întârziere."
+},
+"washstone":{
+"0":"Spală tot",
+"1":"Spală o carte până se subțiază",
+"name":"Piatra de spălat",
+"line":"Aici apa curge în sus."
+},
+"collector":{
+"0":"Plătește cât spune",
+"1":"Ceartă-te pentru fiecare rând",
+"2":"Oferă sânge în schimb",
+"name":"Perceptorul",
+"line":"Are numele tău și o pungă mică."
+},
+"bonesetter":{
+"0":"Lasă-l să lucreze bine",
+"1":"Lasă ucenicul să exerseze",
+"2":"Ține-le lampa",
+"name":"Vraciul de oase",
+"line":"Masa e curată. Podeaua, nu."
+},
+"oldsong":{
+"0":"Învață-l din nou",
+"1":"Fredonează și tu",
+"2":"Cântă-l în felul tău",
+"name":"Cel care știe cântecul",
+"line":"Ai uitat strofa a doua."
+},
+"twodoors":{
+"0":"Cea caldă",
+"1":"Cea rece",
+"2":"Niciuna",
+"name":"Două uși",
+"line":"Una e caldă. Una e rece."
+},
+"needleseller":{
+"0":"Un plic cu ace",
+"1":"Ceva pentru durere",
+"2":"Pune-i ața în ace",
+"3":"Mergi mai departe",
+"name":"Vânzătoarea de ace",
+"line":"Toate acele ei arată în aceeași parte."
+},
+"sleepersdream":{
+"0":"Pășește înăuntru",
+"1":"Pășește peste el",
+"2":"Trezește-l cu blândețe",
+"name":"Visul celui adormit",
+"line":"S-a revărsat pe podea."
+},
+"dreamshallow":{
+"0":"Mergi mai adânc",
+"1":"Trezește-te",
+"name":"Până la glezne",
+"line":"Monedele de aici sunt făcute din seară."
+},
+"dreamdeep":{
+"0":"Ține-ți răsuflarea",
+"1":"Trezește-te",
+"name":"Peste cap",
+"line":"Cineva ți-a tot păstrat asta."
+},
+"breathingstair":{
+"0":"Urcă odată cu răsuflarea",
+"1":"Fugi între răsuflări",
+"2":"Strecoară o carte sub treapta slăbită",
+"name":"Scara care respiră",
+"line":"Se ridică și coboară sub tine."
+}
+},
+"twist":{
+"title":"Cum vrei să urci?",
+"line":"Alege una. Ține tot urcușul.",
+"gift":{
+"name":"Un dar"
+},
+"small":{
+"name":"Felinar mic"
+},
+"great":{
+"name":"Felinar mare"
+},
+"shaded":{
+"name":"Funingine"
+},
+"thin":{
+"name":"Viață firavă"
+},
+"bright":{
+"name":"Noapte luminoasă"
+},
+"mixed":{
+"name":"Cărți străine"
+},
+"cold":{
+"name":"Vetre reci"
+},
+"strangers":{
+"name":"Străini"
+},
+"wide":{
+"name":"Mai multe din care alegi"
+},
+"bargain":{
+"name":"Târgul"
+},
+"hurried":{
+"name":"În grabă"
+},
+"brittle":{
+"name":"Noapte fragilă"
+},
+"salve":{
+"name":"Alifie lentă"
+},
+"sharp":{
+"name":"Tăiș ascuțit"
+},
+"purse":{
+"name":"Pungă plină"
+},
+"twotops":{
+"name":"Doi în vârf"
+},
+"hotblood":{
+"name":"Sânge fierbinte"
+},
+"cellar":{
+"name":"Pivnița cu fiole"
+},
+"market":{
+"name":"Zi de târg"
+},
+"pack":{
+"name":"Desagă grea"
+},
+"thrifty":{
+"name":"Flacără cumpătată"
+},
+"fullhands":{
+"name":"Mâini pline"
+},
+"shutdoors":{
+"name":"Uși închise"
+},
+"rednight":{
+"name":"Noapte roșie"
+},
+"bluenight":{
+"name":"Noapte albastră"
+},
+"narrow":{
+"name":"Alegere îngustă"
+},
+"fellows":{
+"name":"Tovarăși de drum"
+},
+"shortwick":{
+"name":"Fitil scurt"
+},
+"wings":{
+"name":"Aripi"
+},
+"strongcompany":{
+"name":"Companie puternică"
+},
+"threes":{
+"name":"Câte trei"
+},
+"hunt":{
+"name":"Vânătoare de talismane"
+},
+"treasures":{
+"name":"Numai comori"
+},
+"drafted":{
+"name":"Alese cu mâna ta"
+},
+"heap":{
+"name":"Grămada"
+},
+"eggshell":{
+"name":"Coajă de ou"
+},
+"endless":{
+"name":"Fără vârf"
+}
+},
+"night":{
+"less":"O noapte mai ușoară",
+"more":"O noapte mai grea",
+"pick":"Ce noapte",
+"name":"Noaptea {{n}}",
+"gentle":"Cel mai blând urcuș.",
+"all":"Vine cu tot ce aduc nopțile de dinainte.",
+"adds":{
+"hp":"Dușmanii au cu {{n}}% mai multă viață.",
+"elite":"Dușmanii puternici au încă {{n}}% viață în plus.",
+"boss":"Căpeteniile au încă {{n}}% viață în plus.",
+"hit":"Dușmanii lovesc cu {{n}} mai tare.",
+"weary":"Te vindeci cu un sfert mai puțin după fiecare căpetenie.",
+"shade":"De la etajul al șaselea al fiecărei părți, luptele încep cu o flacără de umbră.",
+"poor":"Găsești cu {{n}}% mai puține monede.",
+"hard1":"Dușmanii știu un truc mai rău.",
+"hard2":"Dușmanii puternici știu un truc mai rău.",
+"hard3":"Căpeteniile știu un truc mai rău.",
+"guard":"Dușmanii încep cu apărare {{n}}.",
+"deepens":"Întunericul se adâncește mai devreme, cu atâtea ture: {{n}}.",
+"wrath":"Când cade un dușman, ceilalți primesc putere +{{n}}.",
+"cold":"Odihna vindecă cu {{n}}% mai puțin din viață.",
+"gust":"O dată la {{n}} ture, vântul îți stinge ultima flacără.",
+"spill":"Roșul și albastrul felinarului ard cu {{n}}% mai slab.",
+"soot":"Când o flacără de umbră arde într-o văpaie, fiecare dușman se vindecă: {{n}}.",
+"damp":"În prima tură a unei lupte ai ulei −{{n}}.",
+"gloom":"Împotriva unei căpetenii, felinarul tău începe cu {{n}} flăcări de umbră."
+}
+},
+"foe":{
+"gnawer":"Rozătorul",
+"shellback":"Carapacea",
+"ragwing":"Aripă-Zdreanță",
+"mirejaw":"Gura Mlaștinii",
+"briar":"Mărăcinele",
+"veil":"Vălul",
+"antlered":"Încornoratul",
+"coil":"Colacul de Lanț",
+"sleeper":"Rozătorul",
+"youngshell":"Carapacea",
+"youngbox":"Ladă de fier",
+"youngstoker":"Fochist rece",
+"firemoth":"Molie de rugină",
+"youngstag":"Încornoratul",
+"youngjaw":"Gura Mlaștinii",
+"brood":"Puiul",
+"pup":"Rozătorul",
+"flit":"Aripă-Zdreanță",
+"nighteater":"Noaptea Mâncătoare",
+"nightbrood":"Noaptea Mamă",
+"nightveil":"Noaptea Văl",
+"leechling":"Lipitoare de lumină",
+"snuffer":"Stingătorul",
+"coldeel":"Țipar rece",
+"wickthief":"Hoțul de fitile",
+"siltcrab":"Crab de mâl",
+"turnkey":"Temnicerul",
+"cagebird":"Pasăre de colivie",
+"chainhound":"Câine în lanț",
+"rustmoth":"Molie de rugină",
+"strongbox":"Ladă de fier",
+"tallier":"Răbojarul",
+"hangsack":"Sac atârnat",
+"sackling":"Săculețul",
+"sootmonk":"Călugăr de funingine",
+"smokechild":"Copil de fum",
+"stoker":"Fochist rece",
+"giltrat":"Șobolan aurit",
+"warden":"Paznicul coliviilor",
+"inmate":"Cel din colivie",
+"lefthand":"Mâna stângă",
+"righthand":"Mâna dreaptă",
+"chainloom":"Război de lanțuri",
+"greatcage":"Marea Colivie",
+"houndmaster":"Stăpânul haitei",
+"kennelhound":"Copoi",
+"coldfurnace":"Cuptorul rece",
+"frostmote":"Fir de ger",
+"redstork":"Barză roșie",
+"windkite":"Zmeu de vânt",
+"longeye":"Ochi lung",
+"roofbeast":"Fiara acoperișului",
+"emptyknight":"Cavaler gol",
+"glassboar":"Mistreț de sticlă",
+"moonmoth":"Molia lunii",
+"bellhusk":"Coajă de clopot",
+"mourner":"Bocitoarea",
+"fallenstar":"Stea prăbușită",
+"elderowl":"Bufniță bătrână",
+"middleowl":"Bufniță somnoroasă",
+"youngowl":"Bufniță tânără",
+"starclock":"Ceas de stele",
+"blindmoon":"Luna oarbă",
+"duskkeeper":"Paznicul amurgului",
+"dawnkeeper":"Paznicul zorilor",
+"glassqueen":"Regina de sticlă",
+"darklamp":"Lampagiu întunecat",
+"firstdark":"Întâiul Întuneric",
+"nightling":"Pui de noapte",
+"ferryman":"Luntraș înecat"
+},
+"got":{
+"polish":"Carte șlefuită: {{name}}",
+"coins_few":"{{count}} monede",
+"coins_one":"{{count}} monedă",
+"coins_other":"{{count}} de monede",
+"vial":"Ai găsit o fiolă: {{name}}",
+"cut":"Carte ieșită din pachet: {{name}}.",
+"losekeep":"Talisman pierdut: {{name}}."
+},
+"over":{
+"first":"Prima lumină arde",
+"firstLine":"Dar turnul urcă mult mai sus.",
+"second":"Mai sus și mai luminos",
+"secondLine":"Acum tu îți alegi drumul în sus. Iar una dintre cărțile tale vine cu tine.",
+"third":"Știi drumul",
+"thirdLine":"Noaptea așteaptă chiar în vârf.",
+"higher":"Urcă mai sus",
+"title":"Primul ecran",
+"again":"Urcă din nou",
+"won":"Marea lampă arde",
+"wonLine":"Zorii coboară de-a lungul turnului.",
+"lost":"Felinarul se stinge",
+"lessonLost":"Drumul în sus e încă deschis. Mai încearcă o dată.",
+"fourthLost":"Turnul întreg te așteaptă.",
+"by":"{{foe}} te-a doborât: daune {{n}}, oprite {{held}}.",
+"floors":"Etaje urcate: {{n}}",
+"light":"Cea mai mare văpaie: {{n}}",
+"top":"Ai ajuns în vârf",
+"life":"Viață rămasă: {{n}}",
+"quick_few":"În {{count}} ture",
+"quick_one":"În {{count}} tură",
+"quick_other":"În {{count}} de ture",
+"newBest":"Cel mai bun urcuș al tău!",
+"toBest":"Puncte până la record: {{n}}",
+"sparks":"Tăciuni duși sus: {{n}}",
+"deeds":"Isprăvi noi",
+"end":{
+"wick":"Wick atârnă felinarul cel vechi în cârligul lui. În noaptea asta, pe fiecare stradă de jos arde o lumină.",
+"mora":"Moliile se ridică toate deodată și, pentru prima oară, zboară spre dimineață.",
+"tobin":"Tobin bate o dată clopotul cel mare. Departe, jos, clopotele îi răspund unul după altul.",
+"isolde":"Isolde suflă peste sticla nouă a lămpii, iar soarele trece prin ea în culori."
+}
+},
+"day":{
+"title":"Turnul zilei",
+"once":"O încercare pe zi",
+"of":"Început pe {{day}}",
+"climb":"Turnul de azi",
+"done":"Scorul tău de azi: {{score}}",
+"yesterday":"Primul loc ieri: {{name}}, {{score}}"
+},
+"week":{
+"none":"Niciun urcuș săptămâna asta. Al tău ar putea fi primul.",
+"title":"Săptămâna aceasta",
+"fresh":"Începe din nou luni",
+"together_few":"Împreună ați urcat {{count}} etaje săptămâna aceasta.",
+"together_one":"Împreună ați urcat {{count}} etaj săptămâna aceasta.",
+"together_other":"Împreună ați urcat {{count}} de etaje săptămâna aceasta."
+},
+"records":{
+"title":"Urcușurile tale",
+"best":"Record",
+"last":"Ultimele tale scoruri, printre ele și cele din turnul zilei.",
+"runs":"Urcușuri",
+"wins":"În vârf",
+"more":"Nume și recorduri",
+"nameless":"Nu-mi arăta numele în clasamente",
+"clear":"Șterge recordurile mele",
+"clearSure":"Apasă din nou ca să le ștergi pe toate, împreună cu urcușul în curs"
+},
+"menu":{
+"title":"Meniu",
+"music":"Muzică",
+"sure":"Întreabă înainte să termin tura cu cărți de jucat",
+"fast":"Totul merge mai repede",
+"leave":"Mergi la primul ecran",
+"give":"Renunță la acest urcuș",
+"giveLine":"Urcușul se încheie aici. Scorul de până acum rămâne.",
+"giveLesson":"Urcușul se încheie aici. Nu se pierde nimic.",
+"giveUp":"Renunță"
+},
+"help":{
+"title":"Cum funcționează",
+"embers":"Cel căruia o vâlvătaie roșie îi lasă {{n}} viață sau mai puțin se stinge.",
+"lantern":"Fiecare carte jucată aprinde o flacără de culoarea ei. Când toate locurile ard, felinarul se învăpăiază: roșul arde toți dușmanii, albastrul te apără, auriul trage cărți și dă ulei. Cu cât șirul unei culori e mai lung, cu atât e mai puternic, până la cinci."
+},
+"act":{
+"1":"Etajele înecate",
+"2":"Coliviile atârnate",
+"3":"Coroana deschisă",
+"4":"În inima Nopții",
+"floor":"{{name}} · etajul {{n}}",
+"n":"Partea {{n}}"
+},
+"hero":{
+"wick":{
+"name":"Wick",
+"line":"Lampagiul. Unește flăcări de aceeași culoare într-o singură văpaie mare."
+},
+"mora":{
+"name":"Mora",
+"line":"Păzitoarea moliilor. Ține aprinsă o lumină mică, iar moliile ei mușcă la lumina aceea."
+},
+"tobin":{
+"name":"Tobin",
+"line":"Clopotarul. Atârnă clopotele acum și le lasă să cadă pe toate în aceeași clipă."
+},
+"isolde":{
+"name":"Isolde",
+"line":"Suflătoarea în sticlă. Coaja ei de sticlă rămâne și îl taie pe cel ce o sparge. O poate sparge ea întâi."
+}
+},
+"say":{
+"plus":"{{n}} (+{{a}} pentru fiecare {{what}})",
+"per":"{{a}} pentru fiecare {{what}}",
+"if":"Dacă {{if}}: {{do}}",
+"ifAlso":"În plus, dacă {{if}}: {{do}}",
+"repeated":"De {{n}} ori: {{do}}",
+"else":"Dacă nu: {{do}}",
+"when":"Numai dacă {{if}}.",
+"on":"{{on}}: {{do}}",
+"every":"{{on}}, o dată la {{n}}: {{do}}",
+"onceTurn":"{{on}}, o dată pe tură: {{do}}",
+"always":"Toată lupta. {{do}}",
+"held":"Dacă e în mână când se termină tura: {{do}}",
+"next":"Tura viitoare: {{do}}",
+"toll_few":"Peste {{count}} ture sună clopotul: {{do}}",
+"toll_one":"Peste {{count}} tură sună clopotul: {{do}}",
+"toll_other":"Peste {{count}} de ture sună clopotul: {{do}}",
+"all":"tot",
+"onceFight":"{{on}}, o dată pe luptă: {{do}}",
+"uses_few":"{{on}}, doar de {{count}} ori: {{do}}",
+"uses_one":"{{on}}, doar o dată: {{do}}",
+"uses_other":"{{on}}, doar de {{count}} de ori: {{do}}",
+"onIf":"{{on}}, dacă {{if}}",
+"each":"Pentru fiecare {{what}}: {{do}}"
+},
+"count":{
+"r":"flacără roșie",
+"s":"flacără albastră",
+"a":"flacără aurie",
+"p":"flacără albă",
+"k":"flacără de umbră",
+"lit":"flacără aprinsă",
+"room":"loc liber în felinar",
+"hand":"carte din mână",
+"draw":"carte din teancul de tras",
+"spent":"carte folosită",
+"burnt":"carte arsă",
+"x":"strop de ulei cheltuit",
+"wound":"punct de rană al dușmanului",
+"dim":"tură de pâlpâire rămasă",
+"smoulder":"punct de mocnire",
+"guard":"punct de apărare",
+"might":"punct de putere",
+"oil":"strop de ulei rămas",
+"shone":"văpaie din tura asta",
+"blazes":"văpaie din lupta asta",
+"played":"carte jucată înaintea ei în tura asta",
+"red":"carte roșie jucată în tura asta",
+"blue":"carte albastră jucată în tura asta",
+"gold":"carte aurie jucată în tura asta",
+"foes":"dușman în picioare",
+"hurt":"pierdere de viață din lupta asta",
+"gone":"zece puncte de viață care îți lipsesc",
+"turn":"tură din lupta asta",
+"deck":"carte din pachet",
+"moths":"molie",
+"glass":"punct de sticlă",
+"tolls":"clopot atârnat",
+"keeps":"talisman"
+},
+"cond":{
+"joined":"{{n}} flăcări de aceeași culoare sunt alăturate",
+"last":"ultima flacără e {{color}}",
+"will":"dușmanul se pregătește să lovească",
+"half":"ai jumătate din viață sau mai puțin",
+"atleast":"{{what}}: {{n}} sau mai mult",
+"below":"{{what}}: sub {{n}}",
+"none":"{{what}}: 0",
+"blazed":"felinarul s-a învăpăiat tura asta",
+"few":{
+"r":"ard mai puțin de {{n}} flăcări roșii",
+"s":"ard mai puțin de {{n}} flăcări albastre",
+"a":"ard mai puțin de {{n}} flăcări aurii",
+"p":"ard mai puțin de {{n}} flăcări albe",
+"k":"ard mai puțin de {{n}} flăcări de umbră",
+"lit":"ard mai puțin de {{n}} flăcări",
+"hand":"ai în mână mai puțin de {{n}} cărți",
+"draw":"teancul de tras are mai puțin de {{n}} cărți",
+"spent":"ai mai puțin de {{n}} cărți folosite",
+"burnt":"au ars mai puțin de {{n}} cărți",
+"wound":"dușmanul are rană sub {{n}}",
+"dim":"dușmanul mai pâlpâie mai puțin de {{n}} ture",
+"smoulder":"dușmanul are mocnire sub {{n}}",
+"guard":"ai apărare sub {{n}}",
+"might":"ai putere sub {{n}}",
+"oil":"ți-au rămas mai puțin de {{n}} stropi de ulei",
+"shone":"felinarul s-a învăpăiat de mai puțin de {{n}} ori tura asta",
+"blazes":"felinarul s-a învăpăiat de mai puțin de {{n}} ori în lupta asta",
+"played":"ai jucat înaintea ei mai puțin de {{n}} cărți tura asta",
+"red":"ai jucat mai puțin de {{n}} cărți roșii tura asta",
+"blue":"ai jucat mai puțin de {{n}} cărți albastre tura asta",
+"gold":"ai jucat mai puțin de {{n}} cărți aurii tura asta",
+"foes":"un singur dușman e în picioare",
+"hurt":"ai pierdut viață de mai puțin de {{n}} ori în lupta asta",
+"turn":"încă nu e tura {{n}}",
+"deck":"pachetul tău are mai puțin de {{n}} cărți",
+"moths":"ai mai puțin de {{n}} molii",
+"glass":"ai sticlă sub {{n}}",
+"tolls":"atârnă mai puțin de {{n}} clopote"
+},
+"no":{
+"r":"nu arde nicio flacără roșie",
+"s":"nu arde nicio flacără albastră",
+"a":"nu arde nicio flacără aurie",
+"p":"nu arde nicio flacără albă",
+"k":"nu arde nicio flacără de umbră",
+"lit":"nu arde nicio flacără",
+"hand":"nu ai nicio carte în mână",
+"draw":"teancul de tras e gol",
+"spent":"nu ai nicio carte folosită",
+"burnt":"nu a ars nicio carte",
+"wound":"dușmanul nu are nicio rană",
+"dim":"dușmanul nu pâlpâie",
+"smoulder":"dușmanul nu mocnește",
+"guard":"nu ai apărare",
+"might":"nu ai putere",
+"oil":"nu mai ai ulei",
+"shone":"felinarul nu s-a învăpăiat tura asta",
+"blazes":"felinarul nu s-a învăpăiat în lupta asta",
+"played":"e prima carte din tura asta",
+"red":"nu ai jucat nicio carte roșie tura asta",
+"blue":"nu ai jucat nicio carte albastră tura asta",
+"gold":"nu ai jucat nicio carte aurie tura asta",
+"foes":"niciun dușman nu mai e în picioare",
+"hurt":"nu ai pierdut viață în lupta asta",
+"turn":"lupta nu a început",
+"deck":"pachetul tău e gol",
+"moths":"nu ai nicio molie",
+"glass":"nu ai sticlă",
+"tolls":"nu atârnă niciun clopot"
+},
+"at":{
+"r":"ard cel puțin {{count}} flăcări roșii",
+"s":"ard cel puțin {{count}} flăcări albastre",
+"a":"ard cel puțin {{count}} flăcări aurii",
+"p":"ard cel puțin {{count}} flăcări albe",
+"k":"ard cel puțin {{count}} flăcări de umbră",
+"lit":"ard cel puțin {{count}} flăcări",
+"hand":"mai ai în mână cel puțin {{count}} cărți",
+"draw":"teancul de tras are cel puțin {{count}} cărți",
+"spent":"ai cel puțin {{count}} cărți folosite",
+"burnt":"au ars cel puțin {{count}} cărți",
+"wound":"dușmanul are rană cel puțin {{count}}",
+"dim":"dușmanul mai pâlpâie cel puțin {{count}} ture",
+"smoulder":"dușmanul are mocnire cel puțin {{count}}",
+"guard":"ai apărare cel puțin {{count}}",
+"might":"ai putere cel puțin {{count}}",
+"oil":"ți-au rămas cel puțin {{count}} stropi de ulei",
+"shone":"felinarul s-a învăpăiat de cel puțin {{count}} ori tura asta",
+"blazes":"felinarul s-a învăpăiat de cel puțin {{count}} ori în lupta asta",
+"played":"ai jucat înaintea ei cel puțin {{count}} cărți tura asta",
+"red":"ai jucat cel puțin {{count}} cărți roșii tura asta",
+"blue":"ai jucat cel puțin {{count}} cărți albastre tura asta",
+"gold":"ai jucat cel puțin {{count}} cărți aurii tura asta",
+"foes":"cel puțin {{count}} dușmani sunt în picioare",
+"hurt":"ai pierdut viață de cel puțin {{count}} ori în lupta asta",
+"turn":"e tura {{count}} sau mai târziu",
+"deck":"pachetul tău are cel puțin {{count}} cărți",
+"moths":"ai cel puțin {{count}} molii",
+"glass":"ai sticlă cel puțin {{count}}",
+"tolls":"atârnă cel puțin {{count}} clopote"
+},
+"one":{
+"r":"arde o flacără roșie",
+"s":"arde o flacără albastră",
+"a":"arde o flacără aurie",
+"p":"arde o flacără albă",
+"k":"arde o flacără de umbră",
+"lit":"arde o flacără",
+"hand":"mai ai o carte în mână",
+"draw":"teancul de tras are o carte",
+"spent":"ai o carte folosită",
+"burnt":"a ars o carte",
+"wound":"dușmanul are o rană",
+"dim":"dușmanul pâlpâie",
+"smoulder":"dușmanul mocnește",
+"guard":"ai apărare",
+"might":"ai putere",
+"oil":"mai ai ulei",
+"shone":"felinarul s-a învăpăiat tura asta",
+"blazes":"felinarul s-a învăpăiat în lupta asta",
+"played":"ai jucat o carte înaintea ei tura asta",
+"red":"ai jucat o carte roșie tura asta",
+"blue":"ai jucat o carte albastră tura asta",
+"gold":"ai jucat o carte aurie tura asta",
+"foes":"un dușman e în picioare",
+"hurt":"ai pierdut viață în lupta asta",
+"turn":"lupta a început",
+"deck":"pachetul tău are o carte",
+"moths":"ai o molie",
+"glass":"ai sticlă",
+"tolls":"atârnă un clopot"
+}
+},
+"on":{
+"fight":"Când începe o luptă",
+"turn":"Când începe tura ta",
+"end":"Când se termină tura ta",
+"play":"Când joci o carte",
+"play_r":"Când joci o carte roșie",
+"play_s":"Când joci o carte albastră",
+"play_a":"Când joci o carte aurie",
+"shine":"Când felinarul se învăpăiază",
+"whole":"Când se învăpăiază patru sau mai multe flăcări alăturate",
+"hurt":"Când pierzi viață",
+"held":"Când oprești cu totul o lovitură",
+"kill":"Când cade un dușman",
+"burnt":"Când arde o carte",
+"shuffle":"Când se amestecă cărțile folosite",
+"wounded":"Când rănești un dușman",
+"guarded":"Când primești apărare",
+"drink":"Când folosești o fiolă",
+"ring":"Când sună un clopot",
+"shattered":"Când ți se sparge sticla",
+"won":"Când lupta e câștigată",
+"shine_r":"Când roșul se învăpăiază",
+"shine_s":"Când albastrul se învăpăiază",
+"shine_a":"Când auriul se învăpăiază",
+"take":"Când îl iei",
+"floor":"La fiecare etaj",
+"rest":"Când ajungi la un loc de odihnă",
+"shop":"Când ajungi la o prăvălie",
+"event":"Când dai peste ceva ciudat",
+"chest":"Când deschizi o comoară",
+"polish":"Când șlefuiești o carte",
+"card":"Când o carte intră în pachetul tău",
+"boss":"Când cade o căpetenie"
+},
+"climb":{
+"tower":"Turnul întreg",
+"full":"Turnul scurt"
+},
+"own":{
+"title":"În felul meu",
+"line":"Pregătește urcușul cum vrei. Nu contează în clasamente.",
+"seed":"Numărul turnului",
+"any":"oricare",
+"go":"În felul meu: etajul {{floor}} din {{all}}"
+},
+"more":{
+"oil_few":"Ulei +{{count}} în fiecare tură.",
+"oil_one":"Ulei +{{count}} în fiecare tură.",
+"oil_other":"Ulei +{{count}} în fiecare tură.",
+"oilLess":"Ulei −{{n}} în fiecare tură.",
+"hand_few":"{{count}} cărți mai mult în fiecare tură.",
+"hand_one":"{{count}} carte mai mult în fiecare tură.",
+"hand_other":"{{count}} de cărți mai mult în fiecare tură.",
+"handLess_few":"{{count}} cărți mai puțin în fiecare tură.",
+"handLess_one":"{{count}} carte mai puțin în fiecare tură.",
+"handLess_other":"{{count}} de cărți mai puțin în fiecare tură.",
+"first_few":"{{count}} cărți mai mult în prima tură a unei lupte.",
+"first_one":"{{count}} carte mai mult în prima tură a unei lupte.",
+"first_other":"{{count}} de cărți mai mult în prima tură a unei lupte.",
+"size":"Locuri în plus în felinar: {{n}}.",
+"sizeLess":"Locuri în minus în felinar: {{n}}.",
+"long":"Două sau mai multe flăcări alăturate de culoare {{color}} ard ca și cum ar fi una în plus.",
+"long3":"Trei flăcări alăturate ard cât patru.",
+"blaze":"Roșul și albastrul felinarului ard cu {{n}}% mai tare.",
+"blazeLess":"Roșul și albastrul felinarului ard cu {{n}}% mai slab.",
+"blazeOf":"La văpaie, fiecare flacără {{color}} arde cu {{n}}% mai tare.",
+"blazeOfLess":"La văpaie, fiecare flacără {{color}} arde cu {{n}}% mai slab.",
+"offer_few":"{{count}} cărți în plus din care alegi după o luptă.",
+"offer_one":"{{count}} carte în plus din care alegi după o luptă.",
+"offer_other":"{{count}} de cărți în plus din care alegi după o luptă.",
+"offerLess_few":"{{count}} cărți mai puțin din care alegi după o luptă.",
+"offerLess_one":"{{count}} carte mai puțin din care alegi după o luptă.",
+"offerLess_other":"{{count}} de cărți mai puțin din care alegi după o luptă.",
+"vials_few":"Loc pentru încă {{count}} fiole.",
+"vials_one":"Loc pentru încă {{count}} fiolă.",
+"vials_other":"Loc pentru încă {{count}} de fiole.",
+"vialsLess":"Locuri în minus pentru fiole: {{n}}.",
+"price":"Prăvăliile sunt cu {{n}}% mai scumpe.",
+"priceLess":"Prăvăliile sunt cu {{n}}% mai ieftine.",
+"rest":"Odihna vindecă cu {{n}}% mai mult din viața deplină.",
+"restLess":"Odihna vindecă cu {{n}}% mai puțin din viața deplină.",
+"coins":"Găsești cu {{n}}% mai multe monede.",
+"coinsLess":"Găsești cu {{n}}% mai puține monede.",
+"keepguard":"Când începe tura ta, îți rămâne apărare, cel mult {{n}}.",
+"keepoil":"Uleiul nefolosit rămâne.",
+"keephand":"Cărțile nejucate îți rămân în mână.",
+"glassmost":"Poți ține mai multă sticlă: +{{n}}.",
+"nodraw":"Nu poți trage cărți în timpul turei tale.",
+"norest":"Nu poți alege „Odihnește-te” la un loc de odihnă.",
+"noshop":"Prăvăliile îți sunt închise.",
+"nopolish":"Nu poți șlefui cărți la un loc de odihnă.",
+"nocoins":"Nu mai găsești monede.",
+"noheal":"Nimic nu te mai poate vindeca.",
+"foehp":"Dușmanii au cu {{n}}% mai multă viață.",
+"foehpLess":"Dușmanii au cu {{n}}% mai puțină viață.",
+"foemight":"Dușmanii lovesc cu {{n}} mai tare.",
+"foemightLess":"Dușmanii lovesc cu {{n}} mai slab.",
+"revive":"O singură dată, când ai cădea, te ridici cu {{n}}% din viață.",
+"shade":"Fiecare luptă începe cu o flacără de umbră.",
+"cold":"Nu există odihnă. În locul ei te așteaptă un talisman.",
+"strangers":"Ți se oferă cărți de la toți eroii.",
+"glassmostLess":"Poți ține mai puțină sticlă: −{{n}}.",
+"two":"Două căpetenii așteaptă în vârf.",
+"wings":"Poți păși în orice loc de la etajul următor.",
+"strong":"De la etajul al șaselea al fiecărei părți, jumătate din lupte sunt cu dușmani puternici.",
+"threefold":"Fiecare carte aleasă vine de trei ori.",
+"hunt":"Luptele obișnuite lasă un talisman în loc de cărți.",
+"rares":"După lupte ți se oferă numai cărți rare.",
+"endless":"Turnul nu se termină niciodată. Cele trei părți ale lui revin, iar de fiecare dată toți dușmanii sunt mai puternici."
+},
+"way":{
+"nothing":"Nu se întâmplă nimic.",
+"hp":"Viață −{{n}}.",
+"heal":"Viață +{{n}}.",
+"healall":"Îți recapeți toată viața.",
+"healpart":"Recapeți {{n}}% din viața deplină.",
+"most":"Viața ta deplină crește cu {{n}}.",
+"mostLess":"Viața ta deplină scade cu {{n}}.",
+"mostpart":"Viața ta deplină scade la {{n}}%.",
+"coins_few":"Primești {{count}} monede.",
+"coins_one":"Primești {{count}} monedă.",
+"coins_other":"Primești {{count}} de monede.",
+"pay_few":"Plătești {{count}} monede.",
+"pay_one":"Plătești {{count}} monedă.",
+"pay_other":"Plătești {{count}} de monede.",
+"vials_few":"Primești {{count}} fiole.",
+"vials_one":"Primești {{count}} fiolă.",
+"vials_other":"Primești {{count}} de fiole.",
+"named":"Primești {{name}}.",
+"polish_few":"{{count}} cărți la întâmplare sunt șlefuite.",
+"polish_one":"{{count}} carte la întâmplare e șlefuită.",
+"polish_other":"{{count}} de cărți la întâmplare sunt șlefuite.",
+"polishall":"Toate cărțile tale sunt șlefuite.",
+"swap_few":"{{count}} dintre primele tale cărți devin altele.",
+"swap_one":"{{count}} dintre primele tale cărți devine alta.",
+"swap_other":"{{count}} dintre primele tale cărți devin altele.",
+"rare":"Alege una din trei cărți rare.",
+"cards":"Alege una din trei cărți.",
+"cards2":"Alege una din trei cărți mai puțin obișnuite.",
+"anycards":"Alege una din trei cărți care nu sunt ale nimănui.",
+"card":"{{name}} intră în pachetul tău.",
+"keep":"Alege unul din trei talismane.",
+"keepBoss":"Alege unul din trei talismane de căpetenie.",
+"gain_few":"Primești {{count}} talismane la întâmplare.",
+"gain_one":"Primești {{count}} talisman la întâmplare.",
+"gain_other":"Primești {{count}} de talismane la întâmplare.",
+"gainBoss":"Primești un talisman de căpetenie la întâmplare.",
+"losekeep":"Pierzi un talisman la întâmplare.",
+"cut_few":"Scoate {{count}} cărți din pachet.",
+"cut_one":"Scoate {{count}} carte din pachet.",
+"cut_other":"Scoate {{count}} de cărți din pachet.",
+"choosePolish_few":"Alege {{count}} cărți de șlefuit.",
+"choosePolish_one":"Alege {{count}} carte de șlefuit.",
+"choosePolish_other":"Alege {{count}} de cărți de șlefuit.",
+"copy_few":"Copiază {{count}} cărți din pachet.",
+"copy_one":"Copiază {{count}} carte din pachet.",
+"copy_other":"Copiază {{count}} de cărți din pachet.",
+"change_few":"Schimbă {{count}} cărți din pachet cu altele.",
+"change_one":"Schimbă {{count}} carte din pachet cu alta.",
+"change_other":"Schimbă {{count}} de cărți din pachet cu altele.",
+"cutburdens":"Toate poverile ies din pachetul tău.",
+"fight":"Luptă: {{names}}.",
+"odds":"{{n}} din 100: {{do}}",
+"oddsElse":"Altfel: {{do}}",
+"embers_few":"Lupta următoare începe cu {{count}} flăcări albe.",
+"embers_one":"Lupta următoare începe cu {{count}} flacără albă.",
+"embers_other":"Lupta următoare începe cu {{count}} de flăcări albe.",
+"go":"Vezi ce iese.",
+"needCoins":"Monede necesare: {{n}}.",
+"needHp":"Viață necesară: {{n}}.",
+"needKeeps":"Îți trebuie un talisman.",
+"needBurdens":"Îți trebuie o povară.",
+"needVials":"Îți trebuie o fiolă.",
+"cardMany":"{{n}} × {{name}} intră în pachetul tău.",
+"draft_one":"Pachetul tău e gol: alege o singură dată una din trei cărți.",
+"draft_few":"Pachetul tău e gol: alege de {{count}} ori una din trei cărți.",
+"draft_other":"Pachetul tău e gol: alege de {{count}} de ori una din trei cărți.",
+"heap_one":"Pachetul tău are {{count}} carte la întâmplare.",
+"heap_few":"Pachetul tău are {{count}} cărți la întâmplare.",
+"heap_other":"Pachetul tău are {{count}} de cărți la întâmplare."
+},
+"trait":{
+"rage":"Fiecare văpaie îi dă putere +{{n}}.",
+"idle":"Dacă tura ta se termină fără văpaie, primește putere +{{n}}.",
+"hide":"Pierde cel mult {{n}} din viață într-o tură de-a ta.",
+"shy":"Nicio lovitură nu-i ia mai mult de {{n}}.",
+"shell":"Apărarea lui nu dispare când îi începe tura.",
+"split":"Când cade, ies din el doi mai mici.",
+"wrath":"Când cade alt dușman, primește putere +{{n}}.",
+"last":"În cădere: {{do}}",
+"flameeater":"La fiecare văpaie, se vindecă cu {{n}} pentru fiecare flacără {{color}}.",
+"count":"După fiecare {{n}} cărți pe care le joci: {{do}}"
+},
+"ask":{
+"burn_few":"Alege {{count}} cărți de ars",
+"burn_one":"Alege {{count}} carte de ars",
+"burn_other":"Alege {{count}} de cărți de ars",
+"throw_few":"Alege {{count}} cărți de aruncat",
+"throw_one":"Alege {{count}} carte de aruncat",
+"throw_other":"Alege {{count}} de cărți de aruncat",
+"shape":"Alege o carte de șlefuit pentru lupta asta",
+"hand_few":"Ia {{count}} cărți în mână",
+"hand_one":"Ia {{count}} carte în mână",
+"hand_other":"Ia {{count}} de cărți în mână",
+"top_few":"Pune {{count}} cărți deasupra teancului de tras",
+"top_one":"Pune {{count}} carte deasupra teancului de tras",
+"top_other":"Pune {{count}} de cărți deasupra teancului de tras",
+"copy_few":"Copiază {{count}} cărți în mână",
+"copy_one":"Copiază {{count}} carte în mână",
+"copy_other":"Copiază {{count}} de cărți în mână",
+"do":"Aceasta"
+},
+"spark":{
+"have":"Tăciuni: {{n}} din 3"
+},
+"deed":{
+"up-wick":{
+"name":"Calea lampagiului",
+"text":"Ajungi în vârful turnului întreg cu Wick."
+},
+"up-mora":{
+"name":"Calea moliei",
+"text":"Ajungi în vârful turnului întreg cu Mora."
+},
+"up-tobin":{
+"name":"Calea clopotului",
+"text":"Ajungi în vârful turnului întreg cu Tobin."
+},
+"up-isolde":{
+"name":"Calea sticlei",
+"text":"Ajungi în vârful turnului întreg cu Isolde."
+},
+"short-top":{
+"name":"Pe scara scurtă",
+"text":"Ajungi în vârful turnului scurt."
+},
+"first-dark":{
+"name":"Lumină la rădăcină",
+"text":"Duci sus toți cei trei tăciuni și pui capăt Întâiului Întuneric."
+},
+"night-5":{
+"name":"Cinci nopți",
+"text":"Ajungi în vârful turnului întreg în noaptea 5 sau mai grea."
+},
+"night-10":{
+"name":"Zece nopți",
+"text":"Ajungi în vârful turnului întreg în noaptea 10 sau mai grea."
+},
+"night-15":{
+"name":"Cincisprezece nopți",
+"text":"Ajungi în vârful turnului întreg în noaptea 15 sau mai grea."
+},
+"night-21":{
+"name":"Cea mai lungă dintre nopți",
+"text":"Ajungi în vârful turnului întreg în noaptea 21."
+},
+"boss-1":{
+"name":"Afară din apă",
+"text":"Învingi căpetenia primei părți."
+},
+"boss-2":{
+"name":"Afară din lanțuri",
+"text":"Învingi căpetenia celei de-a doua părți."
+},
+"boss-3":{
+"name":"Deasupra norilor",
+"text":"Învingi căpetenia celei de-a treia părți."
+},
+"clean-elite":{
+"name":"Nicio zgârietură",
+"text":"Învingi un dușman puternic fără să pierzi viață."
+},
+"clean-boss":{
+"name":"Neatins",
+"text":"Învingi o căpetenie fără să pierzi viață."
+},
+"one-turn":{
+"name":"Dintr-o suflare",
+"text":"Câștigi o luptă din prima tură."
+},
+"boss-quick":{
+"name":"Înainte să se trezească",
+"text":"Învingi o căpetenie în cel mult 4 ture."
+},
+"long-fight":{
+"name":"Cine rezistă",
+"text":"Câștigi o luptă care a ținut 15 ture."
+},
+"last-life":{
+"name":"De un fir de păr",
+"text":"Câștigi o luptă cu cel mult 3 puncte de viață rămase."
+},
+"light-150":{
+"name":"Se vede din vale",
+"text":"O singură văpaie strălucește cât 150."
+},
+"light-400":{
+"name":"Un al doilea soare",
+"text":"O singură văpaie strălucește cât 400."
+},
+"three-blazes":{
+"name":"Trei la rând",
+"text":"Felinarul se învăpăiază de 3 ori într-o tură."
+},
+"blow-100":{
+"name":"Mână grea",
+"text":"Iei 100 de puncte de viață unui dușman dintr-o mișcare."
+},
+"blow-250":{
+"name":"Nimic în picioare",
+"text":"Iei 250 de puncte de viață unui dușman dintr-o mișcare."
+},
+"guard-100":{
+"name":"Zidul",
+"text":"Ai apărare 100 deodată."
+},
+"might-15":{
+"name":"Tare ca un taur",
+"text":"Ai putere 15 într-o luptă."
+},
+"thorns-12":{
+"name":"Nu atinge",
+"text":"Ai spini 12 într-o luptă."
+},
+"played-15":{
+"name":"Degete iuți",
+"text":"Joci 15 cărți într-o tură."
+},
+"hand-10":{
+"name":"Cu mâinile pline",
+"text":"Ții 9 cărți în mână deodată."
+},
+"burnt-12":{
+"name":"Arde tot",
+"text":"Arzi 12 cărți într-o luptă."
+},
+"lit-6":{
+"name":"Un fitil mai lung",
+"text":"Cu Wick, ai 6 flăcări aprinse deodată."
+},
+"moths-40":{
+"name":"Roiul",
+"text":"Ai 40 de molii în jurul luminii."
+},
+"tolls-5":{
+"name":"Carillon",
+"text":"Ai 5 clopote atârnate deodată."
+},
+"glass-30":{
+"name":"Casa de sticlă",
+"text":"Stai în spatele unei sticle de 30."
+},
+"smoulder-50":{
+"name":"Foc lent",
+"text":"Aduci un dușman la mocnire 50."
+},
+"wound-30":{
+"name":"Ciuruit",
+"text":"Aduci un dușman la rană 30."
+},
+"small-deck":{
+"name":"O legăturică ușoară",
+"text":"Ajungi într-un vârf cu cel mult 15 cărți."
+},
+"big-deck":{
+"name":"Tot ce am",
+"text":"Ajungi într-un vârf cu cel puțin 40 de cărți."
+},
+"all-polished":{
+"name":"Fără pată",
+"text":"Ajungi într-un vârf cu toate cărțile șlefuite."
+},
+"no-rare":{
+"name":"Lucruri simple",
+"text":"Ajungi în vârful turnului întreg fără nicio carte rară."
+},
+"burdens-4":{
+"name":"Sub greutate",
+"text":"Ajungi într-un vârf cu 4 poveri în pachet."
+},
+"full-life":{
+"name":"Ca dimineața",
+"text":"Ajungi într-un vârf cu toată viața."
+},
+"quick-top":{
+"name":"Sus dintr-o suflare",
+"text":"Ajungi în vârful turnului întreg în cel mult 60 de ture."
+},
+"coins-600":{
+"name":"Buzunare grele",
+"text":"Porți cu tine 600 de monede."
+},
+"keeps-20":{
+"name":"Fiecare cârlig plin",
+"text":"Porți cu tine 20 de talismane."
+},
+"runs-10":{
+"name":"Iar",
+"text":"Închei 10 urcușuri."
+},
+"runs-100":{
+"name":"Și iar",
+"text":"Închei 100 de urcușuri."
+},
+"days-7":{
+"name":"În fiecare seară",
+"text":"Urci în turnul zilei 7 zile la rând."
+},
+"found-250":{
+"name":"Un ochi curios",
+"text":"Întâlnești în turn 250 de lucruri diferite."
+},
+"found-600":{
+"name":"Nimic ascuns",
+"text":"Întâlnești în turn 600 de lucruri diferite."
+},
+"keeps-few":{
+"name":"Cuiere goale",
+"text":"Ajungi în vârful turnului întreg cu cel mult 4 talismane."
+},
+"coins-none":{
+"name":"Nimic pentru luntraș",
+"text":"Ajungi în vârf cu cel mult 5 monede."
+},
+"unpolished":{
+"name":"Așa cum au venit",
+"text":"Ajungi în vârf fără nicio carte șlefuită."
+},
+"no-red":{
+"name":"Nicio flacără roșie",
+"text":"Ajungi în vârf fără o singură carte roșie."
+},
+"rares-8":{
+"name":"O mână de minuni",
+"text":"Ajungi în vârf cu 8 cărți rare."
+},
+"fell-3":{
+"name":"Toți deodată",
+"text":"Dobori 3 dușmani dintr-o mișcare."
+},
+"oil-8":{
+"name":"Plin ochi",
+"text":"Ai 8 stropi de ulei deodată."
+},
+"dim-8":{
+"name":"Abia o umbră",
+"text":"Aduni pâlpâire 8 pe un singur dușman."
+},
+"vials-4":{
+"name":"Clinchet",
+"text":"Porți cu tine 4 fiole deodată."
+},
+"most-100":{
+"name":"Lumânare groasă",
+"text":"Ai viața deplină 100."
+}
+},
+"book":{
+"title":"Cartea",
+"of":"{{n}} din {{all}}",
+"any":"Ale tuturor",
+"burden":"Poveri și altele",
+"did":"Făcut",
+"again":"Urcă-l din nou pe acesta",
+"tabs":{
+"cards":"Cărți",
+"keeps":"Talismane",
+"vials":"Fiole",
+"foes":"Dușmani",
+"deeds":"Isprăvi",
+"past":"Urcușuri trecute"
+},
+"none":{
+"cards":"Încă n-ai întâlnit niciuna.",
+"keeps":"Încă n-ai găsit niciun talisman.",
+"vials":"Încă n-ai găsit nicio fiolă.",
+"foes":"Încă n-ai întâlnit niciun dușman.",
+"past":"Încă nu ai niciun urcuș în urmă."
+},
+"life":"Viață {{n}}."
+}
 }

@@ -1,476 +1,2795 @@
 {
-  "name": "Glasswick",
-  "tagline": "Hau hasumiyar da ta haɗiye haske.",
-  "title": {
-    "climb": "Hau",
-    "go": "Ci gaba da hawa",
-    "where": "Hawa na {{floor}} cikin {{all}} · Rai {{hp}}",
-    "skip": "Na taɓa buga irin waɗannan wasanni"
-  },
-  "sound": "Sauti",
-  "close": "Rufe",
-  "back": "Koma",
-  "end": "Gama zagaye",
-  "endSure": "Sake dannawa don gamawa",
-  "you": "Kai",
-  "nameless": "Wani",
-  "cut": "An kasa kaiwa ga saba. Ana sake gwadawa.",
-  "waiting": "Ana jiran saba.",
-  "lost_one": "An soke mataki {{count}} da aka yi a nan: ka ci gaba da wasa a wani wuri.",
-  "lost_other": "An soke matakai {{count}} da aka yi a nan: ka ci gaba da wasa a wani wuri.",
-  "changed": "Hasumiyar ta canja. Hawanka ya ƙare da maki {{score}}.",
-  "elsewhere": {
-    "title": "Kana wasa a wani wuri",
-    "line": "Wannan hawan yana buɗe a wani allo.",
-    "here": "Yi wasa a nan"
-  },
-  "rekindled": "Fitilar ta sake kamawa. Ka tashi da rabin ranka.",
-  "floor": {
-    "of": "{{n}}/{{all}}"
-  },
-  "color": {
-    "r": "ja",
-    "s": "shuɗi",
-    "a": "zinariya",
-    "p": "fari"
-  },
-  "press": "Ja shi sama ko sake danna shi don buga shi.",
-  "lamp": {
-    "r": "Jajayen harsunan wuta: lahani {{n}} ga duk maƙiya.",
-    "rWhole": "Cikakkiyar ruruwa tana raunana su: bugunsu yana raguwa da kwata.",
-    "s": "Shuɗayen harsunan wuta: garkuwa {{n}}.",
-    "sWhole": "Cikakkiyar ruruwa tana kuma yi wa duk maƙiya lahani 22.",
-    "a": "Harsunan wuta na zinariya: ƙarin kati {{n}}.",
-    "aWhole": "Cikakkiyar ruruwa tana kuma kawo ƙarin mai."
-  },
-  "oil_one": "Mai {{count}}",
-  "oil_other": "Mai {{count}}",
-  "pot": "Mai",
-  "pile": {
-    "draw": "Katunan ɗauka",
-    "spent": "Katunan da aka buga"
-  },
-  "deck": {
-    "title_one": "Tarin katinka · Kati {{count}}",
-    "title_other": "Tarin katinka · Katuna {{count}}",
-    "see_one": "Duba tarin katinka (kati {{count}})",
-    "see_other": "Duba tarin katinka (katuna {{count}})",
-    "line": "Taɓa kati don karanta shi."
-  },
-  "hint": {
-    "drag": "Ja kati zuwa kan dabbar.",
-    "guard": "Za ta yi bugu na {{n}}. Shuɗin kati yana tarewa.",
-    "lantern": "Kowane kati yana zama harshen wuta. A huɗu, fitila ta ruru!",
-    "charge": "Ta ja dogon numfashi. Bugu mai nauyi na tafe.",
-    "oil": "Kati yana cin mai. Kowane zagaye, ɗigo uku.",
-    "end": "Mai ya ƙare? Gama zagayenka. Sababbin katuna za su zo.",
-    "join": "Launi iri ɗaya a jere ya fi ci da ƙarfi sosai.",
-    "two": "Katin mai biyu yana kunna harshen wuta biyu.",
-    "gold": "Katin zinariya ya zo. Yana da arha, yana ƙara katuna.",
-    "white": "Farin harshe yana ɗaukar launin da ke gefensa.",
-    "shade": "Harshen inuwa ba ya komai, yana raba launukanka.",
-    "half": "Ta haɗiye harsunan wutarka! Babban bugunta na tafe.",
-    "thorns": "Ƙaya: kowane bugun kati yana cutar da kai ma.",
-    "dimmed": "Ka dusashe: bugunka ya ragu da kwata.",
-    "foeguard": "Shuɗiyar garkuwa ce take fara karɓar bugunka.",
-    "might": "Tana tara ƙarfi. Kowane bugunta zai ƙaru.",
-    "wound": "Maƙiyi mai rauni ya fi jin kowane bugu.",
-    "vial": "Taɓa kwalba ka yi amfani. Ba ta cin mai.",
-    "dark": "Duhu na ƙaruwa. Kowane zagaye maƙiya sun fi ƙarfi."
-  },
-  "sign": {
-    "guard": "Garkuwa ce take fara karɓar bugu. Taka tana ƙarewa idan zagayenka na gaba ya fara.",
-    "oil": "Da mai ake biyan kati. Kana samun ɗigo uku a kowane zagaye; abin da ya rage ya ɓace.",
-    "might": "Ana ƙara ƙarfi a kan kowane bugu.",
-    "wound": "Ana ƙara rauni ga kowane bugu da maƙiyin nan ya sha. Sulusinsa yana warkewa a kowane zagaye.",
-    "dim": "Dusashewa: bugu yana raguwa da kwata har tsawon waɗannan zagaye.",
-    "thorns": "Ƙaya: kowane bugun kati yana yi maka lahani haka.",
-    "sun": "Kowace ruruwa tana kuma ƙona duk maƙiya haka.",
-    "halo": "Kowace ruruwa tana kuma ba da garkuwa haka.",
-    "eye": "Kana ɗaukar ƙarin katuna haka a kowane zagaye.",
-    "white": "Farin harshe yana ɗaukar launin harshen da ke gefensa.",
-    "shade": "Harshen inuwa yana cike wuri kuma yana raba launuka.",
-    "charge": "Dogon numfashi: bugu mai nauyi ƙwarai zai zo a zagaye na gaba."
-  },
-  "plan": {
-    "is": "Abin da zai yi",
-    "hit": "Zai yi bugu na {{n}}.",
-    "hits": "Zai yi bugu na {{n}}, sau {{times}}.",
-    "guard": "Zai kare kansa.",
-    "might": "Zai tara ƙarfi.",
-    "dim": "Zai dusashe ka.",
-    "thorns": "Zai fitar da ƙaya.",
-    "shade": "Zai saka harshen inuwa a fitilarka.",
-    "charge": "Ya ja dogon numfashi: bugu mai nauyi ƙwarai zai biyo baya.",
-    "call": "Zai kira ’ya’yansa.",
-    "none": "Yana barci."
-  },
-  "do": {
-    "hit": "Yi bugu na {{n}}.",
-    "hitTimes": "Yi bugu na {{n}}, sau {{times}}.",
-    "hitAll": "Bugi duk maƙiya da {{n}}.",
-    "hitAllTimes": "Bugi duk maƙiya da {{n}}, sau {{times}}.",
-    "again": "Idan fitila ta ruru a wannan zagaye, ƙara bugu na {{n}}.",
-    "hitwounds": "Yi bugu na {{n}}, da ƙarin {{a}} ga kowane rauni.",
-    "hitlights": "Yi bugu na {{n}}, da ƙarin {{a}} ga kowane harshe mai launin {{color}}.",
-    "guard": "Garkuwa {{n}}.",
-    "guardlights": "Garkuwa {{n}}, da ƙarin {{a}} ga kowane harshe mai launin {{color}}.",
-    "snuff": "Kashe harshen wuta na ƙarshe.",
-    "white": "Harshen ƙarshe ya zama fari ya ɗauki launin da ke gefensa.",
-    "cleanse": "Harsunan inuwa su zama shuɗi.",
-    "now": "Fitila ta ruru yanzu.",
-    "draw_one": "Ɗauki kati {{count}}.",
-    "draw_other": "Ɗauki katuna {{count}}.",
-    "oil": "Sami mai {{n}}.",
-    "might": "Sami ƙarfi {{n}}.",
-    "heal": "Warke {{n}}.",
-    "wound": "Rauni {{n}}.",
-    "woundAll": "Rauni {{n}} ga duk maƙiya.",
-    "dim": "Dusashe na zagaye {{count}}.",
-    "dimAll": "Dusashe duk maƙiya na zagaye {{count}}.",
-    "add": "Kunna ƙarin harshe ɗaya mai launin {{color}}.",
-    "copy": "Kunna ƙarin harshe ɗaya irin na ƙarshe.",
-    "fill": "Cika fitila da harsunan wuta na zinariya.",
-    "mightAlways": "Duk tsawon faɗa, ƙarin ƙarfi {{n}}.",
-    "sunAlways": "Duk tsawon faɗa, kowace ruruwa tana kuma bugun duk maƙiya da {{n}}.",
-    "haloAlways": "Duk tsawon faɗa, kowace ruruwa tana kuma ba da garkuwa {{n}}.",
-    "eyeAlways_one": "Duk tsawon faɗa, ɗauki ƙarin kati {{count}} a kowane zagaye.",
-    "eyeAlways_other": "Duk tsawon faɗa, ɗauki ƙarin katuna {{count}} a kowane zagaye."
-  },
-  "card": {
-    "lights_one": "Yana kunna harshen wuta {{count}}.",
-    "lights_other": "Yana kunna harsunan wuta {{count}}.",
-    "once": "Sau ɗaya a faɗa.",
-    "slash": "Yanka",
-    "ward": "Kariya",
-    "notch": "Tsaga",
-    "breath": "Numfashi",
-    "sweep": "Shara",
-    "flurry": "Ruwan duka",
-    "heavyblow": "Babban bugu",
-    "spark": "Tartsatsi",
-    "longflame": "Dogon harshe",
-    "afterglow": "Sauran haske",
-    "reddawn": "Jan alfijir",
-    "backdraft": "Wutar baya",
-    "reopen": "Tsohon rauni",
-    "kindle": "Hura wuta",
-    "emberrain": "Yayyafin wuta",
-    "fallingstar": "Tauraruwa",
-    "quickguard": "Saurin kariya",
-    "irondoor": "Ƙofar ƙarfe",
-    "mist": "Sanyin hazo",
-    "deepwell": "Zurfin rijiya",
-    "bluehour": "Shuɗin lokaci",
-    "pinchout": "Matse lagwani",
-    "shadowfeast": "Shan duhu",
-    "rime": "Jaura",
-    "moonwater": "Ruwan wata",
-    "hightide": "Cikar teku",
-    "oildrop": "Ɗigon ƙarshe",
-    "bleach": "Farartawa",
-    "mark": "Alama",
-    "whiteflame": "Farin harshe",
-    "echo": "Amsa-kuwwa",
-    "wardrum": "Gangar yaƙi",
-    "clearsight": "Gani sarai",
-    "halo": "Da’irar haske",
-    "sunfire": "Wutar rana",
-    "highnoon": "Tsakar rana"
-  },
-  "vial": {
-    "drink": "Yi amfani",
-    "aim": "Taɓa maƙiyi.",
-    "fire": "Wuta a kwalba",
-    "fireText": "Bugi maƙiyi ɗaya da 18.",
-    "stone": "Ƙurar dutse",
-    "stoneText": "Garkuwa 14.",
-    "oil": "Man fitila",
-    "oilText": "Sami mai 2.",
-    "sight": "Ido mai kaifi",
-    "sightText": "Ɗauki katuna 3.",
-    "mend": "Sabuwar fata",
-    "mendText": "Warke 12.",
-    "white": "Farin ruhu",
-    "whiteText": "Kunna fararen harsuna biyu. Suna ɗaukar launin da ke gefensu."
-  },
-  "keeps": "Abubuwan tunawa",
-  "keep": {
-    "title": "Ɗauki abin tunawa ɗaya",
-    "whetstone": {
-      "name": "Dutsen wasa wuƙa",
-      "text": "Fara kowane faɗa da ƙarfi 1."
-    },
-    "bluecloak": {
-      "name": "Shuɗin alkyabba",
-      "text": "Fara kowane faɗa da garkuwa 8."
-    },
-    "longwick": {
-      "name": "Dogon lagwani",
-      "text": "A zagayen farko na faɗa, ƙarin mai 1 da ƙarin kati 1."
-    },
-    "smalllantern": {
-      "name": "Ƙaramar fitila",
-      "text": "Fitila tana ɗaukar harsuna uku. Uku a haɗe suna ci kamar huɗu."
-    },
-    "greatlantern": {
-      "name": "Babbar fitila",
-      "text": "Fitila tana ɗaukar harsuna biyar, kuma tana fara kowane faɗa da farare biyu."
-    },
-    "ruby": {
-      "name": "Jan gilashi",
-      "text": "Jajayen harsuna biyu ko fiye a haɗe suna ci kamar an ƙara ɗaya."
-    },
-    "sapphire": {
-      "name": "Shuɗin gilashi",
-      "text": "Shuɗayen harsuna biyu ko fiye a haɗe suna ci kamar an ƙara ɗaya."
-    },
-    "amber": {
-      "name": "Gilashin zinariya",
-      "text": "Harsunan zinariya biyu ko fiye a haɗe suna ci kamar an ƙara ɗaya."
-    },
-    "bread": {
-      "name": "Baƙin burodi",
-      "text": "Warke 5 bayan kowane faɗa."
-    },
-    "needle": {
-      "name": "Allura mai zafi",
-      "text": "Idan ja ya ruru, rauni 2 ga duk maƙiya. Maƙiyi mai rauni ya fi jin zafin kowane bugu."
-    },
-    "bell": {
-      "name": "Tsagaggiyar ƙararrawa",
-      "text": "Ruruwar farko ta kowane zagaye tana ba da garkuwa 4."
-    },
-    "whitewax": {
-      "name": "Farin kakin zuma",
-      "text": "Fara kowane faɗa da farin harshe ɗaya. Yana ɗaukar launin da ke gefensa."
-    }
-  },
-  "place": {
-    "fight": "Faɗa",
-    "elite": "Maƙiyi mai ƙarfi",
-    "event": "Wani abin mamaki",
-    "shop": "Shago",
-    "chest": "Taska",
-    "rest": "Wurin hutu",
-    "boss": "Dare"
-  },
-  "map": {
-    "first": "Zaɓi inda za ka je.",
-    "next": "Ina kuma yanzu?",
-    "only": "Sai sama."
-  },
-  "cards": {
-    "title": "Ɗauki kati ɗaya",
-    "line": "Taɓa kati don karanta shi.",
-    "take": "Ɗauka",
-    "none": "Kada a ɗauka",
-    "have_one": "Kana da kati {{count}} mai launin {{color}}.",
-    "have_other": "Kana da katuna {{count}} masu launin {{color}}."
-  },
-  "choose": {
-    "polish": "Goge",
-    "polishLine": "Katin da aka goge ya fi ƙarfi har abada.",
-    "cut": "Cire",
-    "cutLine": "Idan katuna sun yi kaɗan, masu kyau sun fi saurin dawowa.",
-    "copy": "Kwafa",
-    "copyLine": "Za ka sami ƙarin kati ɗaya irinsa."
-  },
-  "rest": {
-    "title": "Kusurwa mai shiru",
-    "heal": "Huta",
-    "healText": "Warke {{n}}. Kana da {{hp}} cikin {{most}}.",
-    "polish": "Goge kati",
-    "polishText": "Ƙara wa kati ɗaya ƙarfi har abada.",
-    "bank": "Binne garwashi",
-    "bankText": "Warke {{n}}, ka fara faɗa na gaba da fararen harsuna biyu."
-  },
-  "shop": {
-    "title": "Mai sayar da kyandir",
-    "line": "Taɓa kati don karanta shi.",
-    "buy": "Saya a kan {{n}}",
-    "cut": "Cire kati",
-    "cutText": "Fitar da kati ɗaya daga tarin katinka.",
-    "leave": "Ci gaba"
-  },
-  "event": {
-    "well": {
-      "name": "Rijiya",
-      "line": "Wani abu yana walƙiya can ƙasa.",
-      "0": "Sauka ciki",
-      "0Text": "Rasa rai 9. Zaɓi ɗaya cikin abubuwan tunawa uku.",
-      "1": "Sha ruwa",
-      "1Text": "Warke 14.",
-      "2": "Wuce ta gefe",
-      "2Text": "Babu abin da ya faru."
-    },
-    "statue": {
-      "name": "Makahon mutum-mutumi",
-      "line": "Hannuwansa a buɗe suke.",
-      "0": "Ajiye kati a hannuwansa",
-      "0Text": "Cire kati ɗaya daga tarin katinka.",
-      "1": "Ɗauki kuɗin da ke ƙafafunsa",
-      "1Text": "Sami tsaba 30."
-    },
-    "forge": {
-      "name": "Maƙera mai sanyi",
-      "line": "Garwashi ɗaya har yanzu yana haske.",
-      "0": "Yi aiki a hankali",
-      "0Text": "Zaɓi kati ɗaya don gogewa.",
-      "1": "Hura wutar sosai",
-      "1Text": "Rasa rai 8. Za a goge katuna biyu bisa sa’a."
-    },
-    "peddler": {
-      "name": "Ɗan talla",
-      "line": "Abubuwan rufe fuska sun rataya a kayansa.",
-      "0": "Ba da shekara ɗaya",
-      "0Text": "Cikakken ranka ya ragu da 6. Zaɓi ɗaya cikin katuna uku masu wuyar samu.",
-      "1": "Ɗauki kayan na ɗan lokaci",
-      "1Text": "Sami tsaba 25."
-    },
-    "travellers": {
-      "name": "Matafiya a gefen wuta",
-      "line": "Sun ba ka wuri.",
-      "0": "Ci abinci tare da su",
-      "0Text": "Cikakken ranka ya ƙaru da 6.",
-      "1": "Nemi magani",
-      "1Text": "Sami kwalabe 2."
-    },
-    "mirror": {
-      "name": "Fasasshen madubi",
-      "line": "Fitilarka tana kallonka.",
-      "0": "Ɗaga kati a gabansa",
-      "0Text": "Kwafi kati ɗaya na tarin katinka.",
-      "1": "Kalli idanunka",
-      "1Text": "Warke 8."
-    }
-  },
-  "twist": {
-    "title": "Yaya za ka hau?",
-    "line": "Zaɓi ɗaya. Zai kasance har ƙarshen hawan.",
-    "gift": {
-      "name": "Kyauta",
-      "text": "Fara da abin tunawa ɗaya."
-    },
-    "small": {
-      "name": "Ƙaramar fitila",
-      "text": "Tana ɗaukar harsuna uku, kuma uku a haɗe suna ci kamar huɗu."
-    },
-    "great": {
-      "name": "Babbar fitila",
-      "text": "Tana ɗaukar harsuna biyar, kuma tana farawa da farare biyu."
-    },
-    "shaded": {
-      "name": "Kunkunniya",
-      "text": "Kowane faɗa yana farawa da harshen inuwa. Ran maƙiya ya ragu da kashi ɗaya cikin goma."
-    },
-    "thin": {
-      "name": "Siririn rai",
-      "text": "Ranka 42 ne a mafi yawa, kuma kana warkewa 8 bayan kowane faɗa."
-    },
-    "bright": {
-      "name": "Dare mai haske",
-      "text": "Ja da shuɗi suna ruruwa sau ɗaya da rabi. Bugun maƙiya ya ƙaru da 2."
-    },
-    "mixed": {
-      "name": "Baƙon hannu",
-      "text": "Huɗu daga katunanka na farko dabam ne. Ranka 46 ne a mafi yawa."
-    },
-    "cold": {
-      "name": "Murhu mai sanyi",
-      "text": "Babu hutu. A maimakonsa akwai abin tunawa."
-    }
-  },
-  "night": {
-    "0": "Dare na farko",
-    "1": "Dare na biyu",
-    "2": "Dare na uku",
-    "3": "Dare na huɗu",
-    "0Text": "Hawa mafi sauƙi.",
-    "1Text": "Maƙiya masu ƙarin ƙarfi. Harsunan inuwa daga hawa na 6. Maki ×1.3",
-    "2Text": "Maƙiya suna farawa da garkuwa kuma sun fi bugu da ƙarfi. Maki ×1.65",
-    "3Text": "Duhu yana saurin ƙaruwa. Maki ×2"
-  },
-  "foe": {
-    "gnawer": "Mai Guiguya",
-    "shellback": "Mai Ɓawo",
-    "ragwing": "Mai Tsumma",
-    "mirejaw": "Muƙamuƙin Laka",
-    "briar": "Sarƙaƙiya",
-    "veil": "Mai Lulluɓi",
-    "antlered": "Mai Ƙahoni",
-    "coil": "Naɗin Sarƙa",
-    "sleeper": "Mai Guiguya",
-    "youngjaw": "Muƙamuƙin Laka",
-    "brood": "’Ya’ya",
-    "pup": "Mai Guiguya",
-    "flit": "Mai Tsumma",
-    "nighteater": "Dare Mai Ci",
-    "nightbrood": "Dare Uwa",
-    "nightveil": "Dare Mai Lulluɓi"
-  },
-  "got": {
-    "polish": "An goge kati: {{name}}",
-    "coins_one": "Tsaba {{count}}",
-    "coins_other": "Tsaba {{count}}",
-    "vial": "Ka sami kwalba: {{name}}"
-  },
-  "over": {
-    "first": "An kunna hasken farko",
-    "firstLine": "Amma hasumiyar ta fi haka tsawo nesa.",
-    "second": "Sama da haka, haske ya ƙaru",
-    "secondLine": "Yanzu kai kake zaɓar hanyarka. Kowane hawa yana farawa da sababbin katuna.",
-    "third": "Ka san hanyar",
-    "thirdLine": "Dare yana jira a can ƙoli.",
-    "higher": "Ƙara hawa sama",
-    "title": "Allon farko",
-    "again": "Sake hawa",
-    "won": "Babbar fitila tana ci",
-    "wonLine": "Alfijir yana gangarowa ta hasumiyar.",
-    "lost": "Fitila ta mutu",
-    "by": "{{foe}} ya kayar da kai: lahani {{n}}, an tare {{held}}.",
-    "floors": "Hawan da ka hau: {{n}}",
-    "light": "Ruruwa mafi girma: {{n}}",
-    "top": "Ka kai ƙoli",
-    "life": "Ran da ya rage: {{n}}",
-    "quick_one": "A zagaye {{count}}",
-    "quick_other": "A zagaye {{count}}",
-    "newBest": "Hawanka mafi kyau zuwa yanzu!",
-    "toBest": "Saura maki {{n}} ka kai mafi kyawunka."
-  },
-  "day": {
-    "title": "Hasumiyar yau",
-    "once": "Gwaji ɗaya a rana",
-    "climb": "Hau hasumiyar yau",
-    "done": "Yau ka kai maki {{score}}.",
-    "yesterday": "Na farko jiya: {{name}}, {{score}}"
-  },
-  "week": {
-    "title": "Wannan mako",
-    "fresh": "Yana sake farawa ranar Litinin",
-    "together_one": "Tare kun hau hawa {{count}} a wannan mako.",
-    "together_other": "Tare kun hau hawa {{count}} a wannan mako."
-  },
-  "records": {
-    "title": "Hawan da ka yi",
-    "best": "Mafi kyau",
-    "runs": "Yawan hawa",
-    "wins": "Kai ƙoli",
-    "more": "Suna da tarihi",
-    "nameless": "Kada a nuna sunana a jerin gwani",
-    "clear": "Goge tarihina",
-    "clearSure": "Sake dannawa don goge su duka"
-  },
-  "menu": {
-    "title": "Menu",
-    "sure": "Tambaya kafin gama zagaye idan akwai katin da za a iya bugawa",
-    "leave": "Je allon farko",
-    "give": "Bar wannan hawan",
-    "giveLine": "Hawan ya ƙare a nan. Za a ajiye makin da ka samu.",
-    "giveUp": "Bari"
-  },
-  "help": {
-    "title": "Yadda ake wasa",
-    "lantern": "Kowane kati da ka buga yana kunna harshen wuta mai launinsa. Idan duk wurare sun kunnu, fitila ta ruru: ja yana ƙona duk maƙiya, shuɗi yana kare ka, zinariya yana ɗaukar katuna kuma yana ba da mai. Idan jerin launi ɗaya ya fi tsawo, ya fi ƙarfi."
-  }
+"name":"Glasswick",
+"tagline":"Hau hasumiyar da ta haɗiye haske.",
+"title":{
+"climb":"Hau",
+"go":"Ci gaba da hawa",
+"where":"Hawa na {{floor}} cikin {{all}} · Rai {{hp}}",
+"skip":"Na taɓa buga irin waɗannan wasanni",
+"skipped":"Wannan gajeriyar hasumiya ce. Cikakkiyar da ƙarin mahaya uku suna jira a allon farko."
+},
+"sound":"Sauti",
+"close":"Rufe",
+"back":"Koma",
+"end":"Gama zagaye",
+"endSure":"Sake dannawa don gamawa",
+"you":"Kai",
+"nameless":"Wani",
+"cut":"An kasa kaiwa ga saba. Ana sake gwadawa.",
+"cannot":"Wannan hawan ba zai iya ci gaba yadda aka bar shi ba, don haka ya ƙare a inda ya tsaya.",
+"waiting":"Ana jiran saba.",
+"lost_one":"An soke mataki {{count}} da aka yi a nan: ka ci gaba da wasa a wani wuri.",
+"lost_other":"An soke matakai {{count}} da aka yi a nan: ka ci gaba da wasa a wani wuri.",
+"changed":"Hasumiyar ta canja. Hawanka ya ƙare da maki {{score}}.",
+"changedDay":"Hasumiyar ta canja. Za ka iya sake hawanta daga farko.",
+"elsewhere":{
+"title":"Kana wasa a wani wuri",
+"line":"Wannan hawan yana buɗe a wani allo.",
+"here":"Yi wasa a nan"
+},
+"rekindled":"Fitilar ta sake kamawa. Ka tashi da rabin ranka.",
+"rekindledLast":"Ta sake kamawa sau ɗaya, na ƙarshe. Idan ka sake faɗuwa, hawan ya ƙare.",
+"floor":{
+"of":"{{n}}/{{all}}"
+},
+"color":{
+"r":"ja",
+"s":"shuɗi",
+"a":"zinariya",
+"p":"fari",
+"k":"inuwa",
+"n":"marar harshe"
+},
+"press":"Ja shi sama ko sake danna shi don buga shi.",
+"lamp":{
+"r":"Jajayen harsunan wuta: lahani {{n}} ga duk maƙiya.",
+"rWhole":"Cikakkiyar ruruwa tana raunana su: bugunsu yana raguwa da kwata.",
+"s":"Shuɗayen harsunan wuta: garkuwa {{n}}.",
+"sWhole":"Cikakkiyar ruruwa tana kuma bugun duk maƙiya da {{n}}.",
+"a":"Harsunan wuta na zinariya: ƙarin kati {{n}}.",
+"aWhole":"Cikakkiyar ruruwa tana kuma kawo ƙarin mai."
+},
+"oil_one":"Mai {{count}}",
+"oil_other":"Mai {{count}}",
+"pot":"Mai",
+"pile":{
+"draw":"Katunan ɗauka",
+"spent":"Katunan da aka buga",
+"name":{
+"spent":"tarin da ka buga",
+"draw":"tarin ɗauka",
+"burnt":"toka",
+"hand":"hannunka"
+}
+},
+"deck":{
+"title_one":"Tarin katinka · Kati {{count}}",
+"title_other":"Tarin katinka · Katuna {{count}}",
+"see_one":"Duba tarin katinka (kati {{count}})",
+"see_other":"Duba tarin katinka (katuna {{count}})",
+"line":"Taɓa kati don karanta shi."
+},
+"hint":{
+"drag":"Ja kati zuwa kan dabbar.",
+"guard":"Za ta yi bugu na {{n}}. Shuɗin kati yana tarewa.",
+"lantern":"Kowane kati da ka buga yana zama harshen wuta. Idan fitila ta cika, sai ta ruru!",
+"charge":"Ta ja dogon numfashi. Bugu mai nauyi na tafe.",
+"oil":"Kati yana cin mai. Gwangwani yana sake cika kowane zagaye.",
+"end":"Mai ya ƙare? Gama zagayenka. Sababbin katuna za su zo.",
+"join":"Launi iri ɗaya a jere ya fi ci da ƙarfi sosai.",
+"two":"Katin mai biyu yana kunna harshen wuta biyu.",
+"gold":"Katin zinariya ya zo. Zinariya tana kawo maka ƙarin katuna, ko mai.",
+"white":"Farin harshe yana ɗaukar launin da ke gefensa.",
+"shade":"Harshen inuwa ba ya komai, yana raba launukanka.",
+"half":"Ta haɗiye harsunan wutarka! Babban bugunta na tafe.",
+"thorns":"Ƙaya: kowane bugun kati yana cutar da kai ma.",
+"dimmed":"Ka dusashe: bugunka ya ragu da kwata.",
+"foeguard":"Shuɗiyar garkuwa ce take fara karɓar bugunka.",
+"might":"Tana tara ƙarfi. Kowane bugunta zai ƙaru.",
+"wound":"Maƙiyi mai rauni ya fi jin kowane bugu.",
+"vial":"Taɓa kwalba ka yi amfani. Ba ta cin mai.",
+"dark":"Duhu na ƙaruwa. Kowane zagaye maƙiya sun fi ƙarfi.",
+"moths":"Bar harsuna suna ci idan zagayenka ya ƙare: kowanne yana tura duk asu su yi cizo. Ruruwa tana ƙone rabin asunka.",
+"tolls":"Ƙararrawa za ta kaɗa bayan waɗannan zagaye. Kowace ruruwa tana matso da ita.",
+"glass":"Gilashi yana karewa bayan garkuwa, kuma yana nan. Fasa shi da kanka don babban bugu.",
+"burden":"Kaya cike wuri kawai yake yi. Ana iya cire shi a shago.",
+"ask":"Zaɓi kati.",
+"spark":"Ka gama wannan faɗan da ruruwa, garwashi ya zama naka. Uku daga cikinsu suna buɗe hanyar shiga dare.",
+"foedim":"Ya dusashe yanzu: bugunsa ya ragu da kwata na ɗan lokaci."
+},
+"sign":{
+"guard":"Garkuwa ce take fara karɓar bugu. Taka tana ƙarewa idan zagayenka na gaba ya fara.",
+"oil":"Da mai ake biyan kati. Gwangwani yana sake cika kowane zagaye; abin da ya rage ya ɓace.",
+"might":"Ana ƙara ƙarfi a kan kowane bugu.",
+"wound":"Ana ƙara rauni ga kowane bugu da maƙiyin nan ya sha. Sulusinsa yana warkewa a kowane zagaye.",
+"dim":"Dusashewa: bugu yana raguwa da kwata har tsawon waɗannan zagaye.",
+"thorns":"Ƙaya: kowane bugun kati yana yi maka lahani haka.",
+"sun":"Kowace ruruwa tana kuma ƙona duk maƙiya haka.",
+"halo":"Kowace ruruwa tana kuma ba da garkuwa haka.",
+"eye":"Kana ɗaukar ƙarin katuna haka a kowane zagaye.",
+"white":"Farin harshe yana ɗaukar launin harshen da ke gefensa.",
+"shade":"Harshen inuwa yana cike wuri kuma yana raba launuka.",
+"charge":"Dogon numfashi: bugu mai nauyi ƙwarai zai zo a zagaye na gaba.",
+"surge":"Ƙarfin wannan zagaye kawai: jajayen katunanka da jar ruruwa sun fi bugu.",
+"firm":"Katunan garkuwarka suna ƙara garkuwa haka.",
+"frail":"Rarrauna: garkuwar katunanka ta ragu da kwata.",
+"lamp":"Ƙarin mai haka a kowane zagaye.",
+"moths":"Asu. Idan zagayenka ya ƙare, kowane harshen da ke ci yana tura kowane asu ya yi cizo sau ɗaya. Ruruwa tana ƙone rabinsu, kuma tana ƙara wa ja ƙarfin bugu.",
+"glass":"Gilashi. Yana karewa bayan garkuwa, kuma yana nan tsakanin zagaye. Abin da maƙiyi ya fasa daga cikinsa zai yanke shi haka.",
+"tolls":"Ƙararrawa da zagayen da suka rage kafin su kaɗa. Kowace ruruwa tana matso da su da ɗaya. Biyu ko fiye a lokaci guda suna dusashe duk maƙiya.",
+"smoulder":"Ƙuna: yana rasa rai haka idan zagayensa ya fara, sannan ta ragu da ɗaya.",
+"asleep":"Yana barci sai an buge shi.",
+"always":"Abin da katunanka suke yi har ƙarshen wannan faɗa.",
+"count":"Bayan ƙarin katunanka haka, zai yi wani abu."
+},
+"plan":{
+"is":"Abin da zai yi",
+"hit":"Zai yi bugu na {{n}}.",
+"hits":"Zai yi bugu na {{n}}, sau {{times}}.",
+"guard":"Zai kare kansa.",
+"might":"Zai tara ƙarfi.",
+"dim":"Zai dusashe ka.",
+"thorns":"Zai fitar da ƙaya.",
+"shade":"Zai saka harshen inuwa a fitilarka.",
+"charge":"Ya ja dogon numfashi: bugu mai nauyi ƙwarai zai biyo baya.",
+"call":"Zai kira ’ya’yansa.",
+"guardall":"Zai kare duk maƙiya: {{n}}.",
+"mightall":"Duk maƙiya za su sami ƙarfi {{n}}.",
+"heal":"Zai warke {{n}}.",
+"healall":"Duk maƙiya za su warke {{n}}.",
+"foul_one":"Zai mayar da harshenka {{count}} inuwa.",
+"foul_other":"Zai mayar da harsunanka {{count}} inuwa.",
+"snuff_one":"Zai kashe harshenka na ƙarshe.",
+"snuff_other":"Zai kashe harsunanka {{count}} na ƙarshe.",
+"snuffAll":"Zai kashe fitilarka gaba ɗaya.",
+"give_one":"Zai saka {{name}} cikin katunanka.",
+"give_other":"Zai saka {{count}} × {{name}} cikin katunanka.",
+"steal":"Zai sace har tsaba {{n}}.",
+"frail":"Zai raunana garkuwarka: katunanka za su rage garkuwa da kwata.",
+"chain_one":"Zagaye na gaba za ka rasa ɗaukar kati {{count}}.",
+"chain_other":"Zagaye na gaba za ka rasa ɗaukar katuna {{count}}.",
+"cleanse":"Zai karkaɗe raunukansa.",
+"flee":"Zai gudu.",
+"die":"Zai watse.",
+"sleep":"Yana barci sai an buge shi.",
+"guardBy":"Zai kare kansa: {{n}}.",
+"mightBy":"Zai tara ƙarfi: {{n}}.",
+"dimBy":"Zai dusashe ka: {{n}}.",
+"thornsBy":"Zai fitar da ƙaya: {{n}}.",
+"chargeBy":"Ya ja dogon numfashi: sannan zai yi bugu na {{n}}."
+},
+"do":{
+"hit":"Yi bugu na {{n}}.",
+"hitTimes":"Yi bugu na {{n}}, sau {{times}}.",
+"hitAll":"Bugi duk maƙiya da {{n}}.",
+"hitAllTimes":"Bugi duk maƙiya da {{n}}, sau {{times}}.",
+"again":"Idan fitila ta ruru a wannan zagaye, ƙara bugu na {{n}}.",
+"hitwounds":"Yi bugu na {{n}}, da ƙarin {{a}} ga kowane rauni.",
+"hitlights":"Yi bugu na {{n}}, da ƙarin {{a}} ga kowane harshe mai launin {{color}}.",
+"guard":"Garkuwa {{n}}.",
+"guardlights":"Garkuwa {{n}}, da ƙarin {{a}} ga kowane harshe mai launin {{color}}.",
+"snuff":"Kashe harshen wuta na ƙarshe.",
+"white":"Harshen ƙarshe da ke ci ya zama fari ya ɗauki launin da ke gefensa.",
+"cleanse":"Harsunan inuwa su zama shuɗi.",
+"now":"Fitila ta ruru yanzu.",
+"draw_one":"Ɗauki kati {{count}}.",
+"draw_other":"Ɗauki katuna {{count}}.",
+"oil":"Sami mai {{n}}.",
+"might":"Sami ƙarfi {{n}}.",
+"heal":"Warke {{n}}.",
+"wound":"Rauni {{n}}.",
+"woundAll":"Rauni {{n}} ga duk maƙiya.",
+"dim":"Dusashe na zagaye {{count}}.",
+"dimAll":"Dusashe duk maƙiya na zagaye {{count}}.",
+"add":"Kunna ƙarin harshe ɗaya mai launin {{color}}.",
+"copy":"Kunna ƙarin harshe ɗaya irin na ƙarshe.",
+"fill":"Cika fitila da harsunan wuta na zinariya.",
+"mightAlways":"Duk tsawon faɗa, ƙarin ƙarfi {{n}}.",
+"sunAlways":"Duk tsawon faɗa, kowace ruruwa tana kuma bugun duk maƙiya da {{n}}.",
+"haloAlways":"Duk tsawon faɗa, kowace ruruwa tana kuma ba da garkuwa {{n}}.",
+"eyeAlways_one":"Duk tsawon faɗa, ɗauki ƙarin kati {{count}} a kowane zagaye.",
+"eyeAlways_other":"Duk tsawon faɗa, ɗauki ƙarin katuna {{count}} a kowane zagaye.",
+"hitAny":"Bugi wani maƙiyi da {{n}}, bisa sa’a.",
+"hitAnyTimes":"Bugi maƙiya da {{n}}, bisa sa’a, sau {{times}}.",
+"hitLow":"Bugi maƙiyi mafi rauni da {{n}}.",
+"hitLowTimes":"Bugi maƙiyi mafi rauni da {{n}}, sau {{times}}.",
+"lose":"Rasa rai {{n}}.",
+"mightLess":"Rasa ƙarfi {{n}}.",
+"thorns":"Sami ƙaya {{n}}.",
+"surge":"Sami ƙarfi {{n}} a wannan zagaye.",
+"firm":"Katunan garkuwarka suna ƙara garkuwa {{n}} a wannan faɗa.",
+"woundLow":"Rauni {{n}} ga maƙiyi mafi rauni.",
+"woundAny":"Rauni {{n}} ga wani maƙiyi, bisa sa’a.",
+"dimLow":"Dusashe maƙiyi mafi rauni na zagaye {{n}}.",
+"dimAny":"Dusashe wani maƙiyi na zagaye {{n}}, bisa sa’a.",
+"smoulder":"Ƙuna {{n}}.",
+"smoulderAll":"Ƙuna {{n}} ga duk maƙiya.",
+"smoulderAny":"Ƙuna {{n}} ga wani maƙiyi, bisa sa’a.",
+"smoulderLow":"Ƙuna {{n}} ga maƙiyi mafi rauni.",
+"sap":"Ƙwace masa ƙarfi {{n}}.",
+"sapAll":"Ƙwace wa duk maƙiya ƙarfi {{n}}.",
+"strip":"Karya garkuwarsa.",
+"stripAll":"Karya garkuwar duk maƙiya.",
+"addMany":"Kunna ƙarin harsuna {{n}} masu launin {{color}}.",
+"fillWith":"Cika fitila da harsuna masu launin {{color}}.",
+"snuffMany":"Kashe harsuna {{n}} na ƙarshe.",
+"snuffAll":"Kashe duk harsuna.",
+"tint":"Harsuna masu launin {{from}} su koma launin {{color}}.",
+"tintAll":"Duk harsuna su koma launin {{color}}.",
+"stay":"Ruruwa ta gaba tana barin harshen ƙarshe yana ci.",
+"makeHand":"Saka {{n}} × {{card}} a hannunka.",
+"makeDraw":"Gauraya {{n}} × {{card}} cikin tarin ɗauka.",
+"makeSpent":"Saka {{n}} × {{card}} a tarin da ka buga.",
+"burn_one":"Ƙone kati {{count}} na hannunka.",
+"burn_other":"Ƙone katuna {{count}} na hannunka.",
+"burnAll":"Ƙone duk katunan hannunka.",
+"burnAny":"Ƙone wani kati na hannunka, bisa sa’a.",
+"burnColor":"Ƙone duk katunan hannunka na irin {{color}}.",
+"throw_one":"Jefar da kati {{count}} na hannunka.",
+"throw_other":"Jefar da katuna {{count}} na hannunka.",
+"throwAll":"Jefar da duk katunan hannunka.",
+"throwAny":"Jefar da wani kati na hannunka, bisa sa’a.",
+"throwColor":"Jefar da duk katunan hannunka na irin {{color}}.",
+"pickHand":"Ɗauko {{n}} daga {{pile}} zuwa hannunka.",
+"pickTop":"Ɗora {{n}} daga {{pile}} a saman tarin ɗauka.",
+"pickCopy":"Kwafi {{n}} daga {{pile}} zuwa hannunka.",
+"shape":"Goge kati ɗaya na hannunka don wannan faɗa.",
+"shapeAll":"Goge duk katunan hannunka don wannan faɗa.",
+"free_one":"Katinka na gaba a wannan zagaye kyauta ne.",
+"free_other":"Katunanka {{count}} na gaba a wannan zagaye kyauta ne.",
+"freeColor_one":"Katinka na gaba mai launin {{color}} a wannan zagaye kyauta ne.",
+"freeColor_other":"Katunanka {{count}} na gaba masu launin {{color}} a wannan zagaye kyauta ne.",
+"twice_one":"Katinka na gaba a wannan zagaye zai yi komai sau biyu.",
+"twice_other":"Katunanka {{count}} na gaba a wannan zagaye za su yi komai sau biyu.",
+"lampAlways":"Duk tsawon faɗa, ƙarin mai {{n}} a kowane zagaye.",
+"roomAlways":"Duk tsawon faɗa, fitila tana ɗaukar ƙarin harsuna {{n}}.",
+"endturn":"Zagayenka ya ƙare.",
+"coins":"Sami tsaba {{n}}.",
+"most":"Cikakken ranka ya ƙaru da {{n}}.",
+"moth_one":"Kira asu {{count}}.",
+"moth_other":"Kira asu {{count}}.",
+"glass":"Hura gilashi {{n}}.",
+"shatter":"Fasa gilashinka: yi bugu daidai da shi.",
+"shatterTimes":"Fasa gilashinka: yi bugu daidai da shi, sau {{times}}.",
+"shatterAll":"Fasa gilashinka: bugi duk maƙiya daidai da shi.",
+"shatterAllTimes":"Fasa gilashinka: bugi duk maƙiya daidai da shi, sau {{times}}.",
+"ring":"Matso da kowace ƙararrawa da zagaye {{n}}.",
+"bite":"Kowane asu ya yi cizo.",
+"biteTimes":"Kowane asu ya yi cizo sau {{times}}.",
+"oilLess":"Rasa mai {{n}}.",
+"firmLess":"Katunan garkuwarka suna rage garkuwa {{n}} a wannan faɗa.",
+"drawSum":"Ɗauki kati: {{n}}.",
+"mothSum":"Asun da aka kira: {{n}}.",
+"coinsLess":"Rasa tsaba {{n}}.",
+"surgeThen":"Sami ƙarfi {{n}} a wancan zagaye.",
+"twiceThen_one":"Kati na gaba a wancan zagaye zai yi komai sau biyu.",
+"twiceThen_other":"Katuna {{count}} na gaba a wancan zagaye za su yi komai sau biyu.",
+"freeThen_one":"Kati na gaba a wancan zagaye kyauta ne.",
+"freeThen_other":"Katuna {{count}} na gaba a wancan zagaye kyauta ne."
+},
+"card":{
+"lights_one":"Wannan katin yana kunna harshe {{count}}.",
+"lights_other":"Wannan katin yana kunna harsuna {{count}}.",
+"once":"Sau ɗaya a faɗa.",
+"slash":"Yanka",
+"ward":"Kariya",
+"notch":"Tsaga",
+"breath":"Numfashi",
+"sweep":"Shara",
+"flurry":"Ruwan duka",
+"heavyblow":"Babban bugu",
+"spark":"Tartsatsi",
+"longflame":"Dogon harshe",
+"afterglow":"Sauran haske",
+"reddawn":"Jan alfijir",
+"backdraft":"Wutar baya",
+"reopen":"Tsohon rauni",
+"kindle":"Hura wuta",
+"emberrain":"Yayyafin wuta",
+"fallingstar":"Tauraruwa",
+"quickguard":"Saurin kariya",
+"irondoor":"Ƙofar ƙarfe",
+"mist":"Sanyin hazo",
+"deepwell":"Zurfin rijiya",
+"bluehour":"Shuɗin lokaci",
+"pinchout":"Matse lagwani",
+"shadowfeast":"Shan duhu",
+"rime":"Jaura",
+"moonwater":"Ruwan wata",
+"hightide":"Cikar teku",
+"oildrop":"Ɗigon ƙarshe",
+"bleach":"Farartawa",
+"mark":"Alama",
+"whiteflame":"Farin harshe",
+"echo":"Amsa-kuwwa",
+"wardrum":"Gangar yaƙi",
+"clearsight":"Gani sarai",
+"halo":"Da’irar haske",
+"sunfire":"Wutar rana",
+"highnoon":"Tsakar rana",
+"lowcut":"Yankan ƙasa",
+"sidestep":"Kauce gefe",
+"rake":"Tona garwashi",
+"firstblow":"Bugun farko",
+"pry":"Ɓanɓare",
+"hookhaul":"Ƙugiya da ja",
+"stair":"Tsare matakala",
+"nightwatch":"Tsaron dare",
+"crosslight":"Haske a gicciye",
+"trim":"Yanke lagwani",
+"pilot":"Harshen jagora",
+"fuse":"Lagwani a hankali",
+"burngold":"Ƙona zinariya",
+"countfires":"Ƙirga wuta",
+"finecracks":"Siraran tsaga",
+"pourout":"Zubar da duka",
+"patchwork":"Faci",
+"lastword":"Kalmar ƙarshe",
+"coldfront":"Iskar sanyi",
+"rebuff":"Koma baya",
+"stillwater":"Ruwa mai shiru",
+"thickcoat":"Kwat mai kauri",
+"redthread":"Jan zare",
+"cooldown":"Huce",
+"bellows":"Zugazugi",
+"quickmatch":"Saurin ashana",
+"relay":"Miƙa gaba",
+"setorder":"Shirya jeri",
+"opening":"Matakin farko",
+"redtide":"Komai ja",
+"turntide":"Juya igiyar ruwa",
+"spreading":"Tsaga mai yaɗuwa",
+"greatfire":"Babbar wuta",
+"deepwinter":"Tsananin sanyi",
+"unmoved":"Marar motsi",
+"wholeheart":"Zuciya ɗaya",
+"wildfire":"Wutar daji",
+"drinkfire":"Shan wuta",
+"oldscars":"Tsofaffin tabo",
+"openhand":"Buɗaɗɗen hannu",
+"goldneedles":"Alluran zinariya",
+"eveningstar":"Tauraruwar yamma",
+"fleeting":"Yana ƙonewa idan ba a buga shi ba.",
+"keeps":"Yana zama a hannunka.",
+"first":"Kullum yana hannunka na farko.",
+"stuck":"Ba a iya buga shi.",
+"unlit":"Ba ya kunna harshe.",
+"x":"Yana cinye duk manka.",
+"burden":"Kaya",
+"sparehand":"Ƙarin hannu",
+"borrowedoil":"Mai a bashi",
+"roadsalt":"Gishirin hanya",
+"darkdeal":"Cinikin duhu",
+"darkstairs":"Sauka cikin duhu",
+"whitewash":"Farin fenti",
+"swapgoods":"Musayar kaya",
+"sharedsoup":"Miyar tarayya",
+"longrope":"Doguwar igiya",
+"secondlook":"Sake dubawa",
+"loosechange":"Canji",
+"snowball":"Ƙanƙara mai gangara",
+"tavernbrawl":"Faɗan mashaya",
+"travellight":"Tafiya da sauƙi",
+"restawhile":"Ɗan huta",
+"passcup":"Sabon kaifi",
+"holdcards":"Riƙe komai",
+"ambush":"Bayan ƙofa",
+"walkingsong":"Waƙar tafiya",
+"wintercoat":"Rigar sanyi",
+"fullmoon":"Cikakken wata",
+"doitagain":"Sau biyu",
+"hush":"Yi shiru",
+"smokesignals":"Alamar hayaƙi",
+"biggerlamp":"Ƙarin kanta ɗaya",
+"oilspring":"Maɓuɓɓugar mai",
+"thickwalls":"Bulo bayan bulo",
+"throwall":"Jefa komai",
+"oldfriends":"Daga cikin toka",
+"shakeoff":"Karkaɗe shi",
+"wholepurse":"Har ɗigon ƙarshe",
+"laststand":"Baya ga bango",
+"sleepinggiant":"Tada ƙato",
+"northernlights":"Hasken arewa",
+"emptyhands":"Hannu wofi",
+"hedgemaze":"Shingen ƙaya",
+"peatfire":"Wutar taki",
+"freshair":"Iska mai daɗi",
+"ashes":"Toka",
+"leadweight":"Nauyin dalma",
+"deepsplinter":"Zurfin sartse",
+"wetwick":"Jiƙaƙƙen lagwani",
+"coldwhisper":"Raɗa mai sanyi",
+"shakinghands":"Hannu mai rawa",
+"leakingcan":"Gwangwani mai yoyo",
+"unpaidbill":"Bashin da ba a biya",
+"baddream":"Mugun mafarki",
+"deadweight":"Karyayyen gunki",
+"oldgrief":"Tsohon baƙin ciki",
+"shadowstain":"Tabon inuwa",
+"hunger":"Yunwa",
+"creepingrot":"Ruɓa mai rarrafe",
+"soot":"Kunkunniya",
+"cobweb":"Yanar gizo-gizo",
+"cinder":"Garwashi mai zafi",
+"matchhead":"Kunnannen ashana",
+"dewdrop":"Ɗigon raɓa",
+"goldleaf":"Ganyen zinariya",
+"scald":"Ƙonar tururi",
+"cloakfold":"Naɗin alkyabba",
+"opensleeve":"Buɗaɗɗen hannun riga",
+"cuphand":"Tafin hannu",
+"wingcut":"Yankan fiffike",
+"ashsweep":"Share toka",
+"coalpoke":"Zungura garwashi",
+"cinderpinch":"Ɗan garwashi",
+"doublewick":"Lagwani biyu",
+"shakelamp":"Girgiza fitila",
+"brightedge":"Kaifi mai haske",
+"lowburn":"Ƙaramar wuta",
+"lampswing":"Jujjuya fitila",
+"downlining":"Shafin gashi",
+"dustveil":"Mayafin ƙura",
+"wingwall":"Bangon fuka-fukai",
+"stillhands":"Hannu mai shiru",
+"heavycloak":"Alkyabba mai nauyi",
+"shutters":"Murfin taga",
+"eyedust":"Ƙura a ido",
+"sugarwater":"Ruwan sukari",
+"lure":"Ƙaramin tarko",
+"porchlight":"Fitilar baranda",
+"sortthrough":"Tantance",
+"oilput":"Man ajiya",
+"dampcloth":"Damshin tsumma",
+"unlitblade":"Takobi marar haske",
+"pinchwick":"Matsattsen lagwani",
+"gnawclean":"Gaigaye tas",
+"fanembers":"Fifita garwashi",
+"wingedflame":"Harshe mai fiffike",
+"tallflame":"Harshe mai tsawo",
+"moltendrip":"Narkakken ɗigo",
+"beforeburst":"Kafin ya fashe",
+"singedhand":"Ƙonannen hannu",
+"stirash":"Gauraya toka",
+"singedwing":"Ƙonannen fiffike",
+"longburn":"Ƙuna mai tsawo",
+"sparkrain":"Ruwan tartsatsi",
+"tippedoil":"Zubabben mai",
+"nestwall":"Sheƙa a bango",
+"cocoon":"Kwaɓin asu",
+"chokedust":"Ƙurar shaƙewa",
+"nightlight":"Tsakar dare",
+"bareroom":"Ɗaki wofi",
+"nightmilk":"Madarar dare",
+"steadyhand":"Tsayayyen hannu",
+"manywings":"Fuka-fukai da yawa",
+"warmash":"Toka mai ɗumi",
+"mothcharm":"Layar asu",
+"goldpollen":"Garin furen zinariya",
+"readbylight":"Karatu da fitila",
+"sweetsmoke":"Hayaƙi mai zaƙi",
+"borrowoil":"Man aro",
+"foundagain":"An sake samu",
+"comeback":"Suna dawowa",
+"twinpale":"Tagwayen haske",
+"evenhand":"Daidaitaccen hannu",
+"darkcall":"Kira cikin duhu",
+"hoodlamp":"Fitila mai hula",
+"wingstorm":"Guguwar fuka-fukai",
+"wholeblaze":"Babbar ruruwa ɗaya",
+"ashgarden":"Lambun toka",
+"burningwings":"Fuka-fukan wuta",
+"longnight":"Dare mafi tsawo",
+"intofire":"Cikin wuta",
+"mothmantle":"Mayafin asu",
+"longsleep":"Dogon barci",
+"moonfilm":"Yanar wata",
+"healdust":"Ƙurar magani",
+"mothqueen":"Sarauniyar asu",
+"widerlamp":"Fitila mai faɗi",
+"wingbeat":"Kaɗa fiffike",
+"twinshadow":"Tagwayen inuwa",
+"steadyoil":"Mai na dindindin",
+"wholebite":"A kashe fitilu",
+"keptflame":"Harshen ajiya",
+"moonrise":"Fitowar wata",
+"swing":"Bugun guduma",
+"brace":"Kafa ƙafa",
+"handbell":"Ƙararrawar hannu",
+"tug":"Ja igiya",
+"deepbell":"Ƙararrawa mai zurfi",
+"crackedbell":"Rababbiyar ƙararrawa",
+"sheepbells":"Ƙararrawar tumaki",
+"widearc":"Babban zagaye",
+"ironhead":"Kan ƙarfe",
+"backswing":"Bugun komawa",
+"clapper":"Harshe mai rawa",
+"slowstep":"Tafiya a hankali",
+"waitingblow":"Bugu mai jira",
+"shoulderin":"Tura da kafaɗa",
+"muffledbell":"Rufaffiyar ƙararrawa",
+"bronzewall":"Bangon tagulla",
+"widestance":"Ƙarƙashin karkiya",
+"waxrag":"Kakin zuma da tsumma",
+"leanin":"Jingina",
+"lowhum":"Gurnani a hankali",
+"doorsill":"Dokin ƙofa",
+"tinbell":"Ƙararrawar kwano",
+"windchime":"Ƙararrawar iska",
+"handoverhand":"Hannu kan hannu",
+"cuppedear":"Kasa kunne",
+"chalkmark":"Alamar alli",
+"thinbell":"Siririyar ƙararrawa",
+"barerope":"Igiya wofi",
+"struckbronze":"Bugaggen tagulla",
+"towerbell":"Ƙararrawar hasumiya",
+"twinbells":"Tagwayen ƙararrawa",
+"secondblow":"Yayin da suke tangaɗi",
+"nailhail":"Ruwan ƙusoshi",
+"rustbell":"Ƙararrawar tsatsa",
+"ropeburn":"Ƙunar igiya",
+"pound":"Ci gaba da duka",
+"splinterbell":"Sartse masu tashi",
+"heldhammer":"Ƙarin nauyi",
+"breakframe":"Karya firam",
+"coldiron":"Ƙarfe a ruwa",
+"eveningbell":"Ƙararrawar yamma",
+"countstrokes":"Ƙirga bugu",
+"underbell":"Ɓuya a ƙararrawa",
+"bellskirt":"Gefen ƙaya",
+"ringingears":"Kunne mai ƙugi",
+"towerwalls":"Katangu masu kauri",
+"wetrope":"Jiƙaƙƙiyar igiya",
+"twohands":"Hannu biyu",
+"wearythem":"Gajiyar da su",
+"oldknees":"Tsofaffin gwiwoyi",
+"pullrope":"Rataya a igiya",
+"bellwatch":"Farke da ƙararrawa",
+"samehour":"Ta kaɗa sau biyu",
+"slowoil":"Ƙararrawar mai",
+"middaybell":"Ƙararrawar rana",
+"errand":"Ɓeran ƙararrawa",
+"polishbronze":"Goge tagulla",
+"lightyoke":"Ajiye karkiya",
+"moonbell":"Ƙararrawar wata",
+"plumbweight":"Mataccen nauyi",
+"greatbell":"Babbar ƙararrawa",
+"thirteenth":"Kaɗawar ƙarshe",
+"secondpeal":"Haƙoran ƙararrawa",
+"longpeal":"Doguwar kaɗawa",
+"fullswing":"Cikakken lilo",
+"swayingyoke":"Karkiya mai lilo",
+"fallenbell":"Sauke ƙararrawa",
+"bareyoke":"Ginshiƙi wofi",
+"nightbell":"Ƙararrawar dare",
+"unhurried":"Ba gaggawa",
+"outsideknock":"Ƙwanƙwasa daga waje",
+"lullaby":"Waƙar barci",
+"stoppedhour":"Tsayayyen lokaci",
+"alltogether":"Duka tare",
+"tirelesshand":"Hannu marar gajiya",
+"goldtongue":"Harshen zinariya",
+"castanew":"Sake narkawa",
+"goldenhour":"Lokacin zinariya",
+"pipejab":"Sukan bututu",
+"apron":"Rigar fata",
+"firstbreath":"Numfashin farko",
+"glasstap":"Ƙwanƙwasa gilashi",
+"knockloose":"Buge ya faɗi",
+"splinters":"Sartse",
+"glowingend":"Ƙarshe mai haske",
+"barehands":"Hannu haka nan",
+"swingpipe":"Jujjuya bututu",
+"cinderthrow":"Shebur na garwashi",
+"sparkspit":"Tartsatsi mai tashi",
+"openstance":"Tsayuwa a buɗe",
+"setdown":"Ludayi mai nauyi",
+"scorchmark":"Tabon ƙuna",
+"thinpane":"Siririn gilashi",
+"gatherglass":"Tara gilashi",
+"doublewall":"Bango biyu",
+"startover":"Sake farawa",
+"steamcloud":"Gajimaren tururi",
+"lowstool":"Gajeriyar kujera",
+"slowcooling":"Sanyi a hankali",
+"foldedcloth":"Naɗaɗɗen zane",
+"deepbreath":"Dogon numfashi",
+"burntfinger":"Ƙonannen yatsa",
+"feedfurnace":"Ciyar da tanderu",
+"sweepup":"Share tas",
+"handfulsand":"Dintsin yashi",
+"sparkseed":"Irin wuta",
+"quicktap":"Saurin ƙwanƙwasa",
+"leanonglass":"Jingina da shi",
+"secondgather":"Tarawa ta biyu",
+"feverblow":"Bugun zazzaɓi",
+"openfurnace":"Buɗaɗɗen tanderu",
+"moltenpour":"Narkakken gilashi",
+"fancoals":"Hura gawayi",
+"fulltoburst":"Cika har fashewa",
+"jaggededge":"Kaifin zarto",
+"feverheat":"Zafin zazzaɓi",
+"whitehot":"Farin zafi",
+"brightshards":"Ɓuraguzai masu haske",
+"sharprim":"Gefe mai kaifi",
+"bigbubble":"Babban kumfa",
+"annealed":"Tanda a hankali",
+"safebehind":"Lafiya a bayansa",
+"sealcrack":"Like tsaga",
+"shelfrow":"Cikakkiyar kanta",
+"quench":"Tsoma a ruwa",
+"bluntit":"Dakushe farce",
+"steadyhands":"Hannu natsattse",
+"sitdown":"Zauna ka jira",
+"meltagain":"Sake narka shi",
+"fetchback":"Dawo da shi",
+"wincing":"Yamutsa fuska",
+"savebreath":"Adana numfashi",
+"eyeforit":"Ido mai kyau",
+"scrapbucket":"Bokitin ɓuraguzai",
+"goldrim":"Gefen zinariya",
+"heatcrack":"Tsagar zafi",
+"leftglow":"Hasken ƙarshe",
+"clearcast":"Gilashi garai",
+"greatcrash":"Babbar fashewa",
+"lastheat":"Zafin ƙarshe",
+"livingfurnace":"Tanderu mai rai",
+"blowandbreak":"Hura ka fasa",
+"furnacemouth":"Bakin tanderu",
+"glassheart":"Zuciyar gilashi",
+"overblown":"Hura fiye da kima",
+"glasshouse":"Gidan gilashi",
+"stainedlight":"Haske mai launi",
+"manylayers":"Shafi kan shafi",
+"sistershell":"Tagwayen ɓawo",
+"glassscar":"Tabon gilashi",
+"neverout":"Ba ta mutuwa",
+"finework":"Aiki mai kyau",
+"allbreath":"Duk numfashinka",
+"widemouth":"Baki mai faɗi",
+"ringingshards":"Ɓuraguzai masu ƙara",
+"prismlight":"Rababben haske"
+},
+"vial":{
+"drink":"Yi amfani",
+"aim":"Taɓa maƙiyi.",
+"fire":{
+"name":"Wuta a kwalba"
+},
+"stone":{
+"name":"Ƙurar dutse"
+},
+"oil":{
+"name":"Man fitila"
+},
+"sight":{
+"name":"Ido mai kaifi"
+},
+"mend":{
+"name":"Sabuwar fata"
+},
+"white":{
+"name":"Farin ruhu"
+},
+"auto":"Tana aiki da kanta idan za ka faɗi: ka tashi da {{n}}% na ranka.",
+"pour":"Zubar",
+"full":"Ba ka da wurin ƙarin kwalabe.",
+"hail":{
+"name":"Ƙanƙara a tulu"
+},
+"fog":{
+"name":"Hazo mai kauri"
+},
+"briarsap":{
+"name":"Ruwan ƙaya"
+},
+"acid":{
+"name":"Ruwan zane gilashi"
+},
+"slowfire":{
+"name":"Wuta a hankali"
+},
+"courage":{
+"name":"Jan ƙwarin gwiwa"
+},
+"rustwater":{
+"name":"Ruwan tsatsa"
+},
+"bluewater":{
+"name":"Shuɗin ruwa"
+},
+"redink":{
+"name":"Jan tawada"
+},
+"springwater":{
+"name":"Ruwan maɓuɓɓuga"
+},
+"matchjar":{
+"name":"Tulun ashana"
+},
+"quicklime":{
+"name":"Farar ƙasa mai zafi"
+},
+"runnerwax":{
+"name":"Kakin mai gudu"
+},
+"mothdust":{
+"name":"Ƙurar asu"
+},
+"bronzewater":{
+"name":"Ruwan tagulla"
+},
+"meltedglass":{
+"name":"Narkakken gilashi"
+},
+"breather":{
+"name":"Numfashin sata"
+},
+"doubledram":{
+"name":"Kurɓa biyu"
+},
+"irontonic":{
+"name":"Maganin ƙarfe"
+},
+"silverpolish":{
+"name":"Man goge azurfa"
+},
+"mirrorwater":{
+"name":"Ruwan madubi"
+},
+"ashtea":{
+"name":"Shayin toka"
+},
+"liquidgold":{
+"name":"Ruwan zinariya"
+},
+"midnightoil":{
+"name":"Man tsakar dare"
+},
+"nectar":{
+"name":"Zumar dare"
+},
+"echowater":{
+"name":"Ruwan amsa-kuwwa"
+},
+"coolingsalt":{
+"name":"Gishirin tsagawa"
+},
+"lastember":{
+"name":"Garwashin ƙarshe"
+},
+"everoil":{
+"name":"Mai marar ƙarewa"
+},
+"starwater":{
+"name":"Ruwan taurari"
+},
+"sleepdraught":{
+"name":"Maganin barci"
+},
+"giantmilk":{
+"name":"Madarar ƙato"
+},
+"stormjar":{
+"name":"Guguwa a tulu"
+},
+"redbargain":{
+"name":"Jan ciniki"
+},
+"sunjar":{
+"name":"Rana a tulu"
+},
+"sunset":{
+"name":"Faɗuwar rana a kwalba"
+},
+"none":"Wurin kwalba. Wataƙila ka sami wasu a hanya."
+},
+"keeps":"Abubuwan tunawa",
+"keep":{
+"title":"Ɗauki abin tunawa ɗaya",
+"whetstone":{
+"name":"Dutsen wasa mai juyawa"
+},
+"bluecloak":{
+"name":"Shuɗin alkyabba"
+},
+"longwick":{
+"name":"Dogon lagwani"
+},
+"smalllantern":{
+"name":"Ƙaramar fitila"
+},
+"greatlantern":{
+"name":"Babbar fitila"
+},
+"ruby":{
+"name":"Jan gilashi"
+},
+"sapphire":{
+"name":"Shuɗin gilashi"
+},
+"amber":{
+"name":"Gilashin zinariya"
+},
+"bread":{
+"name":"Baƙin burodi"
+},
+"needle":{
+"name":"Allura mai zafi"
+},
+"bell":{
+"name":"Tsagaggiyar ƙararrawa"
+},
+"whitewax":{
+"name":"Farin kakin zuma"
+},
+"oilcan":{
+"name":"Gwangwanin tagulla",
+"text":"A karon farko a kowane faɗa da harsuna huɗu a haɗe suka ruru, sami mai 1 ka ɗauki kati 1."
+},
+"poker":{
+"name":"Sandar garwashi",
+"text":"Bayan ka buga jan kati, idan harsuna biyu a haɗe suna ci, bugi wani maƙiyi da 3, bisa sa’a."
+},
+"tongs":{
+"name":"Arautakin garwashi",
+"text":"Idan harsuna huɗu ko fiye a haɗe suka ruru, kunna farin harshe ɗaya. Yana ɗaukar launin da ke gefensa."
+},
+"frostkey":{
+"name":"Makullin jaura",
+"text":"A kowane zagaye, bugun farko da garkuwarka ta tare gaba ɗaya yana bugun duk maƙiya da 6."
+},
+"cellardoor":{
+"name":"Ƙofar rumbu",
+"text":"Har 10 na garkuwarka yana zama idan zagayenka ya fara."
+},
+"matchcase":{
+"name":"Gidan ashana",
+"text":"Kowace ruruwa ta huɗu tana ba da mai 1 da kati 1."
+},
+"smokering":{
+"name":"Zoben hayaƙi",
+"text":"Ruruwa ta biyu da duk wadda ta biyo baya a zagaye tana bugun duk maƙiya da 8."
+},
+"rustnail":{
+"name":"Ƙusa mai tsatsa",
+"text":"Kowane faɗa yana farawa da rauni 4 ga duk maƙiya."
+},
+"redawl":{
+"name":"Jan basilla",
+"text":"A karon farko a kowane zagaye da ka yi wa maƙiyi rauni, ɗauki kati 1."
+},
+"twocord":{
+"name":"Igiya mai launi biyu",
+"text":"A kowane zagaye, shuɗin kati na farko da ka buga bayan ja yana ba da ƙarfi 3 na wannan zagaye."
+},
+"none":"Bar su",
+"sandbag":{
+"name":"Ƙaramar jakar yashi"
+},
+"candleend":{
+"name":"Guntun kyandir"
+},
+"matchtin":{
+"name":"Gwangwanin ashana"
+},
+"eyedropper":{
+"name":"Maɗigar ido"
+},
+"gatelatch":{
+"name":"Sakatar ƙofa"
+},
+"burninglens":{
+"name":"Gilashin ƙona"
+},
+"honeycomb":{
+"name":"Saƙar zuma"
+},
+"snailshell":{
+"name":"Kwaskwaron dodon koɗi"
+},
+"bluefeather":{
+"name":"Shuɗin gashi"
+},
+"saltpouch":{
+"name":"Jakar gishiri"
+},
+"brassbutton":{
+"name":"Maɓallin tagulla"
+},
+"copperkettle":{
+"name":"Butar tagulla"
+},
+"luckypenny":{
+"name":"Kwabo mai tsabta"
+},
+"sootbrush":{
+"name":"Burushin bututun hayaƙi"
+},
+"tinwhistle":{
+"name":"Usur na kwano"
+},
+"oilskin":{
+"name":"Hular ruwa"
+},
+"fishhook":{
+"name":"Ƙugiyar kifi"
+},
+"walkingstick":{
+"name":"Sandar tafiya"
+},
+"teatin":{
+"name":"Gwangwanin shayi"
+},
+"wickerbasket":{
+"name":"Kwandon kaba"
+},
+"rustedkey":{
+"name":"Makulli mai tsatsa"
+},
+"peddlertoken":{
+"name":"Alamar ɗan talla"
+},
+"chamois":{
+"name":"Fata mai laushi"
+},
+"bedwarmer":{
+"name":"Mai ɗumama gado"
+},
+"damprag":{
+"name":"Tsumma mai damshi"
+},
+"gildedcomb":{
+"name":"Matajin zinariya"
+},
+"coalscuttle":{
+"name":"Bokitin gawayi"
+},
+"glassstopper":{
+"name":"Murfin gilashi"
+},
+"paperbird":{
+"name":"Tsuntsun takarda"
+},
+"nightlight":{
+"name":"Fitilar dare"
+},
+"lowcandle":{
+"name":"Kyandir mai rawa"
+},
+"wornboots":{
+"name":"Tsofaffin takalma"
+},
+"sewingpin":{
+"name":"Allurai masu kai"
+},
+"shieldstrap":{
+"name":"Maɗaurin garkuwa"
+},
+"pepperpot":{
+"name":"Gwangwanin barkono"
+},
+"hailstone":{
+"name":"Madawwamiyar ƙanƙara"
+},
+"sandtimer":{
+"name":"Agogon yashi"
+},
+"quiltlining":{
+"name":"Shafi mai auduga"
+},
+"tuningfork":{
+"name":"Cokalin sauti"
+},
+"paintedeggs":{
+"name":"Ƙwai masu zane"
+},
+"bramblecrown":{
+"name":"Kambin ƙaya"
+},
+"fogbottle":{
+"name":"Gilashi mai hazo"
+},
+"drumstick":{
+"name":"Sandar ganga"
+},
+"embernail":{
+"name":"Ƙusar garwashi"
+},
+"herbpouch":{
+"name":"Damin ganyaye"
+},
+"toppledcrown":{
+"name":"Faɗaɗɗen kambi"
+},
+"snuffbox":{
+"name":"Akwatin taba"
+},
+"polishingrag":{
+"name":"Tayar gogewa"
+},
+"pavingstone":{
+"name":"Dutsen hanya"
+},
+"keyring":{
+"name":"Zoben makullai"
+},
+"rainhat":{
+"name":"Hular damina"
+},
+"tornpage":{
+"name":"Yagaggen shafi"
+},
+"waspjar":{
+"name":"Gidan zanzaro"
+},
+"emberpot":{
+"name":"Tukunyar garwashi"
+},
+"ragshears":{
+"name":"Almakashin tsumma"
+},
+"carriedcoal":{
+"name":"Garwashin ɗauka"
+},
+"glowingstub":{
+"name":"Guntu mai haske"
+},
+"echoshell":{
+"name":"Ƙoƙon amsa-kuwwa"
+},
+"grindwheel":{
+"name":"Dutsen wasawa"
+},
+"standingstone":{
+"name":"Tsayayyen dutse"
+},
+"chimney":{
+"name":"Dogon bututun hayaƙi"
+},
+"prism":{
+"name":"Gilashin bakan gizo"
+},
+"ashurn":{
+"name":"Tukunyar toka"
+},
+"unbrokenmug":{
+"name":"Kofi marar tsaga"
+},
+"hiddencandle":{
+"name":"Ɓoyayyen kyandir"
+},
+"runnermedal":{
+"name":"Lambar mai gudu"
+},
+"openedtrap":{
+"name":"Tarkon da ya kama"
+},
+"redflint":{
+"name":"Jan ƙyastu"
+},
+"deepbowl":{
+"name":"Kwano mai zurfi"
+},
+"goldbalance":{
+"name":"Sikelin zinariya"
+},
+"sunstone":{
+"name":"Dutsen rana"
+},
+"ramshorn":{
+"name":"Ƙahon rago"
+},
+"coldiron":{
+"name":"Ƙarfe mai sanyi"
+},
+"brokenmirror":{
+"name":"Fasasshen madubi"
+},
+"emptyframe":{
+"name":"Firam wofi"
+},
+"heavysatchel":{
+"name":"Jaka mai nauyi"
+},
+"fallencomet":{
+"name":"Faɗaɗɗen tauraro"
+},
+"falsebottom":{
+"name":"Ƙasan ƙarya"
+},
+"clockhand":{
+"name":"Hannun agogo"
+},
+"fireflyjar":{
+"name":"Tulun makesu"
+},
+"bleachpowder":{
+"name":"Rana mai farartawa"
+},
+"millwheel":{
+"name":"Tayar niƙa"
+},
+"strangemap":{
+"name":"Baƙuwar taswira"
+},
+"threestrand":{
+"name":"Lagwani mai zare uku"
+},
+"bankedstove":{
+"name":"Murhun da aka binne"
+},
+"weathercock":{
+"name":"Zakaran iska"
+},
+"scarmap":{
+"name":"Bel mai tsaga"
+},
+"candleclock":{
+"name":"Agogon kyandir"
+},
+"blackoil":{
+"name":"Baƙin mai"
+},
+"crackedglobe":{
+"name":"Ƙwallo mai tsaga"
+},
+"hollowbook":{
+"name":"Littafi mai rami"
+},
+"stoneyoke":{
+"name":"Karkiyar dutse"
+},
+"widebrazier":{
+"name":"Kasko mai faɗi"
+},
+"keyholelamp":{
+"name":"Fitilar ramin makulli"
+},
+"frozenhearth":{
+"name":"Daskararren murhu"
+},
+"sealedheart":{
+"name":"Rufaffiyar zuciya"
+},
+"judgescales":{
+"name":"Gudumar alƙali"
+},
+"thirstysword":{
+"name":"Takobi mai ƙishi"
+},
+"raggedsack":{
+"name":"Yagaggen buhu"
+},
+"nailedcrate":{
+"name":"Akwatin ƙusoshi"
+},
+"razor":{
+"name":"Askar wanzami"
+},
+"twinmold":{
+"name":"Tagwayen ƙira"
+},
+"dyevat":{
+"name":"Bahon rini"
+},
+"bannedseal":{
+"name":"Hatimin ɗan fashi"
+},
+"bareflame":{
+"name":"Harshe tsirara"
+},
+"siegewall":{
+"name":"Garkuwar hasumiya"
+},
+"whitelightning":{
+"name":"Daskararriyar walƙiya"
+},
+"weepingcandle":{
+"name":"Kyandir mai kuka"
+},
+"gravedust":{
+"name":"Ƙurar kabari"
+},
+"twofacedmask":{
+"name":"Abin rufe fuska biyu"
+},
+"bottlebelt":{
+"name":"Bel ɗin kwalabe"
+},
+"drinkinghorn":{
+"name":"Ƙahon sha"
+},
+"tallystick":{
+"name":"Sandar ƙirga"
+},
+"letterstack":{
+"name":"Tarin wasiƙu"
+},
+"broom":{
+"name":"Tsintsiyar itace"
+},
+"loupe":{
+"name":"Gilashin maƙeri"
+},
+"keymold":{
+"name":"Ƙirar makulli"
+},
+"coinpress":{
+"name":"Injin tsaba"
+},
+"windupsoldier":{
+"name":"Sojan wasa"
+},
+"foldingumbrella":{
+"name":"Lema mai naɗuwa"
+},
+"rocketbox":{
+"name":"Akwatin wasan wuta"
+},
+"oilcask":{
+"name":"Gangar mai"
+},
+"parcel":{
+"name":"Jinkirtaccen saƙo"
+},
+"featherbed":{
+"name":"Gadon gashi"
+},
+"tweezers":{
+"name":"Hantsakin azurfa"
+},
+"shadowcup":{
+"name":"Kofin inuwa"
+},
+"blackegg":{
+"name":"Baƙin ƙwai"
+},
+"whisperjar":{
+"name":"Tulu mai raɗa"
+},
+"lastcoin":{
+"name":"Tsabar ƙarshe ta sarki"
+},
+"waxdouble":{
+"name":"Tagwayen kakin zuma"
+},
+"gianttooth":{
+"name":"Haƙorin ƙato"
+},
+"thornnest":{
+"name":"Sheƙar ƙaya"
+},
+"mirrorshard":{
+"name":"Guntun madubi"
+},
+"dreamingstone":{
+"name":"Dutse mai mafarki"
+},
+"stoppedwatch":{
+"name":"Tsayayyen agogo"
+},
+"redeye":{
+"name":"Jan ido"
+},
+"tameshadow":{
+"name":"Inuwar gida"
+},
+"unsentletter":{
+"name":"Wasiƙar da ba a aika"
+},
+"thiefglove":{
+"name":"Safar ɓarawo"
+},
+"frozentear":{
+"name":"Daskararren hawaye"
+},
+"drownedlantern":{
+"name":"Nutsattsiyar fitila"
+},
+"gauzeshade":{
+"name":"Rumfar raga"
+},
+"dustjar":{
+"name":"Tulun ƙura"
+},
+"feltring":{
+"name":"Zoben ulu"
+},
+"papermoth":{
+"name":"Asun takarda"
+},
+"brasscomb":{
+"name":"Matajin tagulla"
+},
+"lampglass":{
+"name":"Gilashin fitila mai tsaga"
+},
+"silverpin":{
+"name":"Fil na azurfa"
+},
+"coalscoop":{
+"name":"Cokalin gawayi"
+},
+"widecage":{
+"name":"Keji mai faɗi"
+},
+"oldcloak":{
+"name":"Alkyabbar da asu ya ci"
+},
+"yokebell":{
+"name":"Karkiyar itace"
+},
+"ropeglove":{
+"name":"Tsohuwar safa"
+},
+"beeswax":{
+"name":"Curin kakin zuma"
+},
+"ropeend":{
+"name":"Ƙarshen igiya"
+},
+"bruisebell":{
+"name":"Lotsattsiyar ƙararrawa"
+},
+"leadclapper":{
+"name":"Harshen dalma"
+},
+"smallgong":{
+"name":"Ƙaramin gong"
+},
+"deafcap":{
+"name":"Hular ulu"
+},
+"patientpurse":{
+"name":"Gorar haƙuri"
+},
+"stormtongue":{
+"name":"Harshen guguwa"
+},
+"oldpipe":{
+"name":"Tsohon bututun hura"
+},
+"scorchedglove":{
+"name":"Ƙonanniyar safa"
+},
+"glassbeads":{
+"name":"Zaren duwatsu"
+},
+"bluemarble":{
+"name":"Shuɗiyar ƙwallo"
+},
+"waterpail":{
+"name":"Bokitin ruwa"
+},
+"windowlatch":{
+"name":"Sakatar taga"
+},
+"cinderpan":{
+"name":"Kaskon garwashi"
+},
+"thickpane":{
+"name":"Gilashi mai kauri"
+},
+"goldhammer":{
+"name":"Gudumar zinariya"
+},
+"furnacekey":{
+"name":"Makullin tanderu"
+}
+},
+"place":{
+"fight":"Faɗa",
+"elite":"Maƙiyi mai ƙarfi",
+"event":"Wani abin mamaki",
+"shop":"Shago",
+"chest":"Taska",
+"rest":"Wurin hutu",
+"boss":"Dare"
+},
+"map":{
+"first":"Zaɓi inda za ka je.",
+"next":"Ina kuma yanzu?",
+"only":"Sai sama."
+},
+"cards":{
+"title":"Ɗauki kati ɗaya",
+"line":"Zaɓi ɗaya daga cikin waɗannan.",
+"bring":"Tafi da kati ɗaya",
+"trade":"A maimakon: {{card}}",
+"take":"Ɗauka",
+"none":"Kada a ɗauka",
+"have_one":"Kana da kati {{count}} mai launin {{color}}.",
+"have_other":"Kana da katuna {{count}} masu launin {{color}}."
+},
+"choose":{
+"not":"Ba za a iya zaɓar wannan katin ba.",
+"polish":"Goge",
+"polishLine":"Katin da aka goge ya fi ƙarfi har abada.",
+"cut":"Cire",
+"cutLine":"Idan katuna sun yi kaɗan, masu kyau sun fi saurin dawowa.",
+"copy":"Kwafa",
+"copyLine":"Za ka sami ƙarin kati ɗaya irinsa.",
+"change":"Sauya",
+"changeLine":"Zai zama wani kati dabam, bisa sa’a.",
+"left_one":"Saura {{count}}.",
+"left_other":"Saura {{count}}."
+},
+"rest":{
+"title":"Kusurwa mai shiru",
+"heal":"Huta",
+"healText":"Warke {{n}}. Kana da {{hp}} cikin {{most}}.",
+"polish":"Goge kati",
+"polishText":"Ƙara wa kati ɗaya ƙarfi har abada.",
+"bank":"Binne wuta"
+},
+"shop":{
+"title":"Mai sayar da kyandir",
+"line":"Taɓa kati don karanta shi.",
+"buy":"Saya a kan {{n}}",
+"cut":"Cire kati",
+"cutText":"Fitar da kati ɗaya daga tarin katinka.",
+"leave":"Ci gaba"
+},
+"event":{
+"well":{
+"0":"Sauka ciki",
+"1":"Sha ruwa",
+"2":"Wuce ta gefe",
+"name":"Rijiya",
+"line":"Wani abu yana walƙiya can ƙasa."
+},
+"statue":{
+"0":"Ajiye kati a hannuwansa",
+"1":"Ɗauki kuɗin da ke ƙafafunsa",
+"name":"Makahon mutum-mutumi",
+"line":"Hannuwansa a buɗe suke."
+},
+"forge":{
+"0":"Yi aiki a hankali",
+"1":"Hura wutar sosai",
+"name":"Maƙera mai sanyi",
+"line":"Garwashi ɗaya har yanzu yana haske."
+},
+"peddler":{
+"0":"Ba da shekara ɗaya",
+"1":"Ɗauki kayan na ɗan lokaci",
+"name":"Ɗan talla",
+"line":"Abubuwan rufe fuska sun rataya a kayansa."
+},
+"travellers":{
+"0":"Ci abinci tare da su",
+"1":"Nemi magani",
+"name":"Matafiya a gefen wuta",
+"line":"Sun ba ka wuri."
+},
+"mirror":{
+"0":"Ɗaga kati a gabansa",
+"1":"Kalli idanunka",
+"name":"Fasasshen madubi",
+"line":"Fitilarka tana kallonka."
+},
+"altar":{
+"0":"Saka hannu har kafaɗa",
+"1":"Jefa tsabarka a ciki",
+"2":"Bar ta tana ci",
+"name":"Nutsattsen bagadi",
+"line":"Wani haske yana ci a ƙarƙashin baƙin ruwa."
+},
+"stillpool":{
+"0":"Yi su da ɗan guntun haske",
+"1":"Shiga ruwa da sandarka",
+"2":"Zaga ta gefe",
+"name":"Tafki mai shiru",
+"line":"Wani dogon abu ya juya a ƙasa."
+},
+"ferryman":{
+"0":"Biya don busasshen wurin zama",
+"1":"Ɗauki matuƙi",
+"2":"Gwada wani takalmi",
+"name":"Mai fito",
+"line":"Kwalekwalensa cike yake da tsofaffin takalma."
+},
+"candlemaker":{
+"0":"Zauna shiru a yi surarka da kaki",
+"1":"Ba ta kati ta naɗa",
+"2":"Juya mata tukunya",
+"name":"Mai yin kyandir",
+"line":"Tana buƙatar lagwani. Kowane iri."
+},
+"sleepinggiant":{
+"0":"Cire haƙorin da ke rawa",
+"1":"Bincika aljihunsa",
+"2":"Wuce a sanɗa",
+"name":"Ƙato mai barci",
+"line":"Ka ɗauka gwiwarsa matakala ce."
+},
+"wetlibrary":{
+"0":"Busar da shafi ɗaya mai kyau",
+"1":"Bi ruwa zuwa kantoci na nesa",
+"2":"Ƙona busassun don jin ɗumi",
+"name":"Nutsattsen ɗakin karatu",
+"line":"Littattafan sun kumbura da ruwa."
+},
+"lostchild":{
+"0":"Kai shi gida",
+"1":"Ba shi daga cikin wutarka",
+"2":"Girgiza kai",
+"name":"Yaron kan matakala",
+"line":"Bai ce komai ba, ya miƙa hannu."
+},
+"smalldoor":{
+"0":"Zauna ka ci",
+"1":"Karɓi abin da aka ba ka",
+"name":"Ƙaramar ƙofa",
+"line":"A bayanta, tebur da aka shirya don mutum biyu."
+},
+"wetchest":{
+"0":"Fasa shi",
+"1":"Yi ta yi a hankali",
+"2":"Rabu da shi",
+"name":"Kumburarren akwati",
+"line":"Itacen ya rufe kansa."
+},
+"leechbarrel":{
+"0":"Bar su su ɗan sha",
+"1":"Kife ta",
+"2":"Mirgina ta ƙasan matakala",
+"name":"Gangar",
+"line":"Tana gurnani, kuma tana da ɗumi."
+},
+"driftbottle":{
+"0":"Karanta ta",
+"1":"Riƙe kwalbar",
+"2":"Rubuta amsa",
+"name":"Kwalba mai yawo a ruwa",
+"line":"Akwai wasiƙa a ciki, ba suna."
+},
+"sunkenbell":{
+"0":"Nutsa ka ɗauko fitilar ciki",
+"1":"Kaɗa ta sau ɗaya",
+"2":"Saurara daga gaɓa",
+"name":"Nutsattsiyar ƙararrawa",
+"line":"Kifaye suna shiga suna fita."
+},
+"mossbed":{
+"0":"Yi barci har ka farka",
+"1":"Huta idanunka",
+"2":"Duba ƙarƙashinsa",
+"name":"Gadon gansakuka",
+"line":"Wani ya daɗe yana barci a nan."
+},
+"swingingcage":{
+"0":"Murɗa makullin",
+"1":"Ɗauki makullin kawai",
+"2":"Miƙa ruwanka ciki",
+"name":"Keji mai lilo",
+"line":"Makullin yana cikin kwaɗo. Wani abu ya zauna ya ba ka baya."
+},
+"chainclerk":{
+"0":"Sa hannu inda ya nuna",
+"1":"Biya kuɗin",
+"2":"Yage shafin",
+"name":"Magatakardan sarƙa",
+"line":"Yana rubuta sunanka kafin ka faɗa."
+},
+"furnacemouth":{
+"0":"Jefa kati a ciki",
+"1":"Saka hannu cikin garwashi",
+"2":"Ciyar da shi abin tunawa",
+"name":"Bakin tanderu",
+"line":"Yana buɗewa idan ka matso."
+},
+"crowcourt":{
+"0":"Zauna a kujerar",
+"1":"Amsa laifi",
+"2":"Yi magana domin wani",
+"name":"Kotun hankaki",
+"line":"Hankaki goma sha biyu, da kujera ɗaya wofi."
+},
+"mutebell":{
+"0":"Ara mata muryarka",
+"1":"Buge ta da dunƙulen hannu",
+"2":"Rataya mata kayanka",
+"3":"Bar ta shiru",
+"name":"Ƙararrawa marar harshe",
+"line":"Tana so a ji ta."
+},
+"chainbridge":{
+"0":"Gudu",
+"1":"Yi rarrafe",
+"2":"Sare ta a bayanka",
+"name":"Gadar sarƙa",
+"line":"Gibinta ya fi sarƙarta yawa."
+},
+"coinhammer":{
+"0":"Ajiye hannunka kusa da ita",
+"1":"Ajiye kati a ƙarƙashinta",
+"2":"Shafa mai a gaɓoɓinta",
+"name":"Gudumar tsaba",
+"line":"Har yanzu tana buga hatimi kan duk abin da ke ƙarƙashinta."
+},
+"deadletters":{
+"0":"Ɗauki wannan ɗayar",
+"1":"Karanta ta wani baƙo",
+"2":"Ji ɗumi a kansu",
+"name":"Akwatin matattun wasiƙu",
+"line":"Ɗaya da rubutun hannunka."
+},
+"stocks":{
+"0":"Sake shi",
+"1":"Tambayi inda ya ɓoye shi",
+"2":"Ɗauki takalmansa",
+"name":"Ɓarawon da ke cikin turu",
+"line":"Yana murmushi da duk haƙoransa huɗu."
+},
+"loosestone":{
+"0":"Ciro shi",
+"1":"Ɗauki abin da hannunka ya kai",
+"name":"Dutse mai rawa",
+"line":"Wani abu a bayansa ya riga ya fara taunawa."
+},
+"sootchoir":{
+"0":"Rera tare da su",
+"1":"Zauna ka saurara",
+"2":"Hure kyandir ɗinsu",
+"name":"Mawaƙan kunkunniya",
+"line":"Suna waƙa ba tare da buɗe baki ba."
+},
+"scales":{
+"0":"Ajiye abin tunawa a can",
+"1":"Ajiye shekara ɗaya a can",
+"2":"Daidaita shi da hannunka",
+"name":"Sikeli mai haƙuri",
+"line":"Gefe ɗaya wofi ne."
+},
+"humjar":{
+"0":"Tafi da shi",
+"1":"Fasa shi",
+"2":"Mayar da murfin",
+"name":"Tulu mai raɗa",
+"line":"Ya san abin da kake so ka ji."
+},
+"oilstore":{
+"0":"Cika kowace kwalba",
+"1":"Shafa wa sandarka",
+"2":"Goge ka sayar da tsummokaran",
+"name":"Rumbun mai",
+"line":"Kowace kanta tana ɗiga."
+},
+"starcrumb":{
+"0":"Cinye shi",
+"1":"Naɗe shi ka tafi da shi",
+"2":"Yi barci a gefensa",
+"name":"Guntun tauraro",
+"line":"Ya ƙona rami ta hawa huɗu."
+},
+"moonbowl":{
+"0":"Shanye watan",
+"1":"Gauraya shi",
+"2":"Wanke sandarka a ciki",
+"name":"Wata a cikin kwano",
+"line":"Babu taga a samansa."
+},
+"stoppedclock":{
+"0":"Sauke shi daga bango",
+"1":"Naɗa shi",
+"2":"Zauna har awa ta cika",
+"name":"Tsayayyen agogo",
+"line":"Hannayensa biyu suna nuna ka."
+},
+"glassgarden":{
+"0":"Tsinki fure mai kuka",
+"1":"Bi ta tsakani a hankali",
+"2":"Jujjuya sandarka",
+"name":"Lambun gilashi",
+"line":"Babu abin da ya taɓa lanƙwasa a nan."
+},
+"smallking":{
+"0":"Buɗe hannunsa",
+"1":"Yi musayar kyauta da shi",
+"2":"Rusuna ka bar kati",
+"name":"Ƙaramin sarki",
+"line":"Kambinsa ya yi masa girma. Hannunsa har yanzu a dunƙule."
+},
+"thorncradle":{
+"0":"Ɗaga sheƙar",
+"1":"Ɗan girgiza shi",
+"2":"Girgiza tsabar su faɗo",
+"name":"Gadon jaririn ƙaya",
+"line":"Yana lilo idan babu mai kallo."
+},
+"warmegg":{
+"0":"Ɗauki ƙarami",
+"1":"Jingina da shi",
+"2":"Ƙwanƙwasa",
+"name":"Ƙwai mai ɗumi",
+"line":"Tsayinsa kamar naka, kuma yana mafarki."
+},
+"walleye":{
+"0":"Kai ma ka zura masa ido",
+"1":"Tambayi abin da yake gani",
+"2":"Rufe shi da mayafinka",
+"name":"Idon da ke bango",
+"line":"Bai ƙifta ba tun da ka shigo."
+},
+"whatitsees":{
+"0":"Wanda ya yi gaggawa",
+"1":"Wanda ya waiwaya",
+"2":"Wanda ya saki",
+"name":"Abin da yake gani",
+"line":"Kai uku, a kan matakala uku."
+},
+"followshadow":{
+"0":"Ciyar da ita",
+"1":"Juya ka fuskance ta",
+"2":"Yi sauri",
+"name":"Inuwar da ke bi",
+"line":"Ba taka ba ce. Taka tana nan."
+},
+"lastlamplighter":{
+"0":"Riƙe hannunsa ya daina rawa",
+"1":"Karɓi ashanar",
+"2":"Yi tsaron a madadinsa",
+"name":"Mai kunna fitila na ƙarshe",
+"line":"Ashana ɗaya ta rage, ga hannu mai rawa."
+},
+"statueyard":{
+"0":"Ɗauki ɗaya waje",
+"1":"Kaɗe wa ɗaya ƙura",
+"2":"Tsaya a tsakaninsu",
+"name":"Filin gumaka",
+"line":"Sabon cikinsu kamar ya yi mamaki."
+},
+"blindwindow":{
+"0":"Ɓanɓaro guntu",
+"1":"Jira ya fara tafiya",
+"2":"Ja labule",
+"name":"Tagar da ba ta da waje",
+"line":"Wani abu a ciki yana jinkirin kwaikwayonka."
+},
+"washstone":{
+"0":"Wanke komai ya tafi",
+"1":"Wanke kati ɗaya ya yi siriri",
+"name":"Dutsen wanki",
+"line":"A nan ruwa yana gudu zuwa sama."
+},
+"collector":{
+"0":"Biya abin da ya ce",
+"1":"Yi gardama kan kowane layi",
+"2":"Ba shi jini a maimako",
+"name":"Mai karɓar bashi",
+"line":"Yana da sunanka, da ƙaramar jaka."
+},
+"bonesetter":{
+"0":"A yi shi da kyau",
+"1":"Bar ɗalibin ya koya",
+"2":"Riƙe musu fitila",
+"name":"Mai ɗorin ƙashi",
+"line":"Teburin mai tsabta ne. Ƙasan ba haka ba."
+},
+"oldsong":{
+"0":"Sake koyonta",
+"1":"Yi gunguni tare",
+"2":"Rera ta yadda ka ga dama",
+"name":"Wanda ya san waƙar",
+"line":"Ka manta baiti na biyu."
+},
+"twodoors":{
+"0":"Mai ɗumi",
+"1":"Mai sanyi",
+"2":"Babu ko ɗaya",
+"name":"Ƙofofi biyu",
+"line":"Ɗaya mai ɗumi. Ɗaya mai sanyi."
+},
+"needleseller":{
+"0":"Takardar allurai",
+"1":"Wani abu don zafin ciwo",
+"2":"Zura mata zare",
+"3":"Ci gaba da tafiya",
+"name":"Mai sayar da allurai",
+"line":"Duk alluranta suna nuna wuri ɗaya."
+},
+"sleepersdream":{
+"0":"Shiga ciki",
+"1":"Tsallake shi",
+"2":"Tashe shi a hankali",
+"name":"Mafarkin mai barci",
+"line":"Ya zube ya malale ƙasa."
+},
+"dreamshallow":{
+"0":"Ƙara zurfi",
+"1":"Farka",
+"name":"Iya idon sawu",
+"line":"Tsabar nan da yamma aka yi su."
+},
+"dreamdeep":{
+"0":"Riƙe numfashinka",
+"1":"Farka",
+"name":"Ya sha kanka",
+"line":"Wani ya daɗe yana ajiye maka wannan."
+},
+"breathingstair":{
+"0":"Hau tare da numfashin",
+"1":"Gudu tsakanin numfashi",
+"2":"Zura kati ƙarƙashin mataki mai rawa",
+"name":"Matakala mai numfashi",
+"line":"Tana tashi tana sauka a ƙarƙashinka."
+}
+},
+"twist":{
+"title":"Yaya za ka hau?",
+"line":"Zaɓi ɗaya. Zai kasance har ƙarshen hawan.",
+"gift":{
+"name":"Kyauta"
+},
+"small":{
+"name":"Ƙaramar fitila"
+},
+"great":{
+"name":"Babbar fitila"
+},
+"shaded":{
+"name":"Kunkunniya"
+},
+"thin":{
+"name":"Siririn rai"
+},
+"bright":{
+"name":"Dare mai haske"
+},
+"mixed":{
+"name":"Baƙon hannu"
+},
+"cold":{
+"name":"Murhu mai sanyi"
+},
+"strangers":{
+"name":"Baƙi"
+},
+"wide":{
+"name":"Zaɓi mai faɗi"
+},
+"bargain":{
+"name":"Ciniki"
+},
+"hurried":{
+"name":"Cikin gaggawa"
+},
+"brittle":{
+"name":"Dare mai saurin karyewa"
+},
+"salve":{
+"name":"Magani a hankali"
+},
+"sharp":{
+"name":"Wasasshe"
+},
+"purse":{
+"name":"Cikakkiyar jaka"
+},
+"twotops":{
+"name":"Biyu a ƙoli"
+},
+"hotblood":{
+"name":"Jini mai zafi"
+},
+"cellar":{
+"name":"Rumbun kwalabe"
+},
+"market":{
+"name":"Ranar kasuwa"
+},
+"pack":{
+"name":"Kaya mai nauyi"
+},
+"thrifty":{
+"name":"Harshe mai tattali"
+},
+"fullhands":{
+"name":"Cikakkun hannaye"
+},
+"shutdoors":{
+"name":"Rufaffun ƙofofi"
+},
+"rednight":{
+"name":"Jan dare"
+},
+"bluenight":{
+"name":"Shuɗin dare"
+},
+"narrow":{
+"name":"Zaɓi matsattse"
+},
+"fellows":{
+"name":"Abokan tafiya"
+},
+"shortwick":{
+"name":"Gajeren lagwani"
+},
+"wings":{
+"name":"Fikafikai"
+},
+"strongcompany":{
+"name":"Ƙungiya mai ƙarfi"
+},
+"threes":{
+"name":"Uku-uku"
+},
+"hunt":{
+"name":"Farautar abin tunawa"
+},
+"treasures":{
+"name":"Taska kawai"
+},
+"drafted":{
+"name":"Zaɓin hannu"
+},
+"heap":{
+"name":"Tarin barkatai"
+},
+"eggshell":{
+"name":"Ɓawon ƙwai"
+},
+"endless":{
+"name":"Babu ƙoli"
+}
+},
+"night":{
+"less":"Dare mafi sauƙi",
+"more":"Dare mafi wuya",
+"pick":"Wane dare",
+"name":"Dare na {{n}}",
+"gentle":"Hawa mafi sauƙi.",
+"all":"Duk abin da dararen baya suka kawo yana zuwa tare da shi.",
+"adds":{
+"hp":"Ran maƙiya ya ƙaru da {{n}}%.",
+"elite":"Ran maƙiya masu ƙarfi ya sake ƙaruwa da {{n}}%.",
+"boss":"Ran manyan maƙiya ya sake ƙaruwa da {{n}}%.",
+"hit":"Bugun maƙiya ya ƙaru da {{n}}.",
+"weary":"Warkewarka ta ragu da kwata bayan kowane babban maƙiyi.",
+"shade":"Daga hawa na shida na kowane ɓangare, faɗa yana farawa da harshen inuwa.",
+"poor":"Tsabar da kake samu ta ragu da {{n}}%.",
+"hard1":"Maƙiya sun san wata muguwar dabara.",
+"hard2":"Maƙiya masu ƙarfi sun san wata muguwar dabara.",
+"hard3":"Manyan maƙiya sun san wata muguwar dabara.",
+"guard":"Maƙiya suna farawa da garkuwa {{n}}.",
+"deepens":"Duhu yana ƙaruwa zagaye {{n}} da wuri.",
+"wrath":"Idan maƙiyi ya faɗi, sauran su sami ƙarfi {{n}}.",
+"cold":"Hutu yana warkar da {{n}}% ƙasa na ranka.",
+"gust":"Bayan kowane zagaye {{n}}, iska tana kashe harshenka na ƙarshe.",
+"spill":"Ja da shuɗi na fitila sun rage ƙarfi da {{n}}%.",
+"soot":"Idan harshen inuwa ya ci a cikin ruruwa, kowane maƙiyi yana warkewa {{n}}.",
+"damp":"Kana da ragin mai {{n}} a zagayen farko na faɗa.",
+"gloom":"A gaban babban maƙiyi, fitilarka tana farawa da harsunan inuwa {{n}}."
+}
+},
+"foe":{
+"gnawer":"Mai Guiguya",
+"shellback":"Mai Ɓawo",
+"ragwing":"Mai Tsumma",
+"mirejaw":"Muƙamuƙin Laka",
+"briar":"Sarƙaƙiya",
+"veil":"Mai Lulluɓi",
+"antlered":"Mai Ƙahoni",
+"coil":"Naɗin Sarƙa",
+"sleeper":"Mai Guiguya",
+"youngshell":"Mai Ɓawo",
+"youngbox":"Akwatin Ƙarfe",
+"youngstoker":"Mai Hura Sanyi",
+"firemoth":"Asun Tsatsa",
+"youngstag":"Mai Ƙahoni",
+"youngjaw":"Muƙamuƙin Laka",
+"brood":"’Ya’ya",
+"pup":"Mai Guiguya",
+"flit":"Mai Tsumma",
+"nighteater":"Dare Mai Ci",
+"nightbrood":"Dare Uwa",
+"nightveil":"Dare Mai Lulluɓi",
+"leechling":"Matsattsakun Haske",
+"snuffer":"Mai Kashe Haske",
+"coldeel":"Tarwaɗar Sanyi",
+"wickthief":"Ɓarawon Lagwani",
+"siltcrab":"Kaguwar Laka",
+"turnkey":"Mai Makullai",
+"cagebird":"Tsuntsun Keji",
+"chainhound":"Karen Sarƙa",
+"rustmoth":"Asun Tsatsa",
+"strongbox":"Akwatin Ƙarfe",
+"tallier":"Mai Ƙirga",
+"hangsack":"Buhu Mai Rataya",
+"sackling":"Ɗan Buhu",
+"sootmonk":"Sufin Kunkunniya",
+"smokechild":"Yaron Hayaƙi",
+"stoker":"Mai Hura Sanyi",
+"giltrat":"Ɓeran Zinariya",
+"warden":"Mai Tsaron Keji",
+"inmate":"Na Cikin Keji",
+"lefthand":"Hannun Hagu",
+"righthand":"Hannun Dama",
+"chainloom":"Masaƙar Sarƙa",
+"greatcage":"Babban Keji",
+"houndmaster":"Ubangidan Karnuka",
+"kennelhound":"Karen Gida",
+"coldfurnace":"Tanderu Mai Sanyi",
+"frostmote":"Ƙwayar Jaura",
+"redstork":"Jan Shamuwa",
+"windkite":"Jirgin Iska",
+"longeye":"Dogon Ido",
+"roofbeast":"Dabbar Rufi",
+"emptyknight":"Jarumi Wofi",
+"glassboar":"Aladen Gilashi",
+"moonmoth":"Asun Wata",
+"bellhusk":"Ɓawon Ƙararrawa",
+"mourner":"Mai Makoki",
+"fallenstar":"Faɗaɗɗiyar Tauraruwa",
+"elderowl":"Tsohuwar Mujiya",
+"middleowl":"Mujiya Mai Gyangyaɗi",
+"youngowl":"Ƙaramar Mujiya",
+"starclock":"Agogon Taurari",
+"blindmoon":"Makahon Wata",
+"duskkeeper":"Mai Tsaron Magariba",
+"dawnkeeper":"Mai Tsaron Alfijir",
+"glassqueen":"Sarauniyar Gilashi",
+"darklamp":"Mai Fitilar Duhu",
+"firstdark":"Duhun Farko",
+"nightling":"Ɗan Dare",
+"ferryman":"Nutsattsen Mai Fito"
+},
+"got":{
+"polish":"An goge kati: {{name}}",
+"coins_one":"Tsaba {{count}}",
+"coins_other":"Tsaba {{count}}",
+"vial":"Ka sami kwalba: {{name}}",
+"cut":"{{name}} ya fita daga tarin katinka.",
+"losekeep":"Ka rasa {{name}}."
+},
+"over":{
+"first":"An kunna hasken farko",
+"firstLine":"Amma hasumiyar ta fi haka tsawo nesa.",
+"second":"Sama da haka, haske ya ƙaru",
+"secondLine":"Yanzu kai kake zaɓar hanyarka. Ɗaya daga cikin katunanka kuma zai bi ka.",
+"third":"Ka san hanyar",
+"thirdLine":"Dare yana jira a can ƙoli.",
+"higher":"Ƙara hawa sama",
+"title":"Allon farko",
+"again":"Sake hawa",
+"won":"Babbar fitila tana ci",
+"wonLine":"Alfijir yana gangarowa ta hasumiyar.",
+"lost":"Fitila ta mutu",
+"lessonLost":"Hanyar sama har yanzu a buɗe take. Sake gwadawa.",
+"fourthLost":"Cikakkiyar hasumiya tana jira.",
+"by":"{{foe}} ya kayar da kai: lahani {{n}}, an tare {{held}}.",
+"floors":"Hawan da ka hau: {{n}}",
+"light":"Ruruwa mafi girma: {{n}}",
+"top":"Ka kai ƙoli",
+"life":"Ran da ya rage: {{n}}",
+"quick_one":"A zagaye {{count}}",
+"quick_other":"A zagaye {{count}}",
+"newBest":"Hawanka mafi kyau zuwa yanzu!",
+"toBest":"Saura maki {{n}} ka kai mafi kyawunka.",
+"sparks":"Garwashin da aka kai sama: {{n}}",
+"deeds":"Sababbin ayyuka",
+"end":{
+"wick":"Wick ya rataye tsohuwar fitilar a ƙugiyarta. A daren yau, kowane titi a can ƙasa yana da haske.",
+"mora":"Asun sun tashi gaba ɗaya, kuma a karon farko sun nufi wajen safiya.",
+"tobin":"Tobin ya kaɗa babbar ƙararrawa sau ɗaya. Daga can ƙasa, ƙararrawa suna amsawa ɗaya bayan ɗaya.",
+"isolde":"Isolde ta hura numfashinta a kan sabon gilashin fitilar, sai rana ta ratsa shi da launuka iri-iri."
+}
+},
+"day":{
+"title":"Hasumiyar yau",
+"once":"Gwaji ɗaya a rana",
+"of":"An fara {{day}}",
+"climb":"Hau hasumiyar yau",
+"done":"Yau ka kai maki {{score}}.",
+"yesterday":"Na farko jiya: {{name}}, {{score}}"
+},
+"week":{
+"none":"Ba a yi hawa ba tukuna a wannan mako. Naka zai iya zama na farko.",
+"title":"Wannan mako",
+"fresh":"Yana sake farawa ranar Litinin",
+"together_one":"Tare kun hau hawa {{count}} a wannan mako.",
+"together_other":"Tare kun hau hawa {{count}} a wannan mako."
+},
+"records":{
+"title":"Hawan da ka yi",
+"best":"Mafi kyau",
+"last":"Makinka na baya-bayan nan, har da na hasumiyar yau.",
+"runs":"Yawan hawa",
+"wins":"Kai ƙoli",
+"more":"Suna da tarihi",
+"nameless":"Kada a nuna sunana a jerin gwani",
+"clear":"Goge tarihina",
+"clearSure":"Sake dannawa don goge su duka, har da hawan da kake kai"
+},
+"menu":{
+"title":"Menu",
+"music":"Kiɗa",
+"sure":"Tambaya kafin gama zagaye idan akwai katin da za a iya bugawa",
+"fast":"Komai ya fi sauri",
+"leave":"Je allon farko",
+"give":"Bar wannan hawan",
+"giveLine":"Hawan ya ƙare a nan. Za a ajiye makin da ka samu.",
+"giveLesson":"Hawan ya ƙare a nan. Babu abin da ya ɓace.",
+"giveUp":"Bari"
+},
+"help":{
+"title":"Yadda ake wasa",
+"embers":"Duk wanda jar wuta ta bar shi da rai {{n}} ko ƙasa, zai ƙone ya mutu.",
+"lantern":"Kowane kati da ka buga yana kunna harshen wuta mai launinsa. Idan duk wurare sun kunnu, fitila ta ruru: ja yana ƙona duk maƙiya, shuɗi yana kare ka, zinariya yana ɗaukar katuna kuma yana ba da mai. Idan jerin launi ɗaya ya fi tsawo, ya fi ƙarfi, har zuwa biyar."
+},
+"act":{
+"1":"Nutsattsun Hawa",
+"2":"Keji Masu Rataya",
+"3":"Buɗaɗɗen Kambi",
+"4":"Cikin Dare",
+"floor":"{{name}} · hawa na {{n}}",
+"n":"Ɓangare na {{n}}"
+},
+"hero":{
+"wick":{
+"name":"Wick",
+"line":"Mai kunna fitila. Yana haɗa harsuna masu launi ɗaya su zama babbar ruruwa ɗaya."
+},
+"mora":{
+"name":"Mora",
+"line":"Mai kiwon asu. Tana riƙe ƙaramin haske yana ci, asunta kuma suna cizo da shi."
+},
+"tobin":{
+"name":"Tobin",
+"line":"Mai kaɗa ƙararrawa. Yana rataye ƙararrawa yanzu, sai ya bar su duka su sauka a lokaci guda."
+},
+"isolde":{
+"name":"Isolde",
+"line":"Mai hura gilashi. Ɓawon gilashinta yana nan, kuma yana yanke duk wanda ya fasa shi. Wataƙila ita ta fara fasa shi."
+}
+},
+"say":{
+"plus":"{{n}} (+{{a}} ga duk {{what}})",
+"per":"{{a}} ga duk {{what}}",
+"if":"Idan {{if}}: {{do}}",
+"ifAlso":"Haka kuma, idan {{if}}: {{do}}",
+"repeated":"Sau {{n}}: {{do}}",
+"else":"In ba haka ba: {{do}}",
+"when":"Sai idan {{if}}.",
+"on":"{{on}}: {{do}}",
+"every":"{{on}}, duk bayan sau {{n}}: {{do}}",
+"onceTurn":"{{on}}, sau ɗaya a zagaye: {{do}}",
+"always":"Duk tsawon faɗa. {{do}}",
+"held":"Idan yana hannunka lokacin da zagaye ya ƙare: {{do}}",
+"next":"Zagaye na gaba: {{do}}",
+"toll_one":"Bayan zagaye {{count}} ƙararrawa za ta kaɗa: {{do}}",
+"toll_other":"Bayan zagaye {{count}} ƙararrawa za ta kaɗa: {{do}}",
+"all":"duka",
+"onceFight":"{{on}}, sau ɗaya a faɗa: {{do}}",
+"uses_one":"{{on}}, sau {{count}} kawai: {{do}}",
+"uses_other":"{{on}}, sau {{count}} kawai: {{do}}",
+"onIf":"{{on}}, idan {{if}}",
+"each":"Ga duk {{what}}: {{do}}"
+},
+"count":{
+"r":"jan harshe",
+"s":"shuɗin harshe",
+"a":"harshen zinariya",
+"p":"farin harshe",
+"k":"harshen inuwa",
+"lit":"harshe mai ci",
+"room":"wuri wofi a fitila",
+"hand":"kati a hannunka",
+"draw":"kati a tarin ɗauka",
+"spent":"kati a tarin da ka buga",
+"burnt":"ƙonannen kati",
+"x":"mai da aka kashe",
+"wound":"rauni a jikinsa",
+"dim":"zagayen dusashewarsa",
+"smoulder":"ƙuna a jikinsa",
+"guard":"garkuwa",
+"might":"ƙarfi",
+"oil":"mai da ya rage",
+"shone":"ruruwa a wannan zagaye",
+"blazes":"ruruwa a wannan faɗa",
+"played":"kati da aka buga kafin shi a wannan zagaye",
+"red":"jan kati da aka buga a wannan zagaye",
+"blue":"shuɗin kati da aka buga a wannan zagaye",
+"gold":"katin zinariya da aka buga a wannan zagaye",
+"foes":"maƙiyi da ke tsaye",
+"hurt":"lokacin da ka rasa rai a wannan faɗa",
+"gone":"rai goma da ka rasa",
+"turn":"zagaye na wannan faɗa",
+"deck":"kati a tarin katinka",
+"moths":"asu",
+"glass":"gilashi",
+"tolls":"ƙararrawa mai rataya",
+"keeps":"abin tunawa"
+},
+"cond":{
+"joined":"harsuna {{n}} masu launi ɗaya suna jere",
+"last":"harshen ƙarshe mai launin {{color}} ne",
+"will":"maƙiyi yana shirin bugu",
+"half":"ranka rabi ne ko ƙasa da haka",
+"atleast":"{{what}}: {{n}} ko fiye",
+"below":"{{what}}: ƙasa da {{n}}",
+"none":"babu {{what}}",
+"blazed":"fitila ta ruru a wannan zagaye",
+"few":{
+"r":"jajayen harsuna masu ci ba su kai {{n}} ba",
+"s":"shuɗayen harsuna masu ci ba su kai {{n}} ba",
+"a":"harsunan zinariya masu ci ba su kai {{n}} ba",
+"p":"fararen harsuna masu ci ba su kai {{n}} ba",
+"k":"harsunan inuwa masu ci ba su kai {{n}} ba",
+"lit":"harsuna masu ci ba su kai {{n}} ba",
+"hand":"katunan hannunka ba su kai {{n}} ba",
+"draw":"katunan tarin ɗauka ba su kai {{n}} ba",
+"spent":"katunan da ka buga ba su kai {{n}} ba",
+"burnt":"ƙonannun katuna ba su kai {{n}} ba",
+"wound":"raunin maƙiyi bai kai {{n}} ba",
+"dim":"dusashewar maƙiyi ba ta kai zagaye {{n}} ba",
+"smoulder":"ƙunar maƙiyi ba ta kai {{n}} ba",
+"guard":"garkuwarka ba ta kai {{n}} ba",
+"might":"ƙarfinka bai kai {{n}} ba",
+"oil":"man da ya rage maka bai kai {{n}} ba",
+"shone":"ruruwar fitila a wannan zagaye ba ta kai sau {{n}} ba",
+"blazes":"ruruwar fitila a wannan faɗa ba ta kai sau {{n}} ba",
+"played":"katunan da ka buga kafin shi a wannan zagaye ba su kai {{n}} ba",
+"red":"jajayen katunan da ka buga a wannan zagaye ba su kai {{n}} ba",
+"blue":"shuɗayen katunan da ka buga a wannan zagaye ba su kai {{n}} ba",
+"gold":"katunan zinariya da ka buga a wannan zagaye ba su kai {{n}} ba",
+"foes":"maƙiyi ɗaya ne kawai a tsaye",
+"hurt":"rashin ranka a wannan faɗa bai kai sau {{n}} ba",
+"turn":"ba a kai zagaye na {{n}} ba",
+"deck":"tarin katinka bai kai katuna {{n}} ba",
+"moths":"asunka ba su kai {{n}} ba",
+"glass":"gilashinka bai kai {{n}} ba",
+"tolls":"ƙararrawa masu rataya ba su kai {{n}} ba"
+},
+"no":{
+"r":"babu jan harshe da ke ci",
+"s":"babu shuɗin harshe da ke ci",
+"a":"babu harshen zinariya da ke ci",
+"p":"babu farin harshe da ke ci",
+"k":"babu harshen inuwa da ke ci",
+"lit":"babu harshe da ke ci",
+"hand":"hannunka babu kati",
+"draw":"tarin ɗauka ya ƙare",
+"spent":"babu kati a tarin da ka buga",
+"burnt":"babu kati da ya ƙone",
+"wound":"maƙiyi ba shi da rauni",
+"dim":"maƙiyi bai dusashe ba",
+"smoulder":"maƙiyi ba shi da ƙuna",
+"guard":"ba ka da garkuwa",
+"might":"ba ka da ƙarfi",
+"oil":"ba ka da sauran mai",
+"shone":"fitila ba ta ruru ba a wannan zagaye",
+"blazes":"fitila ba ta ruru ba a wannan faɗa",
+"played":"shi ne kati na farko a wannan zagaye",
+"red":"ba ka buga jan kati ba a wannan zagaye",
+"blue":"ba ka buga shuɗin kati ba a wannan zagaye",
+"gold":"ba ka buga katin zinariya ba a wannan zagaye",
+"foes":"babu maƙiyi a tsaye",
+"hurt":"ba ka rasa rai ba a wannan faɗa",
+"turn":"faɗa bai fara ba",
+"deck":"tarin katinka babu komai",
+"moths":"ba ka da asu",
+"glass":"ba ka da gilashi",
+"tolls":"babu ƙararrawa mai rataya"
+},
+"at":{
+"r":"aƙalla jajayen harsuna {{count}} suna ci",
+"s":"aƙalla shuɗayen harsuna {{count}} suna ci",
+"a":"aƙalla harsunan zinariya {{count}} suna ci",
+"p":"aƙalla fararen harsuna {{count}} suna ci",
+"k":"aƙalla harsunan inuwa {{count}} suna ci",
+"lit":"aƙalla harsuna {{count}} suna ci",
+"hand":"har yanzu kana da aƙalla katuna {{count}} a hannu",
+"draw":"tarin ɗauka yana da aƙalla katuna {{count}}",
+"spent":"tarin da ka buga yana da aƙalla katuna {{count}}",
+"burnt":"aƙalla katuna {{count}} sun ƙone",
+"wound":"maƙiyi yana da aƙalla rauni {{count}}",
+"dim":"maƙiyi ya dusashe na aƙalla zagaye {{count}}",
+"smoulder":"maƙiyi yana da aƙalla ƙuna {{count}}",
+"guard":"kana da aƙalla garkuwa {{count}}",
+"might":"kana da aƙalla ƙarfi {{count}}",
+"oil":"kana da sauran mai aƙalla {{count}}",
+"shone":"fitila ta ruru aƙalla sau {{count}} a wannan zagaye",
+"blazes":"fitila ta ruru aƙalla sau {{count}} a wannan faɗa",
+"played":"ka buga aƙalla katuna {{count}} kafin shi a wannan zagaye",
+"red":"ka buga aƙalla jajayen katuna {{count}} a wannan zagaye",
+"blue":"ka buga aƙalla shuɗayen katuna {{count}} a wannan zagaye",
+"gold":"ka buga aƙalla katunan zinariya {{count}} a wannan zagaye",
+"foes":"aƙalla maƙiya {{count}} suna tsaye",
+"hurt":"ka rasa rai aƙalla sau {{count}} a wannan faɗa",
+"turn":"an kai zagaye na {{count}} ko fiye",
+"deck":"tarin katinka yana da aƙalla katuna {{count}}",
+"moths":"kana da aƙalla asu {{count}}",
+"glass":"kana da aƙalla gilashi {{count}}",
+"tolls":"aƙalla ƙararrawa {{count}} suna rataye"
+},
+"one":{
+"r":"jan harshe yana ci",
+"s":"shuɗin harshe yana ci",
+"a":"harshen zinariya yana ci",
+"p":"farin harshe yana ci",
+"k":"harshen inuwa yana ci",
+"lit":"harshe yana ci",
+"hand":"har yanzu kana da kati a hannu",
+"draw":"akwai kati a tarin ɗauka",
+"spent":"akwai kati a tarin da ka buga",
+"burnt":"wani kati ya ƙone",
+"wound":"maƙiyi yana da rauni",
+"dim":"maƙiyi ya dusashe",
+"smoulder":"maƙiyi yana da ƙuna",
+"guard":"kana da garkuwa",
+"might":"kana da ƙarfi",
+"oil":"kana da sauran mai",
+"shone":"fitila ta ruru a wannan zagaye",
+"blazes":"fitila ta ruru a wannan faɗa",
+"played":"ka buga kati kafin shi a wannan zagaye",
+"red":"ka buga jan kati a wannan zagaye",
+"blue":"ka buga shuɗin kati a wannan zagaye",
+"gold":"ka buga katin zinariya a wannan zagaye",
+"foes":"akwai maƙiyi a tsaye",
+"hurt":"ka rasa rai a wannan faɗa",
+"turn":"faɗa ya fara",
+"deck":"akwai kati a tarin katinka",
+"moths":"kana da asu",
+"glass":"kana da gilashi",
+"tolls":"akwai ƙararrawa mai rataya"
+}
+},
+"on":{
+"fight":"Idan faɗa ya fara",
+"turn":"Idan zagayenka ya fara",
+"end":"Idan zagayenka ya ƙare",
+"play":"Idan ka buga kati",
+"play_r":"Idan ka buga jan kati",
+"play_s":"Idan ka buga shuɗin kati",
+"play_a":"Idan ka buga katin zinariya",
+"shine":"Idan fitila ta ruru",
+"whole":"Idan harsuna huɗu ko fiye a haɗe suka ruru",
+"hurt":"Idan ka rasa rai",
+"held":"Idan ka tare bugu gaba ɗaya",
+"kill":"Idan maƙiyi ya faɗi",
+"burnt":"Idan kati ya ƙone",
+"shuffle":"Idan aka gauraya katunan da ka buga",
+"wounded":"Idan ka yi wa maƙiyi rauni",
+"guarded":"Idan ka sami garkuwa",
+"drink":"Idan ka yi amfani da kwalba",
+"ring":"Idan ƙararrawa ta kaɗa",
+"shattered":"Idan gilashinka ya fashe",
+"won":"Idan aka ci nasara a faɗa",
+"shine_r":"Idan ja ya ruru",
+"shine_s":"Idan shuɗi ya ruru",
+"shine_a":"Idan zinariya ta ruru",
+"take":"Idan ka ɗauke shi",
+"floor":"A kowane hawa",
+"rest":"Idan ka isa wurin hutu",
+"shop":"Idan ka isa shago",
+"event":"Idan ka gamu da wani abin mamaki",
+"chest":"Idan ka buɗe taska",
+"polish":"Idan ka goge kati",
+"card":"Idan kati ya shiga tarin katinka",
+"boss":"Idan babban maƙiyi ya faɗi"
+},
+"climb":{
+"tower":"Cikakkiyar hasumiya",
+"full":"Gajeriyar hasumiya"
+},
+"own":{
+"title":"Hanyata",
+"line":"Shirya hawan yadda kake so. Ba a ƙirga shi a jerin gwani.",
+"seed":"Lambar hasumiya",
+"any":"kowace",
+"go":"Hanyata: hawa na {{floor}} cikin {{all}}"
+},
+"more":{
+"oil_one":"Ƙarin mai {{count}} a kowane zagaye.",
+"oil_other":"Ƙarin mai {{count}} a kowane zagaye.",
+"oilLess":"Ragin mai {{n}} a kowane zagaye.",
+"hand_one":"Ƙarin kati {{count}} a kowane zagaye.",
+"hand_other":"Ƙarin katuna {{count}} a kowane zagaye.",
+"handLess_one":"Ragin kati {{count}} a kowane zagaye.",
+"handLess_other":"Ragin katuna {{count}} a kowane zagaye.",
+"first_one":"Ƙarin kati {{count}} a zagayen farko na faɗa.",
+"first_other":"Ƙarin katuna {{count}} a zagayen farko na faɗa.",
+"size":"Fitila tana ɗaukar ƙarin harsuna {{n}}.",
+"sizeLess":"Wurin harsuna a fitila ya ragu da {{n}}.",
+"long":"Harsuna biyu ko fiye masu launin {{color}} a haɗe suna ci kamar an ƙara ɗaya.",
+"long3":"Harsuna uku a haɗe suna ci kamar huɗu.",
+"blaze":"Ja da shuɗi na fitila sun ƙara ƙarfi da {{n}}%.",
+"blazeLess":"Ja da shuɗi na fitila sun rage ƙarfi da {{n}}%.",
+"blazeOf":"Idan fitila ta ruru, ƙarfin launin {{color}} ya ƙaru da {{n}}%.",
+"blazeOfLess":"Idan fitila ta ruru, ƙarfin launin {{color}} ya ragu da {{n}}%.",
+"offer_one":"Ƙarin kati {{count}} na zaɓi bayan faɗa.",
+"offer_other":"Ƙarin katuna {{count}} na zaɓi bayan faɗa.",
+"offerLess_one":"Ragin kati {{count}} na zaɓi bayan faɗa.",
+"offerLess_other":"Ragin katuna {{count}} na zaɓi bayan faɗa.",
+"vials_one":"Ƙarin wurin kwalba {{count}}.",
+"vials_other":"Ƙarin wurin kwalabe {{count}}.",
+"vialsLess":"Wurin kwalabe ya ragu da {{n}}.",
+"price":"Farashin shago ya ƙaru da {{n}}%.",
+"priceLess":"Farashin shago ya ragu da {{n}}%.",
+"rest":"Hutu yana ƙara warkar da {{n}}% na cikakken ranka.",
+"restLess":"Hutu yana rage warkar da {{n}}% na cikakken ranka.",
+"coins":"Tsabar da kake samu ta ƙaru da {{n}}%.",
+"coinsLess":"Tsabar da kake samu ta ragu da {{n}}%.",
+"keepguard":"Har garkuwa {{n}} tana zama idan zagayenka ya fara.",
+"keepoil":"Man da ba ka yi amfani da shi ba yana nan.",
+"keephand":"Katunan da ba ka buga ba suna zama a hannunka.",
+"glassmost":"Za ka iya riƙe ƙarin gilashi {{n}}.",
+"nodraw":"Ba za ka iya ɗaukar katuna a cikin zagayenka ba.",
+"norest":"Ba za ka iya zaɓar “Huta” a wurin hutu ba.",
+"noshop":"Shaguna a rufe suke gare ka.",
+"nopolish":"Ba za ka iya goge kati a wurin hutu ba.",
+"nocoins":"Ba za ka ƙara samun tsaba ba.",
+"noheal":"Ba za a iya warkar da kai ba.",
+"foehp":"Ran maƙiya ya ƙaru da {{n}}%.",
+"foehpLess":"Ran maƙiya ya ragu da {{n}}%.",
+"foemight":"Bugun maƙiya ya ƙaru da {{n}}.",
+"foemightLess":"Bugun maƙiya ya ragu da {{n}}.",
+"revive":"Sau ɗaya, idan za ka faɗi, ka tashi da {{n}}% na ranka.",
+"shade":"Kowane faɗa yana farawa da harshen inuwa.",
+"cold":"Babu hutu. A maimakonsa akwai abin tunawa.",
+"strangers":"Ana ba ka zaɓin katunan kowane jarumi.",
+"glassmostLess":"Gilashin da za ka iya riƙewa ya ragu da {{n}}.",
+"two":"Manyan maƙiya biyu suna jira a ƙoli.",
+"wings":"Kana iya zuwa kowane wuri a hawa na gaba.",
+"strong":"Daga hawa na shida na kowane ɓangare, rabin faɗan da maƙiya masu ƙarfi ne.",
+"threefold":"Kowane kati da ka zaɓa yana zuwa guda uku.",
+"hunt":"Faɗan yau da kullum yana barin abin tunawa a maimakon katuna.",
+"rares":"Bayan faɗa, katuna masu wuyar samu kawai ake ba ka zaɓi.",
+"endless":"Hasumiyar ba ta ƙarewa. Ɓangarorinta uku suna sake dawowa, kuma kowane lokaci duk maƙiya sun fi ƙarfi."
+},
+"way":{
+"nothing":"Babu abin da ya faru.",
+"hp":"Rasa rai {{n}}.",
+"heal":"Warke {{n}}.",
+"healall":"Warkar da duk ranka.",
+"healpart":"Warkar da {{n}}% na cikakken ranka.",
+"most":"Cikakken ranka ya ƙaru da {{n}}.",
+"mostLess":"Cikakken ranka ya ragu da {{n}}.",
+"mostpart":"Cikakken ranka ya koma {{n}}%.",
+"coins_one":"Sami tsaba {{count}}.",
+"coins_other":"Sami tsaba {{count}}.",
+"pay_one":"Biya tsaba {{count}}.",
+"pay_other":"Biya tsaba {{count}}.",
+"vials_one":"Sami kwalba {{count}}.",
+"vials_other":"Sami kwalabe {{count}}.",
+"named":"Sami {{name}}.",
+"polish_one":"Za a goge kati {{count}}, bisa sa’a.",
+"polish_other":"Za a goge katuna {{count}}, bisa sa’a.",
+"polishall":"Za a goge duk katunanka.",
+"swap_one":"Kati {{count}} daga cikin na farkonka zai zama wani.",
+"swap_other":"Katuna {{count}} daga cikin na farkonka za su zama wasu.",
+"rare":"Zaɓi ɗaya cikin katuna uku masu wuyar samu.",
+"cards":"Zaɓi ɗaya cikin katuna uku.",
+"cards2":"Zaɓi ɗaya cikin katuna uku marasa yawa.",
+"anycards":"Zaɓi ɗaya cikin katuna uku marasa mai su.",
+"card":"{{name}} ya shiga tarin katinka.",
+"keep":"Zaɓi ɗaya cikin abubuwan tunawa uku.",
+"keepBoss":"Zaɓi ɗaya cikin abubuwan tunawa uku na babban maƙiyi.",
+"gain_one":"Sami abin tunawa {{count}}, bisa sa’a.",
+"gain_other":"Sami abubuwan tunawa {{count}}, bisa sa’a.",
+"gainBoss":"Sami abin tunawa na babban maƙiyi, bisa sa’a.",
+"losekeep":"Rasa abin tunawa ɗaya, bisa sa’a.",
+"cut_one":"Cire kati {{count}} daga tarin katinka.",
+"cut_other":"Cire katuna {{count}} daga tarin katinka.",
+"choosePolish_one":"Zaɓi kati {{count}} don gogewa.",
+"choosePolish_other":"Zaɓi katuna {{count}} don gogewa.",
+"copy_one":"Kwafi kati {{count}} na tarin katinka.",
+"copy_other":"Kwafi katuna {{count}} na tarin katinka.",
+"change_one":"Sauya kati {{count}} na tarin katinka da wani.",
+"change_other":"Sauya katuna {{count}} na tarin katinka da wasu.",
+"cutburdens":"Duk kaya sun fita daga tarin katinka.",
+"fight":"Faɗa: {{names}}.",
+"odds":"{{n}} cikin 100: {{do}}",
+"oddsElse":"In ba haka ba: {{do}}",
+"embers_one":"Faɗa na gaba zai fara da farin harshe {{count}}.",
+"embers_other":"Faɗa na gaba zai fara da fararen harsuna {{count}}.",
+"go":"Ga abin da zai zo.",
+"needCoins":"Ana buƙatar tsaba {{n}}.",
+"needHp":"Ana buƙatar rai {{n}}.",
+"needKeeps":"Ana buƙatar abin tunawa.",
+"needBurdens":"Ana buƙatar kaya.",
+"needVials":"Ana buƙatar kwalba.",
+"cardMany":"{{n}} × {{name}} sun shiga tarin katinka.",
+"draft_one":"Tarin katinka babu komai: zaɓi ɗaya cikin katuna uku, sau {{count}}.",
+"draft_other":"Tarin katinka babu komai: zaɓi ɗaya cikin katuna uku, sau {{count}}.",
+"heap_one":"Tarin katinka kati {{count}} ne, bisa sa’a.",
+"heap_other":"Tarin katinka katuna {{count}} ne, bisa sa’a."
+},
+"trait":{
+"rage":"Kowace ruruwa tana ba shi ƙarfi {{n}}.",
+"idle":"Idan zagayenka ya ƙare ba ruruwa, yana samun ƙarfi {{n}}.",
+"hide":"A zagayenka ɗaya, ran da yake rasawa ba ya wuce {{n}}.",
+"shy":"Babu bugun da yake ɗaukar fiye da {{n}} daga gare shi.",
+"shell":"Garkuwarsa ba ta tafiya idan zagayensa ya fara.",
+"split":"Idan ya faɗi, ƙanana biyu suna fitowa.",
+"wrath":"Idan wani maƙiyi ya faɗi, yana samun ƙarfi {{n}}.",
+"last":"Yana yin wani abu yayin faɗuwa: {{do}}",
+"flameeater":"Idan launin {{color}} ya ruru, yana warkewa {{n}} ga kowane harshe.",
+"count":"Bayan kowane katuna {{n}} da ka buga: {{do}}"
+},
+"ask":{
+"burn_one":"Zaɓi kati {{count}} don ƙonewa",
+"burn_other":"Zaɓi katuna {{count}} don ƙonewa",
+"throw_one":"Zaɓi kati {{count}} don jefarwa",
+"throw_other":"Zaɓi katuna {{count}} don jefarwa",
+"shape":"Zaɓi kati da za a goge don wannan faɗa",
+"hand_one":"Ɗauko kati {{count}} zuwa hannunka",
+"hand_other":"Ɗauko katuna {{count}} zuwa hannunka",
+"top_one":"Ɗora kati {{count}} a saman tarin ɗauka",
+"top_other":"Ɗora katuna {{count}} a saman tarin ɗauka",
+"copy_one":"Kwafi kati {{count}} zuwa hannunka",
+"copy_other":"Kwafi katuna {{count}} zuwa hannunka",
+"do":"Wannan"
+},
+"spark":{
+"have":"Garwashi: {{n}} cikin 3"
+},
+"deed":{
+"up-wick":{
+"name":"Hanyar Mai Kunna Fitila",
+"text":"Kai ƙolin cikakkiyar hasumiya da Wick."
+},
+"up-mora":{
+"name":"Hanyar Asu",
+"text":"Kai ƙolin cikakkiyar hasumiya da Mora."
+},
+"up-tobin":{
+"name":"Hanyar Ƙararrawa",
+"text":"Kai ƙolin cikakkiyar hasumiya da Tobin."
+},
+"up-isolde":{
+"name":"Hanyar Gilashi",
+"text":"Kai ƙolin cikakkiyar hasumiya da Isolde."
+},
+"short-top":{
+"name":"Ta Gajeriyar Matakala",
+"text":"Kai ƙolin gajeriyar hasumiya."
+},
+"first-dark":{
+"name":"Haske a Tushe",
+"text":"Kai garwashi ukun sama ka kawo ƙarshen Duhun Farko."
+},
+"night-5":{
+"name":"Dare Biyar",
+"text":"Kai ƙolin cikakkiyar hasumiya a dare na 5 ko mafi wuya."
+},
+"night-10":{
+"name":"Dare Goma",
+"text":"Kai ƙolin cikakkiyar hasumiya a dare na 10 ko mafi wuya."
+},
+"night-15":{
+"name":"Dare Goma Sha Biyar",
+"text":"Kai ƙolin cikakkiyar hasumiya a dare na 15 ko mafi wuya."
+},
+"night-21":{
+"name":"Dare Mafi Tsawo Duka",
+"text":"Kai ƙolin cikakkiyar hasumiya a dare na 21."
+},
+"boss-1":{
+"name":"Fita Daga Ruwa",
+"text":"Ka da babban maƙiyi na ɓangaren farko."
+},
+"boss-2":{
+"name":"Fita Daga Sarƙa",
+"text":"Ka da babban maƙiyi na ɓangare na biyu."
+},
+"boss-3":{
+"name":"Sama da Gajimare",
+"text":"Ka da babban maƙiyi na ɓangare na uku."
+},
+"clean-elite":{
+"name":"Ko Ƙuje Babu",
+"text":"Ka da maƙiyi mai ƙarfi ba tare da rasa rai ba."
+},
+"clean-boss":{
+"name":"Ba a Taɓa Shi Ba",
+"text":"Ka da babban maƙiyi ba tare da rasa rai ba."
+},
+"one-turn":{
+"name":"A Numfashi Ɗaya",
+"text":"Ci nasara a faɗa a zagayenka na farko."
+},
+"boss-quick":{
+"name":"Kafin Ya Farka",
+"text":"Ka da babban maƙiyi cikin zagaye 4."
+},
+"long-fight":{
+"name":"Mai Juriya",
+"text":"Ci nasara a faɗan da ya kai zagaye 15."
+},
+"last-life":{
+"name":"Da Ƙyar",
+"text":"Ci nasara a faɗa da sauran rai 3 ko ƙasa da haka."
+},
+"light-150":{
+"name":"Ana Gani Daga Kwari",
+"text":"Bar ruruwa ɗaya ta haskaka har 150."
+},
+"light-400":{
+"name":"Rana ta Biyu",
+"text":"Bar ruruwa ɗaya ta haskaka har 400."
+},
+"three-blazes":{
+"name":"Uku a Jere",
+"text":"Bar fitila ta ruru sau 3 a zagaye ɗaya."
+},
+"blow-100":{
+"name":"Hannu Mai Nauyi",
+"text":"Cire wa maƙiyi rai 100 da mataki ɗaya."
+},
+"blow-250":{
+"name":"Babu Abin da Ya Tsaya",
+"text":"Cire wa maƙiyi rai 250 da mataki ɗaya."
+},
+"guard-100":{
+"name":"Bango",
+"text":"Riƙe garkuwa 100 a lokaci guda."
+},
+"might-15":{
+"name":"Ƙarfin Bijimi",
+"text":"Sami ƙarfi 15 a faɗa ɗaya."
+},
+"thorns-12":{
+"name":"Kada Ka Taɓa",
+"text":"Sami ƙaya 12 a faɗa ɗaya."
+},
+"played-15":{
+"name":"Yatsu Masu Sauri",
+"text":"Buga katuna 15 a zagaye ɗaya."
+},
+"hand-10":{
+"name":"Hannu Biyu Cike",
+"text":"Riƙe katuna 9 a lokaci guda."
+},
+"burnt-12":{
+"name":"Ƙone Duka",
+"text":"Ƙone katuna 12 a faɗa ɗaya."
+},
+"lit-6":{
+"name":"Lagwani Mafi Tsawo",
+"text":"Da Wick, kunna harsuna 6 a lokaci guda."
+},
+"moths-40":{
+"name":"Gungun Asu",
+"text":"Sami asu 40 kewaye da haske."
+},
+"tolls-5":{
+"name":"Waƙar Ƙararrawa",
+"text":"Rataye ƙararrawa 5 a lokaci guda."
+},
+"glass-30":{
+"name":"Gidan Gilashi",
+"text":"Tsaya a bayan gilashi 30."
+},
+"smoulder-50":{
+"name":"Wuta a Hankali",
+"text":"Yi wa maƙiyi ƙuna 50."
+},
+"wound-30":{
+"name":"Kamar Rariya",
+"text":"Yi wa maƙiyi rauni 30."
+},
+"small-deck":{
+"name":"Siririn Ƙunshi",
+"text":"Kai ƙoli da katuna 15 ko ƙasa da haka."
+},
+"big-deck":{
+"name":"Duk Abin da Nake da Shi",
+"text":"Kai ƙoli da katuna 40 ko fiye."
+},
+"all-polished":{
+"name":"Babu Tabo",
+"text":"Kai ƙoli da kowane kati a goge."
+},
+"no-rare":{
+"name":"Abubuwa Masu Sauƙi",
+"text":"Kai ƙolin cikakkiyar hasumiya ba tare da kati mai wuyar samu ba."
+},
+"burdens-4":{
+"name":"Ƙarƙashin Kaya",
+"text":"Kai ƙoli da kaya 4 a tarin katinka."
+},
+"full-life":{
+"name":"Sabo Kamar Safiya",
+"text":"Kai ƙoli da duk ranka."
+},
+"quick-top":{
+"name":"Sama a Tafiya Ɗaya",
+"text":"Kai ƙolin cikakkiyar hasumiya cikin zagaye 60."
+},
+"coins-600":{
+"name":"Aljihu Mai Nauyi",
+"text":"Ɗauki tsaba 600."
+},
+"keeps-20":{
+"name":"Kowace Ƙugiya Cike",
+"text":"Ɗauki abubuwan tunawa 20."
+},
+"runs-10":{
+"name":"Kuma",
+"text":"Gama hawa 10."
+},
+"runs-100":{
+"name":"Da Kuma Kuma",
+"text":"Gama hawa 100."
+},
+"days-7":{
+"name":"Kowace Yamma",
+"text":"Hau hasumiyar yau kwana 7 a jere."
+},
+"found-250":{
+"name":"Ido Mai Son Sani",
+"text":"Gamu da abubuwa dabam-dabam 250 a hasumiya."
+},
+"found-600":{
+"name":"Babu Abin da Ya Ɓoye",
+"text":"Gamu da abubuwa dabam-dabam 600 a hasumiya."
+},
+"keeps-few":{
+"name":"Maratayi Wofi",
+"text":"Kai ƙolin cikakkiyar hasumiya da abubuwan tunawa 4 ko ƙasa da haka."
+},
+"coins-none":{
+"name":"Babu na Mai Fito",
+"text":"Kai ƙoli da tsaba 5 ko ƙasa da haka."
+},
+"unpolished":{
+"name":"Yadda Suka Zo",
+"text":"Kai ƙoli ba tare da gogaggen kati ba."
+},
+"no-red":{
+"name":"Babu Jan Harshe",
+"text":"Kai ƙoli ba tare da ko jan kati ɗaya ba."
+},
+"rares-8":{
+"name":"Hannun Al’ajabi",
+"text":"Kai ƙoli da katuna 8 masu wuyar samu."
+},
+"fell-3":{
+"name":"Duka a Lokaci Guda",
+"text":"Ka da maƙiya 3 da mataki ɗaya."
+},
+"oil-8":{
+"name":"Cika Fal",
+"text":"Riƙe mai 8 a lokaci guda."
+},
+"dim-8":{
+"name":"Ko Inuwa Babu",
+"text":"Dusashe maƙiyi ɗaya har zagaye 8."
+},
+"vials-4":{
+"name":"Ƙarar Kwalabe",
+"text":"Ɗauki kwalabe 4 a lokaci guda."
+},
+"most-100":{
+"name":"Kakin Zuma Mai Kauri",
+"text":"Sami cikakken rai na 100."
+}
+},
+"book":{
+"title":"Littafi",
+"of":"{{n}} cikin {{all}}",
+"any":"Na kowa",
+"burden":"Kaya da sauransu",
+"did":"An yi",
+"again":"Sake hawan wannan",
+"tabs":{
+"cards":"Katuna",
+"keeps":"Abubuwan tunawa",
+"vials":"Kwalabe",
+"foes":"Maƙiya",
+"deeds":"Ayyuka",
+"past":"Hawan baya"
+},
+"none":{
+"cards":"Ba ka gamu da ko ɗaya daga cikin waɗannan ba tukuna.",
+"keeps":"Ba ka sami abin tunawa ba tukuna.",
+"vials":"Ba ka sami kwalba ba tukuna.",
+"foes":"Ba ka gamu da maƙiyi ba tukuna.",
+"past":"Babu hawan da ka gama tukuna."
+},
+"life":"Rai {{n}}."
+}
 }

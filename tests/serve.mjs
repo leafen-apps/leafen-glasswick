@@ -1,4 +1,4 @@
-// Tries the app here without a Leafen:  node tests/serve.mjs [port]
+// Tries the app here without a Leafen:  node tests/serve.mjs [port] [file of what was kept]
 // The screen runs in a sealed frame, with the SDK's own ui/leafen.js in it; the
 // page around it (tests/page.html) answers as Leafen's would, and the built
 // worker runs behind it with its data in memory. ?language=ko&person=min
@@ -34,4 +34,4 @@ export async function serve(port = 8017, options = { people: { dana: "Dana", min
   await new Promise((done) => server.listen(port, done));
   return { ...host, server, address: `http://localhost:${server.address().port}/` };
 }
-if (process.argv[1] === new URL(import.meta.url).pathname) console.log((await serve(Number(process.argv[2]) || 8017)).address);
+if (process.argv[1] === new URL(import.meta.url).pathname) console.log((await serve(Number(process.argv[2]) || 8017, { people: { dana: "Dana", min: "민서", jo: "Jo" }, from: process.argv[3] })).address);

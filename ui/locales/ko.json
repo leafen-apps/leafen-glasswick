@@ -1,465 +1,2744 @@
 {
-  "name": "Glasswick",
-  "tagline": "빛을 삼킨 탑을 올라요.",
-  "title": {
-    "climb": "오르기",
-    "go": "이어 오르기",
-    "where": "{{all}}층 가운데 {{floor}}층 · 목숨 {{hp}}",
-    "skip": "이런 게임을 해 봤어요"
-  },
-  "sound": "소리",
-  "close": "닫기",
-  "back": "돌아가기",
-  "end": "차례 마침",
-  "endSure": "한 번 더 누르면 마쳐요",
-  "you": "나",
-  "nameless": "누군가",
-  "cut": "서버에 닿지 않아요. 다시 잇는 중이에요.",
-  "waiting": "서버를 기다리는 중이에요.",
-  "lost_other": "다른 곳에서 이어서 했기 때문에, 여기서 둔 {{count}}수는 사라졌어요.",
-  "changed": "탑이 바뀌었어요. 오르던 탑은 {{score}}점으로 끝났어요.",
-  "elsewhere": {
-    "title": "다른 곳에서 잇고 있어요",
-    "line": "이 탑이 다른 화면에서 열려 있어요.",
-    "here": "여기서 잇기"
-  },
-  "rekindled": "등불이 다시 켜졌어요. 목숨 반으로 일어나요.",
-  "floor": {
-    "of": "{{n}}/{{all}}"
-  },
-  "color": {
-    "r": "붉은",
-    "s": "푸른",
-    "a": "금빛",
-    "p": "흰"
-  },
-  "press": "위로 끌거나 한 번 더 누르면 써요.",
-  "lamp": {
-    "r": "붉은 불꽃: 모든 적에게 피해 {{n}}.",
-    "rWhole": "한껏 타올라 적이 약해졌어요. 치는 힘이 4분의 1 줄어요.",
-    "s": "푸른 불꽃: 막기 {{n}}.",
-    "sWhole": "한껏 타오르면 모든 적에게 피해 22도 줘요.",
-    "a": "금빛 불꽃: 카드 {{n}}장 더.",
-    "aWhole": "한껏 타오르면 기름도 더 줘요."
-  },
-  "oil_other": "기름 {{count}}",
-  "pot": "기름",
-  "pile": {
-    "draw": "뽑을 카드",
-    "spent": "쓴 카드"
-  },
-  "deck": {
-    "title_other": "내 카드 {{count}}장",
-    "see_other": "내 카드 보기 ({{count}}장)",
-    "line": "카드를 누르면 읽을 수 있어요."
-  },
-  "hint": {
-    "drag": "카드를 적에게 끌어 보세요.",
-    "guard": "{{n}}만큼 치려고 해요. 푸른 카드로 막아요.",
-    "lantern": "낸 카드가 불꽃이 돼요. 넷이 차면 타올라요!",
-    "charge": "숨을 깊이 들이마셔요. 다음 차례에 크게 쳐요.",
-    "oil": "카드를 내려면 기름이 들어요. 차례마다 세 방울이 와요.",
-    "end": "기름이 떨어지면 차례를 마쳐요. 카드는 새로 와요.",
-    "join": "같은 색이 나란하면 훨씬 크게 타올라요.",
-    "two": "기름 둘짜리 카드는 불꽃도 둘을 켜요.",
-    "gold": "금빛 카드가 왔어요. 기름이 적게 들고, 카드를 더 뽑아 줘요.",
-    "white": "흰 불꽃은 옆 불꽃의 색이 돼요.",
-    "shade": "그늘 불꽃은 자리만 차지하고 색을 끊어요.",
-    "half": "불꽃을 삼켰어요! 가장 큰 공격이 와요.",
-    "thorns": "가시: 카드로 칠 때마다 나도 아파요.",
-    "dimmed": "약해졌어요. 치는 힘이 4분의 1 줄어요.",
-    "foeguard": "푸른 방패가 먼저 맞아 줘요.",
-    "might": "힘을 모아요. 앞으로 칠 때마다 더 아파요.",
-    "wound": "상처 난 적은 맞을 때마다 더 아파요.",
-    "vial": "물약을 누르면 써요. 기름이 안 들어요.",
-    "dark": "어둠이 깊어져요. 적이 차례마다 세져요."
-  },
-  "sign": {
-    "guard": "막기가 먼저 맞아 줘요. 내 막기는 다음 내 차례에 사라져요.",
-    "oil": "기름으로 카드를 내요. 차례마다 세 방울이 오고, 남으면 사라져요.",
-    "might": "힘은 칠 때마다 더해져요.",
-    "wound": "이 적이 맞을 때마다 상처만큼 더 아파요. 차례마다 3분의 1씩 나아요.",
-    "dim": "약화: 이 수만큼의 차례 동안 치는 힘이 4분의 1 줄어요.",
-    "thorns": "가시: 카드로 칠 때마다 이만큼 되돌아와요.",
-    "sun": "타오를 때마다 모든 적이 이만큼 더 다쳐요.",
-    "halo": "타오를 때마다 막기가 이만큼 생겨요.",
-    "eye": "차례마다 카드를 이만큼 더 뽑아요.",
-    "white": "흰 불꽃은 옆 불꽃의 색이 돼요.",
-    "shade": "그늘 불꽃은 자리를 차지하고 색을 끊어요.",
-    "charge": "깊은 숨: 다음 차례에 아주 크게 쳐요."
-  },
-  "plan": {
-    "is": "하려는 일",
-    "hit": "{{n}}만큼 쳐요.",
-    "hits": "{{n}}만큼 {{times}}번 쳐요.",
-    "guard": "스스로를 막아요.",
-    "might": "힘을 모아요.",
-    "dim": "나를 약하게 해요.",
-    "thorns": "가시를 세워요.",
-    "shade": "등불에 그늘 불꽃을 넣어요.",
-    "charge": "숨을 깊이 들이마셔요. 다음에 아주 크게 쳐요.",
-    "call": "새끼를 불러요.",
-    "none": "자고 있어요."
-  },
-  "do": {
-    "hit": "피해 {{n}}.",
-    "hitTimes": "피해 {{n}}을 {{times}}번.",
-    "hitAll": "모든 적에게 피해 {{n}}.",
-    "hitAllTimes": "모든 적에게 피해 {{n}}을 {{times}}번.",
-    "again": "이번 차례에 등불이 타올랐으면 피해 {{n}} 더.",
-    "hitwounds": "피해 {{n}}. 상처 하나마다 {{a}} 더.",
-    "hitlights": "피해 {{n}}. {{color}} 불꽃 하나마다 {{a}} 더.",
-    "guard": "막기 {{n}}.",
-    "guardlights": "막기 {{n}}. {{color}} 불꽃 하나마다 {{a}} 더.",
-    "snuff": "마지막 불꽃을 꺼요.",
-    "white": "마지막 불꽃이 흰색이 돼요. 흰 불꽃은 옆 불꽃의 색이 돼요.",
-    "cleanse": "그늘 불꽃이 모두 푸른색이 돼요.",
-    "now": "등불이 지금 타올라요.",
-    "draw_other": "카드 {{count}}장.",
-    "oil": "기름 +{{n}}.",
-    "might": "힘 +{{n}}.",
-    "heal": "회복 {{n}}.",
-    "wound": "상처 {{n}}.",
-    "woundAll": "모든 적에게 상처 {{n}}.",
-    "dim": "약화 {{count}}.",
-    "dimAll": "모든 적에게 약화 {{count}}.",
-    "add": "{{color}} 불꽃을 하나 더 켜요.",
-    "copy": "마지막 불꽃과 같은 불꽃을 하나 더 켜요.",
-    "fill": "등불의 빈자리를 금빛 불꽃으로 채워요.",
-    "mightAlways": "이 싸움 내내 힘 +{{n}}.",
-    "sunAlways": "이 싸움 내내 타오를 때마다 모든 적에게 피해 {{n}}.",
-    "haloAlways": "이 싸움 내내 타오를 때마다 막기 {{n}}.",
-    "eyeAlways_other": "이 싸움 내내 차례마다 카드 {{count}}장 더."
-  },
-  "card": {
-    "lights_other": "불꽃 {{count}}개를 켜요.",
-    "once": "한 싸움에 한 번.",
-    "slash": "베기",
-    "ward": "막기",
-    "notch": "흠집",
-    "breath": "숨 고르기",
-    "sweep": "휩쓸기",
-    "flurry": "잔칼질",
-    "heavyblow": "무거운 일격",
-    "spark": "불티",
-    "longflame": "긴 불꽃",
-    "afterglow": "잔광",
-    "reddawn": "붉은 새벽",
-    "backdraft": "역류",
-    "reopen": "묵은 상처",
-    "kindle": "불붙이기",
-    "emberrain": "불씨 비",
-    "fallingstar": "별똥",
-    "quickguard": "재빠른 막기",
-    "irondoor": "쇠문",
-    "mist": "찬 안개",
-    "deepwell": "깊은 우물",
-    "bluehour": "푸른 시간",
-    "pinchout": "심지 끄기",
-    "shadowfeast": "어둠 마시기",
-    "rime": "서리",
-    "moonwater": "달물",
-    "hightide": "밀물",
-    "oildrop": "마지막 기름",
-    "bleach": "바래기",
-    "mark": "표적",
-    "whiteflame": "흰 불꽃",
-    "echo": "메아리",
-    "wardrum": "싸움북",
-    "clearsight": "맑은 눈",
-    "halo": "달무리",
-    "sunfire": "해의 불",
-    "highnoon": "한낮"
-  },
-  "vial": {
-    "drink": "쓰기",
-    "aim": "적을 누르세요.",
-    "fire": "병에 담긴 불",
-    "fireText": "한 적에게 피해 18.",
-    "stone": "돌가루",
-    "stoneText": "막기 14.",
-    "oil": "등잔 기름",
-    "oilText": "기름 +2.",
-    "sight": "밝은 눈",
-    "sightText": "카드 3장.",
-    "mend": "새살",
-    "mendText": "회복 12.",
-    "white": "흰 넋",
-    "whiteText": "흰 불꽃 둘을 켜요. 흰 불꽃은 옆 불꽃의 색이 돼요."
-  },
-  "keeps": "간직품",
-  "keep": {
-    "title": "간직품 하나를 가지세요",
-    "whetstone": {
-      "name": "숫돌",
-      "text": "싸움을 힘 1로 시작해요."
-    },
-    "bluecloak": {
-      "name": "푸른 외투",
-      "text": "싸움을 막기 8로 시작해요."
-    },
-    "longwick": {
-      "name": "긴 심지",
-      "text": "싸움의 첫 차례에 기름과 카드가 하나씩 더 와요."
-    },
-    "smalllantern": {
-      "name": "작은 등불",
-      "text": "불꽃 자리가 셋이에요. 셋을 이으면 넷처럼 타올라요."
-    },
-    "greatlantern": {
-      "name": "큰 등불",
-      "text": "불꽃 자리가 다섯이에요. 싸움마다 흰 불꽃 둘로 시작해요."
-    },
-    "ruby": {
-      "name": "붉은 유리",
-      "text": "붉은 불꽃을 둘 이상 이으면 하나 더 긴 것처럼 타올라요."
-    },
-    "sapphire": {
-      "name": "푸른 유리",
-      "text": "푸른 불꽃을 둘 이상 이으면 하나 더 긴 것처럼 타올라요."
-    },
-    "amber": {
-      "name": "금빛 유리",
-      "text": "금빛 불꽃을 둘 이상 이으면 하나 더 긴 것처럼 타올라요."
-    },
-    "bread": {
-      "name": "검은 빵",
-      "text": "싸움이 끝날 때마다 회복 5."
-    },
-    "needle": {
-      "name": "달군 바늘",
-      "text": "붉은 불꽃이 타오르면 모든 적에게 상처 2. 상처 난 적은 맞을 때마다 더 아파요."
-    },
-    "bell": {
-      "name": "금 간 종",
-      "text": "차례마다 첫 타오름에 막기 4."
-    },
-    "whitewax": {
-      "name": "흰 밀랍",
-      "text": "싸움마다 흰 불꽃 하나로 시작해요. 흰 불꽃은 옆 불꽃의 색이 돼요."
-    }
-  },
-  "place": {
-    "fight": "싸움",
-    "elite": "센 적",
-    "event": "알 수 없는 일",
-    "shop": "상점",
-    "chest": "보물",
-    "rest": "쉼터",
-    "boss": "밤"
-  },
-  "map": {
-    "first": "갈 곳을 고르세요.",
-    "next": "어디로 갈까요?",
-    "only": "위로 올라가요."
-  },
-  "cards": {
-    "title": "카드 하나를 가지세요",
-    "line": "카드를 누르면 읽을 수 있어요.",
-    "take": "받기",
-    "none": "지나치기",
-    "have_other": "{{color}} 카드가 {{count}}장 있어요."
-  },
-  "choose": {
-    "polish": "벼리기",
-    "polishLine": "벼린 카드는 계속 더 세요.",
-    "cut": "빼기",
-    "cutLine": "카드가 적으면 좋은 카드가 더 자주 와요.",
-    "copy": "베끼기",
-    "copyLine": "같은 카드가 한 장 더 생겨요."
-  },
-  "rest": {
-    "title": "조용한 구석",
-    "heal": "쉬기",
-    "healText": "회복 {{n}}. 지금 {{most}} 가운데 {{hp}}.",
-    "polish": "카드 벼리기",
-    "polishText": "카드 하나를 계속 더 세게 해요.",
-    "bank": "불씨 묻기",
-    "bankText": "회복 {{n}}. 다음 싸움을 흰 불꽃 둘로 시작해요."
-  },
-  "shop": {
-    "title": "초 장수",
-    "line": "카드를 누르면 읽을 수 있어요.",
-    "buy": "{{n}}에 사기",
-    "cut": "카드 빼기",
-    "cutText": "내 카드에서 하나를 빼요.",
-    "leave": "떠나기"
-  },
-  "event": {
-    "well": {
-      "name": "우물",
-      "line": "깊은 곳에서 무언가 반짝여요.",
-      "0": "내려가기",
-      "0Text": "목숨 9를 잃어요. 간직품 셋 중 하나를 골라요.",
-      "1": "마시기",
-      "1Text": "회복 14.",
-      "2": "지나치기",
-      "2Text": "아무 일도 없어요."
-    },
-    "statue": {
-      "name": "눈먼 조각상",
-      "line": "두 손을 벌리고 있어요.",
-      "0": "손에 카드를 올리기",
-      "0Text": "내 카드 하나를 빼요.",
-      "1": "발밑의 동전 줍기",
-      "1Text": "동전 30."
-    },
-    "forge": {
-      "name": "식은 대장간",
-      "line": "숯 하나가 아직 빨개요.",
-      "0": "차분히 벼리기",
-      "0Text": "카드 하나를 골라 벼려요.",
-      "1": "불을 크게 피우기",
-      "1Text": "목숨 8을 잃어요. 카드 둘이 저절로 골라져 벼려져요."
-    },
-    "peddler": {
-      "name": "행상",
-      "line": "짐에 가면이 매달려 있어요.",
-      "0": "한 해를 내주기",
-      "0Text": "최대 목숨이 6 줄어요. 귀한 카드 셋 중 하나를 골라요.",
-      "1": "짐을 잠시 들어 주기",
-      "1Text": "동전 25."
-    },
-    "travellers": {
-      "name": "길손의 모닥불",
-      "line": "자리를 내어 줘요.",
-      "0": "함께 먹기",
-      "0Text": "최대 목숨이 6 늘어요.",
-      "1": "약을 얻기",
-      "1Text": "물약 둘."
-    },
-    "mirror": {
-      "name": "깨진 거울",
-      "line": "내 등불이 나를 봐요.",
-      "0": "카드를 비추기",
-      "0Text": "내 카드 하나를 베껴요.",
-      "1": "내 눈을 들여다보기",
-      "1Text": "회복 8."
-    }
-  },
-  "twist": {
-    "title": "어떻게 오를까요?",
-    "line": "하나를 고르세요. 이번 탑 내내 이어져요.",
-    "gift": {
-      "name": "선물",
-      "text": "간직품 하나로 시작해요."
-    },
-    "small": {
-      "name": "작은 등불",
-      "text": "자리가 셋이고, 셋을 이으면 넷처럼 타올라요."
-    },
-    "great": {
-      "name": "큰 등불",
-      "text": "자리가 다섯이고, 흰 불꽃 둘로 시작해요."
-    },
-    "shaded": {
-      "name": "그을음",
-      "text": "싸움마다 그늘 불꽃 하나로 시작해요. 적의 목숨은 10분의 1 적어요."
-    },
-    "thin": {
-      "name": "가는 목숨",
-      "text": "목숨이 42까지예요. 싸움이 끝나면 회복 8."
-    },
-    "bright": {
-      "name": "환한 밤",
-      "text": "붉고 푸른 불이 반쯤 더 세게 타올라요. 적은 2씩 더 세게 쳐요."
-    },
-    "mixed": {
-      "name": "낯선 손패",
-      "text": "처음 카드 넷이 다른 카드예요. 목숨은 46까지예요."
-    },
-    "cold": {
-      "name": "찬 화로",
-      "text": "쉴 곳이 없어요. 대신 간직품이 있어요."
-    }
-  },
-  "night": {
-    "0": "첫째 밤",
-    "1": "둘째 밤",
-    "2": "셋째 밤",
-    "3": "넷째 밤",
-    "0Text": "가장 순한 탑이에요.",
-    "1Text": "적이 더 세고, 6층부터 그늘 불꽃이 있어요. 점수 ×1.3",
-    "2Text": "적이 막기를 두르고 더 세게 쳐요. 점수 ×1.65",
-    "3Text": "어둠이 더 일찍 깊어져요. 점수 ×2"
-  },
-  "foe": {
-    "gnawer": "갉는 것",
-    "shellback": "밀랍등",
-    "ragwing": "넝마날개",
-    "mirejaw": "진창아귀",
-    "briar": "가시나무",
-    "veil": "장막",
-    "antlered": "촛대뿔",
-    "coil": "쇠사슬뱀",
-    "sleeper": "갉는 것",
-    "youngjaw": "진창아귀",
-    "brood": "새끼",
-    "pup": "갉는 것",
-    "flit": "넝마날개",
-    "nighteater": "먹는 밤",
-    "nightbrood": "품는 밤",
-    "nightveil": "덮는 밤"
-  },
-  "got": {
-    "polish": "{{name}} 카드를 벼렸어요.",
-    "coins_other": "동전 {{count}}",
-    "vial": "물약을 찾았어요: {{name}}"
-  },
-  "over": {
-    "first": "첫 불을 켰어요",
-    "firstLine": "하지만 탑은 훨씬 높아요.",
-    "second": "더 높이, 더 밝게",
-    "secondLine": "이제 길을 스스로 골라요. 카드는 처음부터 다시 모아요.",
-    "third": "길을 알게 됐어요",
-    "thirdLine": "맨 꼭대기에서 밤이 기다려요.",
-    "higher": "더 높이",
-    "title": "첫 화면",
-    "again": "다시 오르기",
-    "won": "큰 등이 켜졌어요",
-    "wonLine": "새벽이 탑 아래까지 번져요.",
-    "lost": "등불이 꺼졌어요",
-    "by": "{{foe}}에게 쓰러졌어요: 피해 {{n}}, 막은 것 {{held}}.",
-    "floors": "오른 층: {{n}}",
-    "light": "가장 큰 타오름: {{n}}",
-    "top": "꼭대기에 닿음",
-    "life": "남은 목숨: {{n}}",
-    "quick_other": "{{count}}차례 만에",
-    "newBest": "지금까지 가장 높아요!",
-    "toBest": "최고 기록까지 {{n}}점."
-  },
-  "day": {
-    "title": "오늘의 탑",
-    "once": "하루 한 번",
-    "climb": "오늘의 탑 오르기",
-    "done": "오늘은 {{score}}점이에요.",
-    "yesterday": "어제의 첫째: {{name}}, {{score}}점"
-  },
-  "week": {
-    "title": "이번 주",
-    "fresh": "월요일마다 새로 시작해요",
-    "together_other": "이번 주에 모두 함께 {{count}}층을 올랐어요."
-  },
-  "records": {
-    "title": "내 기록",
-    "best": "최고",
-    "runs": "오른 탑",
-    "wins": "꼭대기",
-    "more": "이름과 기록",
-    "nameless": "순위에서 내 이름 빼기",
-    "clear": "내 기록 지우기",
-    "clearSure": "한 번 더 누르면 모두 지워요"
-  },
-  "menu": {
-    "title": "메뉴",
-    "sure": "낼 카드가 있는데 차례를 마치면 묻기",
-    "leave": "첫 화면으로",
-    "give": "이 탑 그만두기",
-    "giveLine": "탑이 여기서 끝나요. 지금까지의 점수는 남아요.",
-    "giveUp": "그만두기"
-  },
-  "help": {
-    "title": "놀이 방법",
-    "lantern": "카드를 낼 때마다 그 색의 불꽃이 켜져요. 자리가 다 차면 등불이 타올라요. 붉은 것은 모든 적을 태우고, 푸른 것은 나를 막아 주고, 금빛은 카드와 기름을 줘요. 같은 색이 길게 이어질수록 세요."
-  }
+"name":"Glasswick",
+"tagline":"빛을 삼킨 탑을 올라요.",
+"title":{
+"climb":"오르기",
+"go":"이어 오르기",
+"where":"{{all}}층 가운데 {{floor}}층 · 목숨 {{hp}}",
+"skip":"이런 게임을 해 봤어요",
+"skipped":"지금은 짧은 탑이에요. 긴 탑과 다른 세 사람은 첫 화면에서 고를 수 있어요."
+},
+"sound":"소리",
+"close":"닫기",
+"back":"돌아가기",
+"end":"차례 마침",
+"endSure":"한 번 더 누르면 마쳐요",
+"you":"나",
+"nameless":"누군가",
+"cut":"서버에 닿지 않아요. 다시 잇는 중이에요.",
+"cannot":"남겨 둔 그대로는 이어 갈 수 없어서, 있던 자리에서 끝냈어요.",
+"waiting":"서버를 기다리는 중이에요.",
+"lost_other":"다른 곳에서 이어서 했기 때문에, 여기서 둔 {{count}}수는 사라졌어요.",
+"changed":"탑이 바뀌었어요. 오르던 탑은 {{score}}점으로 끝났어요.",
+"changedDay":"탑이 바뀌었어요. 처음부터 다시 오를 수 있어요.",
+"elsewhere":{
+"title":"다른 곳에서 잇고 있어요",
+"line":"이 탑이 다른 화면에서 열려 있어요.",
+"here":"여기서 잇기"
+},
+"rekindled":"등불이 다시 켜졌어요. 목숨 반으로 일어나요.",
+"rekindledLast":"마지막으로 한 번 더 불이 붙었어요. 또 쓰러지면 끝이에요.",
+"floor":{
+"of":"{{n}}/{{all}}"
+},
+"color":{
+"r":"붉은",
+"s":"푸른",
+"a":"금빛",
+"p":"흰",
+"k":"그늘",
+"n":"빛 없는"
+},
+"press":"위로 끌거나 한 번 더 누르면 써요.",
+"lamp":{
+"r":"붉은 불꽃: 모든 적에게 피해 {{n}}.",
+"rWhole":"한껏 타올라 적이 약해졌어요. 치는 힘이 4분의 1 줄어요.",
+"s":"푸른 불꽃: 막기 {{n}}.",
+"sWhole":"가득 타오르면 모든 적을 {{n}}만큼 쳐요.",
+"a":"금빛 불꽃: 카드 {{n}}장 더.",
+"aWhole":"한껏 타오르면 기름도 더 줘요."
+},
+"oil_other":"기름 {{count}}",
+"pot":"기름",
+"pile":{
+"draw":"뽑을 카드",
+"spent":"쓴 카드",
+"name":{
+"spent":"쓴 카드",
+"draw":"뽑을 카드",
+"burnt":"타 버린 카드",
+"hand":"손패"
+}
+},
+"deck":{
+"title_other":"내 카드 {{count}}장",
+"see_other":"내 카드 보기 ({{count}}장)",
+"line":"카드를 누르면 읽을 수 있어요."
+},
+"hint":{
+"drag":"카드를 적에게 끌어 보세요.",
+"guard":"{{n}}만큼 치려고 해요. 푸른 카드로 막아요.",
+"lantern":"낸 카드가 불꽃이 돼요. 등불이 다 차면 타올라요!",
+"charge":"숨을 깊이 들이마셔요. 다음 차례에 크게 쳐요.",
+"oil":"카드를 내려면 기름이 들어요. 차례마다 기름통이 다시 차요.",
+"end":"기름이 떨어졌나요? 차례를 마치면 새 카드가 와요.",
+"join":"같은 색이 나란하면 훨씬 크게 타올라요.",
+"two":"기름 둘짜리 카드는 불꽃도 둘을 켜요.",
+"gold":"금빛 카드가 왔어요. 카드를 더 뽑거나 기름을 보태 줘요.",
+"white":"흰 불꽃은 옆 불꽃의 색이 돼요.",
+"shade":"그늘 불꽃은 자리만 차지하고 색을 끊어요.",
+"half":"불꽃을 삼켰어요! 가장 큰 공격이 와요.",
+"thorns":"가시: 카드로 칠 때마다 나도 아파요.",
+"dimmed":"약해졌어요. 치는 힘이 4분의 1 줄어요.",
+"foeguard":"적의 푸른 방패부터 깎여요.",
+"might":"힘을 모아요. 앞으로 칠 때마다 더 아파요.",
+"wound":"상처 난 적은 맞을 때마다 더 아파요.",
+"vial":"물약을 누르면 써요. 기름이 안 들어요.",
+"dark":"어둠이 깊어져요. 적이 차례마다 세져요.",
+"moths":"차례를 끝낼 때 불꽃을 남겨 두세요. 불꽃마다 나방이 모두 물어요. 타오르면 나방 절반이 타요.",
+"tolls":"적힌 차례가 지나면 종이 울려요. 타오를 때마다 가까워져요.",
+"glass":"유리는 막기 다음에 막아 주고, 남아 있어요. 스스로 깨면 크게 때려요.",
+"burden":"짐은 자리만 차지해요. 상점에서 뺄 수 있어요.",
+"ask":"카드를 고르세요.",
+"spark":"등불을 타올려 이 싸움을 끝내면 불씨를 얻어요. 셋을 모으면 밤으로 가는 길이 열려요.",
+"foedim":"적이 약해졌어요. 잠시 치는 힘이 4분의 1 줄어요."
+},
+"sign":{
+"guard":"공격은 막기부터 깎아요. 내 막기는 다음 내 차례에 사라져요.",
+"oil":"기름으로 카드를 내요. 차례마다 기름통이 다시 차고, 남은 것은 사라져요.",
+"might":"힘은 칠 때마다 더해져요.",
+"wound":"이 적이 맞을 때마다 상처만큼 더 아파요. 차례마다 3분의 1씩 나아요.",
+"dim":"약화: 적힌 차례 동안 치는 힘이 4분의 1 줄어요.",
+"thorns":"가시: 카드로 칠 때마다 이만큼 되돌아와요.",
+"sun":"타오를 때마다 모든 적이 이만큼 더 다쳐요.",
+"halo":"타오를 때마다 막기가 이만큼 생겨요.",
+"eye":"차례마다 카드를 이만큼 더 뽑아요.",
+"white":"흰 불꽃은 옆 불꽃의 색이 돼요.",
+"shade":"그늘 불꽃은 자리를 차지하고 색을 끊어요.",
+"charge":"깊은 숨: 다음 차례에 아주 크게 쳐요.",
+"surge":"이번 차례에만 느는 힘이에요. 붉은 카드와 붉은 불이 더 세게 때려요.",
+"firm":"막기 카드가 그만큼 더 막아요.",
+"frail":"무름: 카드의 막기가 4분의 1 줄어요.",
+"lamp":"차례마다 기름이 그만큼 더 생겨요.",
+"moths":"나방. 내 차례가 끝나면 켜져 있는 불꽃마다 나방이 모두 한 번씩 물어요. 타오르면 절반이 타고, 그만큼 붉은 불이 세져요.",
+"glass":"유리. 막기 다음에 막아 주고 차례가 바뀌어도 남아요. 적이 깬 만큼 그 적이 베여요.",
+"tolls":"걸어 둔 종과 울릴 때까지 남은 차례. 타오를 때마다 한 차례 가까워져요. 둘 이상 함께 울리면 모든 적이 약해져요.",
+"smoulder":"그을림: 제 차례가 올 때 그만큼 목숨을 잃고, 하나씩 줄어요.",
+"asleep":"맞을 때까지 자요.",
+"always":"내 카드가 이 싸움 내내 하는 일.",
+"count":"내가 카드를 그만큼 더 내면 무언가를 해요."
+},
+"plan":{
+"is":"하려는 일",
+"hit":"{{n}}만큼 쳐요.",
+"hits":"{{n}}만큼 {{times}}번 쳐요.",
+"guard":"스스로를 막아요.",
+"might":"힘을 모아요.",
+"dim":"나를 약하게 해요.",
+"thorns":"가시를 세워요.",
+"shade":"등불에 그늘 불꽃을 넣어요.",
+"charge":"숨을 깊이 들이마셔요. 다음에 아주 크게 쳐요.",
+"call":"새끼를 불러요.",
+"guardall":"모든 적이 {{n}} 막게 해요.",
+"mightall":"모든 적의 힘이 {{n}} 늘어요.",
+"heal":"{{n}} 회복하려 해요.",
+"healall":"모든 적이 {{n}} 회복하려 해요.",
+"foul_other":"불꽃 {{count}}개를 그늘로 바꾸려 해요.",
+"snuff_other":"마지막 불꽃 {{count}}개를 끄려 해요.",
+"snuffAll":"등불을 통째로 끄려 해요.",
+"give_other":"내 카드에 {{name}} {{count}}장을 섞으려 해요.",
+"steal":"동전을 {{n}}개까지 훔치려 해요.",
+"frail":"나를 무르게 하려 해요. 카드의 막기가 4분의 1 줄어요.",
+"chain_other":"다음 차례에 카드를 {{count}}장 덜 뽑게 해요.",
+"cleanse":"상처를 털어 내려 해요.",
+"flee":"달아나려 해요.",
+"die":"스스로 무너지려 해요.",
+"sleep":"맞을 때까지 자요.",
+"guardBy":"스스로를 {{n}}만큼 막아요.",
+"mightBy":"힘을 {{n}} 모아요.",
+"dimBy":"나를 {{n}}차례 약하게 해요.",
+"thornsBy":"가시를 {{n}} 세워요.",
+"chargeBy":"숨을 깊이 들이마셔요. 다음에 {{n}}만큼 쳐요."
+},
+"do":{
+"hit":"피해 {{n}}.",
+"hitTimes":"피해 {{n}}씩 {{times}}번.",
+"hitAll":"모든 적에게 피해 {{n}}.",
+"hitAllTimes":"모든 적에게 피해 {{n}}씩 {{times}}번.",
+"again":"이번 차례에 등불이 타올랐으면 피해 {{n}} 더.",
+"hitwounds":"피해 {{n}}. 상처 하나마다 {{a}} 더.",
+"hitlights":"피해 {{n}}. {{color}} 불꽃 하나마다 {{a}} 더.",
+"guard":"막기 {{n}}.",
+"guardlights":"막기 {{n}}. {{color}} 불꽃 하나마다 {{a}} 더.",
+"snuff":"마지막 불꽃을 꺼요.",
+"white":"켜져 있는 마지막 불꽃이 흰색이 돼요. 흰 불꽃은 옆 불꽃의 색이 돼요.",
+"cleanse":"그늘 불꽃이 모두 푸른색이 돼요.",
+"now":"등불이 지금 타올라요.",
+"draw_other":"카드 {{count}}장.",
+"oil":"기름 +{{n}}.",
+"might":"힘 +{{n}}.",
+"heal":"회복 {{n}}.",
+"wound":"상처 {{n}}.",
+"woundAll":"모든 적에게 상처 {{n}}.",
+"dim":"약화 {{count}}차례.",
+"dimAll":"모든 적에게 약화 {{count}}차례.",
+"add":"{{color}} 불꽃을 하나 더 켜요.",
+"copy":"마지막 불꽃과 같은 불꽃을 하나 더 켜요.",
+"fill":"등불의 빈자리를 금빛 불꽃으로 채워요.",
+"mightAlways":"이 싸움 내내 힘 +{{n}}.",
+"sunAlways":"이 싸움 내내 타오를 때마다 모든 적에게 피해 {{n}}.",
+"haloAlways":"이 싸움 내내 타오를 때마다 막기 {{n}}.",
+"eyeAlways_other":"이 싸움 내내 차례마다 카드 {{count}}장 더.",
+"hitAny":"적 하나에게 무작위로 피해 {{n}}.",
+"hitAnyTimes":"적 하나에게 무작위로 피해 {{n}}씩 {{times}}번.",
+"hitLow":"가장 약해진 적에게 피해 {{n}}.",
+"hitLowTimes":"가장 약해진 적에게 피해 {{n}}씩 {{times}}번.",
+"lose":"목숨 -{{n}}.",
+"mightLess":"힘 -{{n}}.",
+"thorns":"가시 +{{n}}.",
+"surge":"이번 차례에만 힘 +{{n}}.",
+"firm":"이 싸움 내내 카드로 얻는 막기 +{{n}}.",
+"woundLow":"가장 약해진 적에게 상처 {{n}}.",
+"woundAny":"적 하나에게 무작위로 상처 {{n}}.",
+"dimLow":"가장 약해진 적에게 약화 {{n}}.",
+"dimAny":"적 하나에게 무작위로 약화 {{n}}.",
+"smoulder":"그을림 {{n}}.",
+"smoulderAll":"모든 적에게 그을림 {{n}}.",
+"smoulderAny":"적 하나에게 무작위로 그을림 {{n}}.",
+"smoulderLow":"가장 약해진 적에게 그을림 {{n}}.",
+"sap":"적의 힘 -{{n}}.",
+"sapAll":"모든 적의 힘 -{{n}}.",
+"strip":"적의 막기를 없애요.",
+"stripAll":"모든 적의 막기를 없애요.",
+"addMany":"{{color}} 불꽃을 {{n}}개 더 켜요.",
+"fillWith":"등불의 빈자리를 {{color}} 불꽃으로 채워요.",
+"snuffMany":"마지막 불꽃 {{n}}개를 꺼요.",
+"snuffAll":"불꽃을 모두 꺼요.",
+"tint":"{{from}} 불꽃이 모두 {{color}} 불꽃이 돼요.",
+"tintAll":"모든 불꽃이 {{color}} 불꽃이 돼요.",
+"stay":"다음에 타오를 때 마지막 불꽃은 남아요.",
+"makeHand":"{{card}} {{n}}장이 손에 들어와요.",
+"makeDraw":"{{card}} {{n}}장을 뽑을 카드에 섞어요.",
+"makeSpent":"{{card}} {{n}}장이 쓴 카드에 들어가요.",
+"burn_other":"손의 카드 {{count}}장을 태워 없애요.",
+"burnAll":"손의 카드를 모두 태워 없애요.",
+"burnAny":"손의 카드 아무거나 한 장을 태워 없애요.",
+"burnColor":"손의 {{color}} 카드를 모두 태워 없애요.",
+"throw_other":"손의 카드 {{count}}장을 버려요.",
+"throwAll":"손의 카드를 모두 버려요.",
+"throwAny":"손의 카드 아무거나 한 장을 버려요.",
+"throwColor":"손의 {{color}} 카드를 모두 버려요.",
+"pickHand":"{{pile}}에서 {{n}}장을 골라 손에 넣어요.",
+"pickTop":"{{pile}}에서 {{n}}장을 골라 뽑을 카드 맨 위에 놓아요.",
+"pickCopy":"{{pile}}에서 {{n}}장을 골라 똑같은 카드를 손에 넣어요.",
+"shape":"손의 카드 한 장을 이 싸움 동안 벼려요.",
+"shapeAll":"손의 카드를 모두 이 싸움 동안 벼려요.",
+"free_other":"이번 차례의 다음 카드 {{count}}장은 기름이 들지 않아요.",
+"freeColor_other":"이번 차례의 다음 {{color}} 카드 {{count}}장은 기름이 들지 않아요.",
+"twice_other":"이번 차례의 다음 카드 {{count}}장은 하는 일을 두 번 해요.",
+"lampAlways":"이 싸움 내내 차례마다 기름 +{{n}}.",
+"roomAlways":"이 싸움 내내 등불 자리 +{{n}}.",
+"endturn":"차례가 끝나요.",
+"coins":"동전 +{{n}}.",
+"most":"최대 목숨 +{{n}}.",
+"moth_other":"나방 {{count}}마리가 와요.",
+"glass":"유리 +{{n}}.",
+"shatter":"유리를 모두 깨고, 깬 만큼 피해.",
+"shatterTimes":"유리를 모두 깨고, 깬 만큼 피해를 {{times}}번.",
+"shatterAll":"유리를 모두 깨고, 모든 적에게 깬 만큼 피해.",
+"shatterAllTimes":"유리를 모두 깨고, 모든 적에게 깬 만큼 피해를 {{times}}번.",
+"ring":"걸린 종이 모두 {{n}}차례 당겨져요.",
+"bite":"나방이 모두 한 번씩 물어요.",
+"biteTimes":"나방이 모두 {{times}}번씩 물어요.",
+"oilLess":"기름 -{{n}}.",
+"firmLess":"이 싸움 내내 카드로 얻는 막기 -{{n}}.",
+"drawSum":"카드 +{{n}}.",
+"mothSum":"나방 +{{n}}.",
+"coinsLess":"동전을 {{n}}개 잃어요.",
+"surgeThen":"힘 +{{n}}, 차례가 끝나면 사라져요.",
+"twiceThen_other":"처음 내는 카드 {{count}}장은 하는 일을 두 번 해요.",
+"freeThen_other":"그 차례의 다음 카드 {{count}}장은 기름이 들지 않아요."
+},
+"card":{
+"lights_other":"이 카드는 불꽃 {{count}}개를 켜요.",
+"once":"한 싸움에 한 번.",
+"slash":"베기",
+"ward":"막기",
+"notch":"흠집",
+"breath":"숨 고르기",
+"sweep":"휩쓸기",
+"flurry":"잔칼질",
+"heavyblow":"무거운 일격",
+"spark":"불티",
+"longflame":"긴 불꽃",
+"afterglow":"잔광",
+"reddawn":"붉은 새벽",
+"backdraft":"역류",
+"reopen":"묵은 상처",
+"kindle":"불붙이기",
+"emberrain":"불씨 비",
+"fallingstar":"별똥",
+"quickguard":"재빠른 막기",
+"irondoor":"쇠문",
+"mist":"찬 안개",
+"deepwell":"깊은 우물",
+"bluehour":"푸른 시간",
+"pinchout":"심지 끄기",
+"shadowfeast":"어둠 마시기",
+"rime":"서리",
+"moonwater":"달물",
+"hightide":"밀물",
+"oildrop":"마지막 기름",
+"bleach":"바래기",
+"mark":"표적",
+"whiteflame":"흰 불꽃",
+"echo":"메아리",
+"wardrum":"싸움북",
+"clearsight":"환한 눈",
+"halo":"달무리",
+"sunfire":"해의 불",
+"highnoon":"한낮",
+"lowcut":"낮게 베기",
+"sidestep":"옆걸음",
+"rake":"숯 헤집기",
+"firstblow":"첫 타격",
+"pry":"벌리기",
+"hookhaul":"걸어 당기기",
+"stair":"계단 지키기",
+"nightwatch":"밤샘 지킴",
+"crosslight":"엇갈린 빛",
+"trim":"심지 다듬기",
+"pilot":"씨불",
+"fuse":"느린 도화선",
+"burngold":"금빛 태우기",
+"countfires":"불 세기",
+"finecracks":"실금",
+"pourout":"다 붓기",
+"patchwork":"조각보",
+"lastword":"마지막 한마디",
+"coldfront":"찬 기운",
+"rebuff":"되받기",
+"stillwater":"고요한 물",
+"thickcoat":"두꺼운 외투",
+"redthread":"붉은 실",
+"cooldown":"식히기",
+"bellows":"풀무",
+"quickmatch":"빠른 성냥",
+"relay":"불 건네기",
+"setorder":"차례 맞추기",
+"opening":"첫수",
+"redtide":"온통 붉게",
+"turntide":"물길 돌리기",
+"spreading":"번지는 금",
+"greatfire":"큰불",
+"deepwinter":"깊은 겨울",
+"unmoved":"꿈쩍 않기",
+"wholeheart":"온 마음",
+"wildfire":"들불",
+"drinkfire":"불 마시기",
+"oldscars":"오랜 흉터",
+"openhand":"활짝 편 손",
+"goldneedles":"금바늘",
+"eveningstar":"저녁별",
+"fleeting":"이번 차례에 내지 않으면 타서 사라져요.",
+"keeps":"차례가 끝나도 손에 남아요.",
+"first":"첫 손패에 꼭 들어와요.",
+"stuck":"낼 수 없어요.",
+"unlit":"불꽃을 켜지 않아요.",
+"x":"남은 기름을 모두 써요.",
+"burden":"짐",
+"sparehand":"보태는 손",
+"borrowedoil":"외상 기름",
+"roadsalt":"길 소금",
+"darkdeal":"어두운 거래",
+"darkstairs":"어둠 속으로",
+"whitewash":"흰 덧칠",
+"swapgoods":"물건 바꾸기",
+"sharedsoup":"나눠 먹는 국",
+"longrope":"긴 밧줄",
+"secondlook":"다시 보기",
+"loosechange":"흩어진 동전",
+"snowball":"구르는 눈",
+"tavernbrawl":"주막 싸움",
+"travellight":"짐 덜기",
+"restawhile":"잠시 쉬기",
+"passcup":"새로 간 날",
+"holdcards":"다 끌어안기",
+"ambush":"문 뒤에서",
+"walkingsong":"걸음 노래",
+"wintercoat":"겨울 외투",
+"fullmoon":"보름달",
+"doitagain":"두 번씩",
+"hush":"쉿",
+"smokesignals":"연기 신호",
+"biggerlamp":"선반 하나 더",
+"oilspring":"기름 샘",
+"thickwalls":"벽돌 한 장씩",
+"throwall":"몽땅 던지기",
+"oldfriends":"잿더미에서",
+"shakeoff":"훌훌 털기",
+"wholepurse":"한 방울까지",
+"laststand":"벼랑 끝",
+"sleepinggiant":"거인 깨우기",
+"northernlights":"북녘 빛",
+"emptyhands":"빈손",
+"hedgemaze":"가시 울타리",
+"peatfire":"땅속 불",
+"freshair":"맑은 공기",
+"ashes":"재",
+"leadweight":"납덩이",
+"deepsplinter":"깊은 가시",
+"wetwick":"젖은 심지",
+"coldwhisper":"찬 속삭임",
+"shakinghands":"떨리는 손",
+"leakingcan":"새는 기름통",
+"unpaidbill":"밀린 외상",
+"baddream":"나쁜 꿈",
+"deadweight":"깨진 석상",
+"oldgrief":"오랜 슬픔",
+"shadowstain":"그림자 얼룩",
+"hunger":"배고픔",
+"creepingrot":"번지는 곰팡이",
+"soot":"그을음",
+"cobweb":"거미줄",
+"cinder":"뜨거운 재",
+"matchhead":"켠 성냥",
+"dewdrop":"이슬",
+"goldleaf":"금박",
+"scald":"데이기",
+"cloakfold":"망토 여미기",
+"opensleeve":"소매 열기",
+"cuphand":"손으로 감싸기",
+"wingcut":"날개 베기",
+"ashsweep":"재 쓸기",
+"coalpoke":"숯 찌르기",
+"cinderpinch":"잿불 한 줌",
+"doublewick":"두 겹 심지",
+"shakelamp":"등불 흔들기",
+"brightedge":"밝은 날",
+"lowburn":"낮은 불",
+"lampswing":"등불 휘두르기",
+"downlining":"솜털 안감",
+"dustveil":"가루 장막",
+"wingwall":"날개 벽",
+"stillhands":"고요한 손",
+"heavycloak":"무거운 망토",
+"shutters":"덧문",
+"eyedust":"눈에 뿌린 가루",
+"sugarwater":"설탕물",
+"lure":"작은 꾐",
+"porchlight":"문간 등",
+"sortthrough":"골라내기",
+"oilput":"아껴 둔 기름",
+"dampcloth":"젖은 천",
+"unlitblade":"불 없는 칼",
+"pinchwick":"집은 심지",
+"gnawclean":"갉아 내기",
+"fanembers":"잿불 부채질",
+"wingedflame":"날개 달린 불",
+"tallflame":"높은 불꽃",
+"moltendrip":"녹은 촛농",
+"beforeburst":"터지기 직전",
+"singedhand":"그을린 손",
+"stirash":"재 뒤적이기",
+"singedwing":"그을린 날개",
+"longburn":"오래 타기",
+"sparkrain":"불똥 비",
+"tippedoil":"엎지른 기름",
+"nestwall":"벽 속 둥지",
+"cocoon":"고치",
+"chokedust":"숨 막는 가루",
+"nightlight":"새벽 등불",
+"bareroom":"빈 방",
+"nightmilk":"밤 우유",
+"steadyhand":"떨지 않는 손",
+"manywings":"많은 날개",
+"warmash":"따뜻한 재",
+"mothcharm":"나방 부적",
+"goldpollen":"금빛 꽃가루",
+"readbylight":"등불 아래 읽기",
+"sweetsmoke":"달콤한 연기",
+"borrowoil":"빌린 기름",
+"foundagain":"다시 찾은 것",
+"comeback":"돌아오는 나방",
+"twinpale":"흰 쌍불",
+"evenhand":"고른 손길",
+"darkcall":"어둠 속 부름",
+"hoodlamp":"덮개 씌운 등",
+"wingstorm":"날개 폭풍",
+"wholeblaze":"단 한 번의 큰불",
+"ashgarden":"재의 뜰",
+"burningwings":"불붙은 날개",
+"longnight":"가장 긴 밤",
+"intofire":"불 속으로",
+"mothmantle":"나방 망토",
+"longsleep":"긴 잠",
+"moonfilm":"달에 낀 막",
+"healdust":"아무는 가루",
+"mothqueen":"나방 여왕",
+"widerlamp":"더 넓은 등",
+"wingbeat":"날갯짓",
+"twinshadow":"쌍그림자",
+"steadyoil":"끊이지 않는 기름",
+"wholebite":"불 끄기",
+"keptflame":"지켜 낸 불꽃",
+"moonrise":"달돋이",
+"swing":"나무메 치기",
+"brace":"버티고 서기",
+"handbell":"손종",
+"tug":"줄 당기기",
+"deepbell":"깊은 종",
+"crackedbell":"갈라진 종",
+"sheepbells":"양 떼 방울",
+"widearc":"넓은 호",
+"ironhead":"쇠머리",
+"backswing":"되돌려 치기",
+"clapper":"빠진 종추",
+"slowstep":"느린 걸음",
+"waitingblow":"기다린 한 방",
+"shoulderin":"어깨로 밀기",
+"muffledbell":"감싼 종",
+"bronzewall":"청동 벽",
+"widestance":"멍에 아래",
+"waxrag":"밀랍과 헝겊",
+"leanin":"몸 기울이기",
+"lowhum":"낮은 울림",
+"doorsill":"문지방",
+"tinbell":"양철 방울",
+"windchime":"바람 종",
+"handoverhand":"번갈아 당기기",
+"cuppedear":"귀 기울이기",
+"chalkmark":"분필 자국",
+"thinbell":"얇은 종",
+"barerope":"맨 밧줄",
+"struckbronze":"두드린 청동",
+"towerbell":"탑의 종",
+"twinbells":"쌍둥이 종",
+"secondblow":"비틀거릴 때",
+"nailhail":"쏟아지는 못",
+"rustbell":"녹슨 종",
+"ropeburn":"밧줄에 쓸리기",
+"pound":"거듭 치기",
+"splinterbell":"튀는 쇳조각",
+"heldhammer":"더 무겁게",
+"breakframe":"틀 부수기",
+"coldiron":"식은 쇠",
+"eveningbell":"저녁 종",
+"countstrokes":"종소리 세기",
+"underbell":"종 속에 숨기",
+"bellskirt":"가시 테두리",
+"ringingears":"먹먹한 귀",
+"towerwalls":"두꺼운 벽",
+"wetrope":"젖은 밧줄",
+"twohands":"두 손으로",
+"wearythem":"지치게 하기",
+"oldknees":"오래된 무릎",
+"pullrope":"밧줄에 매달리기",
+"bellwatch":"종소리에 깨기",
+"samehour":"두 번 치기",
+"slowoil":"기름 종",
+"middaybell":"한낮의 종",
+"errand":"종탑의 쥐",
+"polishbronze":"청동 닦기",
+"lightyoke":"멍에 내려놓기",
+"moonbell":"달 종",
+"plumbweight":"묵직한 추",
+"greatbell":"큰 종",
+"thirteenth":"마지막 종소리",
+"secondpeal":"종의 이빨",
+"longpeal":"긴 울림",
+"fullswing":"온몸으로 치기",
+"swayingyoke":"흔들리는 멍에",
+"fallenbell":"종 떨어뜨리기",
+"bareyoke":"빈 들보",
+"nightbell":"밤의 종",
+"unhurried":"서두르지 않기",
+"outsideknock":"밖에서 두드리기",
+"lullaby":"느린 자장가",
+"stoppedhour":"멈춘 시간",
+"alltogether":"한꺼번에",
+"tirelesshand":"지치지 않는 손",
+"goldtongue":"금빛 종추",
+"castanew":"다시 부어 만들기",
+"goldenhour":"황금 시간",
+"pipejab":"대롱 찌르기",
+"apron":"가죽 앞치마",
+"firstbreath":"첫 숨",
+"glasstap":"유리 두드리기",
+"knockloose":"떼어 내기",
+"splinters":"유리 가시",
+"glowingend":"달아오른 끝",
+"barehands":"맨손",
+"swingpipe":"대롱 휘두르기",
+"cinderthrow":"잉걸불 한 삽",
+"sparkspit":"튀는 불똥",
+"openstance":"열린 자세",
+"setdown":"무거운 국자",
+"scorchmark":"그을린 자국",
+"thinpane":"얇은 유리",
+"gatherglass":"유리 뜨기",
+"doublewall":"겹벽",
+"startover":"처음부터",
+"steamcloud":"피어난 김",
+"lowstool":"낮은 걸상",
+"slowcooling":"천천히 식히기",
+"foldedcloth":"접은 헝겊",
+"deepbreath":"깊은 숨",
+"burntfinger":"덴 손가락",
+"feedfurnace":"가마에 불 먹이기",
+"sweepup":"쓸어 담기",
+"handfulsand":"모래 한 줌",
+"sparkseed":"불의 씨",
+"quicktap":"가벼운 톡",
+"leanonglass":"기대어 밀기",
+"secondgather":"다시 뜨기",
+"feverblow":"열오른 한 방",
+"openfurnace":"열린 가마",
+"moltenpour":"녹은 유리 붓기",
+"fancoals":"숯불 부치기",
+"fulltoburst":"터질 듯이",
+"jaggededge":"삐죽한 날",
+"feverheat":"끓는 열",
+"whitehot":"하얗게 달군 쇠",
+"brightshards":"빛나는 조각",
+"sharprim":"날 선 테두리",
+"bigbubble":"커다란 방울",
+"annealed":"식힘 가마",
+"safebehind":"유리 뒤에서",
+"sealcrack":"금 메우기",
+"shelfrow":"가득한 선반",
+"quench":"담금질",
+"bluntit":"발톱 무디게",
+"steadyhands":"흔들림 없는 손",
+"sitdown":"주저앉아 버티기",
+"meltagain":"다시 녹이기",
+"fetchback":"되가져오기",
+"wincing":"움찔",
+"savebreath":"숨 아끼기",
+"eyeforit":"밝은 눈",
+"scrapbucket":"부스러기 통",
+"goldrim":"금테",
+"heatcrack":"열에 간 금",
+"leftglow":"남은 빛",
+"clearcast":"맑은 유리",
+"greatcrash":"와장창",
+"lastheat":"마지막 열기",
+"livingfurnace":"살아 있는 가마",
+"blowandbreak":"불고 깨고",
+"furnacemouth":"가마 아가리",
+"glassheart":"유리 심장",
+"overblown":"넘치게 분 유리",
+"glasshouse":"유리 집",
+"stainedlight":"물든 빛",
+"manylayers":"겹겹이",
+"sistershell":"쌍둥이 껍질",
+"glassscar":"유리 흉터",
+"neverout":"꺼지지 않는 가마",
+"finework":"섬세한 솜씨",
+"allbreath":"숨을 다해",
+"widemouth":"넓은 입구",
+"ringingshards":"울리는 조각",
+"prismlight":"갈라진 빛"
+},
+"vial":{
+"drink":"쓰기",
+"aim":"적을 누르세요.",
+"fire":{
+"name":"병에 담긴 불"
+},
+"stone":{
+"name":"돌가루"
+},
+"oil":{
+"name":"등잔 기름"
+},
+"sight":{
+"name":"맑은 눈"
+},
+"mend":{
+"name":"새살"
+},
+"white":{
+"name":"흰 넋"
+},
+"auto":"쓰러질 때 저절로 쓰여요. 목숨 {{n}}%로 다시 일어나요.",
+"pour":"쏟아 버리기",
+"full":"물약을 더 넣을 자리가 없어요.",
+"hail":{
+"name":"우박 단지"
+},
+"fog":{
+"name":"짙은 안개"
+},
+"briarsap":{
+"name":"가시나무 즙"
+},
+"acid":{
+"name":"녹이는 물"
+},
+"slowfire":{
+"name":"느린 불"
+},
+"courage":{
+"name":"붉은 용기"
+},
+"rustwater":{
+"name":"녹물"
+},
+"bluewater":{
+"name":"푸른 물"
+},
+"redink":{
+"name":"붉은 잉크"
+},
+"springwater":{
+"name":"샘물"
+},
+"matchjar":{
+"name":"성냥 단지"
+},
+"quicklime":{
+"name":"생석회"
+},
+"runnerwax":{
+"name":"달리기 밀랍"
+},
+"mothdust":{
+"name":"나방 가루"
+},
+"bronzewater":{
+"name":"청동 물"
+},
+"meltedglass":{
+"name":"녹은 유리"
+},
+"breather":{
+"name":"훔친 숨"
+},
+"doubledram":{
+"name":"겹잔"
+},
+"irontonic":{
+"name":"쇠 강장제"
+},
+"silverpolish":{
+"name":"은 광약"
+},
+"mirrorwater":{
+"name":"거울 물"
+},
+"ashtea":{
+"name":"재 차"
+},
+"liquidgold":{
+"name":"녹인 금"
+},
+"midnightoil":{
+"name":"한밤 기름"
+},
+"nectar":{
+"name":"밤 꽃꿀"
+},
+"echowater":{
+"name":"메아리 물"
+},
+"coolingsalt":{
+"name":"깨뜨리는 소금"
+},
+"lastember":{
+"name":"마지막 불씨"
+},
+"everoil":{
+"name":"마르지 않는 기름"
+},
+"starwater":{
+"name":"별 물"
+},
+"sleepdraught":{
+"name":"잠드는 물약"
+},
+"giantmilk":{
+"name":"거인의 젖"
+},
+"stormjar":{
+"name":"폭풍 단지"
+},
+"redbargain":{
+"name":"붉은 흥정"
+},
+"sunjar":{
+"name":"햇빛 단지"
+},
+"sunset":{
+"name":"병에 담긴 노을"
+},
+"none":"물약을 넣는 자리예요. 오르다 보면 얻어요."
+},
+"keeps":"간직품",
+"keep":{
+"title":"간직품 하나를 가지세요",
+"whetstone":{
+"name":"숫돌"
+},
+"bluecloak":{
+"name":"푸른 외투"
+},
+"longwick":{
+"name":"긴 심지"
+},
+"smalllantern":{
+"name":"작은 등불"
+},
+"greatlantern":{
+"name":"큰 등불"
+},
+"ruby":{
+"name":"붉은 유리"
+},
+"sapphire":{
+"name":"푸른 유리"
+},
+"amber":{
+"name":"금빛 유리"
+},
+"bread":{
+"name":"검은 빵"
+},
+"needle":{
+"name":"달군 바늘"
+},
+"bell":{
+"name":"금 간 종"
+},
+"whitewax":{
+"name":"흰 밀랍"
+},
+"oilcan":{
+"name":"놋기름통",
+"text":"싸움마다 처음으로 같은 색 넷이 이어져 타오르면 기름 +1, 카드 1장."
+},
+"poker":{
+"name":"쇠부지깽이",
+"text":"붉은 카드를 낸 뒤 이어진 불꽃이 둘 이상 켜져 있으면 적 하나에게 무작위로 피해 3."
+},
+"tongs":{
+"name":"불씨 집게",
+"text":"넷 이상 이어진 불꽃이 타오르면 흰 불꽃 하나를 켜요. 흰 불꽃은 옆 불꽃의 색이 돼요."
+},
+"frostkey":{
+"name":"서리 열쇠",
+"text":"차례마다 처음으로 막기가 공격을 다 받아 내면 모든 적에게 피해 6."
+},
+"cellardoor":{
+"name":"지하실 문",
+"text":"내 차례가 와도 막기가 10까지 남아요."
+},
+"matchcase":{
+"name":"성냥갑",
+"text":"네 번째 타오름마다 기름 +1, 카드 1장."
+},
+"smokering":{
+"name":"연기 고리",
+"text":"한 차례에 두 번째부터는 타오를 때마다 모든 적에게 피해 8."
+},
+"rustnail":{
+"name":"녹슨 못",
+"text":"싸움마다 모든 적이 상처 4로 시작해요."
+},
+"redawl":{
+"name":"붉은 송곳",
+"text":"차례마다 처음으로 상처를 낼 때 카드 1장."
+},
+"twocord":{
+"name":"두 빛깔 끈",
+"text":"차례마다 붉은 카드 뒤에 처음 낸 푸른 카드가 그 차례 동안 힘 +3."
+},
+"none":"두고 가기",
+"sandbag":{
+"name":"모래주머니"
+},
+"candleend":{
+"name":"초 토막"
+},
+"matchtin":{
+"name":"성냥 통"
+},
+"eyedropper":{
+"name":"눈물 방울기"
+},
+"gatelatch":{
+"name":"문빗장"
+},
+"burninglens":{
+"name":"불 모으는 렌즈"
+},
+"honeycomb":{
+"name":"벌집"
+},
+"snailshell":{
+"name":"달팽이 껍데기"
+},
+"bluefeather":{
+"name":"푸른 깃털"
+},
+"saltpouch":{
+"name":"소금 쌈지"
+},
+"brassbutton":{
+"name":"놋단추"
+},
+"copperkettle":{
+"name":"구리 주전자"
+},
+"luckypenny":{
+"name":"깨끗한 동전"
+},
+"sootbrush":{
+"name":"굴뚝 솔"
+},
+"tinwhistle":{
+"name":"양철 피리"
+},
+"oilskin":{
+"name":"기름 먹인 두건"
+},
+"fishhook":{
+"name":"낚싯바늘"
+},
+"walkingstick":{
+"name":"지팡이"
+},
+"teatin":{
+"name":"차 통"
+},
+"wickerbasket":{
+"name":"버들 바구니"
+},
+"rustedkey":{
+"name":"녹슨 열쇠"
+},
+"peddlertoken":{
+"name":"행상 패"
+},
+"chamois":{
+"name":"무두질한 가죽"
+},
+"bedwarmer":{
+"name":"잠자리 다리미"
+},
+"damprag":{
+"name":"젖은 수건"
+},
+"gildedcomb":{
+"name":"금칠한 빗"
+},
+"coalscuttle":{
+"name":"석탄 통"
+},
+"glassstopper":{
+"name":"깎은 병마개"
+},
+"paperbird":{
+"name":"종이새"
+},
+"nightlight":{
+"name":"머리맡 등"
+},
+"lowcandle":{
+"name":"꺼져 가는 초"
+},
+"wornboots":{
+"name":"닳은 장화"
+},
+"sewingpin":{
+"name":"시침바늘"
+},
+"shieldstrap":{
+"name":"방패 끈"
+},
+"pepperpot":{
+"name":"후추 통"
+},
+"hailstone":{
+"name":"녹지 않는 우박"
+},
+"sandtimer":{
+"name":"모래시계"
+},
+"quiltlining":{
+"name":"누빈 안감"
+},
+"tuningfork":{
+"name":"소리굽쇠"
+},
+"paintedeggs":{
+"name":"칠한 알"
+},
+"bramblecrown":{
+"name":"가시관"
+},
+"fogbottle":{
+"name":"김 서린 창"
+},
+"drumstick":{
+"name":"북채"
+},
+"embernail":{
+"name":"불씨 못"
+},
+"herbpouch":{
+"name":"약초 다발"
+},
+"toppledcrown":{
+"name":"엎어진 왕관"
+},
+"snuffbox":{
+"name":"코담뱃갑"
+},
+"polishingrag":{
+"name":"광내는 바퀴"
+},
+"pavingstone":{
+"name":"길돌"
+},
+"keyring":{
+"name":"열쇠 꾸러미"
+},
+"rainhat":{
+"name":"비 모자"
+},
+"tornpage":{
+"name":"찢긴 쪽"
+},
+"waspjar":{
+"name":"말벌 집"
+},
+"emberpot":{
+"name":"불씨 단지"
+},
+"ragshears":{
+"name":"헝겊 가위"
+},
+"carriedcoal":{
+"name":"옮긴 숯불"
+},
+"glowingstub":{
+"name":"꺼지지 않는 토막"
+},
+"echoshell":{
+"name":"메아리 소라"
+},
+"grindwheel":{
+"name":"숫돌바퀴"
+},
+"standingstone":{
+"name":"선돌"
+},
+"chimney":{
+"name":"높은 굴뚝"
+},
+"prism":{
+"name":"프리즘"
+},
+"ashurn":{
+"name":"재 항아리"
+},
+"unbrokenmug":{
+"name":"이 안 빠진 잔"
+},
+"hiddencandle":{
+"name":"숨긴 초"
+},
+"runnermedal":{
+"name":"달리기 메달"
+},
+"openedtrap":{
+"name":"튕긴 덫"
+},
+"redflint":{
+"name":"붉은 부싯돌"
+},
+"deepbowl":{
+"name":"깊은 사발"
+},
+"goldbalance":{
+"name":"금 저울"
+},
+"sunstone":{
+"name":"해돌"
+},
+"ramshorn":{
+"name":"숫양 뿔"
+},
+"coldiron":{
+"name":"찬 쇠"
+},
+"brokenmirror":{
+"name":"깨진 거울"
+},
+"emptyframe":{
+"name":"빈 액자"
+},
+"heavysatchel":{
+"name":"무거운 가방"
+},
+"fallencomet":{
+"name":"떨어진 혜성"
+},
+"falsebottom":{
+"name":"겹바닥 상자"
+},
+"clockhand":{
+"name":"시곗바늘"
+},
+"fireflyjar":{
+"name":"반딧불 병"
+},
+"bleachpowder":{
+"name":"바래는 해"
+},
+"millwheel":{
+"name":"물레바퀴"
+},
+"strangemap":{
+"name":"낯선 지도"
+},
+"threestrand":{
+"name":"세 가닥 심지"
+},
+"bankedstove":{
+"name":"묻어 둔 난로"
+},
+"weathercock":{
+"name":"바람닭"
+},
+"scarmap":{
+"name":"눈금 허리띠"
+},
+"candleclock":{
+"name":"초시계"
+},
+"blackoil":{
+"name":"검은 기름"
+},
+"crackedglobe":{
+"name":"금 간 등피"
+},
+"hollowbook":{
+"name":"속 빈 책"
+},
+"stoneyoke":{
+"name":"돌 멍에"
+},
+"widebrazier":{
+"name":"넓은 화로"
+},
+"keyholelamp":{
+"name":"열쇠 구멍 등"
+},
+"frozenhearth":{
+"name":"언 화덕"
+},
+"sealedheart":{
+"name":"봉한 심장"
+},
+"judgescales":{
+"name":"판관의 망치"
+},
+"thirstysword":{
+"name":"목마른 칼"
+},
+"raggedsack":{
+"name":"누더기 자루"
+},
+"nailedcrate":{
+"name":"못 박은 궤짝"
+},
+"razor":{
+"name":"이발사의 면도칼"
+},
+"twinmold":{
+"name":"쌍둥이 거푸집"
+},
+"dyevat":{
+"name":"물감 통"
+},
+"bannedseal":{
+"name":"쫓긴 자의 도장"
+},
+"bareflame":{
+"name":"맨 불꽃"
+},
+"siegewall":{
+"name":"성벽 방패"
+},
+"whitelightning":{
+"name":"굳은 번개"
+},
+"weepingcandle":{
+"name":"우는 초"
+},
+"gravedust":{
+"name":"무덤 흙"
+},
+"twofacedmask":{
+"name":"두 얼굴 가면"
+},
+"bottlebelt":{
+"name":"물약 띠"
+},
+"drinkinghorn":{
+"name":"뿔잔"
+},
+"tallystick":{
+"name":"셈 막대"
+},
+"letterstack":{
+"name":"편지 묶음"
+},
+"broom":{
+"name":"싸리비"
+},
+"loupe":{
+"name":"보석 돋보기"
+},
+"keymold":{
+"name":"열쇠 본"
+},
+"coinpress":{
+"name":"동전 틀"
+},
+"windupsoldier":{
+"name":"태엽 병정"
+},
+"foldingumbrella":{
+"name":"접는 우산"
+},
+"rocketbox":{
+"name":"폭죽 상자"
+},
+"oilcask":{
+"name":"기름 술통"
+},
+"parcel":{
+"name":"늦은 소포"
+},
+"featherbed":{
+"name":"깃털 이불"
+},
+"tweezers":{
+"name":"은 족집게"
+},
+"shadowcup":{
+"name":"그림자 잔"
+},
+"blackegg":{
+"name":"검은 알"
+},
+"whisperjar":{
+"name":"속삭이는 단지"
+},
+"lastcoin":{
+"name":"왕의 마지막 금화"
+},
+"waxdouble":{
+"name":"밀랍 인형"
+},
+"gianttooth":{
+"name":"거인의 이"
+},
+"thornnest":{
+"name":"가시 둥지"
+},
+"mirrorshard":{
+"name":"거울 조각"
+},
+"dreamingstone":{
+"name":"꿈꾸는 돌"
+},
+"stoppedwatch":{
+"name":"멈춘 시계"
+},
+"redeye":{
+"name":"붉은 눈"
+},
+"tameshadow":{
+"name":"길든 그림자"
+},
+"unsentletter":{
+"name":"부치지 못한 편지"
+},
+"thiefglove":{
+"name":"도둑의 장갑"
+},
+"frozentear":{
+"name":"언 눈물"
+},
+"drownedlantern":{
+"name":"물에 잠긴 등"
+},
+"gauzeshade":{
+"name":"얇은 갓"
+},
+"dustjar":{
+"name":"가루 단지"
+},
+"feltring":{
+"name":"펠트 받침"
+},
+"papermoth":{
+"name":"종이 나방"
+},
+"brasscomb":{
+"name":"놋빗"
+},
+"lampglass":{
+"name":"금 간 등유리"
+},
+"silverpin":{
+"name":"은 핀"
+},
+"coalscoop":{
+"name":"숯 삽"
+},
+"widecage":{
+"name":"넓은 철망"
+},
+"oldcloak":{
+"name":"좀먹은 망토"
+},
+"yokebell":{
+"name":"참나무 멍에"
+},
+"ropeglove":{
+"name":"닳은 장갑"
+},
+"beeswax":{
+"name":"밀랍 한 덩이"
+},
+"ropeend":{
+"name":"밧줄 토막"
+},
+"bruisebell":{
+"name":"찌그러진 소 방울"
+},
+"leadclapper":{
+"name":"납 종추"
+},
+"smallgong":{
+"name":"작은 징"
+},
+"deafcap":{
+"name":"펠트 모자"
+},
+"patientpurse":{
+"name":"느긋한 기름병"
+},
+"stormtongue":{
+"name":"폭풍의 종추"
+},
+"oldpipe":{
+"name":"낡은 대롱"
+},
+"scorchedglove":{
+"name":"그을린 장갑"
+},
+"glassbeads":{
+"name":"유리구슬 줄"
+},
+"bluemarble":{
+"name":"푸른 구슬"
+},
+"waterpail":{
+"name":"물동이"
+},
+"windowlatch":{
+"name":"창문 걸쇠"
+},
+"cinderpan":{
+"name":"재받이"
+},
+"thickpane":{
+"name":"두꺼운 유리"
+},
+"goldhammer":{
+"name":"금망치"
+},
+"furnacekey":{
+"name":"가마 열쇠"
+}
+},
+"place":{
+"fight":"싸움",
+"elite":"센 적",
+"event":"알 수 없는 일",
+"shop":"상점",
+"chest":"보물",
+"rest":"쉼터",
+"boss":"밤"
+},
+"map":{
+"first":"갈 곳을 고르세요.",
+"next":"어디로 갈까요?",
+"only":"위로 올라가요."
+},
+"cards":{
+"title":"카드 하나를 가지세요",
+"line":"하나를 골라요.",
+"bring":"한 장을 들고 올라요",
+"trade":"대신 나가는 카드: {{card}}",
+"take":"받기",
+"none":"지나치기",
+"have_other":"{{color}} 카드가 {{count}}장 있어요."
+},
+"choose":{
+"not":"이 카드는 고를 수 없어요.",
+"polish":"벼리기",
+"polishLine":"한 번 벼리면 끝까지 더 센 채로 있어요.",
+"cut":"빼기",
+"cutLine":"카드가 적으면 좋은 카드가 더 자주 와요.",
+"copy":"베끼기",
+"copyLine":"같은 카드가 한 장 더 생겨요.",
+"change":"바꾸기",
+"changeLine":"다른 카드로 바뀌어요. 무엇이 될지는 몰라요.",
+"left_other":"{{count}}장 남았어요."
+},
+"rest":{
+"title":"조용한 구석",
+"heal":"쉬기",
+"healText":"목숨을 {{n}} 회복해요. 지금 목숨 {{hp}}/{{most}}.",
+"polish":"카드 벼리기",
+"polishText":"카드 하나를 이 판 끝까지 더 세게 해요.",
+"bank":"불 덮어 두기"
+},
+"shop":{
+"title":"초 장수",
+"line":"카드를 누르면 읽을 수 있어요.",
+"buy":"{{n}}에 사기",
+"cut":"카드 빼기",
+"cutText":"내 카드에서 하나를 빼요.",
+"leave":"떠나기"
+},
+"event":{
+"well":{
+"0":"내려가기",
+"1":"마시기",
+"2":"지나치기",
+"name":"우물",
+"line":"깊은 곳에서 무언가 반짝여요."
+},
+"statue":{
+"0":"손에 카드를 올리기",
+"1":"발밑의 동전 줍기",
+"name":"눈먼 조각상",
+"line":"두 손을 벌리고 있어요."
+},
+"forge":{
+"0":"차분히 벼리기",
+"1":"불을 크게 피우기",
+"name":"식은 대장간",
+"line":"숯 하나가 아직 빨개요."
+},
+"peddler":{
+"0":"한 해를 내주기",
+"1":"짐을 잠시 들어 주기",
+"name":"행상",
+"line":"짐에 가면이 매달려 있어요."
+},
+"travellers":{
+"0":"함께 먹기",
+"1":"약을 얻기",
+"name":"길손의 모닥불",
+"line":"자리를 내어 줘요."
+},
+"mirror":{
+"0":"카드를 비추기",
+"1":"내 눈을 들여다보기",
+"name":"깨진 거울",
+"line":"내 등불이 나를 봐요."
+},
+"altar":{
+"0":"어깨까지 손을 넣기",
+"1":"동전을 떨어뜨리기",
+"2":"타게 두기",
+"name":"가라앉은 제단",
+"line":"검은 물 밑에서 불빛 하나가 타요."
+},
+"stillpool":{
+"0":"불빛 부스러기로 낚기",
+"1":"지팡이를 들고 들어가기",
+"2":"돌아서 가기",
+"name":"잔잔한 웅덩이",
+"line":"무언가 긴 것이 밑에서 몸을 뒤집어요."
+},
+"ferryman":{
+"0":"삯을 내고 마른 자리에 앉기",
+"1":"노를 잡기",
+"2":"한 켤레 신어 보기",
+"name":"뱃사공",
+"line":"배에 헌 신발이 가득해요."
+},
+"candlemaker":{
+"0":"밀랍 본을 뜨게 가만히 앉기",
+"1":"말아 쓸 카드 한 장 주기",
+"2":"솥을 저어 주기",
+"name":"초 만드는 이",
+"line":"심지가 하나 모자라대요. 무엇이든 좋대요."
+},
+"sleepinggiant":{
+"0":"흔들리는 이를 뽑기",
+"1":"주머니를 뒤지기",
+"2":"발끝으로 지나가기",
+"name":"잠든 거인",
+"line":"계단인 줄 알았는데 무릎이었어요."
+},
+"wetlibrary":{
+"0":"좋은 장 하나를 말리기",
+"1":"먼 책장까지 헤치고 가기",
+"2":"마른 것을 태워 몸 녹이기",
+"name":"물에 잠긴 서재",
+"line":"책들이 물을 먹어 통통해졌어요."
+},
+"lostchild":{
+"0":"집까지 데려다주기",
+"1":"불을 조금 나누어 주기",
+"2":"고개를 젓기",
+"name":"계단의 아이",
+"line":"말없이 손을 내밀어요."
+},
+"smalldoor":{
+"0":"앉아서 먹기",
+"1":"아이가 주는 것을 받기",
+"name":"작은 문",
+"line":"안에는 두 사람 몫의 상이 차려져 있어요."
+},
+"wetchest":{
+"0":"부숴서 열기",
+"1":"천천히 달래 보기",
+"2":"그대로 두기",
+"name":"부푼 궤짝",
+"line":"나무가 불어 저절로 잠겼어요."
+},
+"leechbarrel":{
+"0":"조금 마시게 두기",
+"1":"통을 엎기",
+"2":"아래로 굴려 버리기",
+"name":"나무통",
+"line":"웅웅거리고, 만지면 따뜻해요."
+},
+"driftbottle":{
+"0":"읽기",
+"1":"병만 챙기기",
+"2":"답장 쓰기",
+"name":"떠내려온 병",
+"line":"편지가 들어 있는데 이름이 없어요."
+},
+"sunkenbell":{
+"0":"안에 걸린 등을 가지러 잠수하기",
+"1":"한 번 울리기",
+"2":"물가에서 듣기",
+"name":"물에 잠긴 종",
+"line":"물고기들이 드나들어요."
+},
+"mossbed":{
+"0":"깰 때까지 자기",
+"1":"눈만 붙이기",
+"2":"밑을 들추기",
+"name":"이끼 침대",
+"line":"누군가 여기서 오래 잤어요."
+},
+"swingingcage":{
+"0":"열쇠 돌리기",
+"1":"열쇠만 빼 가기",
+"2":"물을 넣어 주기",
+"name":"흔들리는 새장",
+"line":"열쇠가 꽂혀 있고, 무언가 등을 돌리고 앉아 있어요."
+},
+"chainclerk":{
+"0":"가리키는 곳에 서명하기",
+"1":"수수료 내기",
+"2":"그 장을 찢기",
+"name":"사슬 서기",
+"line":"이름을 말하기도 전에 적고 있어요."
+},
+"furnacemouth":{
+"0":"카드 한 장 던져 넣기",
+"1":"숯 속에 손 넣기",
+"2":"간직품을 먹이기",
+"name":"화덕의 입",
+"line":"다가가면 입을 벌려요."
+},
+"crowcourt":{
+"0":"의자에 앉기",
+"1":"죄를 인정하기",
+"2":"다른 이를 변호하기",
+"name":"까마귀 재판",
+"line":"까마귀 열둘과 빈 의자 하나."
+},
+"mutebell":{
+"0":"목소리를 빌려주기",
+"1":"주먹으로 치기",
+"2":"짐을 걸어 두기",
+"3":"조용히 두고 가기",
+"name":"혀 없는 종",
+"line":"한 번쯤 울려 보고 싶은가 봐요."
+},
+"chainbridge":{
+"0":"달리기",
+"1":"기어가기",
+"2":"건넌 뒤 끊어 버리기",
+"name":"사슬 다리",
+"line":"사슬보다 틈이 많아요."
+},
+"coinhammer":{
+"0":"손을 가까이 대기",
+"1":"카드를 밑에 놓기",
+"2":"이음매에 기름칠하기",
+"name":"동전 망치",
+"line":"밑에 놓는 것은 무엇이든 찍어 내요."
+},
+"deadletters":{
+"0":"그 편지를 챙기기",
+"1":"모르는 이의 것을 읽기",
+"2":"태워서 손 녹이기",
+"name":"부치지 못한 편지함",
+"line":"그중 하나는 내 글씨예요."
+},
+"stocks":{
+"0":"풀어 주기",
+"1":"어디 숨겼는지 묻기",
+"2":"신발을 벗겨 가기",
+"name":"칼을 쓴 도둑",
+"line":"이 네 개를 다 보이며 웃어요."
+},
+"loosestone":{
+"0":"돌을 빼기",
+"1":"손 닿는 만큼 꺼내기",
+"name":"헐거운 돌",
+"line":"뒤에서 벌써 무언가 갉고 있어요."
+},
+"sootchoir":{
+"0":"함께 부르기",
+"1":"앉아서 듣기",
+"2":"촛불을 불어 끄기",
+"name":"그을음 합창단",
+"line":"입을 다문 채 노래해요."
+},
+"scales":{
+"0":"간직품을 올리기",
+"1":"한 해를 올리기",
+"2":"손으로 맞춰 보기",
+"name":"기다리는 저울",
+"line":"한쪽이 비어 있어요."
+},
+"humjar":{
+"0":"들고 가기",
+"1":"깨뜨리기",
+"2":"뚜껑을 덮기",
+"name":"속삭이는 단지",
+"line":"내가 듣고 싶은 말을 알아요."
+},
+"oilstore":{
+"0":"병마다 채우기",
+"1":"지팡이에 바르기",
+"2":"닦아서 걸레를 팔기",
+"name":"기름 창고",
+"line":"선반마다 뚝뚝 떨어져요."
+},
+"starcrumb":{
+"0":"먹기",
+"1":"싸서 가져가기",
+"2":"곁에서 자기",
+"name":"별 부스러기",
+"line":"네 층을 뚫고 떨어졌어요."
+},
+"moonbowl":{
+"0":"달을 마시기",
+"1":"휘젓기",
+"2":"지팡이를 씻기",
+"name":"그릇에 담긴 달",
+"line":"위에는 창이 없는데요."
+},
+"stoppedclock":{
+"0":"벽에서 떼어 가기",
+"1":"태엽을 감기",
+"2":"한 시간 앉아 있기",
+"name":"멈춘 시계",
+"line":"두 바늘이 모두 나를 가리켜요."
+},
+"glassgarden":{
+"0":"우는 꽃을 꺾기",
+"1":"사이로 천천히 걷기",
+"2":"지팡이를 휘두르기",
+"name":"유리 정원",
+"line":"한 번도 휘어 본 적 없는 것들이에요."
+},
+"smallking":{
+"0":"손을 펴 보기",
+"1":"선물을 맞바꾸기",
+"2":"절하고 카드 한 장 두기",
+"name":"작은 왕",
+"line":"왕관은 너무 크고, 손은 아직 쥐고 있어요."
+},
+"thorncradle":{
+"0":"둥지를 꺼내기",
+"1":"잠시 흔들어 주기",
+"2":"동전만 털어 내기",
+"name":"가시 요람",
+"line":"아무도 안 볼 때 흔들려요."
+},
+"warmegg":{
+"0":"작은 것을 가져가기",
+"1":"기대어 쉬기",
+"2":"두드려 보기",
+"name":"따뜻한 알",
+"line":"키가 나만 하고, 꿈을 꾸고 있어요."
+},
+"walleye":{
+"0":"마주 보기",
+"1":"무엇이 보이냐고 묻기",
+"2":"목도리로 덮기",
+"name":"벽 속의 눈",
+"line":"들어온 뒤로 한 번도 깜빡이지 않아요."
+},
+"whatitsees":{
+"0":"서두른 나",
+"1":"돌아본 나",
+"2":"놓아준 나",
+"name":"눈이 본 것",
+"line":"세 계단에 선 세 사람의 나."
+},
+"followshadow":{
+"0":"먹이를 주기",
+"1":"돌아서서 맞서기",
+"2":"걸음을 재촉하기",
+"name":"따라오는 그림자",
+"line":"내 것이 아니에요. 내 것은 여기 있어요."
+},
+"lastlamplighter":{
+"0":"손을 잡아 주기",
+"1":"성냥을 받기",
+"2":"하룻밤 대신 서기",
+"name":"마지막 등지기",
+"line":"성냥은 하나 남았고, 손이 떨려요."
+},
+"statueyard":{
+"0":"하나를 메고 나가기",
+"1":"먼지를 털어 주기",
+"2":"사이에 가만히 서 있기",
+"name":"석상 마당",
+"line":"가장 새것은 놀란 얼굴이에요."
+},
+"blindwindow":{
+"0":"한 조각 떼어 내기",
+"1":"먼저 움직이길 기다리기",
+"2":"커튼을 치기",
+"name":"바깥 없는 창",
+"line":"안에 비친 것이 한 박자 늦게 따라 해요."
+},
+"washstone":{
+"0":"모두 씻어 내기",
+"1":"카드 한 장을 닳도록 빨기",
+"name":"빨래하는 돌",
+"line":"이곳의 물은 위로 흘러요."
+},
+"collector":{
+"0":"달라는 대로 내기",
+"1":"한 줄씩 따지기",
+"2":"피로 대신하기",
+"name":"거두는 이",
+"line":"내 이름과 작은 자루를 가지고 있어요."
+},
+"bonesetter":{
+"0":"제대로 받기",
+"1":"제자에게 맡기기",
+"2":"등을 들어 주기",
+"name":"뼈 맞추는 이",
+"line":"탁자는 깨끗해요. 바닥은 아니고요."
+},
+"oldsong":{
+"0":"처음부터 다시 배우기",
+"1":"흥얼거리기",
+"2":"내 식대로 부르기",
+"name":"노래를 아는 이",
+"line":"둘째 절이 생각나지 않아요."
+},
+"twodoors":{
+"0":"따뜻한 문",
+"1":"차가운 문",
+"2":"둘 다 아니에요",
+"name":"두 문",
+"line":"하나는 따뜻하고 하나는 차가워요."
+},
+"needleseller":{
+"0":"바늘 한 쌈",
+"1":"아픔을 덜 것",
+"2":"실을 꿰어 주기",
+"3":"그냥 가기",
+"name":"바늘 장수",
+"line":"바늘이 모두 한쪽을 가리켜요."
+},
+"sleepersdream":{
+"0":"들어가 보기",
+"1":"넘어서 가기",
+"2":"살며시 깨우기",
+"name":"잠든 이의 꿈",
+"line":"바닥까지 흘러넘쳤어요."
+},
+"dreamshallow":{
+"0":"더 깊이 가기",
+"1":"깨어나기",
+"name":"발목까지",
+"line":"여기 동전은 저녁으로 만들어졌어요."
+},
+"dreamdeep":{
+"0":"숨을 참기",
+"1":"깨어나기",
+"name":"머리 위까지",
+"line":"누군가 이걸 맡아 두고 있었어요."
+},
+"breathingstair":{
+"0":"숨에 맞춰 오르기",
+"1":"숨 사이로 달리기",
+"2":"헐거운 단 밑에 카드 끼우기",
+"name":"숨 쉬는 계단",
+"line":"발밑에서 오르내려요."
+}
+},
+"twist":{
+"title":"어떻게 오를까요?",
+"line":"하나를 고르세요. 이번 탑 내내 이어져요.",
+"gift":{
+"name":"선물"
+},
+"small":{
+"name":"작은 등불"
+},
+"great":{
+"name":"큰 등불"
+},
+"shaded":{
+"name":"그을음"
+},
+"thin":{
+"name":"가는 목숨"
+},
+"bright":{
+"name":"환한 밤"
+},
+"mixed":{
+"name":"낯선 손패"
+},
+"cold":{
+"name":"찬 화로"
+},
+"strangers":{
+"name":"낯선 이들"
+},
+"wide":{
+"name":"넓은 선택"
+},
+"bargain":{
+"name":"흥정"
+},
+"hurried":{
+"name":"서두름"
+},
+"brittle":{
+"name":"무른 밤"
+},
+"salve":{
+"name":"느린 고약"
+},
+"sharp":{
+"name":"벼린 날"
+},
+"purse":{
+"name":"두둑한 주머니"
+},
+"twotops":{
+"name":"꼭대기의 둘"
+},
+"hotblood":{
+"name":"뜨거운 피"
+},
+"cellar":{
+"name":"물약 창고"
+},
+"market":{
+"name":"장날"
+},
+"pack":{
+"name":"무거운 짐"
+},
+"thrifty":{
+"name":"아끼는 불"
+},
+"fullhands":{
+"name":"가득한 손"
+},
+"shutdoors":{
+"name":"닫힌 문"
+},
+"rednight":{
+"name":"붉은 밤"
+},
+"bluenight":{
+"name":"푸른 밤"
+},
+"narrow":{
+"name":"좁은 선택"
+},
+"fellows":{
+"name":"길동무"
+},
+"shortwick":{
+"name":"짧은 심지"
+},
+"wings":{
+"name":"날개"
+},
+"strongcompany":{
+"name":"센 무리"
+},
+"threes":{
+"name":"셋씩"
+},
+"hunt":{
+"name":"간직품 사냥"
+},
+"treasures":{
+"name":"귀한 것만"
+},
+"drafted":{
+"name":"손수 고른 한 벌"
+},
+"heap":{
+"name":"한 무더기"
+},
+"eggshell":{
+"name":"달걀 껍데기"
+},
+"endless":{
+"name":"끝없는 탑"
+}
+},
+"night":{
+"less":"더 쉬운 밤",
+"more":"더 어려운 밤",
+"pick":"어느 밤",
+"name":"밤 {{n}}",
+"gentle":"가장 순한 탑이에요.",
+"all":"앞선 밤들의 것도 모두 함께 걸려요.",
+"adds":{
+"hp":"적의 목숨이 {{n}}% 많아요.",
+"elite":"센 적의 목숨이 {{n}}% 더 많아요.",
+"boss":"우두머리의 목숨이 {{n}}% 더 많아요.",
+"hit":"적이 {{n}} 더 세게 때려요.",
+"weary":"우두머리를 이긴 뒤 회복이 4분의 1 줄어요.",
+"shade":"각 부의 여섯째 층부터 그늘 불꽃 하나로 싸움을 시작해요.",
+"poor":"얻는 동전이 {{n}}% 줄어요.",
+"hard1":"적이 더 고약한 수를 써요.",
+"hard2":"센 적이 더 고약한 수를 써요.",
+"hard3":"우두머리가 더 고약한 수를 써요.",
+"guard":"적이 막기를 {{n}} 두르고 시작해요.",
+"deepens":"어둠이 {{n}}차례 일찍 깊어져요.",
+"wrath":"적이 쓰러지면 남은 적의 힘이 {{n}} 올라요.",
+"cold":"쉬어도 최대 목숨의 {{n}}%만큼 덜 나아요.",
+"gust":"{{n}}차례마다 바람이 마지막 불꽃을 꺼요.",
+"spill":"등불의 붉은 불과 푸른 불이 {{n}}% 약해져요.",
+"soot":"그늘 불꽃이 함께 타오르면 적이 모두 {{n}} 회복해요.",
+"damp":"싸움의 첫 차례에 기름이 {{n}} 적어요.",
+"gloom":"우두머리와 싸울 때 그늘 불꽃 {{n}}개로 시작해요."
+}
+},
+"foe":{
+"gnawer":"갉는 것",
+"shellback":"밀랍등",
+"ragwing":"넝마날개",
+"mirejaw":"진창아귀",
+"briar":"가시나무",
+"veil":"장막",
+"antlered":"촛대뿔",
+"coil":"쇠사슬뱀",
+"sleeper":"갉는 것",
+"youngshell":"밀랍등",
+"youngbox":"무쇠궤",
+"youngstoker":"식은 화부",
+"firemoth":"녹나방",
+"youngstag":"촛대뿔",
+"youngjaw":"진창아귀",
+"brood":"새끼",
+"pup":"갉는 것",
+"flit":"넝마날개",
+"nighteater":"먹는 밤",
+"nightbrood":"품는 밤",
+"nightveil":"덮는 밤",
+"leechling":"불거머리",
+"snuffer":"불끄개",
+"coldeel":"찬물장어",
+"wickthief":"심지도둑",
+"siltcrab":"펄게",
+"turnkey":"열쇠지기",
+"cagebird":"새장새",
+"chainhound":"사슬개",
+"rustmoth":"녹나방",
+"strongbox":"무쇠궤",
+"tallier":"셈꾼",
+"hangsack":"매달린 자루",
+"sackling":"자루 새끼",
+"sootmonk":"검댕 수도사",
+"smokechild":"연기 아이",
+"stoker":"식은 화부",
+"giltrat":"금칠한 쥐",
+"warden":"새장 간수",
+"inmate":"갇힌 것",
+"lefthand":"왼손",
+"righthand":"오른손",
+"chainloom":"사슬 베틀",
+"greatcage":"거대한 새장",
+"houndmaster":"사냥개 주인",
+"kennelhound":"사냥개",
+"coldfurnace":"식은 용광로",
+"frostmote":"서리 티끌",
+"redstork":"붉은 황새",
+"windkite":"바람연",
+"longeye":"먼눈",
+"roofbeast":"지붕 짐승",
+"emptyknight":"빈 기사",
+"glassboar":"유리 멧돼지",
+"moonmoth":"달나방",
+"bellhusk":"종 껍데기",
+"mourner":"우는 이",
+"fallenstar":"떨어진 별",
+"elderowl":"늙은 올빼미",
+"middleowl":"졸린 올빼미",
+"youngowl":"어린 올빼미",
+"starclock":"별시계",
+"blindmoon":"눈먼 달",
+"duskkeeper":"땅거미지기",
+"dawnkeeper":"새벽지기",
+"glassqueen":"유리 여왕",
+"darklamp":"어둠의 등지기",
+"firstdark":"첫 어둠",
+"nightling":"밤의 새끼",
+"ferryman":"물에 잠긴 뱃사공"
+},
+"got":{
+"polish":"{{name}} 카드를 벼렸어요.",
+"coins_other":"동전 {{count}}",
+"vial":"물약을 찾았어요: {{name}}",
+"cut":"내 카드에서 나간 것: {{name}}.",
+"losekeep":"잃은 간직품: {{name}}."
+},
+"over":{
+"first":"첫 불을 켰어요",
+"firstLine":"하지만 탑은 훨씬 높아요.",
+"second":"더 높이, 더 밝게",
+"secondLine":"이제 길을 스스로 골라요. 아끼는 카드 한 장은 들고 올라가요.",
+"third":"길을 알게 됐어요",
+"thirdLine":"맨 꼭대기에서 밤이 기다려요.",
+"higher":"더 높이",
+"title":"첫 화면",
+"again":"다시 오르기",
+"won":"큰 등이 켜졌어요",
+"wonLine":"새벽이 탑 아래까지 번져요.",
+"lost":"등불이 꺼졌어요",
+"lessonLost":"길은 아직 열려 있어요. 한 번 더 올라 봐요.",
+"fourthLost":"이제 긴 탑이 기다려요.",
+"by":"{{foe}}에게 쓰러졌어요: 피해 {{n}}, 막은 것 {{held}}.",
+"floors":"오른 층: {{n}}",
+"light":"가장 큰 타오름: {{n}}",
+"top":"꼭대기에 닿음",
+"life":"남은 목숨: {{n}}",
+"quick_other":"{{count}}차례 만에",
+"newBest":"지금까지 가장 높아요!",
+"toBest":"최고 기록까지 {{n}}점.",
+"sparks":"가지고 올라온 불씨: {{n}}",
+"deeds":"새로 해낸 일",
+"end":{
+"wick":"위크가 낡은 등불을 고리에 걸어요. 오늘 밤엔 아래 골목마다 불이 켜져요.",
+"mora":"나방들이 한꺼번에 날아올라, 처음으로 아침을 향해 가요.",
+"tobin":"토빈이 큰 종을 한 번 울려요. 저 아래에서 종들이 하나둘 대답해요.",
+"isolde":"이졸데가 새로 만든 등 유리에 입김을 불어요. 햇빛이 색색으로 비쳐 들어요."
+}
+},
+"day":{
+"title":"오늘의 탑",
+"once":"하루 한 번",
+"of":"{{day}}에 시작",
+"climb":"오늘의 탑 오르기",
+"done":"오늘은 {{score}}점이에요.",
+"yesterday":"어제의 첫째: {{name}}, {{score}}점"
+},
+"week":{
+"none":"이번 주에는 아직 오른 사람이 없어요. 첫 번째가 되어 보세요.",
+"title":"이번 주",
+"fresh":"월요일마다 새로 시작해요",
+"together_other":"이번 주에 모두 함께 {{count}}층을 올랐어요."
+},
+"records":{
+"title":"내 기록",
+"best":"최고",
+"last":"지난 점수예요. 오늘의 탑 점수도 들어 있어요.",
+"runs":"오른 탑",
+"wins":"꼭대기",
+"more":"이름과 기록",
+"nameless":"순위에서 내 이름 빼기",
+"clear":"내 기록 지우기",
+"clearSure":"한 번 더 누르면 오르던 탑까지 모두 지워요"
+},
+"menu":{
+"title":"메뉴",
+"music":"음악",
+"sure":"낼 카드가 있는데 차례를 마치면 묻기",
+"fast":"모두 더 빠르게",
+"leave":"첫 화면으로",
+"give":"이 탑 그만두기",
+"giveLine":"탑이 여기서 끝나요. 지금까지의 점수는 남아요.",
+"giveLesson":"이번 탑은 여기서 끝나요. 잃는 것은 없어요.",
+"giveUp":"그만두기"
+},
+"help":{
+"title":"놀이 방법",
+"embers":"붉은 불이 타오른 뒤 목숨이 {{n}} 이하로 남은 적은 그대로 꺼져요.",
+"lantern":"카드를 낼 때마다 그 색의 불꽃이 켜져요. 자리가 다 차면 등불이 타올라요. 붉은 것은 모든 적을 태우고, 푸른 것은 나를 막아 주고, 금빛은 카드와 기름을 줘요. 같은 색이 이어질수록 세지고, 다섯에서 가장 세요."
+},
+"act":{
+"1":"물에 잠긴 층",
+"2":"매달린 새장",
+"3":"열린 꼭대기",
+"4":"밤의 속",
+"floor":"{{name}} · {{n}}층",
+"n":"{{n}}부"
+},
+"hero":{
+"wick":{
+"name":"위크",
+"line":"등지기예요. 같은 색 불꽃을 이어 한 번에 크게 태워요."
+},
+"mora":{
+"name":"모라",
+"line":"나방지기예요. 작은 불을 꺼지지 않게 지키면 나방들이 그 빛에 물어요."
+},
+"tobin":{
+"name":"토빈",
+"line":"종지기예요. 종을 미리 걸어 두고, 한순간에 모두 울려요."
+},
+"isolde":{
+"name":"이졸데",
+"line":"유리 장인이에요. 유리를 불어 몸에 두르고, 때가 오면 깨뜨려요."
+}
+},
+"say":{
+"plus":"{{n}} ({{what}}마다 +{{a}})",
+"per":"{{what}}마다 {{a}}",
+"if":"{{if}}: {{do}}",
+"ifAlso":"{{if}} 더: {{do}}",
+"repeated":"{{n}}번: {{do}}",
+"else":"아니면: {{do}}",
+"when":"{{if}} 낼 수 있어요.",
+"on":"{{on}}: {{do}}",
+"every":"{{on}}, {{n}}번째마다: {{do}}",
+"onceTurn":"{{on}}, 차례마다 한 번: {{do}}",
+"always":"이 싸움 내내, {{do}}",
+"held":"차례가 끝날 때 손에 있으면: {{do}}",
+"next":"다음 차례에: {{do}}",
+"toll_other":"{{count}}차례 뒤에 울리는 종: {{do}}",
+"all":"모두",
+"onceFight":"{{on}}(싸움마다 한 번) {{do}}",
+"uses_other":"{{on}}(모두 {{count}}번만) {{do}}",
+"onIf":"{{on}}, {{if}}",
+"each":"{{what}}마다 {{do}}"
+},
+"count":{
+"r":"붉은 불꽃",
+"s":"푸른 불꽃",
+"a":"금빛 불꽃",
+"p":"흰 불꽃",
+"k":"그늘 불꽃",
+"lit":"켜진 불꽃",
+"room":"등불의 빈자리",
+"hand":"손의 카드",
+"draw":"뽑을 카드",
+"spent":"쓴 카드",
+"burnt":"타 버린 카드",
+"x":"쓴 기름",
+"wound":"적의 상처",
+"dim":"적의 약화",
+"smoulder":"적의 그을림",
+"guard":"막기",
+"might":"힘",
+"oil":"남은 기름",
+"shone":"이번 차례의 타오름",
+"blazes":"이 싸움의 타오름",
+"played":"이번 차례에 먼저 낸 카드",
+"red":"이번 차례에 낸 붉은 카드",
+"blue":"이번 차례에 낸 푸른 카드",
+"gold":"이번 차례에 낸 금빛 카드",
+"foes":"서 있는 적",
+"hurt":"이 싸움에서 다친 횟수",
+"gone":"잃은 목숨 10",
+"turn":"이 싸움에서 지난 차례",
+"deck":"가진 카드",
+"moths":"나방",
+"glass":"유리",
+"tolls":"걸린 종",
+"keeps":"간직품"
+},
+"cond":{
+"joined":"같은 색 불꽃 {{n}}개가 이어져 있을 때",
+"last":"마지막 불꽃이 {{color}} 불꽃일 때",
+"will":"적이 때리려 할 때",
+"half":"목숨이 절반 이하일 때",
+"atleast":"{{what}} {{n}} 이상일 때",
+"below":"{{what}} {{n}} 미만일 때",
+"none":"{{what}} 없을 때",
+"blazed":"이번 차례에 등불이 타올랐으면",
+"few":{
+"r":"붉은 불꽃이 {{n}}개보다 적을 때",
+"s":"푸른 불꽃이 {{n}}개보다 적을 때",
+"a":"금빛 불꽃이 {{n}}개보다 적을 때",
+"p":"흰 불꽃이 {{n}}개보다 적을 때",
+"k":"그늘 불꽃이 {{n}}개보다 적을 때",
+"lit":"켜진 불꽃이 {{n}}개보다 적을 때",
+"hand":"손의 카드가 {{n}}장보다 적을 때",
+"draw":"뽑을 카드가 {{n}}장보다 적을 때",
+"spent":"쓴 카드가 {{n}}장보다 적을 때",
+"burnt":"타 버린 카드가 {{n}}장보다 적을 때",
+"wound":"적의 상처가 {{n}}보다 적을 때",
+"dim":"적의 약화가 {{n}}보다 적을 때",
+"smoulder":"적의 그을림이 {{n}}보다 적을 때",
+"guard":"막기가 {{n}}보다 적을 때",
+"might":"힘이 {{n}}보다 적을 때",
+"oil":"기름이 {{n}}보다 적을 때",
+"shone":"이번 차례에 {{n}}번보다 적게 타올랐을 때",
+"blazes":"이 싸움에서 {{n}}번보다 적게 타올랐을 때",
+"played":"이번 차례에 먼저 낸 카드가 {{n}}장보다 적을 때",
+"red":"이번 차례에 낸 붉은 카드가 {{n}}장보다 적을 때",
+"blue":"이번 차례에 낸 푸른 카드가 {{n}}장보다 적을 때",
+"gold":"이번 차례에 낸 금빛 카드가 {{n}}장보다 적을 때",
+"foes":"적이 하나만 남았을 때",
+"hurt":"이 싸움에서 다친 것이 {{n}}번보다 적을 때",
+"turn":"{{n}}번째 차례가 되기 전일 때",
+"deck":"가진 카드가 {{n}}장보다 적을 때",
+"moths":"나방이 {{n}}마리보다 적을 때",
+"glass":"유리가 {{n}}보다 적을 때",
+"tolls":"걸린 종이 {{n}}개보다 적을 때"
+},
+"no":{
+"r":"붉은 불꽃이 하나도 없을 때",
+"s":"푸른 불꽃이 하나도 없을 때",
+"a":"금빛 불꽃이 하나도 없을 때",
+"p":"흰 불꽃이 하나도 없을 때",
+"k":"그늘 불꽃이 하나도 없을 때",
+"lit":"켜진 불꽃이 없을 때",
+"hand":"손이 비었을 때",
+"draw":"뽑을 카드가 없을 때",
+"spent":"쓴 카드가 없을 때",
+"burnt":"타 버린 카드가 없을 때",
+"wound":"적에게 상처가 없을 때",
+"dim":"적에게 약화가 없을 때",
+"smoulder":"적에게 그을림이 없을 때",
+"guard":"막기가 없을 때",
+"might":"힘이 없을 때",
+"oil":"기름이 없을 때",
+"shone":"이번 차례에 타오르지 않았을 때",
+"blazes":"이 싸움에서 아직 타오르지 않았을 때",
+"played":"이번 차례의 첫 카드일 때",
+"red":"이번 차례에 붉은 카드를 안 냈을 때",
+"blue":"이번 차례에 푸른 카드를 안 냈을 때",
+"gold":"이번 차례에 금빛 카드를 안 냈을 때",
+"foes":"서 있는 적이 없을 때",
+"hurt":"이 싸움에서 아직 안 다쳤을 때",
+"turn":"싸움이 시작되기 전일 때",
+"deck":"가진 카드가 없을 때",
+"moths":"나방이 없을 때",
+"glass":"유리가 없을 때",
+"tolls":"걸린 종이 없을 때"
+},
+"at":{
+"r":"붉은 불꽃이 {{count}}개 이상 켜져 있을 때",
+"s":"푸른 불꽃이 {{count}}개 이상 켜져 있을 때",
+"a":"금빛 불꽃이 {{count}}개 이상 켜져 있을 때",
+"p":"흰 불꽃이 {{count}}개 이상 켜져 있을 때",
+"k":"그늘 불꽃이 {{count}}개 이상 켜져 있을 때",
+"lit":"불꽃이 {{count}}개 이상 켜져 있을 때",
+"hand":"손에 카드가 {{count}}장 이상 있을 때",
+"draw":"뽑을 카드가 {{count}}장 이상일 때",
+"spent":"쓴 카드가 {{count}}장 이상일 때",
+"burnt":"타 버린 카드가 {{count}}장 이상일 때",
+"wound":"적의 상처가 {{count}} 이상일 때",
+"dim":"적의 약화가 {{count}} 이상일 때",
+"smoulder":"적의 그을림이 {{count}} 이상일 때",
+"guard":"막기가 {{count}} 이상일 때",
+"might":"힘이 {{count}} 이상일 때",
+"oil":"기름이 {{count}} 이상 남았을 때",
+"shone":"이번 차례에 {{count}}번 이상 타올랐을 때",
+"blazes":"이 싸움에서 {{count}}번 이상 타올랐을 때",
+"played":"이번 차례에 카드를 {{count}}장 이상 먼저 냈을 때",
+"red":"이번 차례에 붉은 카드를 {{count}}장 이상 냈을 때",
+"blue":"이번 차례에 푸른 카드를 {{count}}장 이상 냈을 때",
+"gold":"이번 차례에 금빛 카드를 {{count}}장 이상 냈을 때",
+"foes":"적이 {{count}} 이상 서 있을 때",
+"hurt":"이 싸움에서 {{count}}번 이상 다쳤을 때",
+"turn":"{{count}}번째 차례부터",
+"deck":"가진 카드가 {{count}}장 이상일 때",
+"moths":"나방이 {{count}}마리 이상일 때",
+"glass":"유리가 {{count}} 이상일 때",
+"tolls":"걸린 종이 {{count}}개 이상일 때"
+},
+"one":{
+"lit":"불꽃이 켜져 있을 때",
+"hand":"손에 카드가 남아 있을 때",
+"draw":"뽑을 카드가 있을 때",
+"spent":"쓴 카드가 있을 때",
+"burnt":"타 버린 카드가 있을 때",
+"wound":"적에게 상처가 있을 때",
+"dim":"적에게 약화가 있을 때",
+"smoulder":"적에게 그을림이 있을 때",
+"guard":"막기가 있을 때",
+"might":"힘이 있을 때",
+"oil":"기름이 남았을 때",
+"shone":"이번 차례에 등불이 타올랐을 때",
+"blazes":"이 싸움에서 등불이 타올랐을 때",
+"played":"이번 차례에 먼저 낸 카드가 있을 때",
+"red":"이번 차례에 붉은 카드를 냈을 때",
+"blue":"이번 차례에 푸른 카드를 냈을 때",
+"gold":"이번 차례에 금빛 카드를 냈을 때",
+"foes":"적이 서 있을 때",
+"hurt":"이 싸움에서 다쳤을 때",
+"turn":"싸움이 시작됐을 때",
+"deck":"가진 카드가 있을 때",
+"moths":"나방이 있을 때",
+"glass":"유리가 있을 때",
+"tolls":"종이 걸려 있을 때",
+"r":"붉은 불꽃이 켜져 있을 때",
+"s":"푸른 불꽃이 켜져 있을 때",
+"a":"금빛 불꽃이 켜져 있을 때",
+"p":"흰 불꽃이 켜져 있을 때",
+"k":"그늘 불꽃이 켜져 있을 때"
+}
+},
+"on":{
+"fight":"싸움이 시작될 때",
+"turn":"내 차례가 시작될 때",
+"end":"내 차례가 끝날 때",
+"play":"카드를 낼 때",
+"play_r":"붉은 카드를 낼 때",
+"play_s":"푸른 카드를 낼 때",
+"play_a":"금빛 카드를 낼 때",
+"shine":"등불이 타오를 때",
+"whole":"이어진 불꽃 넷 이상이 타오를 때",
+"hurt":"다칠 때",
+"held":"공격을 온전히 막을 때",
+"kill":"적이 쓰러질 때",
+"burnt":"카드가 타서 사라질 때",
+"shuffle":"쓴 카드를 섞을 때",
+"wounded":"적에게 상처를 줄 때",
+"guarded":"막기를 얻을 때",
+"drink":"물약을 쓸 때",
+"ring":"종이 울릴 때",
+"shattered":"유리가 깨질 때",
+"won":"싸움에서 이길 때",
+"shine_r":"붉은 불이 타오르면",
+"shine_s":"푸른 불이 타오르면",
+"shine_a":"금빛 불이 타오르면",
+"take":"얻는 순간",
+"floor":"층마다",
+"rest":"쉼터에 닿으면",
+"shop":"상점에 닿으면",
+"event":"뜻밖의 일을 만나면",
+"chest":"상자를 열면",
+"polish":"카드를 벼리면",
+"card":"내 카드가 늘면",
+"boss":"우두머리가 쓰러지면"
+},
+"climb":{
+"tower":"긴 탑",
+"full":"짧은 탑"
+},
+"own":{
+"title":"내 방식대로",
+"line":"마음대로 정해서 올라요. 순위에는 들어가지 않아요.",
+"seed":"탑 번호",
+"any":"아무거나",
+"go":"내 방식대로: {{all}}층 가운데 {{floor}}층"
+},
+"more":{
+"oil_other":"차례마다 기름 {{count}} 더.",
+"oilLess":"차례마다 기름 {{n}} 덜.",
+"hand_other":"차례마다 카드 {{count}}장 더.",
+"handLess_other":"차례마다 카드 {{count}}장 덜.",
+"first_other":"싸움의 첫 차례에 카드 {{count}}장 더.",
+"size":"등불 자리가 {{n}} 늘어요.",
+"sizeLess":"등불 자리가 {{n}} 줄어요.",
+"long":"둘 이상 이어진 {{color}} 불꽃은 하나 더 긴 것처럼 타올라요.",
+"long3":"셋 이어진 불꽃이 넷처럼 타올라요.",
+"blaze":"등불의 붉은 불과 푸른 불이 {{n}}% 세져요.",
+"blazeLess":"등불의 붉은 불과 푸른 불이 {{n}}% 약해져요.",
+"blazeOf":"등불이 타오를 때 {{color}} 불이 {{n}}% 세져요.",
+"blazeOfLess":"등불이 타오를 때 {{color}} 불이 {{n}}% 약해져요.",
+"offer_other":"싸움 뒤에 고를 카드가 {{count}}장 늘어요.",
+"offerLess_other":"싸움 뒤에 고를 카드가 {{count}}장 줄어요.",
+"vials_other":"물약 자리가 {{count}}칸 늘어요.",
+"vialsLess":"물약 자리가 {{n}}칸 줄어요.",
+"price":"상점이 {{n}}% 비싸요.",
+"priceLess":"상점이 {{n}}% 싸요.",
+"rest":"쉴 때 최대 목숨의 {{n}}%를 더 회복해요.",
+"restLess":"쉴 때 최대 목숨의 {{n}}%만큼 덜 회복해요.",
+"coins":"동전을 {{n}}% 더 찾아요.",
+"coinsLess":"얻는 동전이 {{n}}% 줄어요.",
+"keepguard":"내 차례가 와도 막기가 {{n}}까지 남아요.",
+"keepoil":"안 쓴 기름이 남아요.",
+"keephand":"안 쓴 카드가 손에 남아요.",
+"glassmost":"유리를 {{n}} 더 쌓을 수 있어요.",
+"nodraw":"내 차례에는 카드를 더 뽑을 수 없어요.",
+"norest":"쉼터에서 회복할 수 없어요.",
+"noshop":"상점이 문을 열어 주지 않아요.",
+"nopolish":"쉼터에서 카드를 벼릴 수 없어요.",
+"nocoins":"동전을 더 얻지 못해요.",
+"noheal":"회복할 수 없어요.",
+"foehp":"적의 목숨이 {{n}}% 많아요.",
+"foehpLess":"적의 목숨이 {{n}}% 적어요.",
+"foemight":"적이 {{n}} 더 세게 때려요.",
+"foemightLess":"적이 {{n}} 약하게 때려요.",
+"revive":"쓰러질 때 한 번, 목숨 {{n}}%로 다시 일어나요.",
+"shade":"싸움마다 그늘 불꽃 하나로 시작해요.",
+"cold":"쉼터가 없고, 그 자리에 간직품이 있어요.",
+"strangers":"모든 주인공의 카드가 나와요.",
+"glassmostLess":"유리를 {{n}} 덜 쌓을 수 있어요.",
+"two":"꼭대기에 우두머리 둘이 있어요.",
+"wings":"다음 층의 어느 곳으로든 갈 수 있어요.",
+"strong":"각 부의 여섯째 층부터 싸움의 절반이 센 적이에요.",
+"threefold":"고른 카드가 세 장씩 들어와요.",
+"hunt":"보통 싸움에서 카드 대신 간직품을 얻어요.",
+"rares":"싸움 뒤에 귀한 카드만 나와요.",
+"endless":"탑이 끝나지 않아요. 세 부가 다시 돌아오고, 그때마다 적이 모두 세져요."
+},
+"way":{
+"nothing":"아무 일도 없어요.",
+"hp":"목숨을 {{n}} 잃어요.",
+"heal":"목숨 {{n}} 회복.",
+"healall":"목숨을 모두 회복.",
+"healpart":"최대 목숨의 {{n}}% 회복.",
+"most":"최대 목숨 +{{n}}.",
+"mostLess":"최대 목숨 -{{n}}.",
+"mostpart":"최대 목숨이 {{n}}%로 줄어요.",
+"coins_other":"동전 {{count}}개를 얻어요.",
+"pay_other":"동전 {{count}}개를 내요.",
+"vials_other":"물약 {{count}}개를 얻어요.",
+"named":"얻는 것: {{name}}.",
+"polish_other":"아무 카드 {{count}}장이 벼려져요.",
+"polishall":"지금 가진 카드가 모두 벼려져요.",
+"swap_other":"첫 카드 {{count}}장이 다른 카드로 바뀌어요.",
+"rare":"귀한 카드 셋 가운데 하나를 골라요.",
+"cards":"카드 셋 가운데 하나를 골라요.",
+"cards2":"드문 카드 셋 가운데 하나를 골라요.",
+"anycards":"임자 없는 카드 셋 가운데 하나를 골라요.",
+"card":"내 카드에 들어오는 것: {{name}}.",
+"keep":"간직품 셋 가운데 하나를 골라요.",
+"keepBoss":"우두머리의 간직품 셋 가운데 하나를 골라요.",
+"gain_other":"무작위 간직품 {{count}}개를 얻어요.",
+"gainBoss":"우두머리의 간직품 하나를 얻어요.",
+"losekeep":"간직품 하나를 잃어요.",
+"cut_other":"내 카드에서 {{count}}장을 빼요.",
+"choosePolish_other":"카드 {{count}}장을 골라 벼려요.",
+"copy_other":"내 카드 {{count}}장을 똑같이 하나 더 만들어요.",
+"change_other":"내 카드 {{count}}장을 다른 카드로 바꿔요.",
+"cutburdens":"짐이 되는 카드가 모두 사라져요.",
+"fight":"싸움: {{names}}.",
+"odds":"100번에 {{n}}번: {{do}}",
+"oddsElse":"그렇지 않으면: {{do}}",
+"embers_other":"다음 싸움을 흰 불꽃 {{count}}개로 시작해요.",
+"go":"어떻게 되나 봐요.",
+"needCoins":"동전 {{n}}개가 있어야 해요.",
+"needHp":"목숨이 {{n}} 있어야 해요.",
+"needKeeps":"간직품이 있어야 해요.",
+"needBurdens":"짐이 되는 카드가 있어야 해요.",
+"needVials":"물약이 있어야 해요.",
+"cardMany":"내 카드에 들어오는 것: {{name}} {{n}}장.",
+"draft_other":"빈손으로 시작해 카드 셋 가운데 하나를 {{count}}번 골라요.",
+"heap_other":"무작위 카드 {{count}}장으로 시작해요."
+},
+"trait":{
+"rage":"타오를 때마다 힘 +{{n}}.",
+"idle":"타오르지 않고 차례를 끝내면 힘 +{{n}}.",
+"hide":"내 한 차례에 목숨을 {{n}}까지만 잃어요.",
+"shy":"한 번에 {{n}}까지만 맞아요.",
+"shell":"차례가 와도 막기가 사라지지 않아요.",
+"split":"쓰러지면 작은 것 둘이 나와요.",
+"wrath":"다른 적이 쓰러지면 힘 +{{n}}.",
+"last":"쓰러지면서 하는 일: {{do}}",
+"flameeater":"{{color}} 불이 타오르면 불꽃마다 {{n}} 회복해요.",
+"count":"내가 카드를 {{n}}장 낼 때마다: {{do}}"
+},
+"ask":{
+"burn_other":"태워 없앨 카드 {{count}}장을 고르세요",
+"throw_other":"버릴 카드 {{count}}장을 고르세요",
+"shape":"이 싸움 동안 벼릴 카드를 고르세요",
+"hand_other":"손에 넣을 카드 {{count}}장을 고르세요",
+"top_other":"뽑을 카드 맨 위에 놓을 {{count}}장을 고르세요",
+"copy_other":"똑같이 만들 카드 {{count}}장을 고르세요",
+"do":"이 카드로"
+},
+"spark":{
+"have":"불씨 {{n}}/3"
+},
+"deed":{
+"up-wick":{
+"name":"불 켜는 이의 길",
+"text":"위크로 긴 탑의 꼭대기에 올라요."
+},
+"up-mora":{
+"name":"나방의 길",
+"text":"모라로 긴 탑의 꼭대기에 올라요."
+},
+"up-tobin":{
+"name":"종의 길",
+"text":"토빈으로 긴 탑의 꼭대기에 올라요."
+},
+"up-isolde":{
+"name":"유리의 길",
+"text":"이졸데로 긴 탑의 꼭대기에 올라요."
+},
+"short-top":{
+"name":"짧은 계단",
+"text":"짧은 탑의 꼭대기에 올라요."
+},
+"first-dark":{
+"name":"뿌리의 빛",
+"text":"불씨 셋을 다 가지고 올라가 첫 어둠을 끝내요."
+},
+"night-5":{
+"name":"다섯 밤",
+"text":"밤 5부터 긴 탑의 꼭대기에 올라요."
+},
+"night-10":{
+"name":"열 밤",
+"text":"밤 10부터 긴 탑의 꼭대기에 올라요."
+},
+"night-15":{
+"name":"열다섯 밤",
+"text":"밤 15부터 긴 탑의 꼭대기에 올라요."
+},
+"night-21":{
+"name":"가장 긴 밤의 끝",
+"text":"밤 21에 긴 탑의 꼭대기에 올라요."
+},
+"boss-1":{
+"name":"물 밖으로",
+"text":"첫째 부의 우두머리를 이겨요."
+},
+"boss-2":{
+"name":"사슬 밖으로",
+"text":"둘째 부의 우두머리를 이겨요."
+},
+"boss-3":{
+"name":"구름 위로",
+"text":"셋째 부의 우두머리를 이겨요."
+},
+"clean-elite":{
+"name":"긁힌 데 없이",
+"text":"센 적을 목숨을 잃지 않고 이겨요."
+},
+"clean-boss":{
+"name":"손끝도 닿지 않게",
+"text":"우두머리를 목숨을 잃지 않고 이겨요."
+},
+"one-turn":{
+"name":"한 호흡에",
+"text":"첫 차례에 싸움을 이겨요."
+},
+"boss-quick":{
+"name":"깨어나기 전에",
+"text":"우두머리를 4차례 안에 이겨요."
+},
+"long-fight":{
+"name":"끝까지 버틴 쪽",
+"text":"15차례가 걸린 싸움을 이겨요."
+},
+"last-life":{
+"name":"실낱같은",
+"text":"목숨이 3 이하로 남은 채 싸움을 이겨요."
+},
+"light-150":{
+"name":"골짜기에서도 보여요",
+"text":"한 번에 150만큼 타올라요."
+},
+"light-400":{
+"name":"두 번째 해",
+"text":"한 번에 400만큼 타올라요."
+},
+"three-blazes":{
+"name":"연달아 세 번",
+"text":"한 차례에 등불을 3번 타올려요."
+},
+"blow-100":{
+"name":"묵직한 손",
+"text":"한 번에 적의 목숨을 100 깎아요."
+},
+"blow-250":{
+"name":"남은 것이 없어요",
+"text":"한 번에 적의 목숨을 250 깎아요."
+},
+"guard-100":{
+"name":"벽",
+"text":"막기를 한꺼번에 100 쌓아요."
+},
+"might-15":{
+"name":"황소의 힘",
+"text":"한 싸움에서 힘을 15 모아요."
+},
+"thorns-12":{
+"name":"만지지 마세요",
+"text":"한 싸움에서 가시를 12 둘러요."
+},
+"played-15":{
+"name":"재빠른 손끝",
+"text":"한 차례에 카드를 15장 내요."
+},
+"hand-10":{
+"name":"두 손 가득",
+"text":"카드를 한꺼번에 9장 들어요."
+},
+"burnt-12":{
+"name":"다 태워요",
+"text":"한 싸움에서 카드를 12장 태워 없애요."
+},
+"lit-6":{
+"name":"긴 심지",
+"text":"위크로 불꽃을 한꺼번에 6개 켜요."
+},
+"moths-40":{
+"name":"나방 떼",
+"text":"나방을 40마리 모아요."
+},
+"tolls-5":{
+"name":"종소리 가득",
+"text":"종을 한꺼번에 5개 걸어요."
+},
+"glass-30":{
+"name":"유리 집",
+"text":"유리를 30 쌓아요."
+},
+"smoulder-50":{
+"name":"느린 불",
+"text":"적 하나에 그을림을 50 쌓아요."
+},
+"wound-30":{
+"name":"구멍투성이",
+"text":"적 하나에 상처를 30 내요."
+},
+"small-deck":{
+"name":"가벼운 꾸러미",
+"text":"카드 15장 이하로 꼭대기에 올라요."
+},
+"big-deck":{
+"name":"가진 것 모두",
+"text":"카드 40장 이상으로 꼭대기에 올라요."
+},
+"all-polished":{
+"name":"티 하나 없이",
+"text":"카드를 모두 벼려 꼭대기에 올라요."
+},
+"no-rare":{
+"name":"수수한 것들로",
+"text":"귀한 카드 없이 긴 탑의 꼭대기에 올라요."
+},
+"burdens-4":{
+"name":"짐을 지고도",
+"text":"내 카드에 짐이 4장 든 채 꼭대기에 올라요."
+},
+"full-life":{
+"name":"아침처럼 말짱하게",
+"text":"목숨이 가득한 채 꼭대기에 올라요."
+},
+"quick-top":{
+"name":"단숨에",
+"text":"60차례 안에 긴 탑의 꼭대기에 올라요."
+},
+"coins-600":{
+"name":"묵직한 주머니",
+"text":"동전을 600개 지녀요."
+},
+"keeps-20":{
+"name":"고리마다 가득",
+"text":"간직품을 20개 지녀요."
+},
+"runs-10":{
+"name":"다시 한 번",
+"text":"10판을 끝까지 해요."
+},
+"runs-100":{
+"name":"또다시",
+"text":"100판을 끝까지 해요."
+},
+"days-7":{
+"name":"저녁마다",
+"text":"오늘의 탑을 7일 이어서 올라요."
+},
+"found-250":{
+"name":"궁금한 눈",
+"text":"탑에서 서로 다른 것 250가지를 만나요."
+},
+"found-600":{
+"name":"숨은 것이 없게",
+"text":"탑에서 서로 다른 것 600가지를 만나요."
+},
+"keeps-few":{
+"name":"빈 고리",
+"text":"간직품 4개 이하로 긴 탑의 꼭대기에 올라요."
+},
+"coins-none":{
+"name":"뱃삯도 없이",
+"text":"동전이 5개 이하로 남은 채 꼭대기에 올라요."
+},
+"unpolished":{
+"name":"처음 모습 그대로",
+"text":"벼린 카드 없이 꼭대기에 올라요."
+},
+"no-red":{
+"name":"붉은 불 없이",
+"text":"붉은 카드 한 장 없이 꼭대기에 올라요."
+},
+"rares-8":{
+"name":"놀라운 한 벌",
+"text":"귀한 카드 8장을 지니고 꼭대기에 올라요."
+},
+"fell-3":{
+"name":"한꺼번에",
+"text":"한 수로 적 셋을 쓰러뜨려요."
+},
+"oil-8":{
+"name":"찰랑찰랑",
+"text":"기름을 한꺼번에 8 지녀요."
+},
+"dim-8":{
+"name":"그림자만 남아",
+"text":"적 하나에 약화를 8 쌓아요."
+},
+"vials-4":{
+"name":"짤그랑",
+"text":"물약을 한꺼번에 4개 지녀요."
+},
+"most-100":{
+"name":"굵은 초",
+"text":"최대 목숨이 100이 돼요."
+}
+},
+"book":{
+"title":"수첩",
+"of":"{{all}}가지 가운데 {{n}}가지",
+"any":"누구나",
+"burden":"짐, 그 밖의 카드",
+"did":"해냄",
+"again":"이 탑을 다시 오르기",
+"tabs":{
+"cards":"카드",
+"keeps":"간직품",
+"vials":"물약",
+"foes":"적",
+"deeds":"해낸 일",
+"past":"지난 탑"
+},
+"none":{
+"cards":"아직 본 카드가 없어요.",
+"keeps":"아직 찾은 간직품이 없어요.",
+"vials":"아직 찾은 물약이 없어요.",
+"foes":"아직 마주친 괴물이 없어요.",
+"past":"아직 끝낸 탑이 없어요."
+},
+"life":"목숨 {{n}}."
+}
 }

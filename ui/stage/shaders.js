@@ -30,16 +30,20 @@ void main() {
 export const place = `${head}
 in vec2 uv; out vec4 color;
 uniform sampler2D art, was, fired;   // fired: the same place, painted as a great fire lights it
+uniform sampler2D ledge; uniform vec3 ledgeIs;   // the painted floor before them: whether there is one, how far down it its edge is, and its height, both in its widths
 uniform float hasFire;
 uniform float mixed, time, pale, level, dusk, foot, end, ready, alone, own;   // own: the painting brings its floor
 uniform vec4 crop, box;    // of the painting: left, top, width, height
 uniform vec3 lamp, tint, hue, fireTint;
 uniform vec2 lampAt, pane, fireAt;   // a great fire that lights the room: where, and in what color
+uniform float dawnTo; uniform float dawn;   // how far the great lantern's light has run out over all that lies below it; under 0, where there is none
+uniform float filled;   // how much of the great lantern on the summit burns, from its foot up
 uniform float glow, storm, bare, lift_;     // how strong it is; whether the night has broken open; the foes' turn
 ${noise}
 void main() {
   vec2 p = uv * box.zw;
   vec2 q = crop.xy + uv * crop.zw;
+  float far_x = q.x;
   // In a picture by itself the wind goes through what hangs loose, and the fog goes on.
   if (alone > .5) { vec2 near_ = (p - lampAt) / box.w; float cloth = exp(-pow(near_.x * 6.5, 2.) - pow((near_.y + .14) * 6., 2.)); 
     // What is near goes by more than what is far, as if the eye drifted.
@@ -48,13 +52,22 @@ void main() {
     // One wind, from the right: what hangs follows it late, the further from its root the later and the wider.
     float gust = .65 + .35 * sin(time * .7) + .5 * smoothstep(.75, 1., sin(time * .83 + 2.)), far2 = clamp(-near_.x * 9. + .3, 0., 1.6);
     q.x += (sin(time * 3.9 + near_.x * 40. + q.y * 30.) * .0062 + sin(time * 6.3 + q.y * 90. + near_.x * 60.) * .0022) * cloth * gust * (.5 + far2); q.y += sin(time * 3.9 + near_.x * 46.) * .0036 * cloth * gust * far2; }
-  if (own + alone > .5) q.y = min(q.y, 2. - q.y - .004);
+  // Under its foot a place goes on in stone alone, folded to and fro, so that no second floor comes up out of the fold.
+  if (own > .5 && q.y > .996) { float under = mod(q.y - .996, .40); q.y = .996 - (under < .20 ? under : .40 - under); }
+  else if (alone > .5) q.y = min(q.y, 2. - q.y - .004);
+  // On a wide page the clouds and the stones go on past the picture's left side, folded over and drawn out.
+  if (dawn > -.5) { far_x = q.x; if (q.x < 0.) { float t_ = mod(-q.x / 1.7, .36); q.x = t_ < .18 ? t_ : .36 - t_; } }
   vec3 c = mix(texture(was, q).rgb, texture(art, q).rgb, mixed) * ready;
+  // The deeper under a place, the less is seen of its stone: where it folds back there is only the dark.
+  if (own > .5) c = mix(c, vec3(.020, .023, .030), smoothstep(1.02, 1.17, crop.y + uv.y * crop.w) * .97);
+  // Where a picture is moved up past its foot, there is only night under it.
+  if (alone > .5 && crop.y + crop.w > 1.002) c = mix(c, vec3(.030, .040, .046), smoothstep(.90, .995, crop.y + uv.y * crop.w));
   // The painted cloud itself goes by: two passes of it, each fading as it has gone too far.
   if (alone > .5) {
     vec3 low_ = texture(art, q, 4.5).rgb; float mask = smoothstep(.015, .055, low_.g - low_.r) * smoothstep(.07, .17, low_.g) * smoothstep(.80, .60, uv.y); vec2 off_ = (p - lampAt) / box.w; mask *= 1. - smoothstep(.45, 1.2, exp(-pow((off_.x - .055) * 6.0, 2.) - pow((off_.y + .16) * 3.4, 2.)) * 2.); mask *= smoothstep(.0, .035, c.g - c.r);
     if (mask > .01) { float t1 = fract(time * .085), t2 = fract(t1 + .5), w_ = abs(t1 * 2. - 1.); vec2 way = vec2(.085, .010) * vec2(crop.z, 1.) * (.6 + .8 * smoothstep(.1, .3, low_.g)); vec2 curl = (vec2(noise(uv * 9. + time * .09), noise(uv * 9. + 20. - time * .07)) - .5) * .024;
-      vec3 c1 = texture(art, q + way * (t1 - .5) + curl).rgb, c2 = texture(art, q + way * (t2 - .5) + curl).rgb; c1 = mix(c, c1 * ready, smoothstep(.005, .045, c1.g - c1.r)); c2 = mix(c, c2 * ready, smoothstep(.005, .045, c2.g - c2.r)); c = mix(c, mix(c1, c2, w_), mask * mixed); }
+      // Only what is broad in it moves: what is drawn fine, a staff or an edge of stone, stays where it is and leaves no second one.
+      vec3 fine = c - low_ * ready, c1 = texture(art, q + way * (t1 - .5) + curl, 4.5).rgb, c2 = texture(art, q + way * (t2 - .5) + curl, 4.5).rgb; c1 = mix(c, c1 * ready + fine, smoothstep(.005, .045, c1.g - c1.r)); c2 = mix(c, c2 * ready + fine, smoothstep(.005, .045, c2.g - c2.r)); c = mix(c, max(mix(c1, c2, w_), 0.), mask * mixed); }
   }
   // Where no lantern hangs yet, nothing lights the wall behind where it will.
   if (alone < .5) c *= mix(vec3(1.), vec3(.40, .55, .80), exp(-pow((uv.x - .5) / .24, 2.) - pow((p.y / foot - .42) / .34, 2.)) * .88 * (bare > .5 ? 1. : 1. - clamp(max(lamp.r, max(lamp.g, lamp.b)) * 1.25 - .06, 0., 1.)) * (1. - pale * .6));
@@ -67,6 +80,28 @@ void main() {
   light = mix(light, mix(.96, 1.10, near) * level, alone);
   c *= light;
   c += lamp * tint * near * mix(.10, .085, pale) * level * (1. - alone * .55);
+  // The great lantern before it is lit: its glass is cold, and so is all it will shine on. The light climbs it from the wick.
+  if (alone > .5 && filled < .999) {
+    float l = dot(c, vec3(.33, .52, .15)), hot_ = smoothstep(.03, .20, c.r - c.b), side_ = .375 + .165 * smoothstep(.32, .0, q.y), glass_ = smoothstep(side_ - .018, side_ + .018, q.x) * smoothstep(.555, .50, q.y), rag = (fbm(vec2(q.x * 16., q.y * 10. - time * 1.6)) - .5) * .16;
+    float up_ = mix(.50, -.16, clamp(filled * 1.25, 0., 1.)), there = smoothstep(up_ - .02, up_ + .05, q.y + rag) * step(.001, filled), run_ = clamp(filled * 1.9 - .75 - distance(q, vec2(.66, .55)) * .9, 0., 1.), own_lamp = smoothstep(.085, .03, distance(q * vec2(1., 1.4), vec2(.285, 1.057)));
+    // Past its side the glow thins out into the night, with no edge to it.
+    float halo_ = smoothstep(side_ - .10, side_ + .075, q.x + (fbm(q * 7.) - .5) * .05) * smoothstep(.60, .47, q.y), on_ = mix(run_, there, halo_ * halo_), edge_ = glass_ * hot_ * mix(.06, 1., smoothstep(.20, .46, l)) * exp(-pow((q.y + rag - up_ - .02) / .035, 2.)) * step(.001, filled) * step(filled, .98);
+    vec3 cold_ = mix(c * vec3(.36, .46, .60), l * vec3(.10, .145, .19) + vec3(.004, .008, .012), hot_);
+    c = mix(cold_, c, max(on_, own_lamp * hot_)) + vec3(1.2, .72, .26) * edge_ * .75;
+    c += vec3(1., .5, .16) * exp(-dot((q - vec2(.66, .455)) * vec2(1., 1.5), (q - vec2(.66, .455)) * vec2(1., 1.5)) / .0022) * smoothstep(0., .04, filled) * (1. - smoothstep(.2, .5, filled)) * (.9 + .2 * sin(time * 40.));
+  }
+  // Its light runs out over the stone, the clouds and the land: with every greater tower further, and brighter.
+  if (dawn > -.5) {
+    vec2 to_ = (vec2(far_x, q.y) - vec2(.66, .27)) * vec2(1., 1.5); float r_ = length(to_), front_ = dawn * 2.1 * (1. + .22 * (fbm(vec2(far_x * 5., q.y * 9.) + 3.) - .5)), lit_ = smoothstep(front_, front_ * .45, r_) * step(.001, dawn);
+    float l = dot(c, vec3(.33, .52, .15)), glass_ = smoothstep(.34, .42, q.x) * smoothstep(.52, .48, q.y) * smoothstep(.12, .34, c.r - c.b), sky_ = smoothstep(.66, .52, q.y) * (1. - glass_);
+    c *= mix(mix(vec3(.62, .68, .80), vec3(1.), smoothstep(1., .3, filled)), vec3(1.), lit_);
+    float much_ = lit_ * (1. - glass_) * (.40 + .60 * dawn) * (1. - .45 * smoothstep(.42, .75, l)); c = mix(c, l * (.22 + 1.22 * smoothstep(.05, .50, l)) * vec3(1.50, 1.02, .60), much_ * .74 * (1.15 - .3 * min(r_, 2.)));
+    float ang_ = atan(to_.y, to_.x), beam_ = smoothstep(.46, .80, noise(vec2(ang_ * 5.5 + 20., time * .12)) * .7 + noise(vec2(ang_ * 13. + 7., time * .2)) * .42);
+    c += vec3(1., .62, .26) * beam_ * lit_ * sky_ * smoothstep(.22, .50, r_) * exp(-r_ * .9) * (.05 + .20 * dawn);
+    c += vec3(1., .56, .22) * exp(-r_ * r_ * 3.2) * lit_ * (1. - glass_) * (.03 + .05 * dawn);
+    // While it runs, its edge is seen.
+    c += vec3(1., .6, .24) * (l + .05) * exp(-pow((r_ - front_ * .82) / .10, 2.)) * smoothstep(1., .6, dawn / max(.001, dawnTo)) * step(.001, dawn) * .6;
+  }
   if (alone > .5) {
     // The little lantern beats, and all it lights with it; high up someone's window comes and goes.
     float beat = sin(time * 7.3) * .5 + sin(time * 12.7 + 1.) * .3 + sin(time * 3.1) * .4, warm_ = smoothstep(.02, .20, c.r - c.b);
@@ -96,7 +131,7 @@ void main() {
   float m1 = fbm(vec2(p.x / 210. + time * .018, p.y / 90. - time * .01));
   float m2 = fbm(vec2(p.x / 120. - time * .03, p.y / 60. + 9.));
   float mist = (1. - alone) * band * (.45 + .75 * m1) * (.6 + .5 * m2);
-  if (alone > .5) { float drift = fbm(vec2(p.x / 300. + time * .06, p.y / 105. + time * .02)) * .62 + fbm(vec2(p.x / 190. + time * .22, p.y / 70. + 9.)) * .42, low = smoothstep(.30, .75, uv.y) * smoothstep(1.02, .8, uv.y); c += (vec3(.10, .15, .17) + lamp * .10 * near) * smoothstep(.40, .74, drift) * (low * 1.05 + .35) * (1. - .75 * exp(-pow((p.x - lampAt.x - box.z * .09) / (box.z * .13), 2.) - pow((p.y - lampAt.y + box.w * .08) / (box.w * .16), 2.))); }
+  if (alone > .5) { float drift = fbm(vec2(p.x / 300. + time * .06, p.y / 105. + time * .02)) * .62 + fbm(vec2(p.x / 190. + time * .22, p.y / 70. + 9.)) * .42, low = smoothstep(.30, .75, uv.y) * smoothstep(1.02, .8, uv.y); c += (vec3(.10, .15, .17) + lamp * .10 * near) * smoothstep(.40, .74, drift) * (low * 1.05 + .35) * (1. - .8 * clamp(dawn, 0., 1.)) * (1. - .75 * exp(-pow((p.x - lampAt.x - box.z * .09) / (box.z * .13), 2.) - pow((p.y - lampAt.y + box.w * .08) / (box.w * .16), 2.))); }
   vec3 air = pale > .5 ? mix(vec3(.62, .76, .80), vec3(.96, .84, .68), smoothstep(.75, .15, fy)) : mix(vec3(.21, .31, .34), lamp * .50 + vec3(.10, .14, .16), near * .55) * hue;
   c = mix(c, air * mix(1., level, .6), clamp(mist * mix(.74, .72, pale), 0., 1.));
   // Behind those who stand there the air holds the light, knee to brow, so that each is dark against it.
@@ -109,8 +144,21 @@ void main() {
   float under = (1. - alone) * smoothstep(foot * .985, foot * 1.03, p.y);
   float pool = exp(-pow((p.x - lampAt.x) / (box.z * .36), 2.)) * exp(-pow((p.y - foot * 1.012) / (foot * .055), 2.));
   c += lamp * pool * under * .22 * level * (.75 + .5 * noise(vec2(p.x / 26., p.y / 5.)));
+  // The floor they stand on and the wall below its edge, as they were painted.
+  if (ledgeIs.x > .5) {
+    float wide_ = box.z * 1.02, lip = foot * 1.055; vec2 at_ = vec2((p.x + box.z * .01) / wide_, ((p.y - lip) / wide_ + ledgeIs.y) / ledgeIs.z);
+    vec3 t = texture(ledge, clamp(at_, vec2(.002), vec2(.998))).rgb;
+    // It was painted with a flame above it: that light is the lantern's own now, in its color, and gone when it is out.
+    float l = dot(t, vec3(.4, .45, .15)), lit_ = smoothstep(.05, .26, t.r - t.b), down = clamp((p.y - lip) / (box.w - lip), 0., 1.), top_ = smoothstep(lip + 1., lip - 3., p.y);
+    vec3 cold_ = l * mix(vec3(.60, .70, .74), vec3(.74, .76, .74), top_) * .72;
+    t = mix(t * mix(1.35, 1.75, top_), cold_ + l * lamp * 2.1, lit_) * (.72 + .5 * level);
+    t += lamp * l * near * mix(.55, 1.1, top_);
+    if (pale > .5) t = mix(l * vec3(1.9, 2.05, 2.2), l * vec3(2.6, 2.2, 1.7), top_ * .8) * mix(1., .8, down) + .03;
+    t *= 1. + lift_ * .35 * (1. - top_);
+    c = mix(c, t, smoothstep(foot * .925, foot * .985, p.y + (fbm(vec2(p.x / 60., 3.)) - .5) * foot * .04));
+  }
   // The ledge they stand on: worn slabs seen a little from above, up to its edge.
-  if (alone + own < .5) {
+  if (alone + own + ledgeIs.x < .5) {
     float in2 = smoothstep(foot * .945, foot * .972, p.y + (fbm(vec2(p.x / 40., 3.)) - .5) * foot * .030);
     float far = clamp((p.y - foot * .95) / (foot * .10), 0., 1.), lean = (p.x - box.z * .5) * (1. + far * .28);
     float slab = lean / (foot * .25), cut = abs(fract(slab) - .5) * 2.;
@@ -120,7 +168,7 @@ void main() {
     c = mix(c, top, in2 * .92);
   }
   // Below the ledge stands the tower's own wall, block on block.
-  if (alone + own < .5) {
+  if (alone + own + ledgeIs.x < .5) {
     float unit = foot * .118, y = (p.y - foot * 1.065) / unit, row = floor(y), x = p.x / (unit * 2.5) + .5 * mod(row, 2.) + hash(vec2(row, 3.)) * .35, col = floor(x);
     vec2 in_ = vec2(fract(x), fract(y)), wob = vec2(noise(p / 13.) - .5, noise(p / 11. + 40.) - .5) * vec2(.030, .085);
     vec2 e = min(in_ + wob, 1. - in_ - wob) * vec2(2.5, 1.);
@@ -272,9 +320,11 @@ uniform sampler2D art;
 uniform vec4 crop;
 uniform vec3 lamp;
 uniform vec3 tone;
-uniform float level, clear, heat, soft;
+uniform float level, clear, heat, soft;   // soft: how far out of sight's reach, in steps of the picture's own points
 void main() {
-  vec4 c = texture(art, crop.xy + uv * crop.zw, soft);
+  vec2 at_ = crop.xy + uv * crop.zw; vec4 c = texture(art, at_);
+  // What is too near to be sharp is mixed from all about each point: a smaller copy drawn large would show its steps.
+  if (soft > 0.) { vec2 one_ = soft * 1.6 / vec2(textureSize(art, 0)); float all = 1.; for (int i = 1; i < 17; i++) { float r = sqrt(float(i) / 16.), a = float(i) * 2.39996, w = 1. - r * r * .72; c += texture(art, at_ + vec2(cos(a), sin(a)) * r * one_ * 1.5, .5) * w; all += w; } c /= all; }
   c.rgb *= level * tone;
   float lit = dot(c.rgb, vec3(.33));
   c.rgb += lamp * lit * heat * 1.6 + vec3(1., .30, .06) * c.a * heat * heat * .32;
@@ -288,26 +338,22 @@ uniform vec4 box, glass;       // the quad, and the window in it: left, top, rig
 uniform float time, gap, base, first, unit, pale, surge;
 uniform int count, slots;
 uniform vec3 tintAll;          // what it bursts in
-uniform vec4 fire[6];          // kind, height, seed, joined to the next
-uniform vec3 tints[6];
+uniform vec4 fire[7];          // kind, height, seed, joined to the next
+uniform vec3 tints[7];
 ${noise}
+// A tongue of fire, as with a loaded brush: full at the wick, drawn out to a point. How deep within it, 0 at its edge.
 float tongue(vec2 p, float h, float w, float kind, float seed) {
-  // p: from the wick, up is above zero
-  float fast = kind < .5 ? 3.4 : kind < 1.5 ? 1.1 : kind < 2.5 ? .5 : 1.5;
-  float wild = kind < .5 ? .62 : kind < 1.5 ? .30 : kind < 2.5 ? .10 : .32;
-  float y = p.y / h;
-  float n = noise(vec2(p.x / unit * .11 + seed * 7., p.y / unit * .075 - time * fast)) - .5;
-  float n2 = noise(vec2(p.x / unit * .26 + seed * 3., p.y / unit * .16 - time * fast * 1.7)) - .5;
-  p.x += (n * 1.5 + n2 * .7) * wild * w * 2.2 * clamp(y + .1, 0., 1.);
-  float round_ = kind > .5 && kind < 1.5 ? 1. : 0.;
-  float width = w * mix(pow(max(0., 1. - y), .85) * (1. - exp(-(y + .16) * 7.5)) * 1.45, sqrt(max(0., 1. - pow(abs(y - .36) / .64, 2.))) * 1.12, round_);
-  if (kind > 1.5 && kind < 2.5) width *= .72;
-  return width <= 0. ? 0. : smoothstep(1., .25, abs(p.x) / width) * smoothstep(-.20, .02, y);
+  float y = p.y / h; if (y < -.2 || y > 1.) return 0.;
+  float fast = kind < .5 ? 2.6 : kind < 1.5 ? 1.0 : kind < 2.5 ? .7 : 1.4, wild = kind < .5 ? 1. : kind < 1.5 ? .55 : kind < 2.5 ? .30 : .65;
+  float up_ = clamp(y, 0., 1.), sway = noise(vec2(seed * 7.3, y * 1.5 - time * fast)) - .5, curl = noise(vec2(seed * 3.1 + 9., y * 3.6 - time * fast * 1.8)) - .5;
+  p.x += w * wild * (sway * 2.0 * up_ + curl * 1.1 * up_ * (1.2 - up_));
+  float full = kind > .5 && kind < 1.5 ? .95 : 1.25, width = w * smoothstep(-.20, .20, y) * pow(1. - up_, full) * (kind > 1.5 && kind < 2.5 ? 1.05 : 1.55);
+  return width < .5 ? 0. : max(0., 1. - abs(p.x) / width);
 }
 void main() {
   vec2 p = uv * box.zw;
-  vec3 light = vec3(0), sum = vec3(0);
-  float all = 0., smoke = 0., core = 0.;
+  vec3 light = vec3(0), fires_ = vec3(0);
+  float smoke = 0., body = 0.;
   for (int i = 0; i < count; i++) {
     float kind = fire[i].x, h = fire[i].y, seed = fire[i].z, x = first + gap * float(i);
     if (h <= .01) continue;
@@ -318,24 +364,39 @@ void main() {
       vec2 s = q; s.x += (noise(vec2(s.x * .05 + seed, s.y * .05 + time * .9)) - .5) * unit * 22.;
       float f = smoothstep(unit * 21., unit * 3., length((s - vec2(0, unit * 11.)) * vec2(1., .62)));
       f *= .65 + .5 * fbm(vec2(q.x * .07, q.y * .06 + time * .7) + seed);
-      smoke = max(smoke, f * h);
+      smoke = max(smoke, f * h * .55);
       light += vec3(.36, .16, .55) * smoothstep(.12, .3, f) * smoothstep(.65, .3, f) * h * .55;
+      // And it burns the wrong way round: night within, violet along the edge.
+      float tall_ = (base - glass.y) * h * .78, up_ = q.y / tall_, inner_ = max(tongue(q, tall_, w * 1.05, 0., seed), .85 * tongue(q - vec2(w * .55, 0), tall_ * (.5 + .1 * sin(time * 1.9 + seed)), w * .6, 0., seed + 2.3));
+      float mark_ = noise(vec2(p.x / unit * .55 + seed * 5., p.y / unit * .12 - 5. + time * 1.5)) - .5, f_ = smoothstep(.02, .14, inner_ + mark_ * .08 * step(.001, inner_)) * smoothstep(1.02, .88, up_);
+      vec3 own_ = mix(vec3(.74, .44, 1.12), vec3(.36, .15, .62), smoothstep(.08, .26, inner_)); own_ = mix(own_, vec3(.045, .020, .085), smoothstep(.24, .52, inner_ + mark_ * .10));
+      fires_ = mix(fires_, own_, f_); body = max(body, f_); light += vec3(.42, .20, .72) * exp(-dot(q, q) / (unit * unit * 700.)) * .34 * h;
       continue;
     }
-    float tall = unit * 46. * h * (kind < .5 ? 1.12 : kind < 1.5 ? .86 : kind < 2.5 ? 1.12 : .98);
-    float f = tongue(q, tall, w, kind, seed);
-    if (kind > 2.5) { float in_ = tongue(q - vec2(0, tall * .10), tall * .70, w * .60, kind, seed); f *= 1. - in_ * .86; }
-    if (fire[i].w > .5) {
-      // One fire with the next: their feet run together.
-      float along = clamp(q.x / gap, 0., 1.), top = tall * (.52 + .30 * noise(vec2(p.x / unit * .10 - time * .6, time * 2.2)));
-      float low = q.x > 0. && q.x < gap ? smoothstep(1., .35, q.y / top) * smoothstep(-unit * 7., unit * 1., q.y) : 0.;
-      f = max(f, low * .92 * fire[i].w);
-      if (q.x > gap * .5) f *= 1.;
+    // One beside another of its color is the greater for it, and their feet run together.
+    float with_ = max(fire[i].w, i > 0 ? fire[i - 1].w : 0.), room_ = base - glass.y;
+    float tall = room_ * h * mix(.70, .88, with_) * (kind < .5 ? 1. : kind < 1.5 ? .86 : kind < 2.5 ? .96 : .92);
+    float side_ = fract(seed * 5.7) < .5 ? -1. : 1.;
+    float deep_ = tongue(q, tall, w, kind, seed);
+    deep_ = max(deep_, .8 * tongue(q - vec2(side_ * w * .52, 0), tall * (.52 + .12 * sin(time * 2.1 + seed * 4.)), w * .62, kind, seed + 2.3));
+    if (kind < .5) deep_ = max(deep_, .8 * tongue(q + vec2(side_ * w * .60, 0), tall * (.40 + .12 * sin(time * 2.9 + seed)), w * .55, kind, seed + 5.1));
+    float high_ = q.y / tall;
+    if (fire[i].w > .5) for (int j = 0; j < 3; j++) {
+      float at_ = (float(j) + 1.) / 4., s_ = seed + 1.7 * float(j) + 3.;
+      deep_ = max(deep_, .85 * tongue(q - vec2(gap * at_, 0), tall * (.40 + .16 * noise(vec2(s_, time * 1.6))) * (j == 1 ? .85 : 1.), max(w * .8, gap * .24), kind, s_));
     }
-    sum += tints[i] * f; all += f;
-    core = max(core, smoothstep(.45, 1., f) * smoothstep(tall * .75, tall * .05, q.y) * (kind > 2.5 ? .3 : 1.));
+    // Brush marks run up through it; its edge is rough.
+    float mark = noise(vec2(p.x / unit * .55 + seed * 5., p.y / unit * .10 - 7. + time * 2.2)) - .5, grain_ = noise(p / unit * .6 + seed) - .5;
+    float f = smoothstep(.02, .16, deep_ + (mark * .10 + grain_ * .06) * step(.001, deep_)) * smoothstep(1.02, .90, high_);
+    float warm_ = deep_ * (1.18 - .50 * clamp(high_, 0., 1.)) + mark * .34;
+    vec3 rim = kind > 2.5 ? mix(tints[i], vec3(.92, .60, .30), .55) * .85 : tints[i] * tints[i] * .80 + tints[i] * .10, heart = mix(tints[i], vec3(1., .97, .86), kind > 2.5 ? .9 : .80);
+    // White burns like the rest: moonlit violet at its edge, silver within, and a warm heart.
+    bool pale_ = kind > 2.5; if (pale_) { rim = vec3(.30, .30, .52); heart = vec3(1.08, 1.03, .92); }
+    vec3 own = mix(rim, pale_ ? vec3(.62, .66, .86) : tints[i] * 1.12, smoothstep(.06, .40, warm_)); own = mix(own, heart * (pale_ ? 1. : 1.15), smoothstep(.44, .80, warm_));
+    if (pale_) f *= mix(.55, 1., smoothstep(.04, .34, deep_));
+    fires_ = mix(fires_, own, f); body = max(body, f);
     float r = length((q - vec2(0, tall * .35)) / vec2(1., 1.25));
-    light += tints[i] * exp(-r * r / (unit * unit * 900.)) * .50 * h;
+    light += (kind > 2.5 ? vec3(.62, .68, .95) : tints[i]) * exp(-r * r / (unit * unit * 900.)) * .50 * h;
   }
   // Embers at the wicks that wait.
   for (int i = count; i < slots; i++) {
@@ -343,9 +404,6 @@ void main() {
     float r = length(q) / unit, beat = .75 + .25 * sin(time * 1.7 + float(i) * 2.);
     light += vec3(1., .36, .08) * (exp(-r * r * .16) * .9 + exp(-r * .22) * .16) * beat;
   }
-  float body = clamp(all, 0., 1.);
-  vec3 tint = all > .001 ? sum / all : vec3(1);
-  vec3 hot = mix(tint * 1.15, mix(tint, vec3(1., .97, .86), .82), core * .9);
   // The old glass: dark, sooty, and taking the color of what burns behind it.
   vec2 g = (p - glass.xy) / (glass.zw - glass.xy);
   float in_ = step(0., g.x) * step(g.x, 1.) * step(0., g.y) * step(g.y, 1.);
@@ -358,7 +416,7 @@ void main() {
   vec3 c = pane * cover + light * (1. - cover) * mix(1., .55, pale);
   float a = cover + (1. - cover) * pale * clamp(dot(light, vec3(.3)), 0., .5);
   c = c * (1. - smoke * .95) + vec3(.045, .025, .07) * smoke; a = max(a, smoke * .95);
-  c = c * (1. - body * .85) + hot * body * 1.35; a = max(a, body);
+  c = mix(c, fires_ * 1.12, body); a = max(a, body);
   vec3 blind = mix(tintAll, vec3(1., .95, .82), smoothstep(.35, 1.0, surge));
   c += blind * surge * (in_ * (.30 + .75 * exp(-pow(length((p - mix(glass.xy, glass.zw, vec2(.5, .62))) / ((glass.zw - glass.xy) * vec2(.42, .7))), 2.))) + .5 * exp(-pow(length((p - box.zw * vec2(.5, .55)) / (box.zw * .42)), 2.) * 2.));
   color = vec4(c, clamp(a + surge * in_, 0., 1.));
@@ -445,8 +503,8 @@ void main() {
     f *= 1. - smoothstep(.55, 1., part); c = mix(one, two, f) * f * 1.6; a = f * .5;
   } else if (kind == 12) {                           // air drawn in, toward the left middle
     float r = length(p); vec2 d = p / max(r, .001); float curl = r * 1.3, s_ = sin(curl), k = cos(curl); d = vec2(d.x * k - d.y * s_, d.x * s_ + d.y * k);
-    float thread = noise(d * 11. + seed) * .7 + noise(d * 23. + seed) * .3, run = noise(vec2(r * 2.6 + time * 4.5, thread * 5. + seed));
-    float f = smoothstep(.55, .78, thread) * smoothstep(.30, .80, run) * smoothstep(1., .55, r) * smoothstep(.06, .35, r); c = one * f * .55;
+    float thread = noise(d * 11. + seed + part * 1.4) * .7 + noise(d * 23. + seed) * .3, run = noise(vec2(r * 2.6 + time * 4.5, thread * 5. + seed));
+    float f = smoothstep(.55, .78, thread) * smoothstep(.30, .80, run) * smoothstep(1., .55, r / (1. - part * .62)) * smoothstep(.06, .35, r) * smoothstep(0., .16, part) * smoothstep(1., .72, part); c = one * f * .30;
   }
   else if (kind == 13) {                             // a flame that flies, its head to the right
     float x = uv.x, n = noise(vec2(x * 5. + time * 9. + seed, p.y * 2.5)) - .5, n2 = noise(vec2(x * 13. + time * 15., p.y * 6. + seed)) - .5;
@@ -481,7 +539,7 @@ void main() {
     for (int i = 0; i < 11; i++) {
       float n = float(i), h1 = hash(vec2(n, seed)), h2 = hash(vec2(n + 9., seed)), h3 = hash(vec2(n + 23., seed)), at_ = (n + h1 * .8) / 11. * 6.2832 + part * .10 * (h2 > .5 ? 1. : -1.);
       float d = abs(mod(ang - at_ + 3.1416, 6.2832) - 3.1416), wide_ = mix(.035, .13, h2 * h2), long_ = mix(.38, 1., h3), open = smoothstep(.04 * h1, .14 + .06 * h1, part), gone_ = smoothstep(.95, .45, part + h1 * .40 - .20);
-      sum_ += exp(-d * d / (wide_ * wide_)) * smoothstep(long_ * open, 0., r) * gone_ * (.55 + .45 * h3);
+      sum_ += exp(-d * d / (wide_ * wide_)) * smoothstep(max(.03, long_ * open), 0., r) * smoothstep(0., .02, open) * gone_ * (.55 + .45 * h3);
     }
     float dust = .72 + .5 * fbm(p * 5. + vec2(time * .3, -time * .2)), core = exp(-r * r * 60.) * smoothstep(0., .08, part) * smoothstep(1., .35, part);
     c = mix(one, two, smoothstep(.40, .0, r)) * sum_ * dust * .46 + vec3(1., .95, .80) * core * 1.3 + one * exp(-r * r * 9.) * smoothstep(0., .08, part) * smoothstep(.8, .25, part) * .30;

@@ -1,0 +1,22 @@
+{
+ "en": {
+  "act": {
+   "4": "Inside the Night"
+  },
+  "foe": {
+   "darklamp": "Dark Lamplighter",
+   "firstdark": "The First Dark",
+   "nightling": "Nightling"
+  }
+ },
+ "ko": {
+  "act": {
+   "4": "밤의 속"
+  },
+  "foe": {
+   "darklamp": "어둠의 등지기",
+   "firstdark": "첫 어둠",
+   "nightling": "밤의 새끼"
+  }
+ }
+}

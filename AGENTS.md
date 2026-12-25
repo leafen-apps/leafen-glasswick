@@ -11,7 +11,7 @@ An app for [Leafen](https://github.com/leafen-org/leafen), on its app platform.
 - Keep the rules apart from drawing, and test them.
 - Build the worker, which needs only Go:
 
-      cd worker && GOOS=wasip1 GOARCH=wasm go build -buildmode=c-shared -o ../workers/main.wasm .
+      cd worker && GOOS=wasip1 GOARCH=wasm go build -buildmode=c-shared -ldflags="-s -w" -o ../workers/main.wasm .
 
 - `leafen app build` packs the app, and `leafen app dev` tries it on a Leafen of
   its own.

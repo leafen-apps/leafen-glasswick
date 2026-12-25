@@ -1,0 +1,928 @@
+{
+ "en": {
+  "keep": {
+   "whetstone": {
+    "name": "Grindstone"
+   },
+   "bluecloak": {
+    "name": "Blue Cloak"
+   },
+   "longwick": {
+    "name": "Long Wick"
+   },
+   "bread": {
+    "name": "Dark Bread"
+   },
+   "needle": {
+    "name": "Hot Needle"
+   },
+   "bell": {
+    "name": "Cracked Bell"
+   },
+   "whitewax": {
+    "name": "White Wax"
+   },
+   "sandbag": {
+    "name": "Small Sandbag"
+   },
+   "candleend": {
+    "name": "Candle Ends"
+   },
+   "matchtin": {
+    "name": "Tin of Matches"
+   },
+   "eyedropper": {
+    "name": "Eye Dropper"
+   },
+   "gatelatch": {
+    "name": "Gate Latch"
+   },
+   "burninglens": {
+    "name": "Burning Lens"
+   },
+   "honeycomb": {
+    "name": "Honeycomb"
+   },
+   "snailshell": {
+    "name": "Snail Shell"
+   },
+   "bluefeather": {
+    "name": "Blue Feather"
+   },
+   "saltpouch": {
+    "name": "Salt Pouch"
+   },
+   "brassbutton": {
+    "name": "Brass Button"
+   },
+   "copperkettle": {
+    "name": "Copper Kettle"
+   },
+   "luckypenny": {
+    "name": "Clean Penny"
+   },
+   "sootbrush": {
+    "name": "Chimney Brush"
+   },
+   "tinwhistle": {
+    "name": "Tin Whistle"
+   },
+   "oilskin": {
+    "name": "Oilskin Hood"
+   },
+   "fishhook": {
+    "name": "Fish Hook"
+   },
+   "walkingstick": {
+    "name": "Walking Stick"
+   },
+   "teatin": {
+    "name": "Tea Tin"
+   },
+   "wickerbasket": {
+    "name": "Wicker Basket"
+   },
+   "rustedkey": {
+    "name": "Rusted Key"
+   },
+   "peddlertoken": {
+    "name": "Peddler's Token"
+   },
+   "chamois": {
+    "name": "Soft Leather"
+   },
+   "bedwarmer": {
+    "name": "Bed Warmer"
+   },
+   "damprag": {
+    "name": "Damp Rag"
+   },
+   "ruby": {
+    "name": "Red Glass"
+   },
+   "sapphire": {
+    "name": "Blue Glass"
+   },
+   "amber": {
+    "name": "Gold Glass"
+   },
+   "gildedcomb": {
+    "name": "Gilded Comb"
+   },
+   "coalscuttle": {
+    "name": "Coal Scuttle"
+   },
+   "glassstopper": {
+    "name": "Cut Stopper"
+   },
+   "paperbird": {
+    "name": "Paper Bird"
+   },
+   "nightlight": {
+    "name": "Night Light"
+   },
+   "lowcandle": {
+    "name": "Guttering Candle"
+   },
+   "wornboots": {
+    "name": "Worn Boots"
+   },
+   "sewingpin": {
+    "name": "Sewing Pins"
+   },
+   "shieldstrap": {
+    "name": "Shield Strap"
+   },
+   "pepperpot": {
+    "name": "Pepper Pot"
+   },
+   "hailstone": {
+    "name": "Everlasting Hailstone"
+   },
+   "sandtimer": {
+    "name": "Sand Timer"
+   },
+   "quiltlining": {
+    "name": "Quilted Lining"
+   },
+   "tuningfork": {
+    "name": "Tuning Fork"
+   },
+   "paintedeggs": {
+    "name": "Painted Eggs"
+   },
+   "bramblecrown": {
+    "name": "Bramble Crown"
+   },
+   "fogbottle": {
+    "name": "Fogged Pane"
+   },
+   "drumstick": {
+    "name": "Drumstick"
+   },
+   "embernail": {
+    "name": "Ember Nail"
+   },
+   "herbpouch": {
+    "name": "Bundle of Herbs"
+   },
+   "toppledcrown": {
+    "name": "Toppled Crown"
+   },
+   "snuffbox": {
+    "name": "Snuffbox"
+   },
+   "polishingrag": {
+    "name": "Polishing Wheel"
+   },
+   "pavingstone": {
+    "name": "Paving Stone"
+   },
+   "keyring": {
+    "name": "Key Ring"
+   },
+   "rainhat": {
+    "name": "Rain Hat"
+   },
+   "tornpage": {
+    "name": "Torn Page"
+   },
+   "waspjar": {
+    "name": "Wasp Nest"
+   },
+   "emberpot": {
+    "name": "Ember Pot"
+   },
+   "ragshears": {
+    "name": "Rag Shears"
+   },
+   "carriedcoal": {
+    "name": "Carried Coal"
+   },
+   "smalllantern": {
+    "name": "Small Lantern"
+   },
+   "greatlantern": {
+    "name": "Great Lantern"
+   },
+   "glowingstub": {
+    "name": "Glowing Stub"
+   },
+   "echoshell": {
+    "name": "Echo Shell"
+   },
+   "grindwheel": {
+    "name": "Grinding Wheel"
+   },
+   "standingstone": {
+    "name": "Standing Stone"
+   },
+   "chimney": {
+    "name": "Tall Chimney"
+   },
+   "prism": {
+    "name": "Prism"
+   },
+   "ashurn": {
+    "name": "Ash Urn"
+   },
+   "unbrokenmug": {
+    "name": "Unchipped Mug"
+   },
+   "hiddencandle": {
+    "name": "Hidden Candle"
+   },
+   "runnermedal": {
+    "name": "Runner's Medal"
+   },
+   "openedtrap": {
+    "name": "Sprung Trap"
+   },
+   "redflint": {
+    "name": "Red Flint"
+   },
+   "deepbowl": {
+    "name": "Deep Bowl"
+   },
+   "goldbalance": {
+    "name": "Gold Balance"
+   },
+   "sunstone": {
+    "name": "Sunstone"
+   },
+   "ramshorn": {
+    "name": "Ram's Horn"
+   },
+   "coldiron": {
+    "name": "Cold Iron"
+   },
+   "brokenmirror": {
+    "name": "Broken Mirror"
+   },
+   "emptyframe": {
+    "name": "Empty Frame"
+   },
+   "heavysatchel": {
+    "name": "Heavy Satchel"
+   },
+   "fallencomet": {
+    "name": "Fallen Comet"
+   },
+   "falsebottom": {
+    "name": "False Bottom"
+   },
+   "clockhand": {
+    "name": "Clock Hand"
+   },
+   "fireflyjar": {
+    "name": "Firefly Jar"
+   },
+   "bleachpowder": {
+    "name": "Bleaching Sun"
+   },
+   "millwheel": {
+    "name": "Mill Wheel"
+   },
+   "strangemap": {
+    "name": "Strange Map"
+   },
+   "threestrand": {
+    "name": "Three-Strand Wick"
+   },
+   "bankedstove": {
+    "name": "Banked Stove"
+   },
+   "weathercock": {
+    "name": "Weathercock"
+   },
+   "scarmap": {
+    "name": "Notched Belt"
+   },
+   "candleclock": {
+    "name": "Candle Clock"
+   },
+   "blackoil": {
+    "name": "Black Oil"
+   },
+   "crackedglobe": {
+    "name": "Cracked Globe"
+   },
+   "hollowbook": {
+    "name": "Hollow Book"
+   },
+   "stoneyoke": {
+    "name": "Stone Yoke"
+   },
+   "widebrazier": {
+    "name": "Wide Brazier"
+   },
+   "keyholelamp": {
+    "name": "Keyhole Lamp"
+   },
+   "frozenhearth": {
+    "name": "Frozen Hearth"
+   },
+   "sealedheart": {
+    "name": "Sealed Heart"
+   },
+   "judgescales": {
+    "name": "Judge's Gavel"
+   },
+   "thirstysword": {
+    "name": "Thirsty Sword"
+   },
+   "raggedsack": {
+    "name": "Ragged Sack"
+   },
+   "nailedcrate": {
+    "name": "Nailed Crate"
+   },
+   "razor": {
+    "name": "Barber's Razor"
+   },
+   "twinmold": {
+    "name": "Twin Mold"
+   },
+   "dyevat": {
+    "name": "Dye Vat"
+   },
+   "bannedseal": {
+    "name": "Outlaw's Seal"
+   },
+   "bareflame": {
+    "name": "Bare Flame"
+   },
+   "siegewall": {
+    "name": "Tower Shield"
+   },
+   "whitelightning": {
+    "name": "Frozen Lightning"
+   },
+   "weepingcandle": {
+    "name": "Weeping Candle"
+   },
+   "gravedust": {
+    "name": "Grave Dust"
+   },
+   "twofacedmask": {
+    "name": "Two-Faced Mask"
+   },
+   "bottlebelt": {
+    "name": "Bottle Belt"
+   },
+   "drinkinghorn": {
+    "name": "Drinking Horn"
+   },
+   "tallystick": {
+    "name": "Tally Stick"
+   },
+   "letterstack": {
+    "name": "Stack of Letters"
+   },
+   "broom": {
+    "name": "Birch Broom"
+   },
+   "loupe": {
+    "name": "Jeweler's Loupe"
+   },
+   "keymold": {
+    "name": "Key Mold"
+   },
+   "coinpress": {
+    "name": "Coin Press"
+   },
+   "windupsoldier": {
+    "name": "Wind-up Soldier"
+   },
+   "foldingumbrella": {
+    "name": "Folding Umbrella"
+   },
+   "rocketbox": {
+    "name": "Box of Rockets"
+   },
+   "oilcask": {
+    "name": "Oil Cask"
+   },
+   "parcel": {
+    "name": "Late Parcel"
+   },
+   "featherbed": {
+    "name": "Feather Bed"
+   },
+   "tweezers": {
+    "name": "Silver Tweezers"
+   },
+   "shadowcup": {
+    "name": "Shadow Cup"
+   },
+   "blackegg": {
+    "name": "Black Egg"
+   },
+   "whisperjar": {
+    "name": "Whispering Jar"
+   },
+   "lastcoin": {
+    "name": "King's Last Coin"
+   },
+   "waxdouble": {
+    "name": "Wax Double"
+   },
+   "gianttooth": {
+    "name": "Giant's Tooth"
+   },
+   "thornnest": {
+    "name": "Nest of Thorns"
+   },
+   "mirrorshard": {
+    "name": "Mirror Shard"
+   },
+   "dreamingstone": {
+    "name": "Dreaming Stone"
+   },
+   "stoppedwatch": {
+    "name": "Stopped Watch"
+   },
+   "redeye": {
+    "name": "Red Eye"
+   },
+   "tameshadow": {
+    "name": "Tame Shadow"
+   },
+   "unsentletter": {
+    "name": "Unsent Letter"
+   },
+   "thiefglove": {
+    "name": "Thief's Glove"
+   },
+   "frozentear": {
+    "name": "Frozen Tear"
+   },
+   "drownedlantern": {
+    "name": "Drowned Lantern"
+   }
+  }
+ },
+ "ko": {
+  "keep": {
+   "whetstone": {
+    "name": "숫돌"
+   },
+   "bluecloak": {
+    "name": "푸른 외투"
+   },
+   "longwick": {
+    "name": "긴 심지"
+   },
+   "bread": {
+    "name": "검은 빵"
+   },
+   "needle": {
+    "name": "달군 바늘"
+   },
+   "bell": {
+    "name": "금 간 종"
+   },
+   "whitewax": {
+    "name": "흰 밀랍"
+   },
+   "sandbag": {
+    "name": "모래주머니"
+   },
+   "candleend": {
+    "name": "초 토막"
+   },
+   "matchtin": {
+    "name": "성냥 통"
+   },
+   "eyedropper": {
+    "name": "눈물 방울기"
+   },
+   "gatelatch": {
+    "name": "문빗장"
+   },
+   "burninglens": {
+    "name": "불 모으는 렌즈"
+   },
+   "honeycomb": {
+    "name": "벌집"
+   },
+   "snailshell": {
+    "name": "달팽이 껍데기"
+   },
+   "bluefeather": {
+    "name": "푸른 깃털"
+   },
+   "saltpouch": {
+    "name": "소금 쌈지"
+   },
+   "brassbutton": {
+    "name": "놋단추"
+   },
+   "copperkettle": {
+    "name": "구리 주전자"
+   },
+   "luckypenny": {
+    "name": "깨끗한 동전"
+   },
+   "sootbrush": {
+    "name": "굴뚝 솔"
+   },
+   "tinwhistle": {
+    "name": "양철 피리"
+   },
+   "oilskin": {
+    "name": "기름 먹인 두건"
+   },
+   "fishhook": {
+    "name": "낚싯바늘"
+   },
+   "walkingstick": {
+    "name": "지팡이"
+   },
+   "teatin": {
+    "name": "차 통"
+   },
+   "wickerbasket": {
+    "name": "버들 바구니"
+   },
+   "rustedkey": {
+    "name": "녹슨 열쇠"
+   },
+   "peddlertoken": {
+    "name": "행상 패"
+   },
+   "chamois": {
+    "name": "무두질한 가죽"
+   },
+   "bedwarmer": {
+    "name": "잠자리 다리미"
+   },
+   "damprag": {
+    "name": "젖은 수건"
+   },
+   "ruby": {
+    "name": "붉은 유리"
+   },
+   "sapphire": {
+    "name": "푸른 유리"
+   },
+   "amber": {
+    "name": "금빛 유리"
+   },
+   "gildedcomb": {
+    "name": "금칠한 빗"
+   },
+   "coalscuttle": {
+    "name": "석탄 통"
+   },
+   "glassstopper": {
+    "name": "깎은 병마개"
+   },
+   "paperbird": {
+    "name": "종이새"
+   },
+   "nightlight": {
+    "name": "머리맡 등"
+   },
+   "lowcandle": {
+    "name": "꺼져 가는 초"
+   },
+   "wornboots": {
+    "name": "닳은 장화"
+   },
+   "sewingpin": {
+    "name": "시침바늘"
+   },
+   "shieldstrap": {
+    "name": "방패 끈"
+   },
+   "pepperpot": {
+    "name": "후추 통"
+   },
+   "hailstone": {
+    "name": "녹지 않는 우박"
+   },
+   "sandtimer": {
+    "name": "모래시계"
+   },
+   "quiltlining": {
+    "name": "누빈 안감"
+   },
+   "tuningfork": {
+    "name": "소리굽쇠"
+   },
+   "paintedeggs": {
+    "name": "칠한 알"
+   },
+   "bramblecrown": {
+    "name": "가시관"
+   },
+   "fogbottle": {
+    "name": "김 서린 창"
+   },
+   "drumstick": {
+    "name": "북채"
+   },
+   "embernail": {
+    "name": "불씨 못"
+   },
+   "herbpouch": {
+    "name": "약초 다발"
+   },
+   "toppledcrown": {
+    "name": "엎어진 왕관"
+   },
+   "snuffbox": {
+    "name": "코담뱃갑"
+   },
+   "polishingrag": {
+    "name": "광내는 바퀴"
+   },
+   "pavingstone": {
+    "name": "길돌"
+   },
+   "keyring": {
+    "name": "열쇠 꾸러미"
+   },
+   "rainhat": {
+    "name": "비 모자"
+   },
+   "tornpage": {
+    "name": "찢긴 쪽"
+   },
+   "waspjar": {
+    "name": "말벌 집"
+   },
+   "emberpot": {
+    "name": "불씨 단지"
+   },
+   "ragshears": {
+    "name": "헝겊 가위"
+   },
+   "carriedcoal": {
+    "name": "옮긴 숯불"
+   },
+   "smalllantern": {
+    "name": "작은 등불"
+   },
+   "greatlantern": {
+    "name": "큰 등불"
+   },
+   "glowingstub": {
+    "name": "꺼지지 않는 토막"
+   },
+   "echoshell": {
+    "name": "메아리 소라"
+   },
+   "grindwheel": {
+    "name": "숫돌바퀴"
+   },
+   "standingstone": {
+    "name": "선돌"
+   },
+   "chimney": {
+    "name": "높은 굴뚝"
+   },
+   "prism": {
+    "name": "프리즘"
+   },
+   "ashurn": {
+    "name": "재 항아리"
+   },
+   "unbrokenmug": {
+    "name": "이 안 빠진 잔"
+   },
+   "hiddencandle": {
+    "name": "숨긴 초"
+   },
+   "runnermedal": {
+    "name": "달리기 메달"
+   },
+   "openedtrap": {
+    "name": "튕긴 덫"
+   },
+   "redflint": {
+    "name": "붉은 부싯돌"
+   },
+   "deepbowl": {
+    "name": "깊은 사발"
+   },
+   "goldbalance": {
+    "name": "금 저울"
+   },
+   "sunstone": {
+    "name": "해돌"
+   },
+   "ramshorn": {
+    "name": "숫양 뿔"
+   },
+   "coldiron": {
+    "name": "찬 쇠"
+   },
+   "brokenmirror": {
+    "name": "깨진 거울"
+   },
+   "emptyframe": {
+    "name": "빈 액자"
+   },
+   "heavysatchel": {
+    "name": "무거운 가방"
+   },
+   "fallencomet": {
+    "name": "떨어진 혜성"
+   },
+   "falsebottom": {
+    "name": "겹바닥 상자"
+   },
+   "clockhand": {
+    "name": "시곗바늘"
+   },
+   "fireflyjar": {
+    "name": "반딧불 병"
+   },
+   "bleachpowder": {
+    "name": "바래는 해"
+   },
+   "millwheel": {
+    "name": "물레바퀴"
+   },
+   "strangemap": {
+    "name": "낯선 지도"
+   },
+   "threestrand": {
+    "name": "세 가닥 심지"
+   },
+   "bankedstove": {
+    "name": "묻어 둔 난로"
+   },
+   "weathercock": {
+    "name": "바람닭"
+   },
+   "scarmap": {
+    "name": "눈금 허리띠"
+   },
+   "candleclock": {
+    "name": "초시계"
+   },
+   "blackoil": {
+    "name": "검은 기름"
+   },
+   "crackedglobe": {
+    "name": "금 간 등피"
+   },
+   "hollowbook": {
+    "name": "속 빈 책"
+   },
+   "stoneyoke": {
+    "name": "돌 멍에"
+   },
+   "widebrazier": {
+    "name": "넓은 화로"
+   },
+   "keyholelamp": {
+    "name": "열쇠 구멍 등"
+   },
+   "frozenhearth": {
+    "name": "언 화덕"
+   },
+   "sealedheart": {
+    "name": "봉한 심장"
+   },
+   "judgescales": {
+    "name": "판관의 망치"
+   },
+   "thirstysword": {
+    "name": "목마른 칼"
+   },
+   "raggedsack": {
+    "name": "누더기 자루"
+   },
+   "nailedcrate": {
+    "name": "못 박은 궤짝"
+   },
+   "razor": {
+    "name": "이발사의 면도칼"
+   },
+   "twinmold": {
+    "name": "쌍둥이 거푸집"
+   },
+   "dyevat": {
+    "name": "물감 통"
+   },
+   "bannedseal": {
+    "name": "쫓긴 자의 도장"
+   },
+   "bareflame": {
+    "name": "맨 불꽃"
+   },
+   "siegewall": {
+    "name": "성벽 방패"
+   },
+   "whitelightning": {
+    "name": "굳은 번개"
+   },
+   "weepingcandle": {
+    "name": "우는 초"
+   },
+   "gravedust": {
+    "name": "무덤 흙"
+   },
+   "twofacedmask": {
+    "name": "두 얼굴 가면"
+   },
+   "bottlebelt": {
+    "name": "물약 띠"
+   },
+   "drinkinghorn": {
+    "name": "뿔잔"
+   },
+   "tallystick": {
+    "name": "셈 막대"
+   },
+   "letterstack": {
+    "name": "편지 묶음"
+   },
+   "broom": {
+    "name": "싸리비"
+   },
+   "loupe": {
+    "name": "보석 돋보기"
+   },
+   "keymold": {
+    "name": "열쇠 본"
+   },
+   "coinpress": {
+    "name": "동전 틀"
+   },
+   "windupsoldier": {
+    "name": "태엽 병정"
+   },
+   "foldingumbrella": {
+    "name": "접는 우산"
+   },
+   "rocketbox": {
+    "name": "폭죽 상자"
+   },
+   "oilcask": {
+    "name": "기름 술통"
+   },
+   "parcel": {
+    "name": "늦은 소포"
+   },
+   "featherbed": {
+    "name": "깃털 이불"
+   },
+   "tweezers": {
+    "name": "은 족집게"
+   },
+   "shadowcup": {
+    "name": "그림자 잔"
+   },
+   "blackegg": {
+    "name": "검은 알"
+   },
+   "whisperjar": {
+    "name": "속삭이는 단지"
+   },
+   "lastcoin": {
+    "name": "왕의 마지막 금화"
+   },
+   "waxdouble": {
+    "name": "밀랍 인형"
+   },
+   "gianttooth": {
+    "name": "거인의 이"
+   },
+   "thornnest": {
+    "name": "가시 둥지"
+   },
+   "mirrorshard": {
+    "name": "거울 조각"
+   },
+   "dreamingstone": {
+    "name": "꿈꾸는 돌"
+   },
+   "stoppedwatch": {
+    "name": "멈춘 시계"
+   },
+   "redeye": {
+    "name": "붉은 눈"
+   },
+   "tameshadow": {
+    "name": "길든 그림자"
+   },
+   "unsentletter": {
+    "name": "부치지 못한 편지"
+   },
+   "thiefglove": {
+    "name": "도둑의 장갑"
+   },
+   "frozentear": {
+    "name": "언 눈물"
+   },
+   "drownedlantern": {
+    "name": "물에 잠긴 등"
+   }
+  }
+ }
+}

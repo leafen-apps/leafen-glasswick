@@ -1,465 +1,2744 @@
 {
-  "name": "Glasswick",
-  "tagline": "光をのみこんだ塔を登ろう。",
-  "title": {
-    "climb": "登る",
-    "go": "続きを登る",
-    "where": "{{all}}階のうち{{floor}}階 · 命 {{hp}}",
-    "skip": "こういうゲームは経験がある"
-  },
-  "sound": "音",
-  "close": "閉じる",
-  "back": "戻る",
-  "end": "ターン終了",
-  "endSure": "もう一度押すと終了",
-  "you": "あなた",
-  "nameless": "だれか",
-  "cut": "サーバーにつながりません。もう一度試しています。",
-  "waiting": "サーバーを待っています。",
-  "lost_other": "別の場所で続きを遊んだため、ここでの{{count}}手は取り消されました。",
-  "changed": "塔の姿が変わりました。今回の登りは{{score}}点で終わりました。",
-  "elsewhere": {
-    "title": "別の場所で遊んでいます",
-    "line": "この登りは別の画面で開かれています。",
-    "here": "ここで遊ぶ"
-  },
-  "rekindled": "ランタンに再び火がともる。命半分で立ち上がります。",
-  "floor": {
-    "of": "{{n}}/{{all}}"
-  },
-  "color": {
-    "r": "赤",
-    "s": "青",
-    "a": "金",
-    "p": "白"
-  },
-  "press": "上へ引くか、もう一度押すと使えます。",
-  "lamp": {
-    "r": "赤い炎：すべての敵に{{n}}ダメージ。",
-    "rWhole": "満ちて燃え上がると敵が弱り、攻撃が4分の1軽くなる。",
-    "s": "青い炎：守り{{n}}。",
-    "sWhole": "満ちて燃え上がると、すべての敵に22ダメージも与える。",
-    "a": "金の炎：カードをさらに{{n}}枚。",
-    "aWhole": "満ちて燃え上がると、油も増える。"
-  },
-  "oil_other": "油 {{count}}",
-  "pot": "油",
-  "pile": {
-    "draw": "山札",
-    "spent": "使ったカード"
-  },
-  "deck": {
-    "title_other": "デッキ · {{count}}枚",
-    "see_other": "デッキを見る（{{count}}枚）",
-    "line": "カードを押すと読めます。"
-  },
-  "hint": {
-    "drag": "カードを獣の上へ引いてください。",
-    "guard": "{{n}}の攻撃が来ます。青いカードで防げます。",
-    "lantern": "使ったカードは炎になります。四つでランタンが燃え上がります！",
-    "charge": "深く息を吸っています。次のターンに重い一撃が来ます。",
-    "oil": "カードには油が要ります。毎ターン三滴もらえます。",
-    "end": "油が切れたらターンを終えましょう。次のターンに新しいカードが来ます。",
-    "join": "同じ色が並ぶと、ずっと強く燃えます。",
-    "two": "油を二滴使うカードは、炎を二つともします。",
-    "gold": "金のカードが来ました。油が少なくてすみ、カードを引けます。",
-    "white": "白い炎は、隣の炎の色になります。",
-    "shade": "影の炎は何もせず、色のつながりを断ちます。",
-    "half": "炎をのみこまれました！最大の一撃が来ます。",
-    "thorns": "とげ：カードで攻撃するたび、あなたも傷つきます。",
-    "dimmed": "弱っています。攻撃が4分の1軽くなります。",
-    "foeguard": "青い盾が先に攻撃を受けます。",
-    "might": "力をためています。これからの攻撃がすべて重くなります。",
-    "wound": "傷を負った敵は、攻撃のたびに多くダメージを受けます。",
-    "vial": "小瓶は押すと使えます。油は要りません。",
-    "dark": "闇が深まります。敵は毎ターン強くなります。"
-  },
-  "sign": {
-    "guard": "守りが先に攻撃を受けます。あなたの守りは次の自分のターンが始まると消えます。",
-    "oil": "カードは油で使います。毎ターン三滴もらえ、余りは消えます。",
-    "might": "力は、攻撃のたびに加わります。",
-    "wound": "この敵が攻撃を受けるたび、傷の分だけダメージが増えます。毎ターン3分の1ずつ治ります。",
-    "dim": "弱り：この数のターンの間、攻撃が4分の1軽くなります。",
-    "thorns": "とげ：カードで攻撃するたび、この数のダメージを受けます。",
-    "sun": "燃え上がるたび、すべての敵にこの数のダメージも与えます。",
-    "halo": "燃え上がるたび、この数の守りも得ます。",
-    "eye": "毎ターン、この枚数だけ多くカードを引きます。",
-    "white": "白い炎は、隣の炎の色になります。",
-    "shade": "影の炎は場所をふさぎ、色のつながりを断ちます。",
-    "charge": "深い息：次のターンにとても重い一撃が来ます。"
-  },
-  "plan": {
-    "is": "次の行動",
-    "hit": "{{n}}の攻撃をする。",
-    "hits": "{{n}}の攻撃を{{times}}回する。",
-    "guard": "身を守る。",
-    "might": "力をためる。",
-    "dim": "あなたを弱らせる。",
-    "thorns": "とげを生やす。",
-    "shade": "ランタンに影の炎を入れる。",
-    "charge": "深く息を吸っている。次にとても重い一撃が来る。",
-    "call": "子を呼ぶ。",
-    "none": "眠っている。"
-  },
-  "do": {
-    "hit": "{{n}}ダメージ。",
-    "hitTimes": "{{n}}ダメージを{{times}}回。",
-    "hitAll": "すべての敵に{{n}}ダメージ。",
-    "hitAllTimes": "すべての敵に{{n}}ダメージを{{times}}回。",
-    "again": "このターンにランタンが燃え上がっていれば、さらに{{n}}ダメージ。",
-    "hitwounds": "{{n}}ダメージ。傷1つにつき+{{a}}。",
-    "hitlights": "{{n}}ダメージ。{{color}}の炎1つにつき+{{a}}。",
-    "guard": "守り{{n}}。",
-    "guardlights": "守り{{n}}。{{color}}の炎1つにつき+{{a}}。",
-    "snuff": "最後の炎を消す。",
-    "white": "最後の炎が白くなり、隣の炎の色になる。",
-    "cleanse": "影の炎が青くなる。",
-    "now": "ランタンが今すぐ燃え上がる。",
-    "draw_other": "カードを{{count}}枚引く。",
-    "oil": "油+{{n}}。",
-    "might": "力+{{n}}。",
-    "heal": "命を{{n}}回復。",
-    "wound": "傷{{n}}。",
-    "woundAll": "すべての敵に傷{{n}}。",
-    "dim": "{{count}}ターン弱らせる。",
-    "dimAll": "すべての敵を{{count}}ターン弱らせる。",
-    "add": "{{color}}の炎をもう1つともす。",
-    "copy": "最後の炎と同じ炎をもう1つともす。",
-    "fill": "ランタンを金の炎で満たす。",
-    "mightAlways": "この戦いの間、力+{{n}}。",
-    "sunAlways": "この戦いの間、燃え上がるたびにすべての敵に{{n}}ダメージ。",
-    "haloAlways": "この戦いの間、燃え上がるたびに守り{{n}}。",
-    "eyeAlways_other": "この戦いの間、毎ターン引くカード+{{count}}枚。"
-  },
-  "card": {
-    "lights_other": "炎を{{count}}つともす。",
-    "once": "一度の戦いに一回。",
-    "slash": "斬る",
-    "ward": "守る",
-    "notch": "刻み目",
-    "breath": "息つぎ",
-    "sweep": "なぎ払い",
-    "flurry": "乱れ斬り",
-    "heavyblow": "重い一撃",
-    "spark": "火花",
-    "longflame": "長い炎",
-    "afterglow": "残光",
-    "reddawn": "赤い夜明け",
-    "backdraft": "逆巻く火",
-    "reopen": "古傷",
-    "kindle": "火おこし",
-    "emberrain": "火の粉の雨",
-    "fallingstar": "流れ星",
-    "quickguard": "素早い守り",
-    "irondoor": "鉄の扉",
-    "mist": "冷たい霧",
-    "deepwell": "深い井戸",
-    "bluehour": "青い刻",
-    "pinchout": "芯をつまむ",
-    "shadowfeast": "闇を飲む",
-    "rime": "霜",
-    "moonwater": "月の水",
-    "hightide": "満ち潮",
-    "oildrop": "最後の一滴",
-    "bleach": "色抜き",
-    "mark": "目印",
-    "whiteflame": "白い炎",
-    "echo": "こだま",
-    "wardrum": "戦太鼓",
-    "clearsight": "澄んだ目",
-    "halo": "光の輪",
-    "sunfire": "太陽の火",
-    "highnoon": "真昼"
-  },
-  "vial": {
-    "drink": "使う",
-    "aim": "敵を選んでください。",
-    "fire": "瓶づめの火",
-    "fireText": "敵1体に18ダメージ。",
-    "stone": "石の粉",
-    "stoneText": "守り14。",
-    "oil": "ランプの油",
-    "oilText": "油+2。",
-    "sight": "鋭い目",
-    "sightText": "カードを3枚引く。",
-    "mend": "新しい肌",
-    "mendText": "命を12回復。",
-    "white": "白い精",
-    "whiteText": "白い炎を2つともす。隣の炎の色になる。"
-  },
-  "keeps": "お守り",
-  "keep": {
-    "title": "お守りを一つ選ぶ",
-    "whetstone": {
-      "name": "砥石",
-      "text": "戦いを力1で始める。"
-    },
-    "bluecloak": {
-      "name": "青い外套",
-      "text": "戦いを守り8で始める。"
-    },
-    "longwick": {
-      "name": "長い芯",
-      "text": "戦いの最初のターン、油が1、カードが1枚多い。"
-    },
-    "smalllantern": {
-      "name": "小さなランタン",
-      "text": "ランタンに入る炎は三つ。三つつながると、四つ分の強さで燃える。"
-    },
-    "greatlantern": {
-      "name": "大きなランタン",
-      "text": "ランタンに入る炎は五つ。戦いを白い炎二つで始める。"
-    },
-    "ruby": {
-      "name": "赤いガラス",
-      "text": "赤い炎が二つ以上つながると、一つ長いものとして燃える。"
-    },
-    "sapphire": {
-      "name": "青いガラス",
-      "text": "青い炎が二つ以上つながると、一つ長いものとして燃える。"
-    },
-    "amber": {
-      "name": "金のガラス",
-      "text": "金の炎が二つ以上つながると、一つ長いものとして燃える。"
-    },
-    "bread": {
-      "name": "黒パン",
-      "text": "戦いのあと、命を5回復。"
-    },
-    "needle": {
-      "name": "熱い針",
-      "text": "赤が燃え上がると、すべての敵に傷2。傷を負った敵は、攻撃のたびに多くダメージを受ける。"
-    },
-    "bell": {
-      "name": "ひびの入った鐘",
-      "text": "毎ターン、最初に燃え上がると守り4。"
-    },
-    "whitewax": {
-      "name": "白い蝋",
-      "text": "戦いを白い炎一つで始める。隣の炎の色になる。"
-    }
-  },
-  "place": {
-    "fight": "戦い",
-    "elite": "強い敵",
-    "event": "不思議な出来事",
-    "shop": "店",
-    "chest": "宝",
-    "rest": "休み場",
-    "boss": "夜"
-  },
-  "map": {
-    "first": "行き先を選んでください。",
-    "next": "次はどこへ？",
-    "only": "上へ進みましょう。"
-  },
-  "cards": {
-    "title": "カードを一枚選ぶ",
-    "line": "カードを押すと読めます。",
-    "take": "もらう",
-    "none": "もらわない",
-    "have_other": "{{color}}のカードを{{count}}枚持っています。"
-  },
-  "choose": {
-    "polish": "磨く",
-    "polishLine": "磨いたカードは、ずっと強いままです。",
-    "cut": "取り除く",
-    "cutLine": "カードが少ないほど、良いカードが早く戻ってきます。",
-    "copy": "写す",
-    "copyLine": "同じカードがもう一枚増えます。"
-  },
-  "rest": {
-    "title": "静かな片隅",
-    "heal": "休む",
-    "healText": "命を{{n}}回復。今は{{most}}のうち{{hp}}。",
-    "polish": "カードを磨く",
-    "polishText": "カード一枚をずっと強くする。",
-    "bank": "火種を埋める",
-    "bankText": "命を{{n}}回復し、次の戦いを白い炎二つで始める。"
-  },
-  "shop": {
-    "title": "ろうそく売り",
-    "line": "カードを押すと読めます。",
-    "buy": "{{n}}で買う",
-    "cut": "カードを取り除く",
-    "cutText": "デッキからカードを一枚取り除く。",
-    "leave": "先へ進む"
-  },
-  "event": {
-    "well": {
-      "name": "井戸",
-      "line": "はるか下で何かが光っている。",
-      "0": "降りる",
-      "0Text": "命を9失う。三つのお守りから一つを選ぶ。",
-      "1": "飲む",
-      "1Text": "命を14回復。",
-      "2": "通りすぎる",
-      "2Text": "何も起こらない。"
-    },
-    "statue": {
-      "name": "盲目の像",
-      "line": "両手を開いている。",
-      "0": "その手にカードを置く",
-      "0Text": "デッキからカードを一枚取り除く。",
-      "1": "足もとの硬貨を拾う",
-      "1Text": "硬貨を30枚得る。"
-    },
-    "forge": {
-      "name": "冷えた鍛冶場",
-      "line": "炭が一つ、まだ赤い。",
-      "0": "ていねいに磨く",
-      "0Text": "カードを一枚選んで磨く。",
-      "1": "火を強くあおる",
-      "1Text": "命を8失う。カードが二枚、運まかせで磨かれる。"
-    },
-    "peddler": {
-      "name": "行商人",
-      "line": "荷物に仮面が下がっている。",
-      "0": "一年を差し出す",
-      "0Text": "命の上限が6減る。珍しいカード三枚から一枚を選ぶ。",
-      "1": "しばらく荷を負う",
-      "1Text": "硬貨を25枚得る。"
-    },
-    "travellers": {
-      "name": "焚き火の旅人たち",
-      "line": "場所を空けてくれる。",
-      "0": "食事を分けてもらう",
-      "0Text": "命の上限が6増える。",
-      "1": "薬を頼む",
-      "1Text": "小瓶を2つ得る。"
-    },
-    "mirror": {
-      "name": "割れた鏡",
-      "line": "あなたのランタンが見つめ返す。",
-      "0": "カードをかざす",
-      "0Text": "デッキのカードを一枚写す。",
-      "1": "自分の目をのぞく",
-      "1Text": "命を8回復。"
-    }
-  },
-  "twist": {
-    "title": "どのように登りますか？",
-    "line": "一つ選んでください。登り終えるまで続きます。",
-    "gift": {
-      "name": "贈り物",
-      "text": "お守りを一つ持って始める。"
-    },
-    "small": {
-      "name": "小さなランタン",
-      "text": "入る炎は三つ。三つつながると、四つ分の強さで燃える。"
-    },
-    "great": {
-      "name": "大きなランタン",
-      "text": "入る炎は五つ。白い炎二つで始める。"
-    },
-    "shaded": {
-      "name": "すす",
-      "text": "戦いを影の炎一つで始める。敵の命は10分の1少ない。"
-    },
-    "thin": {
-      "name": "細い命",
-      "text": "命の上限は42。戦いのあと8回復する。"
-    },
-    "bright": {
-      "name": "明るい夜",
-      "text": "赤と青は1.5倍の強さで燃え上がる。敵の攻撃のダメージ+2。"
-    },
-    "mixed": {
-      "name": "見慣れない手札",
-      "text": "最初のカードのうち四枚が別のものになる。命の上限は46。"
-    },
-    "cold": {
-      "name": "冷えた炉",
-      "text": "休み場がない。代わりにお守りが置いてある。"
-    }
-  },
-  "night": {
-    "0": "第一夜",
-    "1": "第二夜",
-    "2": "第三夜",
-    "3": "第四夜",
-    "0Text": "いちばん穏やかな登り。",
-    "1Text": "敵が強くなる。6階から影の炎が出る。得点×1.3",
-    "2Text": "敵が守りを持って始まり、攻撃も重くなる。得点×1.65",
-    "3Text": "闇が早く深まる。得点×2"
-  },
-  "foe": {
-    "gnawer": "かじるもの",
-    "shellback": "殻背負い",
-    "ragwing": "ぼろ翼",
-    "mirejaw": "泥の大口",
-    "briar": "いばら",
-    "veil": "とばり",
-    "antlered": "燭台の角",
-    "coil": "鎖のとぐろ",
-    "sleeper": "かじるもの",
-    "youngjaw": "泥の大口",
-    "brood": "子ら",
-    "pup": "かじるもの",
-    "flit": "ぼろ翼",
-    "nighteater": "喰らう夜",
-    "nightbrood": "産み出す夜",
-    "nightveil": "覆う夜"
-  },
-  "got": {
-    "polish": "「{{name}}」を磨きました。",
-    "coins_other": "硬貨{{count}}枚",
-    "vial": "小瓶を見つけました：{{name}}"
-  },
-  "over": {
-    "first": "最初の明かりがともった",
-    "firstLine": "けれど、塔はまだずっと高い。",
-    "second": "もっと高く、もっと明るく",
-    "secondLine": "ここからは自分で道を選びます。登るたび、カードは新しく始まります。",
-    "third": "道はもう知っている",
-    "thirdLine": "いちばん上で、夜が待っている。",
-    "higher": "もっと高く",
-    "title": "最初の画面",
-    "again": "もう一度登る",
-    "won": "大いなる灯が燃えている",
-    "wonLine": "夜明けが塔を下りていく。",
-    "lost": "ランタンの火が消えた",
-    "by": "{{foe}}に倒されました：ダメージ{{n}}、防いだ分{{held}}。",
-    "floors": "登った階：{{n}}",
-    "light": "最大の燃え上がり：{{n}}",
-    "top": "頂上に到達",
-    "life": "残りの命：{{n}}",
-    "quick_other": "{{count}}ターンで",
-    "newBest": "これまでで最高の登りです！",
-    "toBest": "自己最高まであと{{n}}点。"
-  },
-  "day": {
-    "title": "今日の塔",
-    "once": "一日一回",
-    "climb": "今日の塔を登る",
-    "done": "今日は{{score}}点でした。",
-    "yesterday": "昨日の一位：{{name}}、{{score}}点"
-  },
-  "week": {
-    "title": "今週",
-    "fresh": "月曜日に新しく始まります",
-    "together_other": "今週はみんなで{{count}}階登りました。"
-  },
-  "records": {
-    "title": "あなたの登り",
-    "best": "最高",
-    "runs": "登った回数",
-    "wins": "頂上に到達",
-    "more": "名前と記録",
-    "nameless": "順位表に自分の名前を出さない",
-    "clear": "自分の記録を消す",
-    "clearSure": "もう一度押すとすべて消えます"
-  },
-  "menu": {
-    "title": "メニュー",
-    "sure": "使えるカードがあるとき、ターン終了の前に確認する",
-    "leave": "最初の画面へ",
-    "give": "この登りをやめる",
-    "giveLine": "登りはここで終わります。ここまでの得点は残ります。",
-    "giveUp": "やめる"
-  },
-  "help": {
-    "title": "遊び方",
-    "lantern": "カードを使うたび、その色の炎がともります。すべての場所がともると、ランタンが燃え上がります。赤はすべての敵を焼き、青はあなたを守り、金はカードと油をくれます。同じ色が長く続くほど強くなります。"
-  }
+"name":"Glasswick",
+"tagline":"光をのみこんだ塔を登ろう。",
+"title":{
+"climb":"登る",
+"go":"続きを登る",
+"where":"{{all}}階のうち{{floor}}階 · 命 {{hp}}",
+"skip":"こういうゲームは経験がある",
+"skipped":"これは短い塔です。本当の塔と、あと三人の登り手は、最初の画面で待っています。"
+},
+"sound":"音",
+"close":"閉じる",
+"back":"戻る",
+"end":"ターン終了",
+"endSure":"もう一度押すと終了",
+"you":"あなた",
+"nameless":"だれか",
+"cut":"サーバーにつながりません。もう一度試しています。",
+"cannot":"この登りは途中から続けられないため、その場所で終わりになりました。",
+"waiting":"サーバーを待っています。",
+"lost_other":"別の場所で続きを遊んだため、ここでの{{count}}手は取り消されました。",
+"changed":"塔の姿が変わりました。今回の登りは{{score}}点で終わりました。",
+"changedDay":"塔の姿が変わりました。最初からもう一度登れます。",
+"elsewhere":{
+"title":"別の場所で遊んでいます",
+"line":"この登りは別の画面で開かれています。",
+"here":"ここで遊ぶ"
+},
+"rekindled":"ランタンに再び火がともる。命半分で立ち上がります。",
+"rekindledLast":"火はもう一度だけともりました。次に倒れたら、この登りは終わりです。",
+"floor":{
+"of":"{{n}}/{{all}}"
+},
+"color":{
+"r":"赤",
+"s":"青",
+"a":"金",
+"p":"白",
+"k":"影",
+"n":"無灯"
+},
+"press":"上へ引くか、もう一度押すと使えます。",
+"lamp":{
+"r":"赤い炎：すべての敵に{{n}}ダメージ。",
+"rWhole":"満ちて燃え上がると敵が弱り、攻撃が4分の1軽くなる。",
+"s":"青い炎：守り{{n}}。",
+"sWhole":"満ちて燃え上がると、すべての敵に{{n}}ダメージも与える。",
+"a":"金の炎：カードをさらに{{n}}枚。",
+"aWhole":"満ちて燃え上がると、油も増える。"
+},
+"oil_other":"油 {{count}}",
+"pot":"油",
+"pile":{
+"draw":"山札",
+"spent":"使ったカード",
+"name":{
+"spent":"使ったカード",
+"draw":"山札",
+"burnt":"灰",
+"hand":"手札"
+}
+},
+"deck":{
+"title_other":"デッキ · {{count}}枚",
+"see_other":"デッキを見る（{{count}}枚）",
+"line":"カードを押すと読めます。"
+},
+"hint":{
+"drag":"カードを獣の上へ引いてください。",
+"guard":"{{n}}の攻撃が来ます。青いカードで防げます。",
+"lantern":"使ったカードは炎になります。ランタンがいっぱいになると燃え上がります！",
+"charge":"深く息を吸っています。次のターンに重い一撃が来ます。",
+"oil":"カードには油が要ります。油は毎ターン満たされます。",
+"end":"油が切れたらターンを終えましょう。次のターンに新しいカードが来ます。",
+"join":"同じ色が並ぶと、ずっと強く燃えます。",
+"two":"油を二滴使うカードは、炎を二つともします。",
+"gold":"金のカードが来ました。金はカードや油を増やしてくれます。",
+"white":"白い炎は、隣の炎の色になります。",
+"shade":"影の炎は何もせず、色のつながりを断ちます。",
+"half":"炎をのみこまれました！最大の一撃が来ます。",
+"thorns":"とげ：カードで攻撃するたび、あなたも傷つきます。",
+"dimmed":"弱っています。攻撃が4分の1軽くなります。",
+"foeguard":"青い盾が先に攻撃を受けます。",
+"might":"力をためています。これからの攻撃がすべて重くなります。",
+"wound":"傷を負った敵は、攻撃のたびに多くダメージを受けます。",
+"vial":"小瓶は押すと使えます。油は要りません。",
+"dark":"闇が深まります。敵は毎ターン強くなります。",
+"moths":"炎をともしたままターンを終えると、炎1つごとにすべての蛾がかみつきます。燃え上がると蛾は半分焼けます。",
+"tolls":"このターン数がたつと鐘が鳴ります。燃え上がるたびに早まります。",
+"glass":"ガラスは守りの次に攻撃を受け、消えずに残ります。自分で割れば大きな一撃になります。",
+"burden":"重荷は場所をふさぐだけです。店で取り除けます。",
+"ask":"カードを選んでください。",
+"spark":"この戦いを燃え上がる炎で終わらせると、火種が手に入ります。三つそろうと、夜への道が開きます。",
+"foedim":"敵が弱りました。しばらくの間、攻撃が4分の1軽くなります。"
+},
+"sign":{
+"guard":"守りが先に攻撃を受けます。あなたの守りは次の自分のターンが始まると消えます。",
+"oil":"カードは油で使います。油は毎ターン満たされ、余りは消えます。",
+"might":"力は、攻撃のたびに加わります。",
+"wound":"この敵が攻撃を受けるたび、傷の分だけダメージが増えます。毎ターン3分の1ずつ治ります。",
+"dim":"弱り：この数のターンの間、攻撃が4分の1軽くなります。",
+"thorns":"とげ：カードで攻撃するたび、この数のダメージを受けます。",
+"sun":"燃え上がるたび、すべての敵にこの数のダメージも与えます。",
+"halo":"燃え上がるたび、この数の守りも得ます。",
+"eye":"毎ターン、この枚数だけ多くカードを引きます。",
+"white":"白い炎は、隣の炎の色になります。",
+"shade":"影の炎は場所をふさぎ、色のつながりを断ちます。",
+"charge":"深い息：次のターンにとても重い一撃が来ます。",
+"surge":"このターンだけの力。赤いカードと赤い炎の威力が上がります。",
+"firm":"守りのカードの守りが、この数だけ増えます。",
+"frail":"もろさ：カードの守りが4分の1減ります。",
+"lamp":"毎ターン、油がこの数だけ増えます。",
+"moths":"蛾。ターンの終わりに、ともっている炎1つごとにすべての蛾が1回かみつきます。燃え上がると半分焼け、その分赤い炎が強くなります。",
+"glass":"ガラス。守りの次に攻撃を受け、ターンが変わっても残ります。敵が割った分だけ、その敵を切ります。",
+"tolls":"鐘と、鳴るまでのターン数。燃え上がるたびに1ターン早まります。二つ以上が同時に鳴ると、すべての敵が弱ります。",
+"smoulder":"くすぶり：自分のターンの始めにこの数だけ命を失い、1ずつ減ります。",
+"asleep":"攻撃を受けるまで眠っています。",
+"always":"この戦いの間、あなたのカードが続ける働き。",
+"count":"カードをあとこの枚数使うと、何かをします。"
+},
+"plan":{
+"is":"次の行動",
+"hit":"{{n}}の攻撃をする。",
+"hits":"{{n}}の攻撃を{{times}}回する。",
+"guard":"身を守る。",
+"might":"力をためる。",
+"dim":"あなたを弱らせる。",
+"thorns":"とげを生やす。",
+"shade":"ランタンに影の炎を入れる。",
+"charge":"深く息を吸っている。次にとても重い一撃が来る。",
+"call":"子を呼ぶ。",
+"guardall":"すべての敵に守り{{n}}を与える。",
+"mightall":"すべての敵の力+{{n}}。",
+"heal":"命を{{n}}回復する。",
+"healall":"すべての敵の命を{{n}}回復する。",
+"foul_other":"あなたの炎を{{count}}つ影に変える。",
+"snuff_other":"最後の炎を{{count}}つ消す。",
+"snuffAll":"ランタンの炎をすべて消す。",
+"give_other":"あなたのカードに「{{name}}」を{{count}}枚混ぜる。",
+"steal":"硬貨を最大{{n}}枚盗む。",
+"frail":"あなたをもろくする：カードの守りが4分の1減る。",
+"chain_other":"次のターンに引くカードを{{count}}枚減らす。",
+"cleanse":"傷を振り払う。",
+"flee":"逃げ出す。",
+"die":"崩れ落ちる。",
+"sleep":"攻撃を受けるまで眠っている。",
+"guardBy":"身を守る：{{n}}。",
+"mightBy":"力をためる：{{n}}。",
+"dimBy":"あなたを弱らせる：{{n}}ターン。",
+"thornsBy":"とげを生やす：{{n}}。",
+"chargeBy":"深く息を吸っている。次に{{n}}の攻撃が来る。"
+},
+"do":{
+"hit":"{{n}}ダメージ。",
+"hitTimes":"{{n}}ダメージを{{times}}回。",
+"hitAll":"すべての敵に{{n}}ダメージ。",
+"hitAllTimes":"すべての敵に{{n}}ダメージを{{times}}回。",
+"again":"このターンにランタンが燃え上がっていれば、さらに{{n}}ダメージ。",
+"hitwounds":"{{n}}ダメージ。傷1つにつき+{{a}}。",
+"hitlights":"{{n}}ダメージ。{{color}}の炎1つにつき+{{a}}。",
+"guard":"守り{{n}}。",
+"guardlights":"守り{{n}}。{{color}}の炎1つにつき+{{a}}。",
+"snuff":"最後の炎を消す。",
+"white":"ともっている最後の炎が白くなり、隣の炎の色になる。",
+"cleanse":"影の炎が青くなる。",
+"now":"ランタンが今すぐ燃え上がる。",
+"draw_other":"カードを{{count}}枚引く。",
+"oil":"油+{{n}}。",
+"might":"力+{{n}}。",
+"heal":"命を{{n}}回復。",
+"wound":"傷{{n}}。",
+"woundAll":"すべての敵に傷{{n}}。",
+"dim":"{{count}}ターン弱らせる。",
+"dimAll":"すべての敵を{{count}}ターン弱らせる。",
+"add":"{{color}}の炎をもう1つともす。",
+"copy":"最後の炎と同じ炎をもう1つともす。",
+"fill":"ランタンを金の炎で満たす。",
+"mightAlways":"この戦いの間、力+{{n}}。",
+"sunAlways":"この戦いの間、燃え上がるたびにすべての敵に{{n}}ダメージ。",
+"haloAlways":"この戦いの間、燃え上がるたびに守り{{n}}。",
+"eyeAlways_other":"この戦いの間、毎ターン引くカード+{{count}}枚。",
+"hitAny":"敵1体（運まかせ）に{{n}}ダメージ。",
+"hitAnyTimes":"敵（運まかせ）に{{n}}ダメージを{{times}}回。",
+"hitLow":"命が最も少ない敵に{{n}}ダメージ。",
+"hitLowTimes":"命が最も少ない敵に{{n}}ダメージを{{times}}回。",
+"lose":"命を{{n}}失う。",
+"mightLess":"力-{{n}}。",
+"thorns":"とげ+{{n}}。",
+"surge":"このターン、力+{{n}}。",
+"firm":"この戦いの間、カードの守り+{{n}}。",
+"woundLow":"命が最も少ない敵に傷{{n}}。",
+"woundAny":"敵1体（運まかせ）に傷{{n}}。",
+"dimLow":"命が最も少ない敵を{{n}}ターン弱らせる。",
+"dimAny":"敵1体（運まかせ）を{{n}}ターン弱らせる。",
+"smoulder":"くすぶり{{n}}。",
+"smoulderAll":"すべての敵にくすぶり{{n}}。",
+"smoulderAny":"敵1体（運まかせ）にくすぶり{{n}}。",
+"smoulderLow":"命が最も少ない敵にくすぶり{{n}}。",
+"sap":"敵の力-{{n}}。",
+"sapAll":"すべての敵の力-{{n}}。",
+"strip":"敵の守りを砕く。",
+"stripAll":"すべての敵の守りを砕く。",
+"addMany":"{{color}}の炎をさらに{{n}}つともす。",
+"fillWith":"ランタンを{{color}}の炎で満たす。",
+"snuffMany":"最後の炎を{{n}}つ消す。",
+"snuffAll":"炎をすべて消す。",
+"tint":"{{from}}の炎が{{color}}になる。",
+"tintAll":"すべての炎が{{color}}になる。",
+"stay":"次に燃え上がるとき、最後の炎が残る。",
+"makeHand":"「{{card}}」を{{n}}枚手札に加える。",
+"makeDraw":"「{{card}}」を{{n}}枚山札に混ぜる。",
+"makeSpent":"「{{card}}」を{{n}}枚使ったカードに加える。",
+"burn_other":"手札を{{count}}枚灰にする。",
+"burnAll":"手札をすべて灰にする。",
+"burnAny":"手札を1枚、運まかせで灰にする。",
+"burnColor":"手札の{{color}}のカードをすべて灰にする。",
+"throw_other":"手札を{{count}}枚捨てる。",
+"throwAll":"手札をすべて捨てる。",
+"throwAny":"手札を1枚、運まかせで捨てる。",
+"throwColor":"手札の{{color}}のカードをすべて捨てる。",
+"pickHand":"{{pile}}から{{n}}枚選んで手札に加える。",
+"pickTop":"{{pile}}から{{n}}枚選んで山札の上に置く。",
+"pickCopy":"{{pile}}から{{n}}枚選び、写しを手札に加える。",
+"shape":"この戦いの間、手札を1枚磨く。",
+"shapeAll":"この戦いの間、手札をすべて磨く。",
+"free_other":"このターン、次のカード{{count}}枚は油が要らない。",
+"freeColor_other":"このターン、次の{{color}}のカード{{count}}枚は油が要らない。",
+"twice_other":"このターン、次のカード{{count}}枚は2回働く。",
+"lampAlways":"この戦いの間、毎ターン油+{{n}}。",
+"roomAlways":"この戦いの間、ランタンに入る炎+{{n}}。",
+"endturn":"ターンが終わる。",
+"coins":"硬貨+{{n}}。",
+"most":"命の上限+{{n}}。",
+"moth_other":"蛾を{{count}}匹呼ぶ。",
+"glass":"ガラス+{{n}}。",
+"shatter":"ガラスを割り、その分のダメージ。",
+"shatterTimes":"ガラスを割り、その分のダメージを{{times}}回。",
+"shatterAll":"ガラスを割り、すべての敵にその分のダメージ。",
+"shatterAllTimes":"ガラスを割り、すべての敵にその分のダメージを{{times}}回。",
+"ring":"すべての鐘が{{n}}ターン早まる。",
+"bite":"すべての蛾がかみつく。",
+"biteTimes":"すべての蛾が{{times}}回かみつく。",
+"oilLess":"油-{{n}}。",
+"firmLess":"この戦いの間、カードの守り-{{n}}。",
+"drawSum":"カードを引く：{{n}}枚。",
+"mothSum":"呼ぶ蛾：{{n}}匹。",
+"coinsLess":"硬貨-{{n}}。",
+"surgeThen":"そのターン、力+{{n}}。",
+"twiceThen_other":"そのターン、次のカード{{count}}枚は2回働く。",
+"freeThen_other":"そのターン、次のカード{{count}}枚は油が要らない。"
+},
+"card":{
+"lights_other":"炎を{{count}}つともす。",
+"once":"一度の戦いに一回。",
+"slash":"斬る",
+"ward":"守る",
+"notch":"刻み目",
+"breath":"息つぎ",
+"sweep":"なぎ払い",
+"flurry":"乱れ斬り",
+"heavyblow":"重い一撃",
+"spark":"火花",
+"longflame":"長い炎",
+"afterglow":"残光",
+"reddawn":"赤い夜明け",
+"backdraft":"逆巻く火",
+"reopen":"古傷",
+"kindle":"火おこし",
+"emberrain":"火の粉の雨",
+"fallingstar":"流れ星",
+"quickguard":"素早い守り",
+"irondoor":"鉄の扉",
+"mist":"冷たい霧",
+"deepwell":"深い井戸",
+"bluehour":"青い刻",
+"pinchout":"芯をつまむ",
+"shadowfeast":"闇を飲む",
+"rime":"霜",
+"moonwater":"月の水",
+"hightide":"満ち潮",
+"oildrop":"最後の一滴",
+"bleach":"色抜き",
+"mark":"目印",
+"whiteflame":"白い炎",
+"echo":"こだま",
+"wardrum":"戦太鼓",
+"clearsight":"澄んだ目",
+"halo":"光の輪",
+"sunfire":"太陽の火",
+"highnoon":"真昼",
+"lowcut":"足もと斬り",
+"sidestep":"横にかわす",
+"rake":"熾をかく",
+"firstblow":"先手",
+"pry":"こじ開け",
+"hookhaul":"鉤で引く",
+"stair":"階段の守り",
+"nightwatch":"夜番",
+"crosslight":"交わる灯",
+"trim":"芯を切る",
+"pilot":"種火",
+"fuse":"遅い導火線",
+"burngold":"金を焼く",
+"countfires":"火を数える",
+"finecracks":"細かなひび",
+"pourout":"注ぎつくす",
+"patchwork":"つぎはぎ",
+"lastword":"最後の言葉",
+"coldfront":"寒波",
+"rebuff":"はね返し",
+"stillwater":"静かな水",
+"thickcoat":"厚い上着",
+"redthread":"赤い糸",
+"cooldown":"頭を冷やす",
+"bellows":"ふいご",
+"quickmatch":"早い火",
+"relay":"手から手へ",
+"setorder":"並べ直す",
+"opening":"最初の一手",
+"redtide":"すべて赤く",
+"turntide":"潮を変える",
+"spreading":"広がるひび",
+"greatfire":"大火",
+"deepwinter":"深い冬",
+"unmoved":"動じない",
+"wholeheart":"まっすぐな心",
+"wildfire":"野火",
+"drinkfire":"火を飲む",
+"oldscars":"古い傷あと",
+"openhand":"開いた手",
+"goldneedles":"金の針",
+"eveningstar":"宵の星",
+"fleeting":"使わなければ灰になる。",
+"keeps":"手札に残る。",
+"first":"必ず最初の手札に来る。",
+"stuck":"使えない。",
+"unlit":"炎をともさない。",
+"x":"油をすべて使う。",
+"burden":"重荷",
+"sparehand":"空いた手",
+"borrowedoil":"つけの油",
+"roadsalt":"道の塩",
+"darkdeal":"闇の取引",
+"darkstairs":"闇へ降りる",
+"whitewash":"白塗り",
+"swapgoods":"品替え",
+"sharedsoup":"分けたスープ",
+"longrope":"長い縄",
+"secondlook":"もう一度見る",
+"loosechange":"小銭",
+"snowball":"転がる雪",
+"tavernbrawl":"酒場のけんか",
+"travellight":"身軽な旅",
+"restawhile":"ひと休み",
+"passcup":"研ぎたて",
+"holdcards":"全部抱える",
+"ambush":"扉の陰から",
+"walkingsong":"歩き歌",
+"wintercoat":"冬の上着",
+"fullmoon":"満月",
+"doitagain":"二度ずつ",
+"hush":"しいっ",
+"smokesignals":"のろし",
+"biggerlamp":"もう一段の棚",
+"oilspring":"油の泉",
+"thickwalls":"煉瓦を積む",
+"throwall":"全部投げる",
+"oldfriends":"灰の中から",
+"shakeoff":"振り払う",
+"wholepurse":"一滴残らず",
+"laststand":"背水",
+"sleepinggiant":"巨人を起こす",
+"northernlights":"北の光",
+"emptyhands":"空っぽの手",
+"hedgemaze":"いばらの垣",
+"peatfire":"泥炭の火",
+"freshair":"外の空気",
+"ashes":"灰",
+"leadweight":"鉛のおもり",
+"deepsplinter":"深いとげ",
+"wetwick":"濡れた芯",
+"coldwhisper":"冷たいささやき",
+"shakinghands":"震える手",
+"leakingcan":"漏れる油差し",
+"unpaidbill":"未払いの勘定",
+"baddream":"悪い夢",
+"deadweight":"壊れた像",
+"oldgrief":"古い悲しみ",
+"shadowstain":"影のしみ",
+"hunger":"飢え",
+"creepingrot":"忍び寄る腐れ",
+"soot":"すす",
+"cobweb":"くもの巣",
+"cinder":"熱い燃え殻",
+"matchhead":"すったマッチ",
+"dewdrop":"露のしずく",
+"goldleaf":"金箔",
+"scald":"やけど",
+"cloakfold":"外套のひだ",
+"opensleeve":"開いた袖",
+"cuphand":"かざした手",
+"wingcut":"翅の刃",
+"ashsweep":"灰払い",
+"coalpoke":"熾をつつく",
+"cinderpinch":"燃え殻ひとつまみ",
+"doublewick":"二本の芯",
+"shakelamp":"灯を揺する",
+"brightedge":"明るい刃",
+"lowburn":"弱火",
+"lampswing":"灯を振るう",
+"downlining":"綿毛の裏地",
+"dustveil":"塵のとばり",
+"wingwall":"翅の壁",
+"stillhands":"動かぬ手",
+"heavycloak":"重い外套",
+"shutters":"よろい戸",
+"eyedust":"目に塵",
+"sugarwater":"砂糖水",
+"lure":"小さな誘い",
+"porchlight":"軒の灯",
+"sortthrough":"より分け",
+"oilput":"とっておきの油",
+"dampcloth":"湿った布",
+"unlitblade":"灯らぬ刃",
+"pinchwick":"つまんだ芯",
+"gnawclean":"食いつくす",
+"fanembers":"残り火をあおぐ",
+"wingedflame":"翅ある炎",
+"tallflame":"高い炎",
+"moltendrip":"溶けたしずく",
+"beforeburst":"はじける前に",
+"singedhand":"焦げた手",
+"stirash":"灰をかき回す",
+"singedwing":"焦げた翅",
+"longburn":"長い火",
+"sparkrain":"火花の雨",
+"tippedoil":"こぼれた油",
+"nestwall":"壁の巣",
+"cocoon":"繭",
+"chokedust":"むせる塵",
+"nightlight":"夜更け",
+"bareroom":"がらんどう",
+"nightmilk":"夜の乳",
+"steadyhand":"揺れない手",
+"manywings":"たくさんの翅",
+"warmash":"温かい灰",
+"mothcharm":"蛾のお守り",
+"goldpollen":"金の花粉",
+"readbylight":"灯の下で読む",
+"sweetsmoke":"甘い煙",
+"borrowoil":"借りた油",
+"foundagain":"見つかった",
+"comeback":"また帰る",
+"twinpale":"青白い双子の火",
+"evenhand":"かたよらぬ手",
+"darkcall":"闇に呼ぶ",
+"hoodlamp":"覆った灯",
+"wingstorm":"翅の嵐",
+"wholeblaze":"ひとつの大炎",
+"ashgarden":"灰の庭",
+"burningwings":"燃える翅",
+"longnight":"いちばん長い夜",
+"intofire":"火の中へ",
+"mothmantle":"蛾の衣",
+"longsleep":"長い眠り",
+"moonfilm":"月の薄膜",
+"healdust":"癒やしの粉",
+"mothqueen":"蛾の女王",
+"widerlamp":"広い灯",
+"wingbeat":"羽ばたき",
+"twinshadow":"双子の影",
+"steadyoil":"絶えない油",
+"wholebite":"灯を落とす",
+"keptflame":"残した炎",
+"moonrise":"月の出",
+"swing":"木槌",
+"brace":"踏んばる",
+"handbell":"手鐘",
+"tug":"紐を引く",
+"deepbell":"低い鐘",
+"crackedbell":"割れ鐘",
+"sheepbells":"羊の鈴",
+"widearc":"大きな弧",
+"ironhead":"鉄の頭",
+"backswing":"返す槌",
+"clapper":"ゆるい舌",
+"slowstep":"ゆっくり一歩",
+"waitingblow":"待つ一撃",
+"shoulderin":"肩で押す",
+"muffledbell":"くぐもる鐘",
+"bronzewall":"青銅の壁",
+"widestance":"くびきの下",
+"waxrag":"蝋とぼろ布",
+"leanin":"もたれる",
+"lowhum":"低いうなり",
+"doorsill":"敷居",
+"tinbell":"ブリキの鈴",
+"windchime":"風鈴",
+"handoverhand":"手をつないで",
+"cuppedear":"耳をすます",
+"chalkmark":"白墨の印",
+"thinbell":"薄い鐘",
+"barerope":"裸の縄",
+"struckbronze":"打たれた青銅",
+"towerbell":"塔の鐘",
+"twinbells":"双子の鐘",
+"secondblow":"よろめく隙に",
+"nailhail":"釘の雹",
+"rustbell":"さび鐘",
+"ropeburn":"縄の擦り傷",
+"pound":"打ち続ける",
+"splinterbell":"飛び散る破片",
+"heldhammer":"さらに重く",
+"breakframe":"枠を砕く",
+"coldiron":"焼き入れた鉄",
+"eveningbell":"夕べの鐘",
+"countstrokes":"鐘を数える",
+"underbell":"鐘に隠れる",
+"bellskirt":"とげの縁",
+"ringingears":"耳鳴り",
+"towerwalls":"厚い壁",
+"wetrope":"濡れた縄",
+"twohands":"両手で",
+"wearythem":"根くらべ",
+"oldknees":"老いた膝",
+"pullrope":"縄にぶら下がる",
+"bellwatch":"鐘のそばで",
+"samehour":"二度鳴らす",
+"slowoil":"油の鐘",
+"middaybell":"昼の鐘",
+"errand":"鐘のねずみ",
+"polishbronze":"青銅を磨く",
+"lightyoke":"くびきを下ろす",
+"moonbell":"月の鐘",
+"plumbweight":"ただの重み",
+"greatbell":"大鐘",
+"thirteenth":"最後の鐘",
+"secondpeal":"鐘の歯",
+"longpeal":"長いひと鳴り",
+"fullswing":"力いっぱい",
+"swayingyoke":"揺れるくびき",
+"fallenbell":"鐘を落とす",
+"bareyoke":"空の梁",
+"nightbell":"夜の鐘",
+"unhurried":"急がない",
+"outsideknock":"外から叩く音",
+"lullaby":"遅い子守歌",
+"stoppedhour":"止まった刻",
+"alltogether":"いっせいに",
+"tirelesshand":"疲れぬ手",
+"goldtongue":"金の舌",
+"castanew":"鋳直し",
+"goldenhour":"金の刻",
+"pipejab":"竿で突く",
+"apron":"革の前掛け",
+"firstbreath":"最初のひと息",
+"glasstap":"ガラスを叩く",
+"knockloose":"叩き落とす",
+"splinters":"かけら",
+"glowingend":"赤い竿先",
+"barehands":"素手",
+"swingpipe":"竿を振る",
+"cinderthrow":"熾をすくう",
+"sparkspit":"はぜる火花",
+"openstance":"隙だらけ",
+"setdown":"重いひしゃく",
+"scorchmark":"焦げ跡",
+"thinpane":"薄い板",
+"gatherglass":"種を巻く",
+"doublewall":"二重の壁",
+"startover":"やり直し",
+"steamcloud":"湯気",
+"lowstool":"低い腰かけ",
+"slowcooling":"ゆっくり冷ます",
+"foldedcloth":"たたんだ布",
+"deepbreath":"長い息",
+"burntfinger":"火傷した指",
+"feedfurnace":"炉にくべる",
+"sweepup":"掃き集める",
+"handfulsand":"ひと握りの砂",
+"sparkseed":"火の種",
+"quicktap":"軽いひと叩き",
+"leanonglass":"もたれかかる",
+"secondgather":"二度巻き",
+"feverblow":"熱に浮かされ",
+"openfurnace":"開いた炉",
+"moltenpour":"溶けて流れる",
+"fancoals":"熾をあおぐ",
+"fulltoburst":"はち切れる",
+"jaggededge":"ぎざぎざの刃",
+"feverheat":"高い熱",
+"whitehot":"白熱",
+"brightshards":"光るかけら",
+"sharprim":"鋭い縁",
+"bigbubble":"大きな泡",
+"annealed":"ゆっくりの窯",
+"safebehind":"陰は安全",
+"sealcrack":"ひびをふさぐ",
+"shelfrow":"いっぱいの棚",
+"quench":"水に入れる",
+"bluntit":"爪を丸める",
+"steadyhands":"落ち着いた手",
+"sitdown":"座って待つ",
+"meltagain":"溶かし直す",
+"fetchback":"取りに戻る",
+"wincing":"顔をしかめる",
+"savebreath":"息をためる",
+"eyeforit":"よい目",
+"scrapbucket":"くず桶",
+"goldrim":"金の縁",
+"heatcrack":"熱割れ",
+"leftglow":"最後の赤み",
+"clearcast":"澄んだガラス",
+"greatcrash":"大崩れ",
+"lastheat":"名残の熱",
+"livingfurnace":"生きた炉",
+"blowandbreak":"吹いて割る",
+"furnacemouth":"炉の口",
+"glassheart":"ガラスの心臓",
+"overblown":"吹きすぎ",
+"glasshouse":"ガラスの家",
+"stainedlight":"色とりどりの光",
+"manylayers":"重ね重ね",
+"sistershell":"双子の殻",
+"glassscar":"ガラスの傷",
+"neverout":"消えない火",
+"finework":"細かな仕事",
+"allbreath":"ありったけの息",
+"widemouth":"広い口",
+"ringingshards":"鳴るかけら",
+"prismlight":"分かれた光"
+},
+"vial":{
+"drink":"使う",
+"aim":"敵を選んでください。",
+"fire":{
+"name":"瓶づめの火"
+},
+"stone":{
+"name":"石の粉"
+},
+"oil":{
+"name":"ランプの油"
+},
+"sight":{
+"name":"鋭い目"
+},
+"mend":{
+"name":"新しい肌"
+},
+"white":{
+"name":"白い精"
+},
+"auto":"倒れるときにひとりでに使われ、命{{n}}%で立ち上がる。",
+"pour":"捨てる",
+"full":"小瓶はもう持てません。",
+"hail":{
+"name":"瓶の中の雹"
+},
+"fog":{
+"name":"濃い霧"
+},
+"briarsap":{
+"name":"いばらの汁"
+},
+"acid":{
+"name":"食刻の酸"
+},
+"slowfire":{
+"name":"遅い火"
+},
+"courage":{
+"name":"赤い勇気"
+},
+"rustwater":{
+"name":"さび水"
+},
+"bluewater":{
+"name":"青い水"
+},
+"redink":{
+"name":"赤いインク"
+},
+"springwater":{
+"name":"湧き水"
+},
+"matchjar":{
+"name":"マッチの瓶"
+},
+"quicklime":{
+"name":"生石灰"
+},
+"runnerwax":{
+"name":"走り手の蝋"
+},
+"mothdust":{
+"name":"蛾の粉"
+},
+"bronzewater":{
+"name":"青銅の水"
+},
+"meltedglass":{
+"name":"溶けたガラス"
+},
+"breather":{
+"name":"盗んだ息"
+},
+"doubledram":{
+"name":"二杯分"
+},
+"irontonic":{
+"name":"鉄の薬"
+},
+"silverpolish":{
+"name":"銀磨き"
+},
+"mirrorwater":{
+"name":"鏡の水"
+},
+"ashtea":{
+"name":"灰の茶"
+},
+"liquidgold":{
+"name":"液体の金"
+},
+"midnightoil":{
+"name":"真夜中の油"
+},
+"nectar":{
+"name":"夜の蜜"
+},
+"echowater":{
+"name":"こだまの水"
+},
+"coolingsalt":{
+"name":"ひび割れの塩"
+},
+"lastember":{
+"name":"最後の火種"
+},
+"everoil":{
+"name":"尽きない油"
+},
+"starwater":{
+"name":"星の水"
+},
+"sleepdraught":{
+"name":"眠り薬"
+},
+"giantmilk":{
+"name":"巨人の乳"
+},
+"stormjar":{
+"name":"嵐の瓶"
+},
+"redbargain":{
+"name":"赤い取引"
+},
+"sunjar":{
+"name":"太陽の瓶"
+},
+"sunset":{
+"name":"瓶づめの夕焼け"
+},
+"none":"小瓶の置き場所。道の途中で見つかることがあります。"
+},
+"keeps":"お守り",
+"keep":{
+"title":"お守りを一つ選ぶ",
+"whetstone":{
+"name":"丸砥石"
+},
+"bluecloak":{
+"name":"青い外套"
+},
+"longwick":{
+"name":"長い芯"
+},
+"smalllantern":{
+"name":"小さなランタン"
+},
+"greatlantern":{
+"name":"大きなランタン"
+},
+"ruby":{
+"name":"赤いガラス"
+},
+"sapphire":{
+"name":"青いガラス"
+},
+"amber":{
+"name":"金のガラス"
+},
+"bread":{
+"name":"黒パン"
+},
+"needle":{
+"name":"熱い針"
+},
+"bell":{
+"name":"ひびの入った鐘"
+},
+"whitewax":{
+"name":"白い蝋"
+},
+"oilcan":{
+"name":"真鍮の油差し",
+"text":"戦いごとに初めて、つながった四つの炎が燃え上がると、油+1、カードを1枚引く。"
+},
+"poker":{
+"name":"鉄の火かき棒",
+"text":"赤いカードを使ったあと、つながった炎が二つあれば、敵1体（運まかせ）に3ダメージ。"
+},
+"tongs":{
+"name":"火ばさみ",
+"text":"つながった炎が四つ以上燃え上がると、白い炎を1つともす。隣の炎の色になる。"
+},
+"frostkey":{
+"name":"霜の鍵",
+"text":"毎ターン、最初に守りで完全に防いだとき、すべての敵に6ダメージ。"
+},
+"cellardoor":{
+"name":"地下室の扉",
+"text":"ターンが始まっても、守りが10まで残る。"
+},
+"matchcase":{
+"name":"マッチ入れ",
+"text":"4回燃え上がるごとに、油+1、カードを1枚引く。"
+},
+"smokering":{
+"name":"煙の輪",
+"text":"同じターンの2回目から、燃え上がるたびにすべての敵に8ダメージ。"
+},
+"rustnail":{
+"name":"さびた釘",
+"text":"戦いの始めに、すべての敵に傷4。"
+},
+"redawl":{
+"name":"赤い錐",
+"text":"毎ターン、最初に敵に傷を負わせると、カードを1枚引く。"
+},
+"twocord":{
+"name":"二色の紐",
+"text":"毎ターン、赤いカードのあと最初に使う青いカードで、そのターン力+3。"
+},
+"none":"置いていく",
+"sandbag":{
+"name":"小さな砂袋"
+},
+"candleend":{
+"name":"ろうそくの残り"
+},
+"matchtin":{
+"name":"マッチの缶"
+},
+"eyedropper":{
+"name":"点眼瓶"
+},
+"gatelatch":{
+"name":"門のかんぬき"
+},
+"burninglens":{
+"name":"火取りレンズ"
+},
+"honeycomb":{
+"name":"蜂の巣"
+},
+"snailshell":{
+"name":"かたつむりの殻"
+},
+"bluefeather":{
+"name":"青い羽根"
+},
+"saltpouch":{
+"name":"塩の小袋"
+},
+"brassbutton":{
+"name":"真鍮のボタン"
+},
+"copperkettle":{
+"name":"銅のやかん"
+},
+"luckypenny":{
+"name":"きれいな銅貨"
+},
+"sootbrush":{
+"name":"煙突ブラシ"
+},
+"tinwhistle":{
+"name":"ブリキの笛"
+},
+"oilskin":{
+"name":"油布の頭巾"
+},
+"fishhook":{
+"name":"釣り針"
+},
+"walkingstick":{
+"name":"杖"
+},
+"teatin":{
+"name":"茶の缶"
+},
+"wickerbasket":{
+"name":"柳のかご"
+},
+"rustedkey":{
+"name":"さびた鍵"
+},
+"peddlertoken":{
+"name":"行商人の札"
+},
+"chamois":{
+"name":"やわらかい革"
+},
+"bedwarmer":{
+"name":"寝床の行火"
+},
+"damprag":{
+"name":"湿ったぼろ"
+},
+"gildedcomb":{
+"name":"金張りの櫛"
+},
+"coalscuttle":{
+"name":"石炭入れ"
+},
+"glassstopper":{
+"name":"切子の栓"
+},
+"paperbird":{
+"name":"紙の鳥"
+},
+"nightlight":{
+"name":"枕もとの灯"
+},
+"lowcandle":{
+"name":"消えかけの蝋燭"
+},
+"wornboots":{
+"name":"履き古した靴"
+},
+"sewingpin":{
+"name":"まち針"
+},
+"shieldstrap":{
+"name":"盾の革帯"
+},
+"pepperpot":{
+"name":"胡椒入れ"
+},
+"hailstone":{
+"name":"溶けない雹"
+},
+"sandtimer":{
+"name":"砂時計"
+},
+"quiltlining":{
+"name":"綿入れの裏地"
+},
+"tuningfork":{
+"name":"音叉"
+},
+"paintedeggs":{
+"name":"彩りの卵"
+},
+"bramblecrown":{
+"name":"いばらの冠"
+},
+"fogbottle":{
+"name":"曇った窓"
+},
+"drumstick":{
+"name":"太鼓のばち"
+},
+"embernail":{
+"name":"熾の釘"
+},
+"herbpouch":{
+"name":"薬草の束"
+},
+"toppledcrown":{
+"name":"転げた冠"
+},
+"snuffbox":{
+"name":"嗅ぎ煙草入れ"
+},
+"polishingrag":{
+"name":"磨き車"
+},
+"pavingstone":{
+"name":"敷石"
+},
+"keyring":{
+"name":"鍵の輪"
+},
+"rainhat":{
+"name":"雨の帽子"
+},
+"tornpage":{
+"name":"破れたページ"
+},
+"waspjar":{
+"name":"すずめばちの巣"
+},
+"emberpot":{
+"name":"火種の壺"
+},
+"ragshears":{
+"name":"布切りばさみ"
+},
+"carriedcoal":{
+"name":"持ち歩く炭"
+},
+"glowingstub":{
+"name":"光る燃えさし"
+},
+"echoshell":{
+"name":"こだまの貝"
+},
+"grindwheel":{
+"name":"研ぎ車"
+},
+"standingstone":{
+"name":"立石"
+},
+"chimney":{
+"name":"高い煙突"
+},
+"prism":{
+"name":"プリズム"
+},
+"ashurn":{
+"name":"灰の壺"
+},
+"unbrokenmug":{
+"name":"欠けのない杯"
+},
+"hiddencandle":{
+"name":"隠した蝋燭"
+},
+"runnermedal":{
+"name":"走者のメダル"
+},
+"openedtrap":{
+"name":"閉じた罠"
+},
+"redflint":{
+"name":"赤い火打ち石"
+},
+"deepbowl":{
+"name":"深い鉢"
+},
+"goldbalance":{
+"name":"金の天秤"
+},
+"sunstone":{
+"name":"日長石"
+},
+"ramshorn":{
+"name":"牡羊の角笛"
+},
+"coldiron":{
+"name":"冷たい鉄"
+},
+"brokenmirror":{
+"name":"割れた鏡"
+},
+"emptyframe":{
+"name":"空の額縁"
+},
+"heavysatchel":{
+"name":"重い鞄"
+},
+"fallencomet":{
+"name":"落ちた彗星"
+},
+"falsebottom":{
+"name":"二重底"
+},
+"clockhand":{
+"name":"時計の針"
+},
+"fireflyjar":{
+"name":"蛍の瓶"
+},
+"bleachpowder":{
+"name":"色あせの日"
+},
+"millwheel":{
+"name":"水車"
+},
+"strangemap":{
+"name":"奇妙な地図"
+},
+"threestrand":{
+"name":"三つ編みの芯"
+},
+"bankedstove":{
+"name":"埋み火のかまど"
+},
+"weathercock":{
+"name":"風見鶏"
+},
+"scarmap":{
+"name":"刻み目の帯"
+},
+"candleclock":{
+"name":"時を刻む蝋燭"
+},
+"blackoil":{
+"name":"黒い油"
+},
+"crackedglobe":{
+"name":"ひびの入った火屋"
+},
+"hollowbook":{
+"name":"中空の本"
+},
+"stoneyoke":{
+"name":"石のくびき"
+},
+"widebrazier":{
+"name":"広い火鉢"
+},
+"keyholelamp":{
+"name":"鍵穴の灯"
+},
+"frozenhearth":{
+"name":"凍った炉"
+},
+"sealedheart":{
+"name":"封じた心臓"
+},
+"judgescales":{
+"name":"裁きの槌"
+},
+"thirstysword":{
+"name":"渇いた剣"
+},
+"raggedsack":{
+"name":"ぼろ袋"
+},
+"nailedcrate":{
+"name":"釘づけの木箱"
+},
+"razor":{
+"name":"床屋の剃刀"
+},
+"twinmold":{
+"name":"双子の鋳型"
+},
+"dyevat":{
+"name":"染め桶"
+},
+"bannedseal":{
+"name":"無法者の印"
+},
+"bareflame":{
+"name":"裸の炎"
+},
+"siegewall":{
+"name":"塔の大盾"
+},
+"whitelightning":{
+"name":"凍った稲妻"
+},
+"weepingcandle":{
+"name":"泣く蝋燭"
+},
+"gravedust":{
+"name":"墓の土"
+},
+"twofacedmask":{
+"name":"二つ顔の仮面"
+},
+"bottlebelt":{
+"name":"瓶の帯"
+},
+"drinkinghorn":{
+"name":"角の杯"
+},
+"tallystick":{
+"name":"割り符の棒"
+},
+"letterstack":{
+"name":"手紙の束"
+},
+"broom":{
+"name":"白樺のほうき"
+},
+"loupe":{
+"name":"宝石商のルーペ"
+},
+"keymold":{
+"name":"鍵の鋳型"
+},
+"coinpress":{
+"name":"硬貨の打ち型"
+},
+"windupsoldier":{
+"name":"ぜんまいの兵隊"
+},
+"foldingumbrella":{
+"name":"折りたたみ傘"
+},
+"rocketbox":{
+"name":"花火の箱"
+},
+"oilcask":{
+"name":"油の樽"
+},
+"parcel":{
+"name":"遅れた小包"
+},
+"featherbed":{
+"name":"羽根布団"
+},
+"tweezers":{
+"name":"銀の毛抜き"
+},
+"shadowcup":{
+"name":"影の杯"
+},
+"blackegg":{
+"name":"黒い卵"
+},
+"whisperjar":{
+"name":"ささやく瓶"
+},
+"lastcoin":{
+"name":"王の最後の硬貨"
+},
+"waxdouble":{
+"name":"蝋の身代わり"
+},
+"gianttooth":{
+"name":"巨人の歯"
+},
+"thornnest":{
+"name":"とげの巣"
+},
+"mirrorshard":{
+"name":"鏡のかけら"
+},
+"dreamingstone":{
+"name":"夢見る石"
+},
+"stoppedwatch":{
+"name":"止まった懐中時計"
+},
+"redeye":{
+"name":"赤い目"
+},
+"tameshadow":{
+"name":"なついた影"
+},
+"unsentletter":{
+"name":"出さなかった手紙"
+},
+"thiefglove":{
+"name":"盗人の手袋"
+},
+"frozentear":{
+"name":"凍った涙"
+},
+"drownedlantern":{
+"name":"沈んだランタン"
+},
+"gauzeshade":{
+"name":"紗の覆い"
+},
+"dustjar":{
+"name":"粉の瓶"
+},
+"feltring":{
+"name":"フェルトの輪"
+},
+"papermoth":{
+"name":"紙の蛾"
+},
+"brasscomb":{
+"name":"真鍮の櫛"
+},
+"lampglass":{
+"name":"ひびの火屋"
+},
+"silverpin":{
+"name":"銀のピン"
+},
+"coalscoop":{
+"name":"石炭すくい"
+},
+"widecage":{
+"name":"広い金網"
+},
+"oldcloak":{
+"name":"虫食いの外套"
+},
+"yokebell":{
+"name":"樫のくびき"
+},
+"ropeglove":{
+"name":"すり切れた手袋"
+},
+"beeswax":{
+"name":"蜜蝋のかたまり"
+},
+"ropeend":{
+"name":"縄の切れ端"
+},
+"bruisebell":{
+"name":"へこんだ牛の鈴"
+},
+"leadclapper":{
+"name":"鉛の舌"
+},
+"smallgong":{
+"name":"小さな銅鑼"
+},
+"deafcap":{
+"name":"フェルトの帽子"
+},
+"patientpurse":{
+"name":"気長な油入れ"
+},
+"stormtongue":{
+"name":"嵐の舌"
+},
+"oldpipe":{
+"name":"古い吹き竿"
+},
+"scorchedglove":{
+"name":"焦げた手袋"
+},
+"glassbeads":{
+"name":"ガラス玉の首飾り"
+},
+"bluemarble":{
+"name":"青いビー玉"
+},
+"waterpail":{
+"name":"水桶"
+},
+"windowlatch":{
+"name":"窓の掛け金"
+},
+"cinderpan":{
+"name":"灰受け皿"
+},
+"thickpane":{
+"name":"厚い板ガラス"
+},
+"goldhammer":{
+"name":"金の小槌"
+},
+"furnacekey":{
+"name":"炉の鍵"
+}
+},
+"place":{
+"fight":"戦い",
+"elite":"強い敵",
+"event":"不思議な出来事",
+"shop":"店",
+"chest":"宝",
+"rest":"休み場",
+"boss":"夜"
+},
+"map":{
+"first":"行き先を選んでください。",
+"next":"次はどこへ？",
+"only":"上へ進みましょう。"
+},
+"cards":{
+"title":"カードを一枚選ぶ",
+"line":"この中から一枚選んでください。",
+"bring":"カードを一枚持っていく",
+"trade":"入れ替わるカード：{{card}}",
+"take":"もらう",
+"none":"もらわない",
+"have_other":"{{color}}のカードを{{count}}枚持っています。"
+},
+"choose":{
+"not":"このカードは選べません。",
+"polish":"磨く",
+"polishLine":"磨いたカードは、ずっと強いままです。",
+"cut":"取り除く",
+"cutLine":"カードが少ないほど、良いカードが早く戻ってきます。",
+"copy":"写す",
+"copyLine":"同じカードがもう一枚増えます。",
+"change":"取り替える",
+"changeLine":"運まかせで別のカードになります。",
+"left_other":"あと{{count}}枚"
+},
+"rest":{
+"title":"静かな片隅",
+"heal":"休む",
+"healText":"命を{{n}}回復。今は{{most}}のうち{{hp}}。",
+"polish":"カードを磨く",
+"polishText":"カード一枚をずっと強くする。",
+"bank":"火を灰で包む"
+},
+"shop":{
+"title":"ろうそく売り",
+"line":"カードを押すと読めます。",
+"buy":"{{n}}で買う",
+"cut":"カードを取り除く",
+"cutText":"デッキからカードを一枚取り除く。",
+"leave":"先へ進む"
+},
+"event":{
+"well":{
+"0":"降りる",
+"1":"飲む",
+"2":"通りすぎる",
+"name":"井戸",
+"line":"はるか下で何かが光っている。"
+},
+"statue":{
+"0":"その手にカードを置く",
+"1":"足もとの硬貨を拾う",
+"name":"盲目の像",
+"line":"両手を開いている。"
+},
+"forge":{
+"0":"ていねいに磨く",
+"1":"火を強くあおる",
+"name":"冷えた鍛冶場",
+"line":"炭が一つ、まだ赤い。"
+},
+"peddler":{
+"0":"一年を差し出す",
+"1":"しばらく荷を負う",
+"name":"行商人",
+"line":"荷物に仮面が下がっている。"
+},
+"travellers":{
+"0":"食事を分けてもらう",
+"1":"薬を頼む",
+"name":"焚き火の旅人たち",
+"line":"場所を空けてくれる。"
+},
+"mirror":{
+"0":"カードをかざす",
+"1":"自分の目をのぞく",
+"name":"割れた鏡",
+"line":"あなたのランタンが見つめ返す。"
+},
+"altar":{
+"0":"肩まで手を入れる",
+"1":"硬貨を落とす",
+"2":"燃えるままにしておく",
+"name":"沈んだ祭壇",
+"line":"黒い水の底で、灯が燃えている。"
+},
+"stillpool":{
+"0":"光のかけらで釣る",
+"1":"杖を手に水へ入る",
+"2":"回り道をする",
+"name":"静かな淵",
+"line":"底で長いものが寝返りを打つ。"
+},
+"ferryman":{
+"0":"乾いた席の代金を払う",
+"1":"櫂を握る",
+"2":"一足履いてみる",
+"name":"渡し守",
+"line":"舟には古い靴が山になっている。"
+},
+"candlemaker":{
+"0":"蝋の似姿のために座る",
+"1":"巻き芯にカードを渡す",
+"2":"代わりに鍋を混ぜる",
+"name":"蝋燭作り",
+"line":"芯が要るという。どんな芯でもいい。"
+},
+"sleepinggiant":{
+"0":"ぐらつく歯を抜く",
+"1":"ポケットを探る",
+"2":"忍び足で通る",
+"name":"眠る巨人",
+"line":"階段だと思ったのは、彼の膝だった。"
+},
+"wetlibrary":{
+"0":"よいページを一枚乾かす",
+"1":"奥の棚まで水を渡る",
+"2":"乾いた本を燃やして暖まる",
+"name":"水没した図書室",
+"line":"本は水を吸ってふくれている。"
+},
+"lostchild":{
+"0":"家まで送る",
+"1":"火を少し分ける",
+"2":"首を横に振る",
+"name":"階段の子ども",
+"line":"何も言わず、手を差し出している。"
+},
+"smalldoor":{
+"0":"座って食べる",
+"1":"くれるものを受け取る",
+"name":"小さな扉",
+"line":"中には、二人分の食卓。"
+},
+"wetchest":{
+"0":"壊して開ける",
+"1":"少しずつこじる",
+"2":"そっとしておく",
+"name":"ふくれた箱",
+"line":"木がひとりでに閉じてしまった。"
+},
+"leechbarrel":{
+"0":"少し血を飲ませる",
+"1":"ひっくり返す",
+"2":"階段から転がす",
+"name":"樽",
+"line":"うなっている。触ると温かい。"
+},
+"driftbottle":{
+"0":"読む",
+"1":"瓶をもらう",
+"2":"返事を書く",
+"name":"流れ着いた瓶",
+"line":"手紙が一通。名前はない。"
+},
+"sunkenbell":{
+"0":"中のランタンを取りに潜る",
+"1":"一度だけ鳴らす",
+"2":"岸で耳をすます",
+"name":"沈んだ鐘",
+"line":"魚が出たり入ったりしている。"
+},
+"mossbed":{
+"0":"目が覚めるまで眠る",
+"1":"目を休める",
+"2":"下をのぞく",
+"name":"苔の寝床",
+"line":"誰かが長い間、ここで眠っていた。"
+},
+"swingingcage":{
+"0":"鍵を回す",
+"1":"鍵だけもらう",
+"2":"格子ごしに水を渡す",
+"name":"揺れる檻",
+"line":"鍵は差したまま。何かが背を向けて座っている。"
+},
+"chainclerk":{
+"0":"指さす所に署名する",
+"1":"手数料を払う",
+"2":"そのページを破る",
+"name":"鎖の書記",
+"line":"名乗る前に、あなたの名を書いている。"
+},
+"furnacemouth":{
+"0":"カードを投げ入れる",
+"1":"熾に手を入れる",
+"2":"お守りを食べさせる",
+"name":"炉の口",
+"line":"近づくと、口を開ける。"
+},
+"crowcourt":{
+"0":"椅子に座る",
+"1":"罪を認める",
+"2":"誰かをかばって話す",
+"name":"からすの法廷",
+"line":"からすが十二羽と、空いた椅子がひとつ。"
+},
+"mutebell":{
+"0":"声を貸す",
+"1":"こぶしで打つ",
+"2":"重荷を掛けていく",
+"3":"黙ったままにしておく",
+"name":"舌のない鐘",
+"line":"聞いてほしがっている。"
+},
+"chainbridge":{
+"0":"走る",
+"1":"はって渡る",
+"2":"渡ったあとで切り落とす",
+"name":"鎖の橋",
+"line":"鎖よりも隙間のほうが多い。"
+},
+"coinhammer":{
+"0":"そばに手を置く",
+"1":"下にカードを置く",
+"2":"継ぎ目に油をさす",
+"name":"硬貨打ちの槌",
+"line":"下に置かれたものを、今も何でも打つ。"
+},
+"deadletters":{
+"0":"その一通を取る",
+"1":"他人の手紙を読む",
+"2":"燃やして手を温める",
+"name":"届かない手紙の箱",
+"line":"一通は、あなたの字だ。"
+},
+"stocks":{
+"0":"逃がしてやる",
+"1":"隠し場所を聞く",
+"2":"靴をもらう",
+"name":"さらし台の盗人",
+"line":"四本しかない歯を全部見せて笑う。"
+},
+"loosestone":{
+"0":"引き抜く",
+"1":"届くものだけ取る",
+"name":"ゆるんだ石",
+"line":"奥で、もう何かがかじっている。"
+},
+"sootchoir":{
+"0":"一緒に歌う",
+"1":"座って聴く",
+"2":"蝋燭を吹き消す",
+"name":"すすの聖歌隊",
+"line":"口を開けずに歌っている。"
+},
+"scales":{
+"0":"お守りを載せる",
+"1":"一年を載せる",
+"2":"手で釣り合わせる",
+"name":"気長な天秤",
+"line":"片方の皿は空だ。"
+},
+"humjar":{
+"0":"持っていく",
+"1":"割る",
+"2":"ふたを戻す",
+"name":"ささやく瓶",
+"line":"あなたが聞きたいことを知っている。"
+},
+"oilstore":{
+"0":"瓶という瓶に詰める",
+"1":"杖にすり込む",
+"2":"拭き取って、布を売る",
+"name":"油の蔵",
+"line":"どの棚もしたたっている。"
+},
+"starcrumb":{
+"0":"食べる",
+"1":"包んで持っていく",
+"2":"そばで眠る",
+"name":"星のかけら",
+"line":"四つの階を焼き抜いて落ちてきた。"
+},
+"moonbowl":{
+"0":"月を飲む",
+"1":"かき混ぜる",
+"2":"杖を洗う",
+"name":"鉢の中の月",
+"line":"上に窓はない。"
+},
+"stoppedclock":{
+"0":"壁から外す",
+"1":"ねじを巻く",
+"2":"一刻が過ぎるのを待つ",
+"name":"止まった時計",
+"line":"針は二本とも、あなたを指している。"
+},
+"glassgarden":{
+"0":"泣いている花を摘む",
+"1":"間をゆっくり歩く",
+"2":"杖を振るう",
+"name":"ガラスの庭",
+"line":"ここには、しなったものが一つもない。"
+},
+"smallking":{
+"0":"手を開かせる",
+"1":"贈り物を交わす",
+"2":"おじぎをしてカードを置く",
+"name":"小さな王",
+"line":"冠は大きすぎる。手はまだ握ったまま。"
+},
+"thorncradle":{
+"0":"巣を取り出す",
+"1":"しばらく揺らす",
+"2":"硬貨を振り落とす",
+"name":"とげの揺りかご",
+"line":"誰も見ていないとき、揺れる。"
+},
+"warmegg":{
+"0":"小さいのをもらう",
+"1":"寄りかかる",
+"2":"叩いてみる",
+"name":"温かい卵",
+"line":"背丈はあなたと同じ。夢を見ている。"
+},
+"walleye":{
+"0":"にらみ返す",
+"1":"何が見えるか聞く",
+"2":"襟巻きを掛ける",
+"name":"壁の目",
+"line":"入ってきてから、一度もまばたきしない。"
+},
+"whatitsees":{
+"0":"急いだあなた",
+"1":"振り返ったあなた",
+"2":"手を放したあなた",
+"name":"目に映るもの",
+"line":"三つの階段に、三人のあなた。"
+},
+"followshadow":{
+"0":"餌をやる",
+"1":"振り向いて向き合う",
+"2":"足を速める",
+"name":"ついてくる影",
+"line":"あなたのではない。あなたの影はここにある。"
+},
+"lastlamplighter":{
+"0":"手を支える",
+"1":"マッチをもらう",
+"2":"代わりに番をする",
+"name":"最後の点灯夫",
+"line":"マッチは残り一本、手は震えている。"
+},
+"statueyard":{
+"0":"一体運び出す",
+"1":"一体のほこりを払う",
+"2":"並んで立つ",
+"name":"像の庭",
+"line":"いちばん新しい像は、驚いた顔をしている。"
+},
+"blindwindow":{
+"0":"かけらをはがす",
+"1":"向こうが先に動くのを待つ",
+"2":"カーテンを引く",
+"name":"外のない窓",
+"line":"中の何かが、遅れてあなたをまねる。"
+},
+"washstone":{
+"0":"すべて洗い流す",
+"1":"カードを一枚、薄くなるまで洗う",
+"name":"洗い石",
+"line":"ここの水は上へ流れる。"
+},
+"collector":{
+"0":"言い値を払う",
+"1":"一行ずつ争う",
+"2":"代わりに血を差し出す",
+"name":"取り立て人",
+"line":"あなたの名と、小さな袋を持っている。"
+},
+"bonesetter":{
+"0":"きちんと治してもらう",
+"1":"弟子に任せる",
+"2":"灯を持ってやる",
+"name":"骨接ぎ",
+"line":"台はきれいだ。床はそうではない。"
+},
+"oldsong":{
+"0":"覚え直す",
+"1":"一緒に口ずさむ",
+"2":"自分の節で歌う",
+"name":"歌を知る人",
+"line":"あなたは二番を忘れてしまった。"
+},
+"twodoors":{
+"0":"温かいほう",
+"1":"冷たいほう",
+"2":"どちらもやめる",
+"name":"二つの扉",
+"line":"一つは温かく、一つは冷たい。"
+},
+"needleseller":{
+"0":"針をひと包み",
+"1":"痛みに効くもの",
+"2":"糸を通してやる",
+"3":"先へ行く",
+"name":"針売り",
+"line":"針はみな、同じほうを指している。"
+},
+"sleepersdream":{
+"0":"踏み込む",
+"1":"またいで通る",
+"2":"やさしく起こす",
+"name":"眠る人の夢",
+"line":"床一面にこぼれ出している。"
+},
+"dreamshallow":{
+"0":"もっと深くへ",
+"1":"目を覚ます",
+"name":"足首まで",
+"line":"ここの硬貨は夕暮れでできている。"
+},
+"dreamdeep":{
+"0":"息を止める",
+"1":"目を覚ます",
+"name":"頭の上まで",
+"line":"誰かが、あなたのために取っておいてくれた。"
+},
+"breathingstair":{
+"0":"息に合わせて上る",
+"1":"息の合間に走る",
+"2":"ゆるい段にカードを挟む",
+"name":"息をする階段",
+"line":"足の下で、ふくらんでは沈む。"
+}
+},
+"twist":{
+"title":"どのように登りますか？",
+"line":"一つ選んでください。登り終えるまで続きます。",
+"gift":{
+"name":"贈り物"
+},
+"small":{
+"name":"小さなランタン"
+},
+"great":{
+"name":"大きなランタン"
+},
+"shaded":{
+"name":"すす"
+},
+"thin":{
+"name":"細い命"
+},
+"bright":{
+"name":"明るい夜"
+},
+"mixed":{
+"name":"見慣れない手札"
+},
+"cold":{
+"name":"冷えた炉"
+},
+"strangers":{
+"name":"見知らぬ者たち"
+},
+"wide":{
+"name":"広い選択"
+},
+"bargain":{
+"name":"取引"
+},
+"hurried":{
+"name":"急ぎ足"
+},
+"brittle":{
+"name":"もろい夜"
+},
+"salve":{
+"name":"遅い塗り薬"
+},
+"sharp":{
+"name":"研ぎ澄まし"
+},
+"purse":{
+"name":"重い財布"
+},
+"twotops":{
+"name":"頂上のふたり"
+},
+"hotblood":{
+"name":"熱い血"
+},
+"cellar":{
+"name":"小瓶の蔵"
+},
+"market":{
+"name":"市の日"
+},
+"pack":{
+"name":"重い荷"
+},
+"thrifty":{
+"name":"つましい炎"
+},
+"fullhands":{
+"name":"両手いっぱい"
+},
+"shutdoors":{
+"name":"閉ざされた扉"
+},
+"rednight":{
+"name":"赤い夜"
+},
+"bluenight":{
+"name":"青い夜"
+},
+"narrow":{
+"name":"狭い選択"
+},
+"fellows":{
+"name":"旅の道連れ"
+},
+"shortwick":{
+"name":"短い芯"
+},
+"wings":{
+"name":"翼"
+},
+"strongcompany":{
+"name":"強者ぞろい"
+},
+"threes":{
+"name":"三枚ずつ"
+},
+"hunt":{
+"name":"お守り探し"
+},
+"treasures":{
+"name":"宝物だけ"
+},
+"drafted":{
+"name":"手選び"
+},
+"heap":{
+"name":"ひと山"
+},
+"eggshell":{
+"name":"卵の殻"
+},
+"endless":{
+"name":"頂なし"
+}
+},
+"night":{
+"less":"もっとやさしい夜",
+"more":"もっと厳しい夜",
+"pick":"どの夜にしますか",
+"name":"第{{n}}夜",
+"gentle":"いちばん穏やかな登り。",
+"all":"ここまでの夜の厳しさも、すべて重なる。",
+"adds":{
+"hp":"敵の命+{{n}}%。",
+"elite":"強い敵の命がさらに+{{n}}%。",
+"boss":"ボスの命がさらに+{{n}}%。",
+"hit":"敵の攻撃+{{n}}。",
+"weary":"ボスを倒したあとの回復が4分の1減る。",
+"shade":"各部の6階から、戦いが影の炎一つで始まる。",
+"poor":"見つかる硬貨が{{n}}%減る。",
+"hard1":"敵がより悪い手を覚える。",
+"hard2":"強い敵がより悪い手を覚える。",
+"hard3":"ボスがより悪い手を覚える。",
+"guard":"敵が守り{{n}}で始まる。",
+"deepens":"闇が{{n}}ターン早く深まる。",
+"wrath":"敵が倒れると、残りの敵の力+{{n}}。",
+"cold":"休んだときの回復が命の{{n}}%分減る。",
+"gust":"{{n}}ターンごとに、風が最後の炎を吹き消す。",
+"spill":"ランタンの赤と青の炎が{{n}}%弱くなる。",
+"soot":"影の炎が一緒に燃え上がると、すべての敵の命が{{n}}回復する。",
+"damp":"戦いの最初のターン、油-{{n}}。",
+"gloom":"ボスとの戦いが影の炎{{n}}つで始まる。"
+}
+},
+"foe":{
+"gnawer":"かじるもの",
+"shellback":"殻背負い",
+"ragwing":"ぼろ翼",
+"mirejaw":"泥の大口",
+"briar":"いばら",
+"veil":"とばり",
+"antlered":"燭台の角",
+"coil":"鎖のとぐろ",
+"sleeper":"かじるもの",
+"youngshell":"殻背負い",
+"youngbox":"鉄の金庫",
+"youngstoker":"冷えた火夫",
+"firemoth":"さび蛾",
+"youngstag":"燭台の角",
+"youngjaw":"泥の大口",
+"brood":"子ら",
+"pup":"かじるもの",
+"flit":"ぼろ翼",
+"nighteater":"喰らう夜",
+"nightbrood":"産み出す夜",
+"nightveil":"覆う夜",
+"leechling":"灯吸い",
+"snuffer":"火消し",
+"coldeel":"冷たい鰻",
+"wickthief":"芯泥棒",
+"siltcrab":"泥蟹",
+"turnkey":"牢番",
+"cagebird":"籠の鳥",
+"chainhound":"鎖の猟犬",
+"rustmoth":"さび蛾",
+"strongbox":"鉄の金庫",
+"tallier":"勘定男",
+"hangsack":"吊り袋",
+"sackling":"袋の子",
+"sootmonk":"すすの修道士",
+"smokechild":"煙の子",
+"stoker":"冷えた火夫",
+"giltrat":"金めっきの鼠",
+"warden":"檻の看守",
+"inmate":"檻の中のもの",
+"lefthand":"左の手",
+"righthand":"右の手",
+"chainloom":"鎖の織り機",
+"greatcage":"大いなる檻",
+"houndmaster":"犬舎の主",
+"kennelhound":"犬舎の猟犬",
+"coldfurnace":"冷えた大炉",
+"frostmote":"霜の粒",
+"redstork":"赤いこうのとり",
+"windkite":"風の凧",
+"longeye":"長い目",
+"roofbeast":"屋根の獣",
+"emptyknight":"空の騎士",
+"glassboar":"ガラスの猪",
+"moonmoth":"月の蛾",
+"bellhusk":"鐘の抜け殻",
+"mourner":"悼むもの",
+"fallenstar":"落ちた星",
+"elderowl":"老いた梟",
+"middleowl":"まどろむ梟",
+"youngowl":"若い梟",
+"starclock":"星の時計",
+"blindmoon":"盲いた月",
+"duskkeeper":"宵の番人",
+"dawnkeeper":"暁の番人",
+"glassqueen":"ガラスの女王",
+"darklamp":"闇の点灯夫",
+"firstdark":"最初の闇",
+"nightling":"夜の子",
+"ferryman":"溺れた渡し守"
+},
+"got":{
+"polish":"「{{name}}」を磨きました。",
+"coins_other":"硬貨{{count}}枚",
+"vial":"小瓶を見つけました：{{name}}",
+"cut":"「{{name}}」をデッキから取り除きました。",
+"losekeep":"「{{name}}」を失いました。"
+},
+"over":{
+"first":"最初の明かりがともった",
+"firstLine":"けれど、塔はまだずっと高い。",
+"second":"もっと高く、もっと明るく",
+"secondLine":"ここからは自分で道を選びます。カードも一枚、いっしょに持っていけます。",
+"third":"道はもう知っている",
+"thirdLine":"いちばん上で、夜が待っている。",
+"higher":"もっと高く",
+"title":"最初の画面",
+"again":"もう一度登る",
+"won":"大いなる灯が燃えている",
+"wonLine":"夜明けが塔を下りていく。",
+"lost":"ランタンの火が消えた",
+"lessonLost":"上への道はまだ開いています。もう一度登りましょう。",
+"fourthLost":"塔のすべてが待っています。",
+"by":"{{foe}}に倒されました：ダメージ{{n}}、防いだ分{{held}}。",
+"floors":"登った階：{{n}}",
+"light":"最大の燃え上がり：{{n}}",
+"top":"頂上に到達",
+"life":"残りの命：{{n}}",
+"quick_other":"{{count}}ターンで",
+"newBest":"これまでで最高の登りです！",
+"toBest":"自己最高まであと{{n}}点。",
+"sparks":"運び上げた火種：{{n}}",
+"deeds":"新しい功績",
+"end":{
+"wick":"ウィックは古いランタンを鉤に掛ける。今夜は、下のどの通りにも灯がともっている。",
+"mora":"蛾がいっせいに舞い上がり、はじめて朝のほうへ飛んでいく。",
+"tobin":"トビンが大きな鐘を一度だけ鳴らす。はるか下で、鐘がひとつ、またひとつと応える。",
+"isolde":"イゾルデが大きな灯の新しいガラスに息を吹きかける。そこから朝日が、色とりどりに差しこむ。"
+}
+},
+"day":{
+"title":"今日の塔",
+"once":"一日一回",
+"of":"{{day}}に始めた登り",
+"climb":"今日の塔を登る",
+"done":"今日は{{score}}点でした。",
+"yesterday":"昨日の一位：{{name}}、{{score}}点"
+},
+"week":{
+"none":"今週はまだ誰も登っていません。最初の一人になりましょう。",
+"title":"今週",
+"fresh":"月曜日に新しく始まります",
+"together_other":"今週はみんなで{{count}}階登りました。"
+},
+"records":{
+"title":"あなたの登り",
+"best":"最高",
+"last":"最近の得点。今日の塔も含みます。",
+"runs":"登った回数",
+"wins":"頂上に到達",
+"more":"名前と記録",
+"nameless":"順位表に自分の名前を出さない",
+"clear":"自分の記録を消す",
+"clearSure":"もう一度押すと、今の登りも含めてすべて消えます"
+},
+"menu":{
+"title":"メニュー",
+"music":"音楽",
+"sure":"使えるカードがあるとき、ターン終了の前に確認する",
+"fast":"すべてを速く進める",
+"leave":"最初の画面へ",
+"give":"この登りをやめる",
+"giveLine":"登りはここで終わります。ここまでの得点は残ります。",
+"giveLesson":"登りはここで終わります。失うものはありません。",
+"giveUp":"やめる"
+},
+"help":{
+"title":"遊び方",
+"embers":"赤が燃え上がったあと、命が{{n}}以下の敵はそのまま燃え尽きる。",
+"lantern":"カードを使うたび、その色の炎がともります。すべての場所がともると、ランタンが燃え上がります。赤はすべての敵を焼き、青はあなたを守り、金はカードを引いて油をくれます。同じ色が長く続くほど強くなります（五つまで）。"
+},
+"act":{
+"1":"水没した階",
+"2":"吊られた檻",
+"3":"空に開いた冠",
+"4":"夜の内側",
+"floor":"{{name}} · {{n}}階",
+"n":"第{{n}}部"
+},
+"hero":{
+"wick":{
+"name":"ウィック",
+"line":"点灯夫。同じ色の炎をつなげ、一つの大きな炎に燃え上がらせる。"
+},
+"mora":{
+"name":"モーラ",
+"line":"蛾飼い。小さな灯をともし続け、その灯で蛾がかみつく。"
+},
+"tobin":{
+"name":"トビン",
+"line":"鐘つき。今は鐘を吊るし、ある一瞬にいっせいに鳴らす。"
+},
+"isolde":{
+"name":"イゾルデ",
+"line":"ガラス吹き。ガラスの殻は残り、割った者を切る。先に自分で割ってもいい。"
+}
+},
+"say":{
+"plus":"{{n}}（{{what}}につき+{{a}}）",
+"per":"{{what}}につき{{a}}",
+"if":"{{if}}：{{do}}",
+"ifAlso":"さらに、{{if}}：{{do}}",
+"repeated":"{{n}}回：{{do}}",
+"else":"そうでなければ：{{do}}",
+"when":"{{if}}使える。",
+"on":"{{on}}：{{do}}",
+"every":"{{on}}、{{n}}回ごとに：{{do}}",
+"onceTurn":"{{on}}、毎ターン1回：{{do}}",
+"always":"この戦いの間、{{do}}",
+"held":"ターンの終わりに手札にあれば：{{do}}",
+"next":"次のターン：{{do}}",
+"toll_other":"{{count}}ターン後に鐘が鳴る：{{do}}",
+"all":"すべて",
+"onceFight":"{{on}}、戦いごとに1回：{{do}}",
+"uses_other":"{{on}}、全部で{{count}}回だけ：{{do}}",
+"onIf":"{{on}}、{{if}}",
+"each":"{{what}}につき：{{do}}"
+},
+"count":{
+"r":"赤い炎1つ",
+"s":"青い炎1つ",
+"a":"金の炎1つ",
+"p":"白い炎1つ",
+"k":"影の炎1つ",
+"lit":"ともっている炎1つ",
+"room":"ランタンの空き1つ",
+"hand":"手札1枚",
+"draw":"山札1枚",
+"spent":"使ったカード1枚",
+"burnt":"灰になったカード1枚",
+"x":"使った油1",
+"wound":"敵の傷1",
+"dim":"敵の弱り1ターン",
+"smoulder":"敵のくすぶり1",
+"guard":"守り1",
+"might":"力1",
+"oil":"残りの油1",
+"shone":"このターンの燃え上がり1回",
+"blazes":"この戦いの燃え上がり1回",
+"played":"このターン先に使ったカード1枚",
+"red":"このターン使った赤いカード1枚",
+"blue":"このターン使った青いカード1枚",
+"gold":"このターン使った金のカード1枚",
+"foes":"立っている敵1体",
+"hurt":"この戦いで命を失った回数1",
+"gone":"減っている命10",
+"turn":"この戦いの1ターン",
+"deck":"デッキのカード1枚",
+"moths":"蛾1匹",
+"glass":"ガラス1",
+"tolls":"吊られた鐘1つ",
+"keeps":"お守り1つ"
+},
+"cond":{
+"joined":"同じ色の炎が{{n}}つ並んでいれば",
+"last":"最後の炎が{{color}}なら",
+"will":"敵が攻撃しようとしていれば",
+"half":"命が半分以下なら",
+"atleast":"{{what}}が{{n}}以上なら",
+"below":"{{what}}が{{n}}未満なら",
+"none":"{{what}}がなければ",
+"blazed":"このターン燃え上がっていれば",
+"few":{
+"r":"赤い炎が{{n}}つ未満なら",
+"s":"青い炎が{{n}}つ未満なら",
+"a":"金の炎が{{n}}つ未満なら",
+"p":"白い炎が{{n}}つ未満なら",
+"k":"影の炎が{{n}}つ未満なら",
+"lit":"ともっている炎が{{n}}つ未満なら",
+"hand":"手札が{{n}}枚未満なら",
+"draw":"山札が{{n}}枚未満なら",
+"spent":"使ったカードが{{n}}枚未満なら",
+"burnt":"灰になったカードが{{n}}枚未満なら",
+"wound":"敵の傷が{{n}}未満なら",
+"dim":"敵の弱りが{{n}}ターン未満なら",
+"smoulder":"敵のくすぶりが{{n}}未満なら",
+"guard":"守りが{{n}}未満なら",
+"might":"力が{{n}}未満なら",
+"oil":"残りの油が{{n}}未満なら",
+"shone":"このターンの燃え上がりが{{n}}回未満なら",
+"blazes":"この戦いの燃え上がりが{{n}}回未満なら",
+"played":"このターン先に使ったカードが{{n}}枚未満なら",
+"red":"このターン使った赤いカードが{{n}}枚未満なら",
+"blue":"このターン使った青いカードが{{n}}枚未満なら",
+"gold":"このターン使った金のカードが{{n}}枚未満なら",
+"foes":"敵が1体だけなら",
+"hurt":"この戦いで命を失ったのが{{n}}回未満なら",
+"turn":"{{n}}ターン目より前なら",
+"deck":"デッキが{{n}}枚未満なら",
+"moths":"蛾が{{n}}匹未満なら",
+"glass":"ガラスが{{n}}未満なら",
+"tolls":"吊られた鐘が{{n}}つ未満なら"
+},
+"no":{
+"r":"赤い炎がなければ",
+"s":"青い炎がなければ",
+"a":"金の炎がなければ",
+"p":"白い炎がなければ",
+"k":"影の炎がなければ",
+"lit":"炎が一つもなければ",
+"hand":"手札がなければ",
+"draw":"山札がなければ",
+"spent":"使ったカードがなければ",
+"burnt":"灰になったカードがなければ",
+"wound":"敵に傷がなければ",
+"dim":"敵が弱っていなければ",
+"smoulder":"敵がくすぶっていなければ",
+"guard":"守りがなければ",
+"might":"力がなければ",
+"oil":"油が残っていなければ",
+"shone":"このターン燃え上がっていなければ",
+"blazes":"この戦いでまだ燃え上がっていなければ",
+"played":"このターン最初のカードなら",
+"red":"このターン赤いカードを使っていなければ",
+"blue":"このターン青いカードを使っていなければ",
+"gold":"このターン金のカードを使っていなければ",
+"foes":"立っている敵がいなければ",
+"hurt":"この戦いで命を失っていなければ",
+"turn":"戦いが始まっていなければ",
+"deck":"デッキが空なら",
+"moths":"蛾がいなければ",
+"glass":"ガラスがなければ",
+"tolls":"吊られた鐘がなければ"
+},
+"at":{
+"r":"赤い炎が{{count}}つ以上あれば",
+"s":"青い炎が{{count}}つ以上あれば",
+"a":"金の炎が{{count}}つ以上あれば",
+"p":"白い炎が{{count}}つ以上あれば",
+"k":"影の炎が{{count}}つ以上あれば",
+"lit":"炎が{{count}}つ以上ともっていれば",
+"hand":"手札が{{count}}枚以上残っていれば",
+"draw":"山札が{{count}}枚以上あれば",
+"spent":"使ったカードが{{count}}枚以上あれば",
+"burnt":"灰になったカードが{{count}}枚以上あれば",
+"wound":"敵の傷が{{count}}以上なら",
+"dim":"敵の弱りが{{count}}ターン以上なら",
+"smoulder":"敵のくすぶりが{{count}}以上なら",
+"guard":"守りが{{count}}以上あれば",
+"might":"力が{{count}}以上あれば",
+"oil":"油が{{count}}以上残っていれば",
+"shone":"このターン{{count}}回以上燃え上がっていれば",
+"blazes":"この戦いで{{count}}回以上燃え上がっていれば",
+"played":"このターン先にカードを{{count}}枚以上使っていれば",
+"red":"このターン赤いカードを{{count}}枚以上使っていれば",
+"blue":"このターン青いカードを{{count}}枚以上使っていれば",
+"gold":"このターン金のカードを{{count}}枚以上使っていれば",
+"foes":"敵が{{count}}体以上いれば",
+"hurt":"この戦いで{{count}}回以上命を失っていれば",
+"turn":"{{count}}ターン目以降なら",
+"deck":"デッキが{{count}}枚以上なら",
+"moths":"蛾が{{count}}匹以上いれば",
+"glass":"ガラスが{{count}}以上あれば",
+"tolls":"鐘が{{count}}つ以上吊られていれば"
+},
+"one":{
+"r":"赤い炎がともっていれば",
+"s":"青い炎がともっていれば",
+"a":"金の炎がともっていれば",
+"p":"白い炎がともっていれば",
+"k":"影の炎がともっていれば",
+"lit":"炎がともっていれば",
+"hand":"手札が残っていれば",
+"draw":"山札があれば",
+"spent":"使ったカードがあれば",
+"burnt":"灰になったカードがあれば",
+"wound":"敵に傷があれば",
+"dim":"敵が弱っていれば",
+"smoulder":"敵がくすぶっていれば",
+"guard":"守りがあれば",
+"might":"力があれば",
+"oil":"油が残っていれば",
+"shone":"このターン燃え上がっていれば",
+"blazes":"この戦いで燃え上がっていれば",
+"played":"このターン先にカードを使っていれば",
+"red":"このターン赤いカードを使っていれば",
+"blue":"このターン青いカードを使っていれば",
+"gold":"このターン金のカードを使っていれば",
+"foes":"立っている敵がいれば",
+"hurt":"この戦いで命を失っていれば",
+"turn":"戦いが始まっていれば",
+"deck":"デッキにカードがあれば",
+"moths":"蛾がいれば",
+"glass":"ガラスがあれば",
+"tolls":"鐘が吊られていれば"
+}
+},
+"on":{
+"fight":"戦いの始めに",
+"turn":"ターンの始めに",
+"end":"ターンの終わりに",
+"play":"カードを使うと",
+"play_r":"赤いカードを使うと",
+"play_s":"青いカードを使うと",
+"play_a":"金のカードを使うと",
+"shine":"ランタンが燃え上がると",
+"whole":"つながった炎が四つ以上燃え上がると",
+"hurt":"命を失うと",
+"held":"攻撃を完全に防ぐと",
+"kill":"敵が倒れると",
+"burnt":"カードが灰になると",
+"shuffle":"使ったカードが山札に戻ると",
+"wounded":"敵に傷を負わせると",
+"guarded":"守りを得ると",
+"drink":"小瓶を使うと",
+"ring":"鐘が鳴ると",
+"shattered":"自分のガラスが割れると",
+"won":"戦いに勝つと",
+"shine_r":"赤が燃え上がると",
+"shine_s":"青が燃え上がると",
+"shine_a":"金が燃え上がると",
+"take":"手に入れたとき",
+"floor":"階を登ると",
+"rest":"休み場に着くと",
+"shop":"店に着くと",
+"event":"不思議な出来事に出会うと",
+"chest":"宝箱を開けると",
+"polish":"カードを磨くと",
+"card":"デッキにカードが加わると",
+"boss":"ボスが倒れると"
+},
+"climb":{
+"tower":"塔のすべて",
+"full":"短い塔"
+},
+"own":{
+"title":"自分の流儀",
+"line":"好きなように登りを整えられます。順位には入りません。",
+"seed":"塔の番号",
+"any":"なんでも",
+"go":"自分の流儀：{{all}}階のうち{{floor}}階"
+},
+"more":{
+"oil_other":"毎ターン、油+{{count}}。",
+"oilLess":"毎ターン、油-{{n}}。",
+"hand_other":"毎ターン、引くカード+{{count}}枚。",
+"handLess_other":"毎ターン、引くカード-{{count}}枚。",
+"first_other":"戦いの最初のターン、引くカード+{{count}}枚。",
+"size":"ランタンに入る炎+{{n}}。",
+"sizeLess":"ランタンに入る炎-{{n}}。",
+"long":"{{color}}の炎が二つ以上つながると、一つ長いものとして燃える。",
+"long3":"三つつながった炎は、四つ分の強さで燃える。",
+"blaze":"ランタンの赤と青の炎が{{n}}%強くなる。",
+"blazeLess":"ランタンの赤と青の炎が{{n}}%弱くなる。",
+"blazeOf":"燃え上がるとき、{{color}}の炎が{{n}}%強くなる。",
+"blazeOfLess":"燃え上がるとき、{{color}}の炎が{{n}}%弱くなる。",
+"offer_other":"戦いのあと、選べるカード+{{count}}枚。",
+"offerLess_other":"戦いのあと、選べるカード-{{count}}枚。",
+"vials_other":"小瓶の置き場所+{{count}}。",
+"vialsLess":"小瓶の置き場所-{{n}}。",
+"price":"店が{{n}}%高くなる。",
+"priceLess":"店が{{n}}%安くなる。",
+"rest":"休むと、命の上限の{{n}}%分多く回復する。",
+"restLess":"休んだときの回復が、命の上限の{{n}}%分減る。",
+"coins":"見つかる硬貨が{{n}}%増える。",
+"coinsLess":"見つかる硬貨が{{n}}%減る。",
+"keepguard":"ターンが始まっても、守りが{{n}}まで残る。",
+"keepoil":"使わなかった油が残る。",
+"keephand":"使わなかったカードが手札に残る。",
+"glassmost":"ガラスの上限+{{n}}。",
+"nodraw":"自分のターン中はカードを引けない。",
+"norest":"休み場で「休む」を選べない。",
+"noshop":"店に入れない。",
+"nopolish":"休み場でカードを磨けない。",
+"nocoins":"もう硬貨は見つからない。",
+"noheal":"命を回復できない。",
+"foehp":"敵の命+{{n}}%。",
+"foehpLess":"敵の命-{{n}}%。",
+"foemight":"敵の攻撃+{{n}}。",
+"foemightLess":"敵の攻撃-{{n}}。",
+"revive":"一度だけ、倒れるときに命{{n}}%で立ち上がる。",
+"shade":"戦いが影の炎一つで始まる。",
+"cold":"休み場がない。代わりにお守りが置いてある。",
+"strangers":"すべての登り手のカードが出る。",
+"glassmostLess":"ガラスの上限-{{n}}。",
+"two":"頂上でボスが二体待っている。",
+"wings":"次の階のどの場所へも進める。",
+"strong":"各部の6階から、戦いの半分が強い敵になる。",
+"threefold":"選んだカードが、三枚ずつ手に入る。",
+"hunt":"ふつうの戦いでは、カードの代わりにお守りが手に入る。",
+"rares":"戦いのあとに出るのは珍しいカードだけ。",
+"endless":"塔に終わりがない。三つの部が繰り返し、そのたびにすべての敵が強くなる。"
+},
+"way":{
+"nothing":"何も起こらない。",
+"hp":"命を{{n}}失う。",
+"heal":"命を{{n}}回復。",
+"healall":"命をすべて回復。",
+"healpart":"命の上限の{{n}}%を回復。",
+"most":"命の上限が{{n}}増える。",
+"mostLess":"命の上限が{{n}}減る。",
+"mostpart":"命の上限が{{n}}%になる。",
+"coins_other":"硬貨を{{count}}枚得る。",
+"pay_other":"硬貨を{{count}}枚払う。",
+"vials_other":"小瓶を{{count}}つ得る。",
+"named":"「{{name}}」を得る。",
+"polish_other":"カードが{{count}}枚、運まかせで磨かれる。",
+"polishall":"カードがすべて磨かれる。",
+"swap_other":"最初のカードのうち{{count}}枚が別のものになる。",
+"rare":"珍しいカード三枚から一枚を選ぶ。",
+"cards":"カード三枚から一枚を選ぶ。",
+"cards2":"少し珍しいカード三枚から一枚を選ぶ。",
+"anycards":"誰のものでもないカード三枚から一枚を選ぶ。",
+"card":"「{{name}}」がデッキに加わる。",
+"keep":"三つのお守りから一つを選ぶ。",
+"keepBoss":"ボスのお守り三つから一つを選ぶ。",
+"gain_other":"お守りを{{count}}つ、運まかせで得る。",
+"gainBoss":"ボスのお守りを一つ、運まかせで得る。",
+"losekeep":"お守りを一つ、運まかせで失う。",
+"cut_other":"デッキからカードを{{count}}枚取り除く。",
+"choosePolish_other":"カードを{{count}}枚選んで磨く。",
+"copy_other":"デッキのカードを{{count}}枚写す。",
+"change_other":"デッキのカードを{{count}}枚、別のものに取り替える。",
+"cutburdens":"重荷がすべてデッキから消える。",
+"fight":"戦い：{{names}}。",
+"odds":"{{n}}%の確率で：{{do}}",
+"oddsElse":"外れると：{{do}}",
+"embers_other":"次の戦いを白い炎{{count}}つで始める。",
+"go":"何が来るか見てみる。",
+"needCoins":"硬貨が{{n}}枚必要。",
+"needHp":"命が{{n}}必要。",
+"needKeeps":"お守りが必要。",
+"needBurdens":"重荷が必要。",
+"needVials":"小瓶が必要。",
+"cardMany":"「{{name}}」が{{n}}枚デッキに加わる。",
+"draft_other":"デッキは空。カード三枚から一枚を選ぶのを{{count}}回くり返す。",
+"heap_other":"デッキは運まかせのカード{{count}}枚。"
+},
+"trait":{
+"rage":"燃え上がるたび、力+{{n}}。",
+"idle":"あなたが燃え上がらせずにターンを終えると、力+{{n}}。",
+"hide":"あなたの1ターンに失う命は{{n}}まで。",
+"shy":"一度の攻撃で受けるダメージは{{n}}まで。",
+"shell":"守りがターンの始めに消えない。",
+"split":"倒れると、小さなものが二体出てくる。",
+"wrath":"ほかの敵が倒れると、力+{{n}}。",
+"last":"倒れるときに：{{do}}",
+"flameeater":"{{color}}が燃え上がると、炎1つにつき命を{{n}}回復する。",
+"count":"あなたがカードを{{n}}枚使うごとに：{{do}}"
+},
+"ask":{
+"burn_other":"灰にするカードを{{count}}枚選ぶ",
+"throw_other":"捨てるカードを{{count}}枚選ぶ",
+"shape":"この戦いの間磨くカードを選ぶ",
+"hand_other":"手札に加えるカードを{{count}}枚選ぶ",
+"top_other":"山札の上に置くカードを{{count}}枚選ぶ",
+"copy_other":"手札に写すカードを{{count}}枚選ぶ",
+"do":"これにする"
+},
+"spark":{
+"have":"火種：3つのうち{{n}}"
+},
+"deed":{
+"up-wick":{
+"name":"点灯夫の道",
+"text":"ウィックで塔のすべてを登りきる。"
+},
+"up-mora":{
+"name":"蛾の道",
+"text":"モーラで塔のすべてを登りきる。"
+},
+"up-tobin":{
+"name":"鐘の道",
+"text":"トビンで塔のすべてを登りきる。"
+},
+"up-isolde":{
+"name":"ガラスの道",
+"text":"イゾルデで塔のすべてを登りきる。"
+},
+"short-top":{
+"name":"短い階段で",
+"text":"短い塔の頂上に着く。"
+},
+"first-dark":{
+"name":"根もとの灯",
+"text":"三つの火種を運び上げ、最初の闇を終わらせる。"
+},
+"night-5":{
+"name":"五つの夜",
+"text":"第5夜以上で塔のすべてを登りきる。"
+},
+"night-10":{
+"name":"十の夜",
+"text":"第10夜以上で塔のすべてを登りきる。"
+},
+"night-15":{
+"name":"十五の夜",
+"text":"第15夜以上で塔のすべてを登りきる。"
+},
+"night-21":{
+"name":"どの夜よりも長い夜",
+"text":"第21夜で塔のすべてを登りきる。"
+},
+"boss-1":{
+"name":"水から上がる",
+"text":"第1部のボスを倒す。"
+},
+"boss-2":{
+"name":"鎖を抜ける",
+"text":"第2部のボスを倒す。"
+},
+"boss-3":{
+"name":"雲の上",
+"text":"第3部のボスを倒す。"
+},
+"clean-elite":{
+"name":"かすり傷もなく",
+"text":"命を失わずに強い敵を倒す。"
+},
+"clean-boss":{
+"name":"指一本触れさせず",
+"text":"命を失わずにボスを倒す。"
+},
+"one-turn":{
+"name":"ひと息で",
+"text":"最初のターンで戦いに勝つ。"
+},
+"boss-quick":{
+"name":"目を覚ます前に",
+"text":"4ターン以内にボスを倒す。"
+},
+"long-fight":{
+"name":"根気の勝ち",
+"text":"15ターン続いた戦いに勝つ。"
+},
+"last-life":{
+"name":"首の皮一枚",
+"text":"残りの命3以下で戦いに勝つ。"
+},
+"light-150":{
+"name":"谷からも見えた",
+"text":"一度の燃え上がりで150の光を放つ。"
+},
+"light-400":{
+"name":"二つ目の太陽",
+"text":"一度の燃え上がりで400の光を放つ。"
+},
+"three-blazes":{
+"name":"立て続けに",
+"text":"1ターンに3回燃え上がらせる。"
+},
+"blow-100":{
+"name":"重い手",
+"text":"一手で敵の命を100奪う。"
+},
+"blow-250":{
+"name":"何も残らない",
+"text":"一手で敵の命を250奪う。"
+},
+"guard-100":{
+"name":"壁",
+"text":"一度に守り100を持つ。"
+},
+"might-15":{
+"name":"牛の力",
+"text":"戦いで力15を持つ。"
+},
+"thorns-12":{
+"name":"触るな",
+"text":"戦いでとげ12を持つ。"
+},
+"played-15":{
+"name":"素早い指",
+"text":"1ターンにカードを15枚使う。"
+},
+"hand-10":{
+"name":"両手いっぱい",
+"text":"手札を一度に9枚持つ。"
+},
+"burnt-12":{
+"name":"すべて灰に",
+"text":"一度の戦いでカードを12枚灰にする。"
+},
+"lit-6":{
+"name":"もっと長い芯",
+"text":"ウィックで、一度に6つの炎をともす。"
+},
+"moths-40":{
+"name":"群れ",
+"text":"灯のまわりに蛾を40匹集める。"
+},
+"tolls-5":{
+"name":"鐘の合奏",
+"text":"一度に5つの鐘を吊るす。"
+},
+"glass-30":{
+"name":"ガラスの館",
+"text":"ガラス30の後ろに立つ。"
+},
+"smoulder-50":{
+"name":"遅い火",
+"text":"敵のくすぶりを50にする。"
+},
+"wound-30":{
+"name":"穴だらけ",
+"text":"敵に傷を30負わせる。"
+},
+"small-deck":{
+"name":"薄い束",
+"text":"カード15枚以下で頂上に着く。"
+},
+"big-deck":{
+"name":"持ち物すべて",
+"text":"カード40枚以上で頂上に着く。"
+},
+"all-polished":{
+"name":"くもりなし",
+"text":"すべてのカードを磨いて頂上に着く。"
+},
+"no-rare":{
+"name":"ありふれたもの",
+"text":"珍しいカードなしで塔のすべてを登りきる。"
+},
+"burdens-4":{
+"name":"荷の下で",
+"text":"重荷4枚をデッキに入れて頂上に着く。"
+},
+"full-life":{
+"name":"朝のように",
+"text":"命が満ちたまま頂上に着く。"
+},
+"quick-top":{
+"name":"ひと息に上まで",
+"text":"60ターン以内に塔のすべてを登りきる。"
+},
+"coins-600":{
+"name":"重いポケット",
+"text":"硬貨を600枚持つ。"
+},
+"keeps-20":{
+"name":"掛け釘いっぱい",
+"text":"お守りを20持つ。"
+},
+"runs-10":{
+"name":"もう一度",
+"text":"10回登り終える。"
+},
+"runs-100":{
+"name":"さらにもう一度",
+"text":"100回登り終える。"
+},
+"days-7":{
+"name":"毎晩",
+"text":"今日の塔を7日続けて登る。"
+},
+"found-250":{
+"name":"知りたがりの目",
+"text":"塔で250の違うものに出会う。"
+},
+"found-600":{
+"name":"隠しごとなし",
+"text":"塔で600の違うものに出会う。"
+},
+"keeps-few":{
+"name":"空の掛け釘",
+"text":"お守り4つ以下で塔のすべてを登りきる。"
+},
+"coins-none":{
+"name":"渡し賃もない",
+"text":"硬貨5枚以下で頂上に着く。"
+},
+"unpolished":{
+"name":"ありのまま",
+"text":"磨いたカードなしで頂上に着く。"
+},
+"no-red":{
+"name":"赤い炎なしで",
+"text":"赤いカードを一枚も持たずに頂上に着く。"
+},
+"rares-8":{
+"name":"不思議ぞろい",
+"text":"珍しいカードを8枚持って頂上に着く。"
+},
+"fell-3":{
+"name":"まとめて",
+"text":"一手で敵を3体倒す。"
+},
+"oil-8":{
+"name":"あふれんばかり",
+"text":"一度に油8を持つ。"
+},
+"dim-8":{
+"name":"影も残らぬほど",
+"text":"1体の敵の弱りを8にする。"
+},
+"vials-4":{
+"name":"かちゃかちゃ",
+"text":"一度に小瓶を4つ持つ。"
+},
+"most-100":{
+"name":"厚い蝋",
+"text":"命の上限を100にする。"
+}
+},
+"book":{
+"title":"本",
+"of":"{{all}}のうち{{n}}",
+"any":"誰のものでもない",
+"burden":"重荷など",
+"did":"達成",
+"again":"この塔をもう一度登る",
+"tabs":{
+"cards":"カード",
+"keeps":"お守り",
+"vials":"小瓶",
+"foes":"敵",
+"deeds":"功績",
+"past":"これまでの登り"
+},
+"none":{
+"cards":"ここにあるものには、まだ出会っていません。",
+"keeps":"お守りはまだ見つかっていません。",
+"vials":"小瓶はまだ見つかっていません。",
+"foes":"敵にはまだ出会っていません。",
+"past":"まだ登った記録はありません。"
+},
+"life":"命{{n}}。"
+}
 }

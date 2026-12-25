@@ -1,498 +1,2897 @@
 {
-  "name": "Glasswick",
-  "tagline": "Vystup na věž, která pohltila světlo.",
-  "title": {
-    "climb": "Vzhůru",
-    "go": "Stoupat dál",
-    "where": "Patro {{floor}} z {{all}} · život {{hp}}",
-    "skip": "Podobné hry už znám"
-  },
-  "sound": "Zvuk",
-  "close": "Zavřít",
-  "back": "Zpět",
-  "end": "Ukončit tah",
-  "endSure": "Ukončit? Stiskni znovu",
-  "you": "Ty",
-  "nameless": "Někdo",
-  "cut": "Server je nedostupný. Zkouším to znovu.",
-  "waiting": "Čekám na server.",
-  "lost_one": "{{count}} zdejší tah byl vrácen: hra pokračovala jinde.",
-  "lost_few": "{{count}} zdejší tahy byly vráceny: hra pokračovala jinde.",
-  "lost_many": "{{count}} zdejšího tahu bylo vráceno: hra pokračovala jinde.",
-  "lost_other": "{{count}} zdejších tahů bylo vráceno: hra pokračovala jinde.",
-  "changed": "Věž se změnila. Tvůj výstup skončil. Body: {{score}}.",
-  "elsewhere": {
-    "title": "Hraješ jinde",
-    "line": "Tento výstup je otevřený na jiné obrazovce.",
-    "here": "Hrát tady"
-  },
-  "rekindled": "Lucerna znovu chytá. Vstáváš s polovinou života.",
-  "floor": {
-    "of": "{{n}}/{{all}}"
-  },
-  "color": {
-    "r": "červený",
-    "s": "modrý",
-    "a": "zlatý",
-    "p": "bílý"
-  },
-  "press": "Zahraješ ji tažením nahoru nebo dalším stisknutím.",
-  "lamp": {
-    "r": "Červené plameny: zásah všem nepřátelům za {{n}}.",
-    "rWhole": "Plné vzplanutí je oslabí: udeří o čtvrtinu slaběji.",
-    "s": "Modré plameny: obrana {{n}}.",
-    "sWhole": "Plné vzplanutí také zasáhne všechny nepřátele za 22.",
-    "a": "Zlaté plameny: karty +{{n}}.",
-    "aWhole": "Plné vzplanutí přinese i víc oleje."
-  },
-  "oil_one": "{{count}} kapka oleje",
-  "oil_few": "{{count}} kapky oleje",
-  "oil_many": "{{count}} kapky oleje",
-  "oil_other": "{{count}} kapek oleje",
-  "pot": "Olej",
-  "pile": {
-    "draw": "Karty k líznutí",
-    "spent": "Použité karty"
-  },
-  "deck": {
-    "title_one": "Tvůj balíček · {{count}} karta",
-    "title_few": "Tvůj balíček · {{count}} karty",
-    "title_many": "Tvůj balíček · {{count}} karty",
-    "title_other": "Tvůj balíček · {{count}} karet",
-    "see_one": "Zobrazit balíček ({{count}} karta)",
-    "see_few": "Zobrazit balíček ({{count}} karty)",
-    "see_many": "Zobrazit balíček ({{count}} karty)",
-    "see_other": "Zobrazit balíček ({{count}} karet)",
-    "line": "Klepni na kartu a přečti si ji."
-  },
-  "hint": {
-    "drag": "Přetáhni kartu na bestii.",
-    "guard": "Chystá se udeřit za {{n}}. Modré karty chrání.",
-    "lantern": "Každá zahraná karta je plamen. Se čtvrtým lucerna vzplane!",
-    "charge": "Zhluboka se nadechuje. Příští tah přijde těžký úder.",
-    "oil": "Karty stojí olej. Každý tah dostaneš tři kapky.",
-    "end": "Došel olej? Ukonči tah. V dalším přijdou nové karty.",
-    "join": "Stejné barvy vedle sebe hoří mnohem silněji.",
-    "two": "Karta za dvě kapky zažehne dva plameny.",
-    "gold": "Přišla zlatá karta. Zlaté stojí málo a přinášejí další.",
-    "white": "Bílý plamen přijme barvu toho vedle.",
-    "shade": "Stínový plamen nic nedělá a rozděluje barvy.",
-    "half": "Pohltila tvé plameny! Blíží se její největší úder.",
-    "thorns": "Trny: každý zásah kartou zraní i tebe.",
-    "dimmed": "Pohasínáš: tvé údery jsou o čtvrtinu slabší.",
-    "foeguard": "Modrý štít přijímá zásahy první.",
-    "might": "Sbírá sílu. Každý její úder zesílí.",
-    "wound": "Raněného nepřítele bolí každý zásah víc.",
-    "vial": "Klepnutím lahvičku použiješ. Olej nestojí.",
-    "dark": "Tma houstne. Nepřátelé každý tah sílí."
-  },
-  "sign": {
-    "guard": "Obrana přijímá zásahy první. Ta tvoje zmizí na začátku tvého dalšího tahu.",
-    "oil": "Olejem platíš za karty. Každý tah dostaneš tři kapky; co zbude, propadne.",
-    "might": "Síla se přičítá ke každému úderu.",
-    "wound": "Rána se přičítá ke každému zásahu tohoto nepřítele. Každý tah se třetina zahojí.",
-    "dim": "Pohasnutí: po tolik tahů jsou údery o čtvrtinu slabší.",
-    "thorns": "Trny: každý zásah kartou tě zraní o tolik.",
-    "sun": "Každé vzplanutí také popálí všechny nepřátele o tolik.",
-    "halo": "Každé vzplanutí také přidá tolik obrany.",
-    "eye": "O tolik karet si každý tah lízneš víc.",
-    "white": "Bílý plamen přijme barvu plamene vedle sebe.",
-    "shade": "Stínový plamen zabírá místo a rozděluje barvy.",
-    "charge": "Hluboký nádech: příští tah přijde velmi těžký úder."
-  },
-  "plan": {
-    "is": "Co udělá",
-    "hit": "Udeří za {{n}}.",
-    "hits": "Udeří za {{n}}, {{times}}krát.",
-    "guard": "Bude se bránit.",
-    "might": "Nasbírá sílu.",
-    "dim": "Nechá tě pohasnout.",
-    "thorns": "Naroste mu trní.",
-    "shade": "Vloží ti do lucerny stínový plamen.",
-    "charge": "Zhluboka se nadechuje: pak přijde velmi těžký úder.",
-    "call": "Přivolá svá mláďata.",
-    "none": "Spí."
-  },
-  "do": {
-    "hit": "Udeř za {{n}}.",
-    "hitTimes": "Udeř za {{n}}, {{times}}krát.",
-    "hitAll": "Udeř všechny nepřátele za {{n}}.",
-    "hitAllTimes": "Udeř všechny nepřátele za {{n}}, {{times}}krát.",
-    "again": "Pokud lucerna tento tah vzplanula, udeř o {{n}} víc.",
-    "hitwounds": "Udeř za {{n}} a o {{a}} víc za každý bod rány.",
-    "hitlights": "Udeř za {{n}} a o {{a}} víc za každý {{color}} plamen.",
-    "guard": "Obrana {{n}}.",
-    "guardlights": "Obrana {{n}} a o {{a}} víc za každý {{color}} plamen.",
-    "snuff": "Zhasni poslední plamen.",
-    "white": "Poslední plamen zbělá a přijme barvu toho vedle.",
-    "cleanse": "Stínové plameny zmodrají.",
-    "now": "Lucerna hned vzplane.",
-    "draw_one": "Lízni {{count}} kartu.",
-    "draw_few": "Lízni {{count}} karty.",
-    "draw_many": "Lízni {{count}} karty.",
-    "draw_other": "Lízni {{count}} karet.",
-    "oil": "Olej +{{n}}.",
-    "might": "Síla +{{n}}.",
-    "heal": "Život +{{n}}.",
-    "wound": "Rána {{n}}.",
-    "woundAll": "Rána {{n}} všem nepřátelům.",
-    "dim": "Pohasnutí {{count}}.",
-    "dimAll": "Pohasnutí {{count}} všem nepřátelům.",
-    "add": "Zažehni ještě jeden {{color}} plamen.",
-    "copy": "Zažehni ještě jeden plamen, stejný jako poslední.",
-    "fill": "Naplň lucernu zlatými plameny.",
-    "mightAlways": "Do konce boje síla +{{n}}.",
-    "sunAlways": "Do konce boje každé vzplanutí také udeří všechny nepřátele za {{n}}.",
-    "haloAlways": "Do konce boje každé vzplanutí také přidá obranu {{n}}.",
-    "eyeAlways_one": "Do konce boje si každý tah lízni o {{count}} kartu víc.",
-    "eyeAlways_few": "Do konce boje si každý tah lízni o {{count}} karty víc.",
-    "eyeAlways_many": "Do konce boje si každý tah lízni o {{count}} karty víc.",
-    "eyeAlways_other": "Do konce boje si každý tah lízni o {{count}} karet víc."
-  },
-  "card": {
-    "lights_one": "Zažehne {{count}} plamen.",
-    "lights_few": "Zažehne {{count}} plameny.",
-    "lights_many": "Zažehne {{count}} plamene.",
-    "lights_other": "Zažehne {{count}} plamenů.",
-    "once": "Jednou za boj.",
-    "slash": "Sek",
-    "ward": "Kryt",
-    "notch": "Zářez",
-    "breath": "Nádech",
-    "sweep": "Rozmach",
-    "flurry": "Smršť úderů",
-    "heavyblow": "Těžký úder",
-    "spark": "Jiskra",
-    "longflame": "Dlouhý plamen",
-    "afterglow": "Dosvit",
-    "reddawn": "Rudý úsvit",
-    "backdraft": "Zpětný žár",
-    "reopen": "Stará rána",
-    "kindle": "Podpal",
-    "emberrain": "Déšť žhavíků",
-    "fallingstar": "Létavice",
-    "quickguard": "Rychlý kryt",
-    "irondoor": "Železná vrata",
-    "mist": "Chladná mlha",
-    "deepwell": "Hluboká studna",
-    "bluehour": "Modrá hodina",
-    "pinchout": "Zhasni knot",
-    "shadowfeast": "Vypij tmu",
-    "rime": "Jinovatka",
-    "moonwater": "Měsíční voda",
-    "hightide": "Příliv",
-    "oildrop": "Poslední kapka",
-    "bleach": "Vybělení",
-    "mark": "Znamení",
-    "whiteflame": "Bílý plamen",
-    "echo": "Ozvěna",
-    "wardrum": "Válečný buben",
-    "clearsight": "Jasný zrak",
-    "halo": "Svatozář",
-    "sunfire": "Sluneční žár",
-    "highnoon": "Pravé poledne"
-  },
-  "vial": {
-    "drink": "Použít",
-    "aim": "Klepni na nepřítele.",
-    "fire": "Oheň v lahvi",
-    "fireText": "Zasáhni jednoho nepřítele za 18.",
-    "stone": "Kamenný prach",
-    "stoneText": "Obrana 14.",
-    "oil": "Olej do lampy",
-    "oilText": "Olej +2.",
-    "sight": "Bystré oko",
-    "sightText": "Lízni 3 karty.",
-    "mend": "Nová kůže",
-    "mendText": "Život +12.",
-    "white": "Bílý líh",
-    "whiteText": "Zažehni dva bílé plameny. Přijmou barvu toho vedle."
-  },
-  "keeps": "Talismany",
-  "keep": {
-    "title": "Vezmi si jeden talisman",
-    "whetstone": {
-      "name": "Brousek",
-      "text": "Každý boj začínáš se silou 1."
-    },
-    "bluecloak": {
-      "name": "Modrý plášť",
-      "text": "Každý boj začínáš s obranou 8."
-    },
-    "longwick": {
-      "name": "Dlouhý knot",
-      "text": "V prvním tahu boje máš o 1 kapku oleje a 1 kartu víc."
-    },
-    "smalllantern": {
-      "name": "Malá lucerna",
-      "text": "Lucerna pojme tři plameny. Tři spojené hoří jako čtyři."
-    },
-    "greatlantern": {
-      "name": "Velká lucerna",
-      "text": "Lucerna pojme pět plamenů a každý boj začíná se dvěma bílými."
-    },
-    "ruby": {
-      "name": "Červené sklo",
-      "text": "Dva a více spojených červených plamenů hoří, jako by byl o jeden víc."
-    },
-    "sapphire": {
-      "name": "Modré sklo",
-      "text": "Dva a více spojených modrých plamenů hoří, jako by byl o jeden víc."
-    },
-    "amber": {
-      "name": "Zlaté sklo",
-      "text": "Dva a více spojených zlatých plamenů hoří, jako by byl o jeden víc."
-    },
-    "bread": {
-      "name": "Tmavý chléb",
-      "text": "Po každém boji život +5."
-    },
-    "needle": {
-      "name": "Žhavá jehla",
-      "text": "Když vzplane červená, všichni nepřátelé dostanou ránu 2. Raněného nepřítele bolí každý zásah víc."
-    },
-    "bell": {
-      "name": "Puklý zvon",
-      "text": "První vzplanutí v každém tahu přidá obranu 4."
-    },
-    "whitewax": {
-      "name": "Bílý vosk",
-      "text": "Každý boj začínáš s jedním bílým plamenem. Přijme barvu toho vedle."
-    }
-  },
-  "place": {
-    "fight": "Boj",
-    "elite": "Silný nepřítel",
-    "event": "Něco zvláštního",
-    "shop": "Obchod",
-    "chest": "Poklad",
-    "rest": "Místo k odpočinku",
-    "boss": "Noc"
-  },
-  "map": {
-    "first": "Vyber si, kam půjdeš.",
-    "next": "Kam teď?",
-    "only": "Vzhůru."
-  },
-  "cards": {
-    "title": "Vezmi si jednu kartu",
-    "line": "Klepni na kartu a přečti si ji.",
-    "take": "Vzít",
-    "none": "Nevzít žádnou",
-    "have_one": "Pro {{color}} plamen máš {{count}} kartu.",
-    "have_few": "Pro {{color}} plamen máš {{count}} karty.",
-    "have_many": "Pro {{color}} plamen máš {{count}} karty.",
-    "have_other": "Pro {{color}} plamen máš {{count}} karet."
-  },
-  "choose": {
-    "polish": "Vyleštit",
-    "polishLine": "Vyleštěná karta je silnější natrvalo.",
-    "cut": "Odebrat",
-    "cutLine": "Čím méně karet, tím dřív se vrátí ty dobré.",
-    "copy": "Zkopírovat",
-    "copyLine": "Dostaneš ještě jednu stejnou kartu."
-  },
-  "rest": {
-    "title": "Tichý kout",
-    "heal": "Odpočinout si",
-    "healText": "Život +{{n}}. Máš {{hp}} z {{most}}.",
-    "polish": "Vyleštit kartu",
-    "polishText": "Jedna karta natrvalo zesílí.",
-    "bank": "Zahrabat žhavé uhlíky",
-    "bankText": "Život +{{n}} a příští boj začneš se dvěma bílými plameny."
-  },
-  "shop": {
-    "title": "Prodavač svíček",
-    "line": "Klepni na kartu a přečti si ji.",
-    "buy": "Koupit za {{n}}",
-    "cut": "Odebrat kartu",
-    "cutText": "Vyřaď jednu kartu z balíčku.",
-    "leave": "Jít dál"
-  },
-  "event": {
-    "well": {
-      "name": "Studna",
-      "line": "Hluboko dole se něco třpytí.",
-      "0": "Slézt dolů",
-      "0Text": "Ztratíš 9 životů. Vyber si jeden ze tří talismanů.",
-      "1": "Napít se",
-      "1Text": "Život +14.",
-      "2": "Projít kolem",
-      "2Text": "Nic se nestane."
-    },
-    "statue": {
-      "name": "Slepá socha",
-      "line": "Má otevřené dlaně.",
-      "0": "Položit jí do dlaní kartu",
-      "0Text": "Odeber jednu kartu z balíčku.",
-      "1": "Vzít mince u jejích nohou",
-      "1Text": "Získáš 30 mincí."
-    },
-    "forge": {
-      "name": "Studená kovárna",
-      "line": "Jeden uhlík ještě žhne.",
-      "0": "Pracovat opatrně",
-      "0Text": "Vyber jednu kartu k vyleštění.",
-      "1": "Rozdmýchat oheň",
-      "1Text": "Ztratíš 8 životů. Vyleští se dvě náhodné karty."
-    },
-    "peddler": {
-      "name": "Podomní obchodník",
-      "line": "Z rance visí masky.",
-      "0": "Vyměnit rok života",
-      "0Text": "Tvůj plný život klesne o 6. Vyber si jednu ze tří vzácných karet.",
-      "1": "Kousek ranec ponést",
-      "1Text": "Získáš 25 mincí."
-    },
-    "travellers": {
-      "name": "Poutníci u ohně",
-      "line": "Dělají ti místo.",
-      "0": "Pojíst s nimi",
-      "0Text": "Tvůj plný život vzroste o 6.",
-      "1": "Požádat o lék",
-      "1Text": "Získáš 2 lahvičky."
-    },
-    "mirror": {
-      "name": "Rozbité zrcadlo",
-      "line": "Tvá lucerna se dívá zpět.",
-      "0": "Zvednout kartu",
-      "0Text": "Zkopíruj jednu kartu z balíčku.",
-      "1": "Pohlédnout si do očí",
-      "1Text": "Život +8."
-    }
-  },
-  "twist": {
-    "title": "Jak chceš stoupat?",
-    "line": "Vyber si jedno. Platí po celý výstup.",
-    "gift": {
-      "name": "Dar",
-      "text": "Začínáš s talismanem."
-    },
-    "small": {
-      "name": "Malá lucerna",
-      "text": "Pojme tři plameny a tři spojené hoří jako čtyři."
-    },
-    "great": {
-      "name": "Velká lucerna",
-      "text": "Pojme pět plamenů a začíná se dvěma bílými."
-    },
-    "shaded": {
-      "name": "Saze",
-      "text": "Každý boj začíná se stínovým plamenem. Nepřátelé mají o desetinu méně života."
-    },
-    "thin": {
-      "name": "Tenká nit života",
-      "text": "Máš nejvýš 42 životů a po každém boji se ti vrátí 8."
-    },
-    "bright": {
-      "name": "Jasná noc",
-      "text": "Červená a modrá vzplanou o polovinu silněji. Nepřátelé udeří o 2 víc."
-    },
-    "mixed": {
-      "name": "Cizí karty",
-      "text": "Čtyři z tvých prvních karet jsou jiné. Máš nejvýš 46 životů."
-    },
-    "cold": {
-      "name": "Studená ohniště",
-      "text": "Není kde odpočívat. Místo toho tam leží talisman."
-    }
-  },
-  "night": {
-    "0": "První noc",
-    "1": "Druhá noc",
-    "2": "Třetí noc",
-    "3": "Čtvrtá noc",
-    "0Text": "Nejmírnější výstup.",
-    "1Text": "Silnější nepřátelé. Od 6. patra stínové plameny. Skóre ×1,3",
-    "2Text": "Nepřátelé začínají s obranou a udeří víc. Skóre ×1,65",
-    "3Text": "Tma houstne dřív. Skóre ×2"
-  },
-  "foe": {
-    "gnawer": "Hlodač",
-    "shellback": "Krunýřník",
-    "ragwing": "Hadrokřídlec",
-    "mirejaw": "Bahnotlama",
-    "briar": "Trnitec",
-    "veil": "Závoj",
-    "antlered": "Parohatý",
-    "coil": "Klubko řetězů",
-    "sleeper": "Hlodač",
-    "youngjaw": "Bahnotlama",
-    "brood": "Mládě",
-    "pup": "Hlodač",
-    "flit": "Hadrokřídlec",
-    "nighteater": "Noc Požíračka",
-    "nightbrood": "Noc Matka",
-    "nightveil": "Noc Závoj"
-  },
-  "got": {
-    "polish": "Vyleštěná karta: {{name}}",
-    "coins_one": "{{count}} mince",
-    "coins_few": "{{count}} mince",
-    "coins_many": "{{count}} mince",
-    "coins_other": "{{count}} mincí",
-    "vial": "Nalezená lahvička: {{name}}"
-  },
-  "over": {
-    "first": "První světlo hoří",
-    "firstLine": "Ale věž sahá mnohem výš.",
-    "second": "Výš a jasněji",
-    "secondLine": "Teď si cestu vzhůru volíš ty. Každý výstup začíná s novými kartami.",
-    "third": "Cestu už znáš",
-    "thirdLine": "Na samém vrcholu čeká noc.",
-    "higher": "Jít výš",
-    "title": "Úvodní obrazovka",
-    "again": "Vystoupat znovu",
-    "won": "Velká lampa hoří",
-    "wonLine": "Úsvit se rozlévá po věži dolů.",
-    "lost": "Lucerna zhasíná",
-    "by": "Zdolává tě {{foe}}. Poškození: {{n}}, odvráceno: {{held}}.",
-    "floors": "Zdolaná patra: {{n}}",
-    "light": "Největší vzplanutí: {{n}}",
-    "top": "Vrchol dosažen",
-    "life": "Zbylý život: {{n}}",
-    "quick_one": "Za {{count}} tah",
-    "quick_few": "Za {{count}} tahy",
-    "quick_many": "Za {{count}} tahu",
-    "quick_other": "Za {{count}} tahů",
-    "newBest": "Tvůj zatím nejlepší výstup!",
-    "toBest": "Body do rekordu: {{n}}"
-  },
-  "day": {
-    "title": "Věž dne",
-    "once": "Jeden pokus denně",
-    "climb": "Na dnešní věž",
-    "done": "Tvůj dnešní výsledek: {{score}}",
-    "yesterday": "Včera první: {{name}}, {{score}}"
-  },
-  "week": {
-    "title": "Tento týden",
-    "fresh": "V pondělí začíná znovu",
-    "together_one": "Tento týden jste společně vystoupali {{count}} patro.",
-    "together_few": "Tento týden jste společně vystoupali {{count}} patra.",
-    "together_many": "Tento týden jste společně vystoupali {{count}} patra.",
-    "together_other": "Tento týden jste společně vystoupali {{count}} pater."
-  },
-  "records": {
-    "title": "Tvé výstupy",
-    "best": "Rekord",
-    "runs": "Výstupy",
-    "wins": "Na vrcholu",
-    "more": "Jméno a záznamy",
-    "nameless": "Neuvádět mé jméno v žebříčcích",
-    "clear": "Smazat mé záznamy",
-    "clearSure": "Dalším stisknutím smažeš všechny"
-  },
-  "menu": {
-    "title": "Nabídka",
-    "sure": "Zeptat se, když končím tah a ještě mám co zahrát",
-    "leave": "Na úvodní obrazovku",
-    "give": "Vzdát tento výstup",
-    "giveLine": "Výstup tady skončí. Dosavadní skóre zůstane.",
-    "giveUp": "Vzdát"
-  },
-  "help": {
-    "title": "Jak to funguje",
-    "lantern": "Každá zahraná karta zažehne plamen své barvy. Když hoří všechna místa, lucerna vzplane: červená popálí všechny nepřátele, modrá tě chrání, zlatá přidá karty a olej. Čím delší řada jedné barvy, tím silnější."
-  }
+"name":"Glasswick",
+"tagline":"Vystup na věž, která pohltila světlo.",
+"title":{
+"climb":"Vzhůru",
+"go":"Stoupat dál",
+"where":"Patro {{floor}} z {{all}} · život {{hp}}",
+"skip":"Podobné hry už znám",
+"skipped":"Tohle je krátká věž. Ta celá a tři další hrdinové čekají na úvodní obrazovce."
+},
+"sound":"Zvuk",
+"close":"Zavřít",
+"back":"Zpět",
+"end":"Ukončit tah",
+"endSure":"Ukončit? Stiskni znovu",
+"you":"Ty",
+"nameless":"Někdo",
+"cut":"Server je nedostupný. Zkouším to znovu.",
+"cannot":"Tenhle výstup nemůže pokračovat tak, jak zůstal, a proto končí tam, kde stál.",
+"waiting":"Čekám na server.",
+"lost_few":"{{count}} zdejší tahy byly vráceny: hra pokračovala jinde.",
+"lost_many":"{{count}} zdejšího tahu bylo vráceno: hra pokračovala jinde.",
+"lost_one":"{{count}} zdejší tah byl vrácen: hra pokračovala jinde.",
+"lost_other":"{{count}} zdejších tahů bylo vráceno: hra pokračovala jinde.",
+"changed":"Věž se změnila. Tvůj výstup skončil. Body: {{score}}.",
+"changedDay":"Věž se změnila. Můžeš na ni vystoupit znovu od začátku.",
+"elsewhere":{
+"title":"Hraješ jinde",
+"line":"Tento výstup je otevřený na jiné obrazovce.",
+"here":"Hrát tady"
+},
+"rekindled":"Lucerna znovu chytá. Vstáváš s polovinou života.",
+"rekindledLast":"Chytila ještě jednou, naposledy. Další pád výstup ukončí.",
+"floor":{
+"of":"{{n}}/{{all}}"
+},
+"color":{
+"r":"červený",
+"s":"modrý",
+"a":"zlatý",
+"p":"bílý",
+"k":"stínový",
+"n":"vyhaslý"
+},
+"press":"Zahraješ ji tažením nahoru nebo dalším stisknutím.",
+"lamp":{
+"r":"Červené plameny: zásah všem nepřátelům za {{n}}.",
+"rWhole":"Plné vzplanutí je oslabí: udeří o čtvrtinu slaběji.",
+"s":"Modré plameny: obrana {{n}}.",
+"sWhole":"Plné vzplanutí také zasáhne všechny nepřátele za {{n}}.",
+"a":"Zlaté plameny: karty +{{n}}.",
+"aWhole":"Plné vzplanutí přinese i víc oleje."
+},
+"oil_few":"{{count}} kapky oleje",
+"oil_many":"{{count}} kapky oleje",
+"oil_one":"{{count}} kapka oleje",
+"oil_other":"{{count}} kapek oleje",
+"pot":"Olej",
+"pile":{
+"draw":"Karty k líznutí",
+"spent":"Použité karty",
+"name":{
+"spent":"použitých karet",
+"draw":"dobíracího balíčku",
+"burnt":"popela",
+"hand":"ruky"
+}
+},
+"deck":{
+"title_few":"Tvůj balíček · {{count}} karty",
+"title_many":"Tvůj balíček · {{count}} karty",
+"title_one":"Tvůj balíček · {{count}} karta",
+"title_other":"Tvůj balíček · {{count}} karet",
+"see_few":"Zobrazit balíček ({{count}} karty)",
+"see_many":"Zobrazit balíček ({{count}} karty)",
+"see_one":"Zobrazit balíček ({{count}} karta)",
+"see_other":"Zobrazit balíček ({{count}} karet)",
+"line":"Klepni na kartu a přečti si ji."
+},
+"hint":{
+"drag":"Přetáhni kartu na bestii.",
+"guard":"Chystá se udeřit za {{n}}. Modré karty chrání.",
+"lantern":"Z každé zahrané karty je plamen. Plná lucerna vzplane!",
+"charge":"Zhluboka se nadechuje. Příští tah přijde těžký úder.",
+"oil":"Karty stojí olej. Konvička se každý tah znovu naplní.",
+"end":"Došel olej? Ukonči tah. V dalším přijdou nové karty.",
+"join":"Stejné barvy vedle sebe hoří mnohem silněji.",
+"two":"Karta za dvě kapky zažehne dva plameny.",
+"gold":"Přišla zlatá karta. Zlatá přináší další karty nebo olej.",
+"white":"Bílý plamen přijme barvu toho vedle.",
+"shade":"Stínový plamen nic nedělá a rozděluje barvy.",
+"half":"Pohltila tvé plameny! Blíží se její největší úder.",
+"thorns":"Trny: každý zásah kartou zraní i tebe.",
+"dimmed":"Pohasínáš: tvé údery jsou o čtvrtinu slabší.",
+"foeguard":"Modrý štít přijímá zásahy první.",
+"might":"Sbírá sílu. Každý její úder zesílí.",
+"wound":"Raněného nepřítele bolí každý zásah víc.",
+"vial":"Klepnutím lahvičku použiješ. Olej nestojí.",
+"dark":"Tma houstne. Nepřátelé každý tah sílí.",
+"moths":"Nech na konci tahu plameny hořet: každý pošle všechny můry kousat. Vzplanutí spálí polovinu můr.",
+"tolls":"Za tolik tahů zvon zazní. Každé vzplanutí to přiblíží.",
+"glass":"Sklo drží po obraně a zůstává. Rozbij ho a zasadíš mocnou ránu.",
+"burden":"Břímě jen zabírá místo. V obchodě se ho můžeš zbavit.",
+"ask":"Vyber kartu.",
+"spark":"Zakonči tenhle boj vzplanutím a žhavík je tvůj. Tři takové otevřou cestu do nitra noci.",
+"foedim":"Pohasl: jeho údery jsou na čas o čtvrtinu slabší."
+},
+"sign":{
+"guard":"Obrana přijímá zásahy první. Ta tvoje zmizí na začátku tvého dalšího tahu.",
+"oil":"Olejem platíš za karty. Konvička se každý tah znovu naplní; co zbude, propadne.",
+"might":"Síla se přičítá ke každému úderu.",
+"wound":"Rána se přičítá ke každému zásahu tohoto nepřítele. Každý tah se třetina zahojí.",
+"dim":"Pohasnutí: po tolik tahů jsou údery o čtvrtinu slabší.",
+"thorns":"Trny: každý zásah kartou tě zraní o tolik.",
+"sun":"Každé vzplanutí také popálí všechny nepřátele o tolik.",
+"halo":"Každé vzplanutí také přidá tolik obrany.",
+"eye":"O tolik karet si každý tah lízneš víc.",
+"white":"Bílý plamen přijme barvu plamene vedle sebe.",
+"shade":"Stínový plamen zabírá místo a rozděluje barvy.",
+"charge":"Hluboký nádech: příští tah přijde velmi těžký úder.",
+"surge":"Síla jen na tento tah: červené karty a červené vzplanutí udeří víc.",
+"firm":"Tvé obranné karty brání o tolik víc.",
+"frail":"Křehkost: tvé karty brání o čtvrtinu méně.",
+"lamp":"O tolik víc oleje každý tah.",
+"moths":"Můry. Na konci tvého tahu každý hořící plamen pošle každou můru jednou kousnout. Vzplanutí jich polovinu spálí a červená pak udeří víc.",
+"glass":"Sklo. Drží po obraně a mezi tahy zůstává. Kolik ho nepřítel rozbije, tolik ho to pořeže.",
+"tolls":"Zvony a tahy, než zazní. Každé vzplanutí je o jeden přiblíží. Dva a víc naráz omráčí všechny nepřátele.",
+"smoulder":"Doutnání: na začátku svého tahu ztratí tolik života, pak je o jedno slabší.",
+"asleep":"Spí, dokud nedostane zásah.",
+"always":"Co tvé karty dělají do konce tohoto boje.",
+"count":"Něco udělá, až zahraješ ještě tolik karet."
+},
+"plan":{
+"is":"Co udělá",
+"hit":"Udeří za {{n}}.",
+"hits":"Udeří za {{n}}, {{times}}krát.",
+"guard":"Bude se bránit.",
+"might":"Nasbírá sílu.",
+"dim":"Nechá tě pohasnout.",
+"thorns":"Naroste mu trní.",
+"shade":"Vloží ti do lucerny stínový plamen.",
+"charge":"Zhluboka se nadechuje: pak přijde velmi těžký úder.",
+"call":"Přivolá svá mláďata.",
+"guardall":"Bude bránit všechny nepřátele: {{n}}.",
+"mightall":"Všichni nepřátelé získají sílu {{n}}.",
+"heal":"Vyléčí se o {{n}}.",
+"healall":"Všichni nepřátelé se vyléčí o {{n}}.",
+"foul_few":"Změní {{count}} tvé plameny ve stín.",
+"foul_many":"Změní {{count}} tvého plamene ve stín.",
+"foul_one":"Změní {{count}} tvůj plamen ve stín.",
+"foul_other":"Změní {{count}} tvých plamenů ve stín.",
+"snuff_few":"Zhasne tvé poslední {{count}} plameny.",
+"snuff_many":"Zhasne posledních {{count}} plamene.",
+"snuff_one":"Zhasne tvůj poslední plamen.",
+"snuff_other":"Zhasne tvých posledních {{count}} plamenů.",
+"snuffAll":"Zhasne celou tvou lucernu.",
+"give_few":"Přidá mezi tvé karty: {{count}} × {{name}}.",
+"give_many":"Přidá mezi tvé karty: {{count}} × {{name}}.",
+"give_one":"Přidá mezi tvé karty: {{name}}.",
+"give_other":"Přidá mezi tvé karty: {{count}} × {{name}}.",
+"steal":"Ukradne mince, nejvýš {{n}}.",
+"frail":"Způsobí ti křehkost: tvé karty brání o čtvrtinu méně.",
+"chain_few":"Příští tah si lízneš o {{count}} karty méně.",
+"chain_many":"Příští tah si lízneš o {{count}} karty méně.",
+"chain_one":"Příští tah si lízneš o {{count}} kartu méně.",
+"chain_other":"Příští tah si lízneš o {{count}} karet méně.",
+"cleanse":"Setřese ze sebe rány.",
+"flee":"Uteče.",
+"die":"Rozpadne se.",
+"sleep":"Spí, dokud nedostane zásah.",
+"guardBy":"Bude se bránit: {{n}}.",
+"mightBy":"Nasbírá sílu: {{n}}.",
+"dimBy":"Nechá tě pohasnout: {{n}}.",
+"thornsBy":"Naroste mu trní: {{n}}.",
+"chargeBy":"Zhluboka se nadechuje: pak udeří za {{n}}."
+},
+"do":{
+"hit":"Udeř za {{n}}.",
+"hitTimes":"Udeř za {{n}}, {{times}}krát.",
+"hitAll":"Udeř všechny nepřátele za {{n}}.",
+"hitAllTimes":"Udeř všechny nepřátele za {{n}}, {{times}}krát.",
+"again":"Pokud lucerna tento tah vzplanula, udeř o {{n}} víc.",
+"hitwounds":"Udeř za {{n}} a o {{a}} víc za každý bod rány.",
+"hitlights":"Udeř za {{n}} a o {{a}} víc za každý {{color}} plamen.",
+"guard":"Obrana {{n}}.",
+"guardlights":"Obrana {{n}} a o {{a}} víc za každý {{color}} plamen.",
+"snuff":"Zhasni poslední plamen.",
+"white":"Poslední hořící plamen zbělá a přijme barvu toho vedle.",
+"cleanse":"Stínové plameny zmodrají.",
+"now":"Lucerna hned vzplane.",
+"draw_few":"Lízni {{count}} karty.",
+"draw_many":"Lízni {{count}} karty.",
+"draw_one":"Lízni {{count}} kartu.",
+"draw_other":"Lízni {{count}} karet.",
+"oil":"Olej +{{n}}.",
+"might":"Síla +{{n}}.",
+"heal":"Život +{{n}}.",
+"wound":"Rána {{n}}.",
+"woundAll":"Rána {{n}} všem nepřátelům.",
+"dim":"Pohasnutí {{count}}.",
+"dimAll":"Pohasnutí {{count}} všem nepřátelům.",
+"add":"Zažehni ještě jeden {{color}} plamen.",
+"copy":"Zažehni ještě jeden plamen, stejný jako poslední.",
+"fill":"Naplň lucernu zlatými plameny.",
+"mightAlways":"Do konce boje síla +{{n}}.",
+"sunAlways":"Do konce boje každé vzplanutí také udeří všechny nepřátele za {{n}}.",
+"haloAlways":"Do konce boje každé vzplanutí také přidá obranu {{n}}.",
+"eyeAlways_few":"Do konce boje si každý tah lízni o {{count}} karty víc.",
+"eyeAlways_many":"Do konce boje si každý tah lízni o {{count}} karty víc.",
+"eyeAlways_one":"Do konce boje si každý tah lízni o {{count}} kartu víc.",
+"eyeAlways_other":"Do konce boje si každý tah lízni o {{count}} karet víc.",
+"hitAny":"Udeř náhodného nepřítele za {{n}}.",
+"hitAnyTimes":"Udeř náhodné nepřátele za {{n}}, {{times}}krát.",
+"hitLow":"Udeř nejslabšího nepřítele za {{n}}.",
+"hitLowTimes":"Udeř nejslabšího nepřítele za {{n}}, {{times}}krát.",
+"lose":"Život −{{n}}.",
+"mightLess":"Síla −{{n}}.",
+"thorns":"Trny +{{n}}.",
+"surge":"Síla +{{n}} na tento tah.",
+"firm":"Do konce boje brání tvé obranné karty o {{n}} víc.",
+"woundLow":"Rána {{n}} nejslabšímu nepříteli.",
+"woundAny":"Rána {{n}} náhodnému nepříteli.",
+"dimLow":"Pohasnutí {{n}} nejslabšímu nepříteli.",
+"dimAny":"Pohasnutí {{n}} náhodnému nepříteli.",
+"smoulder":"Doutnání {{n}}.",
+"smoulderAll":"Doutnání {{n}} všem nepřátelům.",
+"smoulderAny":"Doutnání {{n}} náhodnému nepříteli.",
+"smoulderLow":"Doutnání {{n}} nejslabšímu nepříteli.",
+"sap":"Seber mu sílu: {{n}}.",
+"sapAll":"Seber všem nepřátelům sílu: {{n}}.",
+"strip":"Prolom jeho obranu.",
+"stripAll":"Prolom obranu všech nepřátel.",
+"addMany":"Zažehni další plameny: {{n}} × {{color}}.",
+"fillWith":"Každé volné místo zaplní {{color}} plamen.",
+"snuffMany":"Zhasni poslední plameny: {{n}}.",
+"snuffAll":"Zhasni všechny plameny.",
+"tint":"Každý {{from}} plamen je teď {{color}}.",
+"tintAll":"Každý plamen je teď {{color}}.",
+"stay":"Příští vzplanutí nechá poslední plamen hořet.",
+"makeHand":"Přidej si do ruky: {{n}} × {{card}}.",
+"makeDraw":"Zamíchej do dobíracího balíčku: {{n}} × {{card}}.",
+"makeSpent":"Přidej k použitým kartám: {{n}} × {{card}}.",
+"burn_few":"Spal {{count}} karty z ruky.",
+"burn_many":"Spal {{count}} karty z ruky.",
+"burn_one":"Spal {{count}} kartu z ruky.",
+"burn_other":"Spal {{count}} karet z ruky.",
+"burnAll":"Spal celou ruku.",
+"burnAny":"Spal náhodnou kartu z ruky.",
+"burnColor":"Spal z ruky všechny karty této barvy: {{color}}.",
+"throw_few":"Odhoď {{count}} karty z ruky.",
+"throw_many":"Odhoď {{count}} karty z ruky.",
+"throw_one":"Odhoď {{count}} kartu z ruky.",
+"throw_other":"Odhoď {{count}} karet z ruky.",
+"throwAll":"Odhoď celou ruku.",
+"throwAny":"Odhoď náhodnou kartu z ruky.",
+"throwColor":"Odhoď z ruky všechny karty této barvy: {{color}}.",
+"pickHand":"Vezmi si do ruky karty z {{pile}}: {{n}}.",
+"pickTop":"Polož navrch dobíracího balíčku karty z {{pile}}: {{n}}.",
+"pickCopy":"Zkopíruj si do ruky karty z {{pile}}: {{n}}.",
+"shape":"Vyleštíš si kartu v ruce pro tento boj.",
+"shapeAll":"Vyleštíš si pro tento boj celou ruku.",
+"free_few":"Tvé další {{count}} karty tento tah nic nestojí.",
+"free_many":"Tvých dalších {{count}} karty tento tah nic nestojí.",
+"free_one":"Tvá další karta tento tah nic nestojí.",
+"free_other":"Tvých dalších {{count}} karet tento tah nic nestojí.",
+"freeColor_few":"Další {{count}} karty tento tah (barva: {{color}}) nic nestojí.",
+"freeColor_many":"Dalších {{count}} karty tento tah (barva: {{color}}) nic nestojí.",
+"freeColor_one":"Další karta tento tah (barva: {{color}}) nic nestojí.",
+"freeColor_other":"Dalších {{count}} karet tento tah (barva: {{color}}) nic nestojí.",
+"twice_few":"Tvé další {{count}} karty tento tah udělají vše dvakrát.",
+"twice_many":"Tvých dalších {{count}} karty tento tah udělá vše dvakrát.",
+"twice_one":"Tvá další karta tento tah udělá vše dvakrát.",
+"twice_other":"Tvých dalších {{count}} karet tento tah udělá vše dvakrát.",
+"lampAlways":"Do konce boje každý tah olej +{{n}}.",
+"roomAlways":"Do konce boje má lucerna víc míst: +{{n}}.",
+"endturn":"Tvůj tah končí.",
+"coins":"Mince +{{n}}.",
+"most":"Tvůj plný život vzroste o {{n}}.",
+"moth_few":"Přivolej {{count}} můry.",
+"moth_many":"Přivolej {{count}} můry.",
+"moth_one":"Přivolej {{count}} můru.",
+"moth_other":"Přivolej {{count}} můr.",
+"glass":"Sklo +{{n}}.",
+"shatter":"Rozbij své sklo: udeř za stejně.",
+"shatterTimes":"Rozbij své sklo: udeř za stejně, {{times}}krát.",
+"shatterAll":"Rozbij své sklo: udeř všechny nepřátele za stejně.",
+"shatterAllTimes":"Rozbij své sklo: udeř všechny nepřátele za stejně, {{times}}krát.",
+"ring":"Přibliž každý zvon o {{n}}.",
+"bite":"Každá můra kousne.",
+"biteTimes":"Každá můra kousne {{times}}krát.",
+"oilLess":"Olej −{{n}}.",
+"firmLess":"Do konce boje brání tvé obranné karty o {{n}} méně.",
+"drawSum":"Lízni karty: {{n}}.",
+"mothSum":"Přivolané můry: {{n}}.",
+"coinsLess":"Mince −{{n}}.",
+"surgeThen":"Síla +{{n}} na ten tah.",
+"twiceThen_few":"Další {{count}} karty v tom tahu udělají vše dvakrát.",
+"twiceThen_many":"Dalších {{count}} karty v tom tahu udělá vše dvakrát.",
+"twiceThen_one":"Další karta v tom tahu udělá vše dvakrát.",
+"twiceThen_other":"Dalších {{count}} karet v tom tahu udělá vše dvakrát.",
+"freeThen_few":"Další {{count}} karty v tom tahu nic nestojí.",
+"freeThen_many":"Dalších {{count}} karty v tom tahu nic nestojí.",
+"freeThen_one":"Další karta v tom tahu nic nestojí.",
+"freeThen_other":"Dalších {{count}} karet v tom tahu nic nestojí."
+},
+"card":{
+"lights_few":"Tato karta zažehne {{count}} plameny.",
+"lights_many":"Tato karta zažehne {{count}} plamene.",
+"lights_one":"Tato karta zažehne {{count}} plamen.",
+"lights_other":"Tato karta zažehne {{count}} plamenů.",
+"once":"Jednou za boj.",
+"slash":"Sek",
+"ward":"Kryt",
+"notch":"Zářez",
+"breath":"Nádech",
+"sweep":"Rozmach",
+"flurry":"Smršť úderů",
+"heavyblow":"Těžký úder",
+"spark":"Jiskra",
+"longflame":"Dlouhý plamen",
+"afterglow":"Dosvit",
+"reddawn":"Rudý úsvit",
+"backdraft":"Zpětný žár",
+"reopen":"Stará rána",
+"kindle":"Podpal",
+"emberrain":"Déšť žhavíků",
+"fallingstar":"Létavice",
+"quickguard":"Rychlý kryt",
+"irondoor":"Železná vrata",
+"mist":"Chladná mlha",
+"deepwell":"Hluboká studna",
+"bluehour":"Modrá hodina",
+"pinchout":"Zhasni knot",
+"shadowfeast":"Vypij tmu",
+"rime":"Jinovatka",
+"moonwater":"Měsíční voda",
+"hightide":"Příliv",
+"oildrop":"Poslední kapka",
+"bleach":"Vybělení",
+"mark":"Znamení",
+"whiteflame":"Bílý plamen",
+"echo":"Ozvěna",
+"wardrum":"Válečný buben",
+"clearsight":"Jasný zrak",
+"halo":"Svatozář",
+"sunfire":"Sluneční žár",
+"highnoon":"Pravé poledne",
+"lowcut":"Nízký sek",
+"sidestep":"Úkrok",
+"rake":"Prohrábni uhlí",
+"firstblow":"První rána",
+"pry":"Páčidlo",
+"hookhaul":"Zasekni a táhni",
+"stair":"Obrana schodů",
+"nightwatch":"Noční hlídka",
+"crosslight":"Křížové světlo",
+"trim":"Zastřihni knot",
+"pilot":"Věčný plamínek",
+"fuse":"Pomalý doutnák",
+"burngold":"Spal zlato",
+"countfires":"Spočítej ohně",
+"finecracks":"Jemné praskliny",
+"pourout":"Vylej vše",
+"patchwork":"Záplatování",
+"lastword":"Poslední slovo",
+"coldfront":"Studená fronta",
+"rebuff":"Odraz",
+"stillwater":"Tichá voda",
+"thickcoat":"Tlustý kabát",
+"redthread":"Červená nit",
+"cooldown":"Vychladnutí",
+"bellows":"Měch",
+"quickmatch":"Rychlá sirka",
+"relay":"Podej dál",
+"setorder":"Srovnej řadu",
+"opening":"První tah",
+"redtide":"Vše je rudé",
+"turntide":"Obrať proud",
+"spreading":"Rostoucí prasklina",
+"greatfire":"Velký oheň",
+"deepwinter":"Hluboká zima",
+"unmoved":"Bez hnutí",
+"wholeheart":"Celé srdce",
+"wildfire":"Divoký oheň",
+"drinkfire":"Vypij oheň",
+"oldscars":"Staré jizvy",
+"openhand":"Otevřená dlaň",
+"goldneedles":"Zlaté jehly",
+"eveningstar":"Večernice",
+"fleeting":"Když ji nezahraješ, shoří.",
+"keeps":"Zůstává v ruce.",
+"first":"Vždy v první ruce.",
+"stuck":"Nedá se zahrát.",
+"unlit":"Nezažehne plamen.",
+"x":"Spotřebuje všechen olej.",
+"burden":"Břímě",
+"sparehand":"Volná ruka",
+"borrowedoil":"Olej na dluh",
+"roadsalt":"Posypová sůl",
+"darkdeal":"Temný obchod",
+"darkstairs":"Dolů do tmy",
+"whitewash":"Obílení",
+"swapgoods":"Výměna zboží",
+"sharedsoup":"Společná polévka",
+"longrope":"Dlouhé lano",
+"secondlook":"Druhý pohled",
+"loosechange":"Drobné",
+"snowball":"Sněhová koule",
+"tavernbrawl":"Hospodská rvačka",
+"travellight":"Nalehko",
+"restawhile":"Chvíle klidu",
+"passcup":"Čerstvé ostří",
+"holdcards":"Podrž vše",
+"ambush":"Zpoza dveří",
+"walkingsong":"Píseň na cestu",
+"wintercoat":"Zimní kabát",
+"fullmoon":"Úplněk",
+"doitagain":"Všechno dvakrát",
+"hush":"Ticho",
+"smokesignals":"Kouřové signály",
+"biggerlamp":"Ještě jedna police",
+"oilspring":"Olejový pramen",
+"thickwalls":"Cihla k cihle",
+"throwall":"Vrhni vše",
+"oldfriends":"Z popela",
+"shakeoff":"Setřes to",
+"wholepurse":"Do poslední kapky",
+"laststand":"Zády ke zdi",
+"sleepinggiant":"Vzbuď obra",
+"northernlights":"Polární záře",
+"emptyhands":"Prázdné ruce",
+"hedgemaze":"Trnitý plot",
+"peatfire":"Rašelinový oheň",
+"freshair":"Čerstvý vzduch",
+"ashes":"Popel",
+"leadweight":"Olověná tíha",
+"deepsplinter":"Hluboká tříska",
+"wetwick":"Mokrý knot",
+"coldwhisper":"Studený šepot",
+"shakinghands":"Třesoucí se ruce",
+"leakingcan":"Děravá konvička",
+"unpaidbill":"Nezaplacený účet",
+"baddream":"Zlý sen",
+"deadweight":"Rozbitá socha",
+"oldgrief":"Starý žal",
+"shadowstain":"Stínová skvrna",
+"hunger":"Hlad",
+"creepingrot":"Plíživá hniloba",
+"soot":"Saze",
+"cobweb":"Pavučina",
+"cinder":"Žhavá struska",
+"matchhead":"Škrtnutá sirka",
+"dewdrop":"Kapka rosy",
+"goldleaf":"Zlatý plátek",
+"scald":"Opaření",
+"cloakfold":"Záhyb pláště",
+"opensleeve":"Otevřený rukáv",
+"cuphand":"Dlaň do misky",
+"wingcut":"Sek křídlem",
+"ashsweep":"Smeť popel",
+"coalpoke":"Píchni do uhlí",
+"cinderpinch":"Špetka žáru",
+"doublewick":"Dvojitý knot",
+"shakelamp":"Zatřes lampou",
+"brightedge":"Jasné ostří",
+"lowburn":"Tichý plamen",
+"lampswing":"Rozmach lampou",
+"downlining":"Prachová podšívka",
+"dustveil":"Prachový závoj",
+"wingwall":"Stěna křídel",
+"stillhands":"Klidné ruce",
+"heavycloak":"Těžký plášť",
+"shutters":"Okenice",
+"eyedust":"Prach do očí",
+"sugarwater":"Cukrová voda",
+"lure":"Malá vějička",
+"porchlight":"Světlo na verandě",
+"sortthrough":"Přeber karty",
+"oilput":"Olej stranou",
+"dampcloth":"Vlhký hadřík",
+"unlitblade":"Temná čepel",
+"pinchwick":"Stisknutý knot",
+"gnawclean":"Ohlodej dočista",
+"fanembers":"Rozdmýchej žár",
+"wingedflame":"Okřídlený plamen",
+"tallflame":"Vysoký plamen",
+"moltendrip":"Tavená kapka",
+"beforeburst":"Než to praskne",
+"singedhand":"Ožehlá ruka",
+"stirash":"Rozhrab popel",
+"singedwing":"Ožehlé křídlo",
+"longburn":"Dlouhé hoření",
+"sparkrain":"Déšť jisker",
+"tippedoil":"Převržený olej",
+"nestwall":"Hnízdo ve zdi",
+"cocoon":"Kukla",
+"chokedust":"Dusivý prach",
+"nightlight":"Hodina před úsvitem",
+"bareroom":"Holý pokoj",
+"nightmilk":"Noční mléko",
+"steadyhand":"Jistá ruka",
+"manywings":"Mnoho křídel",
+"warmash":"Teplý popel",
+"mothcharm":"Kouzlo na můry",
+"goldpollen":"Zlatý pyl",
+"readbylight":"Čtení při lampě",
+"sweetsmoke":"Sladký kouř",
+"borrowoil":"Půjčený olej",
+"foundagain":"Znovu nalezeno",
+"comeback":"Vracejí se",
+"twinpale":"Dva bledé plameny",
+"evenhand":"Vyrovnaná ruka",
+"darkcall":"Volání do tmy",
+"hoodlamp":"Zakrytá lampa",
+"wingstorm":"Bouře křídel",
+"wholeblaze":"Jeden velký žár",
+"ashgarden":"Popelová zahrada",
+"burningwings":"Hořící křídla",
+"longnight":"Nejdelší noc",
+"intofire":"Přímo do ohně",
+"mothmantle":"Plášť z můr",
+"longsleep":"Dlouhý spánek",
+"moonfilm":"Mázdra na měsíci",
+"healdust":"Hojivý prach",
+"mothqueen":"Královna můr",
+"widerlamp":"Širší lampa",
+"wingbeat":"Mávnutí křídel",
+"twinshadow":"Dvojí stín",
+"steadyoil":"Stálý olej",
+"wholebite":"Zhasněte",
+"keptflame":"Chráněný plamen",
+"moonrise":"Východ měsíce",
+"swing":"Rozmach palicí",
+"brace":"Zapři se",
+"handbell":"Ruční zvonek",
+"tug":"Škubni provazem",
+"deepbell":"Hluboký zvon",
+"crackedbell":"Rozštípnutý zvon",
+"sheepbells":"Ovčí zvonky",
+"widearc":"Široký oblouk",
+"ironhead":"Železná hlava",
+"backswing":"Zpětný švih",
+"clapper":"Volné srdce",
+"slowstep":"Pomalý krok",
+"waitingblow":"Čekající rána",
+"shoulderin":"Ramenem napřed",
+"muffledbell":"Ztlumený zvon",
+"bronzewall":"Bronzová stěna",
+"widestance":"Pod jhem",
+"waxrag":"Vosk a hadr",
+"leanin":"Opři se do toho",
+"lowhum":"Hluboké hučení",
+"doorsill":"Práh",
+"tinbell":"Plechový zvonek",
+"windchime":"Zvonkohra ve větru",
+"handoverhand":"Ruku za rukou",
+"cuppedear":"Nastraž ucho",
+"chalkmark":"Značka křídou",
+"thinbell":"Tenký zvon",
+"barerope":"Holý provaz",
+"struckbronze":"Udeřený bronz",
+"towerbell":"Věžní zvon",
+"twinbells":"Zvony dvojčata",
+"secondblow":"Dokud se motají",
+"nailhail":"Krupobití hřebíků",
+"rustbell":"Rezavý zvon",
+"ropeburn":"Spálenina od lana",
+"pound":"Buš dál",
+"splinterbell":"Létající třísky",
+"heldhammer":"Ještě těžší",
+"breakframe":"Rozbij rám",
+"coldiron":"Kalené železo",
+"eveningbell":"Večerní zvon",
+"countstrokes":"Počítej údery",
+"underbell":"Schovej se do zvonu",
+"bellskirt":"Ostnatý věnec",
+"ringingears":"Zvonění v uších",
+"towerwalls":"Tlusté zdi",
+"wetrope":"Mokré lano",
+"twohands":"Oběma rukama",
+"wearythem":"Unav je",
+"oldknees":"Stará kolena",
+"pullrope":"Zavěs se na lano",
+"bellwatch":"Bdění u zvonu",
+"samehour":"Odbilo dvakrát",
+"slowoil":"Olejový zvon",
+"middaybell":"Polední zvon",
+"errand":"Zvoníkova myš",
+"polishbronze":"Vyleštěný bronz",
+"lightyoke":"Odlož jho",
+"moonbell":"Měsíční zvon",
+"plumbweight":"Mrtvá váha",
+"greatbell":"Velký zvon",
+"thirteenth":"Poslední úder",
+"secondpeal":"Zuby zvonu",
+"longpeal":"Dlouhé vyzvánění",
+"fullswing":"Plný rozmach",
+"swayingyoke":"Houpavé jho",
+"fallenbell":"Shoď zvon",
+"bareyoke":"Prázdný trám",
+"nightbell":"Noční zvon",
+"unhurried":"Beze spěchu",
+"outsideknock":"Klepání zvenčí",
+"lullaby":"Pomalá ukolébavka",
+"stoppedhour":"Zastavená hodina",
+"alltogether":"Všechny naráz",
+"tirelesshand":"Neúnavná ruka",
+"goldtongue":"Zlaté srdce zvonu",
+"castanew":"Přelij ho znovu",
+"goldenhour":"Zlatá hodina",
+"pipejab":"Rýpnutí píšťalou",
+"apron":"Kožená zástěra",
+"firstbreath":"První dech",
+"glasstap":"Ťukni na sklo",
+"knockloose":"Uvolni to",
+"splinters":"Střepiny",
+"glowingend":"Žhnoucí konec",
+"barehands":"Holé ruce",
+"swingpipe":"Rozmach píšťalou",
+"cinderthrow":"Lopata žhavíků",
+"sparkspit":"Prskající jiskry",
+"openstance":"Otevřený postoj",
+"setdown":"Těžká naběračka",
+"scorchmark":"Spálené místo",
+"thinpane":"Tenká tabulka",
+"gatherglass":"Naber sklo",
+"doublewall":"Dvojitá stěna",
+"startover":"Začni znovu",
+"steamcloud":"Oblak páry",
+"lowstool":"Nízká stolička",
+"slowcooling":"Pomalé chladnutí",
+"foldedcloth":"Složená látka",
+"deepbreath":"Dlouhý dech",
+"burntfinger":"Spálený prst",
+"feedfurnace":"Nakrm pec",
+"sweepup":"Zameť to",
+"handfulsand":"Hrst písku",
+"sparkseed":"Semínko ohně",
+"quicktap":"Rychlé ťuknutí",
+"leanonglass":"Opři se o sklo",
+"secondgather":"Druhé nabrání",
+"feverblow":"Rána v horečce",
+"openfurnace":"Otevřená pec",
+"moltenpour":"Tavený proud",
+"fancoals":"Rozdmýchej uhlí",
+"fulltoburst":"K prasknutí",
+"jaggededge":"Zubatá hrana",
+"feverheat":"Horečka",
+"whitehot":"Rozžhavená doběla",
+"brightshards":"Jasné střepy",
+"sharprim":"Ostrý okraj",
+"bigbubble":"Velká bublina",
+"annealed":"Chladicí pec",
+"safebehind":"V bezpečí za sklem",
+"sealcrack":"Zacel prasklinu",
+"shelfrow":"Plná police",
+"quench":"Zakalení",
+"bluntit":"Otup dráp",
+"steadyhands":"Pevné ruce",
+"sitdown":"Přeseď to",
+"meltagain":"Roztav to znovu",
+"fetchback":"Přines to zpět",
+"wincing":"Trhnutí bolestí",
+"savebreath":"Šetři dechem",
+"eyeforit":"Dobré oko",
+"scrapbucket":"Kbelík střepů",
+"goldrim":"Zlatý okraj",
+"heatcrack":"Prasknutí žárem",
+"leftglow":"Poslední záře",
+"clearcast":"Čiré sklo",
+"greatcrash":"Velký třesk",
+"lastheat":"Zbytek žáru",
+"livingfurnace":"Živá pec",
+"blowandbreak":"Foukni a rozbij",
+"furnacemouth":"Tlama pece",
+"glassheart":"Skleněné srdce",
+"overblown":"Přefouknuté sklo",
+"glasshouse":"Skleněný dům",
+"stainedlight":"Barevné světlo",
+"manylayers":"Vrstva na vrstvě",
+"sistershell":"Dvojí skořápka",
+"glassscar":"Skleněná jizva",
+"neverout":"Nikdy nezhasne",
+"finework":"Jemná práce",
+"allbreath":"Všechen dech",
+"widemouth":"Široké hrdlo",
+"ringingshards":"Zvonivé střepy",
+"prismlight":"Lomené světlo"
+},
+"vial":{
+"drink":"Použít",
+"aim":"Klepni na nepřítele.",
+"fire":{
+"name":"Oheň v lahvi"
+},
+"stone":{
+"name":"Kamenný prach"
+},
+"oil":{
+"name":"Olej do lampy"
+},
+"sight":{
+"name":"Bystré oko"
+},
+"mend":{
+"name":"Nová kůže"
+},
+"white":{
+"name":"Bílý líh"
+},
+"auto":"Použije se sama, když máš padnout: vstaneš s {{n}} % života.",
+"pour":"Vylít",
+"full":"Na další lahvičky nemáš místo.",
+"hail":{
+"name":"Kroupy ve sklenici"
+},
+"fog":{
+"name":"Hustá mlha"
+},
+"briarsap":{
+"name":"Trnová míza"
+},
+"acid":{
+"name":"Leptací kyselina"
+},
+"slowfire":{
+"name":"Pomalý oheň"
+},
+"courage":{
+"name":"Rudá odvaha"
+},
+"rustwater":{
+"name":"Rezavá voda"
+},
+"bluewater":{
+"name":"Modrá voda"
+},
+"redink":{
+"name":"Červený inkoust"
+},
+"springwater":{
+"name":"Pramenitá voda"
+},
+"matchjar":{
+"name":"Sklenice sirek"
+},
+"quicklime":{
+"name":"Pálené vápno"
+},
+"runnerwax":{
+"name":"Běžcův vosk"
+},
+"mothdust":{
+"name":"Prach z můr"
+},
+"bronzewater":{
+"name":"Bronzová voda"
+},
+"meltedglass":{
+"name":"Roztavené sklo"
+},
+"breather":{
+"name":"Ukradený dech"
+},
+"doubledram":{
+"name":"Dvojitý doušek"
+},
+"irontonic":{
+"name":"Železné tonikum"
+},
+"silverpolish":{
+"name":"Leštidlo na stříbro"
+},
+"mirrorwater":{
+"name":"Zrcadlová voda"
+},
+"ashtea":{
+"name":"Čaj z popela"
+},
+"liquidgold":{
+"name":"Tekuté zlato"
+},
+"midnightoil":{
+"name":"Půlnoční olej"
+},
+"nectar":{
+"name":"Noční nektar"
+},
+"echowater":{
+"name":"Voda ozvěny"
+},
+"coolingsalt":{
+"name":"Tříštivá sůl"
+},
+"lastember":{
+"name":"Poslední žhavík"
+},
+"everoil":{
+"name":"Nekonečný olej"
+},
+"starwater":{
+"name":"Hvězdná voda"
+},
+"sleepdraught":{
+"name":"Uspávací nápoj"
+},
+"giantmilk":{
+"name":"Obří mléko"
+},
+"stormjar":{
+"name":"Bouře ve sklenici"
+},
+"redbargain":{
+"name":"Rudá dohoda"
+},
+"sunjar":{
+"name":"Slunce ve sklenici"
+},
+"sunset":{
+"name":"Západ v lahvi"
+},
+"none":"Místo pro lahvičku. Nějakou možná najdeš po cestě."
+},
+"keeps":"Talismany",
+"keep":{
+"title":"Vezmi si jeden talisman",
+"whetstone":{
+"name":"Brusný kámen"
+},
+"bluecloak":{
+"name":"Modrý plášť"
+},
+"longwick":{
+"name":"Dlouhý knot"
+},
+"smalllantern":{
+"name":"Malá lucerna"
+},
+"greatlantern":{
+"name":"Velká lucerna"
+},
+"ruby":{
+"name":"Červené sklo"
+},
+"sapphire":{
+"name":"Modré sklo"
+},
+"amber":{
+"name":"Zlaté sklo"
+},
+"bread":{
+"name":"Tmavý chléb"
+},
+"needle":{
+"name":"Žhavá jehla"
+},
+"bell":{
+"name":"Puklý zvon"
+},
+"whitewax":{
+"name":"Bílý vosk"
+},
+"oilcan":{
+"name":"Mosazná olejnička",
+"text":"Když poprvé v boji vzplanou čtyři spojené plameny: olej +1 a lízni 1 kartu."
+},
+"poker":{
+"name":"Železný pohrabáč",
+"text":"Když zahraješ červenou kartu a hoří dva spojené plameny, udeř náhodného nepřítele za 3."
+},
+"tongs":{
+"name":"Kleště na uhlíky",
+"text":"Když vzplanou čtyři a více spojených plamenů, zažehni jeden bílý. Přijme barvu toho vedle."
+},
+"frostkey":{
+"name":"Mrazivý klíč",
+"text":"První zásah v každém tahu, který tvá obrana celý zadrží, udeří všechny nepřátele za 6."
+},
+"cellardoor":{
+"name":"Sklepní dveře",
+"text":"Na začátku tahu ti zůstane až 10 obrany."
+},
+"matchcase":{
+"name":"Pouzdro na sirky",
+"text":"Každé čtvrté vzplanutí dá olej +1 a 1 kartu."
+},
+"smokering":{
+"name":"Kroužek kouře",
+"text":"Druhé a každé další vzplanutí v tahu udeří všechny nepřátele za 8."
+},
+"rustnail":{
+"name":"Rezavý hřebík",
+"text":"Každý boj začíná ranou 4 všem nepřátelům."
+},
+"redawl":{
+"name":"Červené šídlo",
+"text":"Když poprvé v tahu raníš nepřítele, lízni 1 kartu."
+},
+"twocord":{
+"name":"Dvoubarevná šňůra",
+"text":"První modrá karta zahraná po červené v každém tahu dá sílu +3 na ten tah."
+},
+"none":"Nechat je být",
+"sandbag":{
+"name":"Sáček písku"
+},
+"candleend":{
+"name":"Konce svíček"
+},
+"matchtin":{
+"name":"Plechovka sirek"
+},
+"eyedropper":{
+"name":"Kapátko"
+},
+"gatelatch":{
+"name":"Závora od brány"
+},
+"burninglens":{
+"name":"Zápalná čočka"
+},
+"honeycomb":{
+"name":"Plástev medu"
+},
+"snailshell":{
+"name":"Šnečí ulita"
+},
+"bluefeather":{
+"name":"Modré pírko"
+},
+"saltpouch":{
+"name":"Váček soli"
+},
+"brassbutton":{
+"name":"Mosazný knoflík"
+},
+"copperkettle":{
+"name":"Měděná konvice"
+},
+"luckypenny":{
+"name":"Čistý penízek"
+},
+"sootbrush":{
+"name":"Kominický kartáč"
+},
+"tinwhistle":{
+"name":"Plechová píšťalka"
+},
+"oilskin":{
+"name":"Voskovaná kapuce"
+},
+"fishhook":{
+"name":"Rybářský háček"
+},
+"walkingstick":{
+"name":"Vycházková hůl"
+},
+"teatin":{
+"name":"Plechovka čaje"
+},
+"wickerbasket":{
+"name":"Proutěný koš"
+},
+"rustedkey":{
+"name":"Zrezivělý klíč"
+},
+"peddlertoken":{
+"name":"Obchodníkova známka"
+},
+"chamois":{
+"name":"Měkká kůže"
+},
+"bedwarmer":{
+"name":"Ohřívadlo do postele"
+},
+"damprag":{
+"name":"Vlhký hadr"
+},
+"gildedcomb":{
+"name":"Pozlacený hřeben"
+},
+"coalscuttle":{
+"name":"Uhlák"
+},
+"glassstopper":{
+"name":"Broušená zátka"
+},
+"paperbird":{
+"name":"Papírový pták"
+},
+"nightlight":{
+"name":"Noční lampička"
+},
+"lowcandle":{
+"name":"Dohasínající svíčka"
+},
+"wornboots":{
+"name":"Prošlapané boty"
+},
+"sewingpin":{
+"name":"Špendlíky"
+},
+"shieldstrap":{
+"name":"Řemen od štítu"
+},
+"pepperpot":{
+"name":"Pepřenka"
+},
+"hailstone":{
+"name":"Věčná kroupa"
+},
+"sandtimer":{
+"name":"Přesýpací hodiny"
+},
+"quiltlining":{
+"name":"Prošívaná podšívka"
+},
+"tuningfork":{
+"name":"Ladička"
+},
+"paintedeggs":{
+"name":"Malovaná vajíčka"
+},
+"bramblecrown":{
+"name":"Ostružinová koruna"
+},
+"fogbottle":{
+"name":"Zamlžené sklo"
+},
+"drumstick":{
+"name":"Palička na buben"
+},
+"embernail":{
+"name":"Žhavý hřebík"
+},
+"herbpouch":{
+"name":"Svazek bylin"
+},
+"toppledcrown":{
+"name":"Svržená koruna"
+},
+"snuffbox":{
+"name":"Tabatěrka"
+},
+"polishingrag":{
+"name":"Lešticí kotouč"
+},
+"pavingstone":{
+"name":"Dlažební kámen"
+},
+"keyring":{
+"name":"Kroužek na klíče"
+},
+"rainhat":{
+"name":"Klobouk do deště"
+},
+"tornpage":{
+"name":"Vytržená stránka"
+},
+"waspjar":{
+"name":"Vosí hnízdo"
+},
+"emberpot":{
+"name":"Hrnec žhavíků"
+},
+"ragshears":{
+"name":"Nůžky na hadry"
+},
+"carriedcoal":{
+"name":"Nesený uhlík"
+},
+"glowingstub":{
+"name":"Žhnoucí oharek"
+},
+"echoshell":{
+"name":"Mušle s ozvěnou"
+},
+"grindwheel":{
+"name":"Brusný kotouč"
+},
+"standingstone":{
+"name":"Vztyčený kámen"
+},
+"chimney":{
+"name":"Vysoký komín"
+},
+"prism":{
+"name":"Hranol"
+},
+"ashurn":{
+"name":"Urna s popelem"
+},
+"unbrokenmug":{
+"name":"Neotlučený hrnek"
+},
+"hiddencandle":{
+"name":"Skrytá svíčka"
+},
+"runnermedal":{
+"name":"Běžcova medaile"
+},
+"openedtrap":{
+"name":"Sklapnutá past"
+},
+"redflint":{
+"name":"Červený pazourek"
+},
+"deepbowl":{
+"name":"Hluboká mísa"
+},
+"goldbalance":{
+"name":"Zlaté váhy"
+},
+"sunstone":{
+"name":"Sluneční kámen"
+},
+"ramshorn":{
+"name":"Beraní roh"
+},
+"coldiron":{
+"name":"Studené železo"
+},
+"brokenmirror":{
+"name":"Rozbité zrcadlo"
+},
+"emptyframe":{
+"name":"Prázdný rám"
+},
+"heavysatchel":{
+"name":"Těžká brašna"
+},
+"fallencomet":{
+"name":"Spadlá kometa"
+},
+"falsebottom":{
+"name":"Dvojité dno"
+},
+"clockhand":{
+"name":"Hodinová ručička"
+},
+"fireflyjar":{
+"name":"Sklenice světlušek"
+},
+"bleachpowder":{
+"name":"Bělící slunce"
+},
+"millwheel":{
+"name":"Mlýnské kolo"
+},
+"strangemap":{
+"name":"Podivná mapa"
+},
+"threestrand":{
+"name":"Trojpramenný knot"
+},
+"bankedstove":{
+"name":"Přihrabaná kamna"
+},
+"weathercock":{
+"name":"Korouhvička"
+},
+"scarmap":{
+"name":"Pás se zářezy"
+},
+"candleclock":{
+"name":"Svíčkové hodiny"
+},
+"blackoil":{
+"name":"Černý olej"
+},
+"crackedglobe":{
+"name":"Prasklý cylindr"
+},
+"hollowbook":{
+"name":"Vydlabaná kniha"
+},
+"stoneyoke":{
+"name":"Kamenné jho"
+},
+"widebrazier":{
+"name":"Široký ohňový koš"
+},
+"keyholelamp":{
+"name":"Klíčová dírka"
+},
+"frozenhearth":{
+"name":"Zamrzlé ohniště"
+},
+"sealedheart":{
+"name":"Zapečetěné srdce"
+},
+"judgescales":{
+"name":"Soudcovo kladívko"
+},
+"thirstysword":{
+"name":"Žíznivý meč"
+},
+"raggedsack":{
+"name":"Otrhaný pytel"
+},
+"nailedcrate":{
+"name":"Zatlučená bedna"
+},
+"razor":{
+"name":"Holičova břitva"
+},
+"twinmold":{
+"name":"Dvojitá forma"
+},
+"dyevat":{
+"name":"Káď s barvou"
+},
+"bannedseal":{
+"name":"Psancova pečeť"
+},
+"bareflame":{
+"name":"Holý plamen"
+},
+"siegewall":{
+"name":"Věžový štít"
+},
+"whitelightning":{
+"name":"Zmrzlý blesk"
+},
+"weepingcandle":{
+"name":"Plačící svíčka"
+},
+"gravedust":{
+"name":"Prach z hrobu"
+},
+"twofacedmask":{
+"name":"Maska dvou tváří"
+},
+"bottlebelt":{
+"name":"Pás na lahvičky"
+},
+"drinkinghorn":{
+"name":"Roh na pití"
+},
+"tallystick":{
+"name":"Vroubkovaná hůl"
+},
+"letterstack":{
+"name":"Štos dopisů"
+},
+"broom":{
+"name":"Březové koště"
+},
+"loupe":{
+"name":"Klenotníkova lupa"
+},
+"keymold":{
+"name":"Forma na klíč"
+},
+"coinpress":{
+"name":"Mincovní lis"
+},
+"windupsoldier":{
+"name":"Natahovací voják"
+},
+"foldingumbrella":{
+"name":"Skládací deštník"
+},
+"rocketbox":{
+"name":"Krabice raket"
+},
+"oilcask":{
+"name":"Sud oleje"
+},
+"parcel":{
+"name":"Opožděný balík"
+},
+"featherbed":{
+"name":"Péřová peřina"
+},
+"tweezers":{
+"name":"Stříbrná pinzeta"
+},
+"shadowcup":{
+"name":"Stínový pohárek"
+},
+"blackegg":{
+"name":"Černé vejce"
+},
+"whisperjar":{
+"name":"Šeptající sklenice"
+},
+"lastcoin":{
+"name":"Králova poslední mince"
+},
+"waxdouble":{
+"name":"Voskový dvojník"
+},
+"gianttooth":{
+"name":"Obří zub"
+},
+"thornnest":{
+"name":"Hnízdo z trní"
+},
+"mirrorshard":{
+"name":"Střep zrcadla"
+},
+"dreamingstone":{
+"name":"Snící kámen"
+},
+"stoppedwatch":{
+"name":"Zastavené hodinky"
+},
+"redeye":{
+"name":"Rudé oko"
+},
+"tameshadow":{
+"name":"Ochočený stín"
+},
+"unsentletter":{
+"name":"Neodeslaný dopis"
+},
+"thiefglove":{
+"name":"Zlodějova rukavice"
+},
+"frozentear":{
+"name":"Zmrzlá slza"
+},
+"drownedlantern":{
+"name":"Utopená lucerna"
+},
+"gauzeshade":{
+"name":"Stínítko z gázy"
+},
+"dustjar":{
+"name":"Sklenice prachu"
+},
+"feltring":{
+"name":"Plstěný kroužek"
+},
+"papermoth":{
+"name":"Papírová můra"
+},
+"brasscomb":{
+"name":"Mosazný hřeben"
+},
+"lampglass":{
+"name":"Prasklé sklo lampy"
+},
+"silverpin":{
+"name":"Stříbrný špendlík"
+},
+"coalscoop":{
+"name":"Lopatka na uhlí"
+},
+"widecage":{
+"name":"Široká drátěná klec"
+},
+"oldcloak":{
+"name":"Plášť od molů"
+},
+"yokebell":{
+"name":"Dubové jho"
+},
+"ropeglove":{
+"name":"Odřená rukavice"
+},
+"beeswax":{
+"name":"Hrudka vosku"
+},
+"ropeend":{
+"name":"Konec provazu"
+},
+"bruisebell":{
+"name":"Pomačkaný zvonec"
+},
+"leadclapper":{
+"name":"Olověné srdce"
+},
+"smallgong":{
+"name":"Malý gong"
+},
+"deafcap":{
+"name":"Plstěná čapka"
+},
+"patientpurse":{
+"name":"Trpělivá láhev oleje"
+},
+"stormtongue":{
+"name":"Jazyk bouře"
+},
+"oldpipe":{
+"name":"Stará píšťala"
+},
+"scorchedglove":{
+"name":"Ožehlá rukavice"
+},
+"glassbeads":{
+"name":"Šňůra korálků"
+},
+"bluemarble":{
+"name":"Modrá kulička"
+},
+"waterpail":{
+"name":"Kbelík na vodu"
+},
+"windowlatch":{
+"name":"Okenní klička"
+},
+"cinderpan":{
+"name":"Popelník z pece"
+},
+"thickpane":{
+"name":"Silná tabule"
+},
+"goldhammer":{
+"name":"Zlaté kladívko"
+},
+"furnacekey":{
+"name":"Klíč od pece"
+}
+},
+"place":{
+"fight":"Boj",
+"elite":"Silný nepřítel",
+"event":"Něco zvláštního",
+"shop":"Obchod",
+"chest":"Poklad",
+"rest":"Místo k odpočinku",
+"boss":"Noc"
+},
+"map":{
+"first":"Vyber si, kam půjdeš.",
+"next":"Kam teď?",
+"only":"Vzhůru."
+},
+"cards":{
+"title":"Vezmi si jednu kartu",
+"line":"Vyber si jednu z nich.",
+"bring":"Vezmi si jednu kartu s sebou",
+"trade":"Místo karty: {{card}}",
+"take":"Vzít",
+"none":"Nevzít žádnou",
+"have_few":"Pro {{color}} plamen máš {{count}} karty.",
+"have_many":"Pro {{color}} plamen máš {{count}} karty.",
+"have_one":"Pro {{color}} plamen máš {{count}} kartu.",
+"have_other":"Pro {{color}} plamen máš {{count}} karet."
+},
+"choose":{
+"not":"Tuhle kartu nelze vybrat.",
+"polish":"Vyleštit",
+"polishLine":"Vyleštěná karta je silnější natrvalo.",
+"cut":"Odebrat",
+"cutLine":"Čím méně karet, tím dřív se vrátí ty dobré.",
+"copy":"Zkopírovat",
+"copyLine":"Dostaneš ještě jednu stejnou kartu.",
+"change":"Proměnit",
+"changeLine":"Změní se v jinou, náhodnou kartu.",
+"left_few":"Zbývají {{count}}.",
+"left_many":"Zbývá {{count}}.",
+"left_one":"Zbývá {{count}}.",
+"left_other":"Zbývá {{count}}."
+},
+"rest":{
+"title":"Tichý kout",
+"heal":"Odpočinout si",
+"healText":"Život +{{n}}. Máš {{hp}} z {{most}}.",
+"polish":"Vyleštit kartu",
+"polishText":"Jedna karta natrvalo zesílí.",
+"bank":"Zahrabat oheň"
+},
+"shop":{
+"title":"Prodavač svíček",
+"line":"Klepni na kartu a přečti si ji.",
+"buy":"Koupit za {{n}}",
+"cut":"Odebrat kartu",
+"cutText":"Vyřaď jednu kartu z balíčku.",
+"leave":"Jít dál"
+},
+"event":{
+"well":{
+"0":"Slézt dolů",
+"1":"Napít se",
+"2":"Projít kolem",
+"name":"Studna",
+"line":"Hluboko dole se něco třpytí."
+},
+"statue":{
+"0":"Položit jí do dlaní kartu",
+"1":"Vzít mince u jejích nohou",
+"name":"Slepá socha",
+"line":"Má otevřené dlaně."
+},
+"forge":{
+"0":"Pracovat opatrně",
+"1":"Rozdmýchat oheň",
+"name":"Studená kovárna",
+"line":"Jeden uhlík ještě žhne."
+},
+"peddler":{
+"0":"Vyměnit rok života",
+"1":"Kousek ranec ponést",
+"name":"Podomní obchodník",
+"line":"Z rance visí masky."
+},
+"travellers":{
+"0":"Pojíst s nimi",
+"1":"Požádat o lék",
+"name":"Poutníci u ohně",
+"line":"Dělají ti místo."
+},
+"mirror":{
+"0":"Zvednout kartu",
+"1":"Pohlédnout si do očí",
+"name":"Rozbité zrcadlo",
+"line":"Tvá lucerna se dívá zpět."
+},
+"altar":{
+"0":"Sáhnout dovnitř až po rameno",
+"1":"Vhodit své mince",
+"2":"Nechat ho hořet",
+"name":"Potopený oltář",
+"line":"Pod černou vodou hoří světlo."
+},
+"stillpool":{
+"0":"Lovit na drobek světla",
+"1":"Vbrodit se tam s holí",
+"2":"Obejít to",
+"name":"Tichá tůň",
+"line":"Dole se převaluje cosi dlouhého."
+},
+"ferryman":{
+"0":"Zaplatit za suché místo",
+"1":"Chopit se vesla",
+"2":"Vyzkoušet jeden pár",
+"name":"Převozník",
+"line":"Jeho loď je plná starých bot."
+},
+"candlemaker":{
+"0":"Sedět modelem pro vosk",
+"1":"Dát jí kartu na stočení",
+"2":"Zamíchat jí kotel",
+"name":"Svíčkařka",
+"line":"Potřebuje knot. Jakýkoli."
+},
+"sleepinggiant":{
+"0":"Vytrhnout viklavý zub",
+"1":"Prohledat mu kapsy",
+"2":"Projít po špičkách",
+"name":"Spící obr",
+"line":"Jeho koleno vypadalo jako schod."
+},
+"wetlibrary":{
+"0":"Usušit jednu dobrou stránku",
+"1":"Brodit se k nejdál stojícím policím",
+"2":"Spálit nejsušší a zahřát se",
+"name":"Utopená knihovna",
+"line":"Knihy vodou ztloustly."
+},
+"lostchild":{
+"0":"Doprovodit ho domů",
+"1":"Dát mu trochu svého ohně",
+"2":"Zavrtět hlavou",
+"name":"Dítě na schodech",
+"line":"Neříká nic a natahuje ruku."
+},
+"smalldoor":{
+"0":"Posadit se a jíst",
+"1":"Přijmout, co ti dává",
+"name":"Malá dvířka",
+"line":"Za nimi stůl prostřený pro dva."
+},
+"wetchest":{
+"0":"Rozbít ji",
+"1":"Pomalu ji páčit",
+"2":"Nechat ji být",
+"name":"Nabobtnalá truhla",
+"line":"Dřevo se samo zavřelo."
+},
+"leechbarrel":{
+"0":"Nechat je trochu napít",
+"1":"Převrátit ho",
+"2":"Skutálet ho ze schodů",
+"name":"Sud",
+"line":"Bzučí a na dotek je teplý."
+},
+"driftbottle":{
+"0":"Přečíst ho",
+"1":"Nechat si láhev",
+"2":"Napsat odpověď",
+"name":"Láhev na vodě",
+"line":"Je v ní dopis, a žádné jméno."
+},
+"sunkenbell":{
+"0":"Potopit se pro lucernu uvnitř",
+"1":"Jednou zazvonit",
+"2":"Poslouchat ze břehu",
+"name":"Potopený zvon",
+"line":"Ryby jím proplouvají sem a tam."
+},
+"mossbed":{
+"0":"Spát, dokud se nevzbudíš",
+"1":"Jen zavřít oči",
+"2":"Podívat se pod něj",
+"name":"Mechové lůžko",
+"line":"Někdo tu dlouho spal."
+},
+"swingingcage":{
+"0":"Otočit klíčem",
+"1":"Vzít jen klíč",
+"2":"Podat dovnitř svou vodu",
+"name":"Houpající se klec",
+"line":"Klíč je v zámku. Něco tam sedí zády k tobě."
+},
+"chainclerk":{
+"0":"Podepsat, kam ukazuje",
+"1":"Zaplatit poplatek",
+"2":"Vytrhnout stránku",
+"name":"Písař řetězů",
+"line":"Zapíše tvé jméno dřív, než ho řekneš."
+},
+"furnacemouth":{
+"0":"Vhodit dovnitř kartu",
+"1":"Sáhnout do uhlíků",
+"2":"Nakrmit ji talismanem",
+"name":"Tlama pece",
+"line":"Otevře se, když se přiblížíš."
+},
+"crowcourt":{
+"0":"Posadit se na židli",
+"1":"Přiznat vinu",
+"2":"Přimluvit se za někoho jiného",
+"name":"Vraní soud",
+"line":"Dvanáct vran a jedna prázdná židle."
+},
+"mutebell":{
+"0":"Půjčit mu svůj hlas",
+"1":"Udeřit do něj pěstí",
+"2":"Zavěsit na něj své břímě",
+"3":"Nechat ho mlčet",
+"name":"Zvon bez srdce",
+"line":"Rád by, aby ho někdo slyšel."
+},
+"chainbridge":{
+"0":"Běžet",
+"1":"Plazit se",
+"2":"Strhnout ho za sebou",
+"name":"Řetězový most",
+"line":"Je v něm víc děr než řetězu."
+},
+"coinhammer":{
+"0":"Položit vedle něj ruku",
+"1":"Položit pod něj kartu",
+"2":"Naolejovat mu klouby",
+"name":"Mincovní buchar",
+"line":"Pořád razí všechno, co se pod něj položí."
+},
+"deadletters":{
+"0":"Vzít si ten jeden",
+"1":"Přečíst si cizí",
+"2":"Ohřát si nad nimi ruce",
+"name":"Bedna mrtvých dopisů",
+"line":"Jeden je psaný tvým písmem."
+},
+"stocks":{
+"0":"Pustit ho",
+"1":"Zeptat se, kam to schoval",
+"2":"Vzít mu boty",
+"name":"Zloděj v kládě",
+"line":"Usmívá se všemi čtyřmi zuby."
+},
+"loosestone":{
+"0":"Vytáhnout ho",
+"1":"Vzít, kam dosáhneš",
+"name":"Uvolněný kámen",
+"line":"Něco za ním už žvýká."
+},
+"sootchoir":{
+"0":"Zpívat s nimi",
+"1":"Sednout si a poslouchat",
+"2":"Sfouknout jim svíčky",
+"name":"Sbor ze sazí",
+"line":"Zpívají a neotevírají ústa."
+},
+"scales":{
+"0":"Položit tam talisman",
+"1":"Položit tam rok",
+"2":"Vyrovnat je rukou",
+"name":"Trpělivé váhy",
+"line":"Jedna miska je prázdná."
+},
+"humjar":{
+"0":"Vzít ji s sebou",
+"1":"Rozbít ji",
+"2":"Vrátit víčko",
+"name":"Šeptající sklenice",
+"line":"Ví, co chceš slyšet."
+},
+"oilstore":{
+"0":"Naplnit každou láhev",
+"1":"Vetřít ho do hole",
+"2":"Vytřít to a prodat hadry",
+"name":"Sklad oleje",
+"line":"Z každé police kape."
+},
+"starcrumb":{
+"0":"Sníst ho",
+"1":"Zabalit ho a vzít s sebou",
+"2":"Vyspat se vedle něj",
+"name":"Drobek hvězdy",
+"line":"Propálil se čtyřmi patry."
+},
+"moonbowl":{
+"0":"Vypít měsíc",
+"1":"Zamíchat jím",
+"2":"Omýt v něm svou hůl",
+"name":"Měsíc v míse",
+"line":"Žádné okno nad ní není."
+},
+"stoppedclock":{
+"0":"Sundat je ze zdi",
+"1":"Natáhnout je",
+"2":"Tu hodinu přesedět",
+"name":"Zastavené hodiny",
+"line":"Obě ručičky ukazují na tebe."
+},
+"glassgarden":{
+"0":"Utrhnout plačící květinu",
+"1":"Pomalu projít mezi nimi",
+"2":"Rozmáchnout se holí",
+"name":"Skleněná zahrada",
+"line":"Nic se tu nikdy neohnulo."
+},
+"smallking":{
+"0":"Otevřít mu dlaň",
+"1":"Vyměnit si s ním dary",
+"2":"Uklonit se a nechat tu kartu",
+"name":"Malý král",
+"line":"Koruna je mu velká. Dlaň má pořád sevřenou."
+},
+"thorncradle":{
+"0":"Vyndat hnízdo",
+"1":"Chvíli ji houpat",
+"2":"Vytřást z ní mince",
+"name":"Trnová kolébka",
+"line":"Houpe se, když se nikdo nedívá."
+},
+"warmegg":{
+"0":"Vzít si jedno menší",
+"1":"Opřít se o ně",
+"2":"Zaklepat",
+"name":"Teplé vejce",
+"line":"Je vysoké jako ty a něco se mu zdá."
+},
+"walleye":{
+"0":"Zírat zpátky",
+"1":"Zeptat se, co vidí",
+"2":"Přehodit přes ně šálu",
+"name":"Oko ve zdi",
+"line":"Od tvého příchodu ani nemrklo."
+},
+"whatitsees":{
+"0":"Ta, která spěchala",
+"1":"Ta, která se ohlédla",
+"2":"Ta, která se pustila",
+"name":"Co vidí",
+"line":"Tři tvé podoby na třech schodištích."
+},
+"followshadow":{
+"0":"Nakrmit ho",
+"1":"Otočit se a postavit se mu",
+"2":"Přidat do kroku",
+"name":"Stín, který jde za tebou",
+"line":"Není tvůj. Ten tvůj je tady."
+},
+"lastlamplighter":{
+"0":"Přidržet mu ruku",
+"1":"Vzít si sirku",
+"2":"Držet hlídku za něj",
+"name":"Poslední lampář",
+"line":"Zbývá jedna sirka a ruce se mu třesou."
+},
+"statueyard":{
+"0":"Jednu odnést",
+"1":"Jednu oprášit",
+"2":"Postavit se mezi ně",
+"name":"Dvůr soch",
+"line":"Ta nejnovější vypadá překvapeně."
+},
+"blindwindow":{
+"0":"Vypáčit kousek",
+"1":"Počkat, až se pohne první",
+"2":"Zatáhnout závěs",
+"name":"Okno, za kterým nic není",
+"line":"Něco v něm tě napodobuje se zpožděním."
+},
+"washstone":{
+"0":"Smýt to všechno",
+"1":"Vyprat jednu kartu dotenka",
+"name":"Prací kámen",
+"line":"Voda tu teče vzhůru."
+},
+"collector":{
+"0":"Zaplatit, kolik řekne",
+"1":"Hádat se o každý řádek",
+"2":"Nabídnout místo toho krev",
+"name":"Výběrčí",
+"line":"Má tvé jméno a malý pytlík."
+},
+"bonesetter":{
+"0":"Nechat to udělat pořádně",
+"1":"Nechat učně cvičit",
+"2":"Podržet jim lampu",
+"name":"Napravovač kostí",
+"line":"Stůl je čistý. Podlaha ne."
+},
+"oldsong":{
+"0":"Naučit se ji znovu",
+"1":"Broukat si s ním",
+"2":"Zazpívat ji po svém",
+"name":"Ten, kdo zná píseň",
+"line":"Druhá sloka se ti vytratila z paměti."
+},
+"twodoors":{
+"0":"Ty teplé",
+"1":"Ty studené",
+"2":"Ani jedny",
+"name":"Dvoje dveře",
+"line":"Jedny jsou teplé. Druhé studené."
+},
+"needleseller":{
+"0":"Balíček jehel",
+"1":"Něco na bolest",
+"2":"Navléknout jí je",
+"3":"Jít dál",
+"name":"Prodavačka jehel",
+"line":"Všechny její jehly míří stejným směrem."
+},
+"sleepersdream":{
+"0":"Vstoupit dovnitř",
+"1":"Překročit ho",
+"2":"Něžně spáče vzbudit",
+"name":"Spáčův sen",
+"line":"Rozlil se po celé podlaze."
+},
+"dreamshallow":{
+"0":"Jít hlouběji",
+"1":"Probudit se",
+"name":"Po kotníky",
+"line":"Mince jsou tu z večera."
+},
+"dreamdeep":{
+"0":"Zadržet dech",
+"1":"Probudit se",
+"name":"Nad hlavu",
+"line":"Někdo to tu pro tebe schovával."
+},
+"breathingstair":{
+"0":"Stoupat s dechem",
+"1":"Běžet mezi nádechy",
+"2":"Zasunout kartu pod volný schod",
+"name":"Dýchající schodiště",
+"line":"Zvedá se a klesá pod tebou."
+}
+},
+"twist":{
+"title":"Jak chceš stoupat?",
+"line":"Vyber si jedno. Platí po celý výstup.",
+"gift":{
+"name":"Dar"
+},
+"small":{
+"name":"Malá lucerna"
+},
+"great":{
+"name":"Velká lucerna"
+},
+"shaded":{
+"name":"Saze"
+},
+"thin":{
+"name":"Tenká nit života"
+},
+"bright":{
+"name":"Jasná noc"
+},
+"mixed":{
+"name":"Cizí karty"
+},
+"cold":{
+"name":"Studená ohniště"
+},
+"strangers":{
+"name":"Cizinci"
+},
+"wide":{
+"name":"Široký výběr"
+},
+"bargain":{
+"name":"Dohoda"
+},
+"hurried":{
+"name":"Ve spěchu"
+},
+"brittle":{
+"name":"Křehká noc"
+},
+"salve":{
+"name":"Pomalá mast"
+},
+"sharp":{
+"name":"Nabroušeno"
+},
+"purse":{
+"name":"Plný měšec"
+},
+"twotops":{
+"name":"Dva na vrcholu"
+},
+"hotblood":{
+"name":"Horká krev"
+},
+"cellar":{
+"name":"Sklep s lahvičkami"
+},
+"market":{
+"name":"Trhový den"
+},
+"pack":{
+"name":"Těžký ranec"
+},
+"thrifty":{
+"name":"Šetrný plamen"
+},
+"fullhands":{
+"name":"Plné ruce"
+},
+"shutdoors":{
+"name":"Zavřené dveře"
+},
+"rednight":{
+"name":"Rudá noc"
+},
+"bluenight":{
+"name":"Modrá noc"
+},
+"narrow":{
+"name":"Úzký výběr"
+},
+"fellows":{
+"name":"Spolucestující"
+},
+"shortwick":{
+"name":"Krátký knot"
+},
+"wings":{
+"name":"Křídla"
+},
+"strongcompany":{
+"name":"Silná společnost"
+},
+"threes":{
+"name":"Po třech"
+},
+"hunt":{
+"name":"Hon na talismany"
+},
+"treasures":{
+"name":"Samé poklady"
+},
+"drafted":{
+"name":"Vlastní rukou"
+},
+"heap":{
+"name":"Hromada"
+},
+"eggshell":{
+"name":"Vaječná skořápka"
+},
+"endless":{
+"name":"Bez vrcholu"
+}
+},
+"night":{
+"less":"Lehčí noc",
+"more":"Těžší noc",
+"pick":"Která noc",
+"name":"Noc {{n}}",
+"gentle":"Nejmírnější výstup.",
+"all":"Platí i všechno, co přinesly předchozí noci.",
+"adds":{
+"hp":"Nepřátelé mají o {{n}} % víc života.",
+"elite":"Silní nepřátelé mají ještě o {{n}} % víc života.",
+"boss":"Bossové mají ještě o {{n}} % víc života.",
+"hit":"Nepřátelé udeří o {{n}} víc.",
+"weary":"Po každém bossovi se léčíš o čtvrtinu méně.",
+"shade":"Od šestého patra každé části začínají boje se stínovým plamenem.",
+"poor":"Najdeš o {{n}} % méně mincí.",
+"hard1":"Nepřátelé znají horší trik.",
+"hard2":"Silní nepřátelé znají horší trik.",
+"hard3":"Bossové znají horší trik.",
+"guard":"Nepřátelé začínají s obranou {{n}}.",
+"deepens":"Tma houstne dřív, počet tahů: {{n}}.",
+"wrath":"Když nepřítel padne, ostatní získají sílu {{n}}.",
+"cold":"Odpočinek léčí o {{n}} % života méně.",
+"gust":"Každé {{n}} tahy sfoukne vítr tvůj poslední plamen.",
+"spill":"Červená a modrá v lucerně hoří o {{n}} % slaběji.",
+"soot":"Když ve vzplanutí hoří stínový plamen, každý nepřítel se vyléčí o {{n}}.",
+"damp":"V prvním tahu boje máš méně oleje: −{{n}}.",
+"gloom":"Proti bossovi začíná tvá lucerna se stínovými plameny: {{n}}."
+}
+},
+"foe":{
+"gnawer":"Hlodač",
+"shellback":"Krunýřník",
+"ragwing":"Hadrokřídlec",
+"mirejaw":"Bahnotlama",
+"briar":"Trnitec",
+"veil":"Závoj",
+"antlered":"Parohatý",
+"coil":"Klubko řetězů",
+"sleeper":"Hlodač",
+"youngshell":"Krunýřník",
+"youngbox":"Železná truhla",
+"youngstoker":"Studený topič",
+"firemoth":"Rezavá můra",
+"youngstag":"Parohatý",
+"youngjaw":"Bahnotlama",
+"brood":"Mládě",
+"pup":"Hlodač",
+"flit":"Hadrokřídlec",
+"nighteater":"Noc Požíračka",
+"nightbrood":"Noc Matka",
+"nightveil":"Noc Závoj",
+"leechling":"Světelná pijavice",
+"snuffer":"Zhasínač",
+"coldeel":"Studený úhoř",
+"wickthief":"Zloděj knotů",
+"siltcrab":"Bahenní krab",
+"turnkey":"Klíčník",
+"cagebird":"Pták z klece",
+"chainhound":"Řetězový pes",
+"rustmoth":"Rezavá můra",
+"strongbox":"Železná truhla",
+"tallier":"Počtář",
+"hangsack":"Visící pytel",
+"sackling":"Pytlíče",
+"sootmonk":"Mnich ze sazí",
+"smokechild":"Dítě kouře",
+"stoker":"Studený topič",
+"giltrat":"Pozlacená krysa",
+"warden":"Strážce klecí",
+"inmate":"Uvězněný",
+"lefthand":"Levá ruka",
+"righthand":"Pravá ruka",
+"chainloom":"Řetězový stav",
+"greatcage":"Velká klec",
+"houndmaster":"Pán psince",
+"kennelhound":"Pes z psince",
+"coldfurnace":"Studená pec",
+"frostmote":"Smítko mrazu",
+"redstork":"Rudý čáp",
+"windkite":"Větrný drak",
+"longeye":"Dlouhé oko",
+"roofbeast":"Střešní bestie",
+"emptyknight":"Prázdný rytíř",
+"glassboar":"Skleněný kanec",
+"moonmoth":"Měsíční můra",
+"bellhusk":"Skořápka zvonu",
+"mourner":"Truchlící",
+"fallenstar":"Spadlá hvězda",
+"elderowl":"Stará sova",
+"middleowl":"Ospalá sova",
+"youngowl":"Mladá sova",
+"starclock":"Hvězdné hodiny",
+"blindmoon":"Slepý měsíc",
+"duskkeeper":"Strážce soumraku",
+"dawnkeeper":"Strážce úsvitu",
+"glassqueen":"Skleněná královna",
+"darklamp":"Temný lampář",
+"firstdark":"První tma",
+"nightling":"Zplozenec noci",
+"ferryman":"Utopený převozník"
+},
+"got":{
+"polish":"Vyleštěná karta: {{name}}",
+"coins_few":"{{count}} mince",
+"coins_many":"{{count}} mince",
+"coins_one":"{{count}} mince",
+"coins_other":"{{count}} mincí",
+"vial":"Nalezená lahvička: {{name}}",
+"cut":"Balíček opouští: {{name}}.",
+"losekeep":"Ztracený talisman: {{name}}."
+},
+"over":{
+"first":"První světlo hoří",
+"firstLine":"Ale věž sahá mnohem výš.",
+"second":"Výš a jasněji",
+"secondLine":"Teď si cestu vzhůru volíš ty. A jedna z tvých karet jde s tebou.",
+"third":"Cestu už znáš",
+"thirdLine":"Na samém vrcholu čeká noc.",
+"higher":"Jít výš",
+"title":"Úvodní obrazovka",
+"again":"Vystoupat znovu",
+"won":"Velká lampa hoří",
+"wonLine":"Úsvit se rozlévá po věži dolů.",
+"lost":"Lucerna zhasíná",
+"lessonLost":"Cesta vzhůru je stále otevřená. Zkus to ještě jednou.",
+"fourthLost":"Čeká celá věž.",
+"by":"Zdolává tě {{foe}}. Poškození: {{n}}, odvráceno: {{held}}.",
+"floors":"Zdolaná patra: {{n}}",
+"light":"Největší vzplanutí: {{n}}",
+"top":"Vrchol dosažen",
+"life":"Zbylý život: {{n}}",
+"quick_few":"Za {{count}} tahy",
+"quick_many":"Za {{count}} tahu",
+"quick_one":"Za {{count}} tah",
+"quick_other":"Za {{count}} tahů",
+"newBest":"Tvůj zatím nejlepší výstup!",
+"toBest":"Body do rekordu: {{n}}",
+"sparks":"Vynesené žhavíky: {{n}}",
+"deeds":"Nové činy",
+"end":{
+"wick":"Wick věší starou lucernu na hák. Dnes v noci svítí světlo v každé ulici tam dole.",
+"mora":"Můry vzlétnou všechny naráz a poprvé letí vstříc ránu.",
+"tobin":"Tobin jednou udeří na velký zvon. Hluboko dole mu zvony jeden po druhém odpovídají.",
+"isolde":"Isolde dýchne na nové sklo lampy a slunce jím projde ve všech barvách."
+}
+},
+"day":{
+"title":"Věž dne",
+"once":"Jeden pokus denně",
+"of":"Začátek {{day}}",
+"climb":"Na dnešní věž",
+"done":"Tvůj dnešní výsledek: {{score}}",
+"yesterday":"Včera první: {{name}}, {{score}}"
+},
+"week":{
+"none":"Tento týden ještě nikdo nevystoupal. Ten první výstup může být tvůj.",
+"title":"Tento týden",
+"fresh":"V pondělí začíná znovu",
+"together_few":"Tento týden jste společně vystoupali {{count}} patra.",
+"together_many":"Tento týden jste společně vystoupali {{count}} patra.",
+"together_one":"Tento týden jste společně vystoupali {{count}} patro.",
+"together_other":"Tento týden jste společně vystoupali {{count}} pater."
+},
+"records":{
+"title":"Tvé výstupy",
+"best":"Rekord",
+"last":"Tvé poslední výsledky, i ty z věže dne.",
+"runs":"Výstupy",
+"wins":"Na vrcholu",
+"more":"Jméno a záznamy",
+"nameless":"Neuvádět mé jméno v žebříčcích",
+"clear":"Smazat mé záznamy",
+"clearSure":"Dalším stisknutím je všechny smažeš, i s rozehraným výstupem"
+},
+"menu":{
+"title":"Nabídka",
+"music":"Hudba",
+"sure":"Zeptat se, když končím tah a ještě mám co zahrát",
+"fast":"Všechno jde rychleji",
+"leave":"Na úvodní obrazovku",
+"give":"Vzdát tento výstup",
+"giveLine":"Výstup tady skončí. Dosavadní skóre zůstane.",
+"giveLesson":"Výstup tady skončí. O nic nepřijdeš.",
+"giveUp":"Vzdát"
+},
+"help":{
+"title":"Jak to funguje",
+"embers":"Komu po rudém vzplanutí zbude {{n}} života nebo méně, ten dohoří.",
+"lantern":"Každá zahraná karta zažehne plamen své barvy. Když hoří všechna místa, lucerna vzplane: červená popálí všechny nepřátele, modrá tě chrání, zlatá přidá karty a olej. Čím delší řada jedné barvy, tím silnější, až do pěti."
+},
+"act":{
+"1":"Utopená patra",
+"2":"Visící klece",
+"3":"Otevřená koruna",
+"4":"Uvnitř noci",
+"floor":"{{name}} · patro {{n}}",
+"n":"Část {{n}}"
+},
+"hero":{
+"wick":{
+"name":"Wick",
+"line":"Lampář. Spojuje plameny jedné barvy do jednoho velkého vzplanutí."
+},
+"mora":{
+"name":"Mora",
+"line":"Opatrovnice můr. Udržuje malé světlo a její můry při něm koušou."
+},
+"tobin":{
+"name":"Tobin",
+"line":"Zvoník. Teď zvony věší a pak je nechá spadnout všechny naráz."
+},
+"isolde":{
+"name":"Isolde",
+"line":"Sklářka. Její skleněná skořápka vydrží a pořeže každého, kdo ji rozbije. Někdy ji rozbije první sama."
+}
+},
+"say":{
+"plus":"{{n}} (+{{a}} za {{what}})",
+"per":"{{a}} za {{what}}",
+"if":"Pokud {{if}}: {{do}}",
+"ifAlso":"A pokud {{if}}: {{do}}",
+"repeated":"{{n}}krát: {{do}}",
+"else":"Pokud ne: {{do}}",
+"when":"Jen pokud {{if}}.",
+"on":"{{on}}: {{do}}",
+"every":"{{on}}, jednou za {{n}} opakování: {{do}}",
+"onceTurn":"{{on}}, jednou za tah: {{do}}",
+"always":"Do konce boje. {{do}}",
+"held":"Pokud ji máš na konci tahu v ruce: {{do}}",
+"next":"Příští tah: {{do}}",
+"toll_few":"Za {{count}} tahy zazní zvon: {{do}}",
+"toll_many":"Za {{count}} tahu zazní zvon: {{do}}",
+"toll_one":"Za {{count}} tah zazní zvon: {{do}}",
+"toll_other":"Za {{count}} tahů zazní zvon: {{do}}",
+"all":"všechny",
+"onceFight":"{{on}}, jednou za boj: {{do}}",
+"uses_few":"{{on}}, jen {{count}}krát: {{do}}",
+"uses_many":"{{on}}, jen {{count}}krát: {{do}}",
+"uses_one":"{{on}}, jen {{count}}krát: {{do}}",
+"uses_other":"{{on}}, jen {{count}}krát: {{do}}",
+"onIf":"{{on}}, pokud {{if}}",
+"each":"Za {{what}}: {{do}}"
+},
+"count":{
+"r":"každý červený plamen",
+"s":"každý modrý plamen",
+"a":"každý zlatý plamen",
+"p":"každý bílý plamen",
+"k":"každý stínový plamen",
+"lit":"každý hořící plamen",
+"room":"každé volné místo v lucerně",
+"hand":"každou kartu v ruce",
+"draw":"každou kartu v dobíracím balíčku",
+"spent":"každou použitou kartu",
+"burnt":"každou spálenou kartu",
+"x":"každou utracenou kapku oleje",
+"wound":"každý bod jeho rány",
+"dim":"každý tah jeho pohasnutí",
+"smoulder":"každý bod jeho doutnání",
+"guard":"každý bod obrany",
+"might":"každý bod síly",
+"oil":"každou zbylou kapku oleje",
+"shone":"každé vzplanutí v tomto tahu",
+"blazes":"každé vzplanutí v tomto boji",
+"played":"každou kartu zahranou před ní tento tah",
+"red":"každou červenou kartu zahranou tento tah",
+"blue":"každou modrou kartu zahranou tento tah",
+"gold":"každou zlatou kartu zahranou tento tah",
+"foes":"každého stojícího nepřítele",
+"hurt":"každou ztrátu života v tomto boji",
+"gone":"každých 10 chybějících životů",
+"turn":"každý tah tohoto boje",
+"deck":"každou kartu v balíčku",
+"moths":"každou můru",
+"glass":"každý bod skla",
+"tolls":"každý visící zvon",
+"keeps":"každý talisman"
+},
+"cond":{
+"joined":"vedle sebe hoří aspoň {{n}} plameny jedné barvy",
+"last":"poslední plamen je {{color}}",
+"will":"se nepřítel chystá udeřit",
+"half":"máš nejvýš polovinu života",
+"atleast":"{{what}}: {{n}} nebo víc",
+"below":"{{what}}: méně než {{n}}",
+"none":"chybí {{what}}",
+"blazed":"lucerna tento tah vzplanula",
+"few":{
+"r":"červených plamenů hoří méně než {{n}}",
+"s":"modrých plamenů hoří méně než {{n}}",
+"a":"zlatých plamenů hoří méně než {{n}}",
+"p":"bílých plamenů hoří méně než {{n}}",
+"k":"stínových plamenů hoří méně než {{n}}",
+"lit":"plamenů hoří méně než {{n}}",
+"hand":"karet v ruce je méně než {{n}}",
+"draw":"karet v dobíracím balíčku je méně než {{n}}",
+"spent":"použitých karet je méně než {{n}}",
+"burnt":"spálených karet je méně než {{n}}",
+"wound":"rána nepřítele je menší než {{n}}",
+"dim":"pohasnutí nepřítele je menší než {{n}}",
+"smoulder":"doutnání nepřítele je menší než {{n}}",
+"guard":"tvá obrana je menší než {{n}}",
+"might":"tvá síla je menší než {{n}}",
+"oil":"zbývá ti méně oleje než {{n}}",
+"shone":"vzplanutí bylo tento tah méně než {{n}}",
+"blazes":"vzplanutí bylo v tomto boji méně než {{n}}",
+"played":"karet zahraných před ní tento tah je méně než {{n}}",
+"red":"červených karet zahraných tento tah je méně než {{n}}",
+"blue":"modrých karet zahraných tento tah je méně než {{n}}",
+"gold":"zlatých karet zahraných tento tah je méně než {{n}}",
+"foes":"stojí jen jeden nepřítel",
+"hurt":"ztrát života bylo v tomto boji méně než {{n}}",
+"turn":"ještě nezačal {{n}}. tah",
+"deck":"karet v balíčku je méně než {{n}}",
+"moths":"můr je méně než {{n}}",
+"glass":"skla máš méně než {{n}}",
+"tolls":"zvonů visí méně než {{n}}"
+},
+"no":{
+"r":"nehoří žádný červený plamen",
+"s":"nehoří žádný modrý plamen",
+"a":"nehoří žádný zlatý plamen",
+"p":"nehoří žádný bílý plamen",
+"k":"nehoří žádný stínový plamen",
+"lit":"nehoří žádný plamen",
+"hand":"máš prázdnou ruku",
+"draw":"je dobírací balíček prázdný",
+"spent":"nemáš žádné použité karty",
+"burnt":"neshořela žádná karta",
+"wound":"nepřítel nemá ránu",
+"dim":"nepřítel není pohaslý",
+"smoulder":"nepřítel nedoutná",
+"guard":"nemáš obranu",
+"might":"nemáš sílu",
+"oil":"nemáš už žádný olej",
+"shone":"lucerna tento tah nevzplanula",
+"blazes":"lucerna v tomto boji nevzplanula",
+"played":"je to první karta v tomto tahu",
+"red":"tento tah nepadla červená karta",
+"blue":"tento tah nepadla modrá karta",
+"gold":"tento tah nepadla zlatá karta",
+"foes":"nestojí žádný nepřítel",
+"hurt":"v tomto boji nepřišla ztráta života",
+"turn":"boj ještě nezačal",
+"deck":"máš prázdný balíček",
+"moths":"nemáš můry",
+"glass":"nemáš sklo",
+"tolls":"nevisí žádný zvon"
+},
+"at":{
+"r":"červených plamenů hoří aspoň {{count}}",
+"s":"modrých plamenů hoří aspoň {{count}}",
+"a":"zlatých plamenů hoří aspoň {{count}}",
+"p":"bílých plamenů hoří aspoň {{count}}",
+"k":"stínových plamenů hoří aspoň {{count}}",
+"lit":"plamenů hoří aspoň {{count}}",
+"hand":"karet v ruce je pořád aspoň {{count}}",
+"draw":"karet v dobíracím balíčku je aspoň {{count}}",
+"spent":"použitých karet je aspoň {{count}}",
+"burnt":"spálených karet je aspoň {{count}}",
+"wound":"rána nepřítele je aspoň {{count}}",
+"dim":"pohasnutí nepřítele je aspoň {{count}}",
+"smoulder":"doutnání nepřítele je aspoň {{count}}",
+"guard":"tvá obrana je aspoň {{count}}",
+"might":"tvá síla je aspoň {{count}}",
+"oil":"zbývá ti oleje aspoň {{count}}",
+"shone":"vzplanutí bylo tento tah aspoň {{count}}",
+"blazes":"vzplanutí bylo v tomto boji aspoň {{count}}",
+"played":"karet zahraných před ní tento tah je aspoň {{count}}",
+"red":"červených karet zahraných tento tah je aspoň {{count}}",
+"blue":"modrých karet zahraných tento tah je aspoň {{count}}",
+"gold":"zlatých karet zahraných tento tah je aspoň {{count}}",
+"foes":"nepřátel stojí aspoň {{count}}",
+"hurt":"ztrát života bylo v tomto boji aspoň {{count}}",
+"turn":"je {{count}}. tah nebo pozdější",
+"deck":"karet v balíčku je aspoň {{count}}",
+"moths":"můr je aspoň {{count}}",
+"glass":"skla máš aspoň {{count}}",
+"tolls":"zvonů visí aspoň {{count}}"
+},
+"one":{
+"r":"hoří červený plamen",
+"s":"hoří modrý plamen",
+"a":"hoří zlatý plamen",
+"p":"hoří bílý plamen",
+"k":"hoří stínový plamen",
+"lit":"hoří nějaký plamen",
+"hand":"máš ještě v ruce kartu",
+"draw":"je v dobíracím balíčku karta",
+"spent":"máš použitou kartu",
+"burnt":"shořela nějaká karta",
+"wound":"nepřítel má ránu",
+"dim":"je nepřítel pohaslý",
+"smoulder":"nepřítel doutná",
+"guard":"máš obranu",
+"might":"máš sílu",
+"oil":"ti zbývá olej",
+"shone":"lucerna tento tah vzplanula",
+"blazes":"lucerna v tomto boji vzplanula",
+"played":"před ní tento tah padla jiná karta",
+"red":"tento tah padla červená karta",
+"blue":"tento tah padla modrá karta",
+"gold":"tento tah padla zlatá karta",
+"foes":"stojí nějaký nepřítel",
+"hurt":"v tomto boji přišla ztráta života",
+"turn":"boj už začal",
+"deck":"je v balíčku karta",
+"moths":"máš můru",
+"glass":"máš sklo",
+"tolls":"visí zvon"
+}
+},
+"on":{
+"fight":"Když začne boj",
+"turn":"Když začne tvůj tah",
+"end":"Když skončí tvůj tah",
+"play":"Když zahraješ kartu",
+"play_r":"Když zahraješ červenou kartu",
+"play_s":"Když zahraješ modrou kartu",
+"play_a":"Když zahraješ zlatou kartu",
+"shine":"Když lucerna vzplane",
+"whole":"Když vzplanou čtyři a více spojených plamenů",
+"hurt":"Když ztratíš život",
+"held":"Když zadržíš celý zásah",
+"kill":"Když nepřítel padne",
+"burnt":"Když karta shoří",
+"shuffle":"Když se zamíchají použité karty",
+"wounded":"Když raníš nepřítele",
+"guarded":"Když získáš obranu",
+"drink":"Když použiješ lahvičku",
+"ring":"Když zazní zvon",
+"shattered":"Když se tvé sklo rozbije",
+"won":"Když vyhraješ boj",
+"shine_r":"Když vzplane červená",
+"shine_s":"Když vzplane modrá",
+"shine_a":"Když vzplane zlatá",
+"take":"Když si ho vezmeš",
+"floor":"V každém patře",
+"rest":"Když přijdeš na místo k odpočinku",
+"shop":"Když přijdeš do obchodu",
+"event":"Když narazíš na něco zvláštního",
+"chest":"Když otevřeš truhlu",
+"polish":"Když vyleštíš kartu",
+"card":"Když do balíčku přibude karta",
+"boss":"Když padne boss"
+},
+"climb":{
+"tower":"Celá věž",
+"full":"Krátká věž"
+},
+"own":{
+"title":"Po svém",
+"line":"Nastav si výstup, jak chceš. Do žebříčků se nepočítá.",
+"seed":"Číslo věže",
+"any":"libovolné",
+"go":"Po svém: patro {{floor}} z {{all}}"
+},
+"more":{
+"oil_few":"O {{count}} kapky oleje víc každý tah.",
+"oil_many":"O {{count}} kapky oleje víc každý tah.",
+"oil_one":"O {{count}} kapku oleje víc každý tah.",
+"oil_other":"O {{count}} kapek oleje víc každý tah.",
+"oilLess":"Méně oleje každý tah: −{{n}}.",
+"hand_few":"O {{count}} karty víc každý tah.",
+"hand_many":"O {{count}} karty víc každý tah.",
+"hand_one":"O {{count}} kartu víc každý tah.",
+"hand_other":"O {{count}} karet víc každý tah.",
+"handLess_few":"O {{count}} karty méně každý tah.",
+"handLess_many":"O {{count}} karty méně každý tah.",
+"handLess_one":"O {{count}} kartu méně každý tah.",
+"handLess_other":"O {{count}} karet méně každý tah.",
+"first_few":"O {{count}} karty víc v prvním tahu boje.",
+"first_many":"O {{count}} karty víc v prvním tahu boje.",
+"first_one":"O {{count}} kartu víc v prvním tahu boje.",
+"first_other":"O {{count}} karet víc v prvním tahu boje.",
+"size":"Místa v lucerně: +{{n}}.",
+"sizeLess":"Místa v lucerně: −{{n}}.",
+"long":"Dva a více spojených plamenů (barva: {{color}}) hoří, jako by byl o jeden víc.",
+"long3":"Tři spojené plameny hoří jako čtyři.",
+"blaze":"Červená a modrá v lucerně hoří o {{n}} % silněji.",
+"blazeLess":"Červená a modrá v lucerně hoří o {{n}} % slaběji.",
+"blazeOf":"Při vzplanutí hoří {{color}} plamen o {{n}} % silněji.",
+"blazeOfLess":"Při vzplanutí hoří {{color}} plamen o {{n}} % slaběji.",
+"offer_few":"Po boji vybíráš z více karet: +{{count}}.",
+"offer_many":"Po boji vybíráš z více karet: +{{count}}.",
+"offer_one":"Po boji vybíráš z více karet: +{{count}}.",
+"offer_other":"Po boji vybíráš z více karet: +{{count}}.",
+"offerLess_few":"Po boji vybíráš z méně karet: −{{count}}.",
+"offerLess_many":"Po boji vybíráš z méně karet: −{{count}}.",
+"offerLess_one":"Po boji vybíráš z méně karet: −{{count}}.",
+"offerLess_other":"Po boji vybíráš z méně karet: −{{count}}.",
+"vials_few":"Místo na {{count}} lahvičky navíc.",
+"vials_many":"Místo na {{count}} lahvičky navíc.",
+"vials_one":"Místo na {{count}} lahvičku navíc.",
+"vials_other":"Místo na {{count}} lahviček navíc.",
+"vialsLess":"Místa na lahvičky: −{{n}}.",
+"price":"V obchodech je o {{n}} % dráž.",
+"priceLess":"V obchodech je o {{n}} % levněji.",
+"rest":"Odpočinek léčí o {{n}} % plného života víc.",
+"restLess":"Odpočinek léčí o {{n}} % plného života méně.",
+"coins":"Najdeš o {{n}} % víc mincí.",
+"coinsLess":"Najdeš o {{n}} % méně mincí.",
+"keepguard":"Na začátku tahu ti zůstane obrana až do {{n}}.",
+"keepoil":"Nepoužitý olej ti zůstává.",
+"keephand":"Nezahrané karty ti zůstávají v ruce.",
+"glassmost":"Můžeš mít o {{n}} víc skla.",
+"nodraw":"Během svého tahu si nemůžeš lízat karty.",
+"norest":"Na místě k odpočinku nejde zvolit „Odpočinout si“.",
+"noshop":"Obchody jsou pro tebe zavřené.",
+"nopolish":"Na místě k odpočinku nejde leštit karty.",
+"nocoins":"Žádné další mince už nenajdeš.",
+"noheal":"Nic tě nevyléčí.",
+"foehp":"Nepřátelé mají o {{n}} % víc života.",
+"foehpLess":"Nepřátelé mají o {{n}} % méně života.",
+"foemight":"Nepřátelé udeří o {{n}} víc.",
+"foemightLess":"Nepřátelé udeří o {{n}} méně.",
+"revive":"Jednou, když máš padnout, vstaneš s {{n}} % života.",
+"shade":"Každý boj začíná se stínovým plamenem.",
+"cold":"Není kde odpočívat. Místo toho tam leží talisman.",
+"strangers":"Nabízejí se ti karty všech hrdinů.",
+"glassmostLess":"Můžeš mít o {{n}} méně skla.",
+"two":"Na vrcholu čekají dva bossové.",
+"wings":"Na příštím patře můžeš vstoupit na kterékoli místo.",
+"strong":"Od šestého patra každé části je polovina bojů se silnými nepřáteli.",
+"threefold":"Každou kartu, kterou si vybereš, dostaneš třikrát.",
+"hunt":"Běžné boje ti místo karet dají talisman.",
+"rares":"Po bojích se nabízejí jen vzácné karty.",
+"endless":"Věž nikdy nekončí. Její tři části přicházejí znovu a pokaždé jsou všichni nepřátelé silnější."
+},
+"way":{
+"nothing":"Nic se nestane.",
+"hp":"Život −{{n}}.",
+"heal":"Život +{{n}}.",
+"healall":"Vrátí se ti celý život.",
+"healpart":"Vrátí se ti {{n}} % plného života.",
+"most":"Tvůj plný život vzroste o {{n}}.",
+"mostLess":"Tvůj plný život klesne o {{n}}.",
+"mostpart":"Tvůj plný život klesne na {{n}} %.",
+"coins_few":"Získáš {{count}} mince.",
+"coins_many":"Získáš {{count}} mince.",
+"coins_one":"Získáš {{count}} minci.",
+"coins_other":"Získáš {{count}} mincí.",
+"pay_few":"Zaplatíš {{count}} mince.",
+"pay_many":"Zaplatíš {{count}} mince.",
+"pay_one":"Zaplatíš {{count}} minci.",
+"pay_other":"Zaplatíš {{count}} mincí.",
+"vials_few":"Získáš {{count}} lahvičky.",
+"vials_many":"Získáš {{count}} lahvičky.",
+"vials_one":"Získáš {{count}} lahvičku.",
+"vials_other":"Získáš {{count}} lahviček.",
+"named":"Získáš: {{name}}.",
+"polish_few":"Vyleští se {{count}} náhodné karty.",
+"polish_many":"Vyleští se {{count}} náhodné karty.",
+"polish_one":"Vyleští se {{count}} náhodná karta.",
+"polish_other":"Vyleští se {{count}} náhodných karet.",
+"polishall":"Všechny tvé karty se vyleští.",
+"swap_few":"{{count}} z tvých prvních karet se změní v jiné.",
+"swap_many":"{{count}} z tvých prvních karet se změní v jiné.",
+"swap_one":"{{count}} z tvých prvních karet se změní v jinou.",
+"swap_other":"{{count}} z tvých prvních karet se změní v jiné.",
+"rare":"Vyber si jednu ze tří vzácných karet.",
+"cards":"Vyber si jednu ze tří karet.",
+"cards2":"Vyber si jednu ze tří neobvyklých karet.",
+"anycards":"Vyber si jednu ze tří karet, které nikomu nepatří.",
+"card":"Do balíčku přibude: {{name}}.",
+"keep":"Vyber si jeden ze tří talismanů.",
+"keepBoss":"Vyber si jeden ze tří talismanů bossa.",
+"gain_few":"Získáš {{count}} náhodné talismany.",
+"gain_many":"Získáš {{count}} náhodného talismanu.",
+"gain_one":"Získáš {{count}} náhodný talisman.",
+"gain_other":"Získáš {{count}} náhodných talismanů.",
+"gainBoss":"Získáš náhodný talisman bossa.",
+"losekeep":"Ztratíš náhodný talisman.",
+"cut_few":"Odeber {{count}} karty z balíčku.",
+"cut_many":"Odeber {{count}} karty z balíčku.",
+"cut_one":"Odeber {{count}} kartu z balíčku.",
+"cut_other":"Odeber {{count}} karet z balíčku.",
+"choosePolish_few":"Vyber {{count}} karty k vyleštění.",
+"choosePolish_many":"Vyber {{count}} karty k vyleštění.",
+"choosePolish_one":"Vyber {{count}} kartu k vyleštění.",
+"choosePolish_other":"Vyber {{count}} karet k vyleštění.",
+"copy_few":"Zkopíruj {{count}} karty z balíčku.",
+"copy_many":"Zkopíruj {{count}} karty z balíčku.",
+"copy_one":"Zkopíruj {{count}} kartu z balíčku.",
+"copy_other":"Zkopíruj {{count}} karet z balíčku.",
+"change_few":"Vyměň {{count}} karty z balíčku za jiné.",
+"change_many":"Vyměň {{count}} karty z balíčku za jiné.",
+"change_one":"Vyměň {{count}} kartu z balíčku za jinou.",
+"change_other":"Vyměň {{count}} karet z balíčku za jiné.",
+"cutburdens":"Z balíčku zmizí všechna břemena.",
+"fight":"Boj: {{names}}.",
+"odds":"Šance {{n}} ze 100: {{do}}",
+"oddsElse":"Jinak: {{do}}",
+"embers_few":"Příští boj začne se {{count}} bílými plameny.",
+"embers_many":"Příští boj začne s {{count}} bílého plamene.",
+"embers_one":"Příští boj začne s {{count}} bílým plamenem.",
+"embers_other":"Příští boj začne s {{count}} bílými plameny.",
+"go":"Uvidíš, co přijde.",
+"needCoins":"Potřebné mince: {{n}}.",
+"needHp":"Potřebný život: {{n}}.",
+"needKeeps":"Je k tomu potřeba talisman.",
+"needBurdens":"Je k tomu potřeba břímě.",
+"needVials":"Je k tomu potřeba lahvička.",
+"cardMany":"Do balíčku přibude: {{n}} × {{name}}.",
+"draft_one":"Tvůj balíček je prázdný: {{count}}krát si vyber jednu ze tří karet.",
+"draft_few":"Tvůj balíček je prázdný: {{count}}krát si vyber jednu ze tří karet.",
+"draft_many":"Tvůj balíček je prázdný: {{count}}krát si vyber jednu ze tří karet.",
+"draft_other":"Tvůj balíček je prázdný: {{count}}krát si vyber jednu ze tří karet.",
+"heap_one":"Tvůj balíček tvoří {{count}} náhodná karta.",
+"heap_few":"Tvůj balíček tvoří {{count}} náhodné karty.",
+"heap_many":"Tvůj balíček tvoří {{count}} náhodné karty.",
+"heap_other":"Tvůj balíček tvoří {{count}} náhodných karet."
+},
+"trait":{
+"rage":"Každé vzplanutí mu dá sílu {{n}}.",
+"idle":"Když tvůj tah skončí bez vzplanutí, získá sílu {{n}}.",
+"hide":"Během jednoho tvého tahu ztratí nejvýš {{n}} života.",
+"shy":"Žádný zásah mu nevezme víc než {{n}}.",
+"shell":"Jeho obrana na začátku jeho tahu nemizí.",
+"split":"Když padne, vylezou z něj dva menší.",
+"wrath":"Když padne jiný nepřítel, získá sílu {{n}}.",
+"last":"Při pádu ještě něco udělá: {{do}}",
+"flameeater":"Když vzplane {{color}} plamen, vyléčí se o {{n}} za každý.",
+"count":"Vždy po {{n}} tebou zahraných kartách: {{do}}"
+},
+"ask":{
+"burn_few":"Vyber {{count}} karty ke spálení",
+"burn_many":"Vyber {{count}} karty ke spálení",
+"burn_one":"Vyber {{count}} kartu ke spálení",
+"burn_other":"Vyber {{count}} karet ke spálení",
+"throw_few":"Vyber {{count}} karty k odhození",
+"throw_many":"Vyber {{count}} karty k odhození",
+"throw_one":"Vyber {{count}} kartu k odhození",
+"throw_other":"Vyber {{count}} karet k odhození",
+"shape":"Vyber kartu, která se pro tento boj vyleští",
+"hand_few":"Vezmi si do ruky {{count}} karty",
+"hand_many":"Vezmi si do ruky {{count}} karty",
+"hand_one":"Vezmi si do ruky {{count}} kartu",
+"hand_other":"Vezmi si do ruky {{count}} karet",
+"top_few":"Polož {{count}} karty navrch dobíracího balíčku",
+"top_many":"Polož {{count}} karty navrch dobíracího balíčku",
+"top_one":"Polož {{count}} kartu navrch dobíracího balíčku",
+"top_other":"Polož {{count}} karet navrch dobíracího balíčku",
+"copy_few":"Zkopíruj si do ruky {{count}} karty",
+"copy_many":"Zkopíruj si do ruky {{count}} karty",
+"copy_one":"Zkopíruj si do ruky {{count}} kartu",
+"copy_other":"Zkopíruj si do ruky {{count}} karet",
+"do":"Tuhle"
+},
+"spark":{
+"have":"Žhavíky: {{n}} ze 3"
+},
+"deed":{
+"up-wick":{
+"name":"Cesta lampáře",
+"text":"Dojdi na vrchol celé věže jako Wick."
+},
+"up-mora":{
+"name":"Cesta můry",
+"text":"Dojdi na vrchol celé věže jako Mora."
+},
+"up-tobin":{
+"name":"Cesta zvonu",
+"text":"Dojdi na vrchol celé věže jako Tobin."
+},
+"up-isolde":{
+"name":"Cesta skla",
+"text":"Dojdi na vrchol celé věže jako Isolde."
+},
+"short-top":{
+"name":"Po krátkých schodech",
+"text":"Dojdi na vrchol krátké věže."
+},
+"first-dark":{
+"name":"Světlo u kořene",
+"text":"Vynes všechny tři žhavíky vzhůru a skoncuj s První tmou."
+},
+"night-5":{
+"name":"Pět nocí",
+"text":"Dojdi na vrchol celé věže za noci 5 nebo těžší."
+},
+"night-10":{
+"name":"Deset nocí",
+"text":"Dojdi na vrchol celé věže za noci 10 nebo těžší."
+},
+"night-15":{
+"name":"Patnáct nocí",
+"text":"Dojdi na vrchol celé věže za noci 15 nebo těžší."
+},
+"night-21":{
+"name":"Nejdelší noc ze všech",
+"text":"Dojdi na vrchol celé věže za noci 21."
+},
+"boss-1":{
+"name":"Z vody ven",
+"text":"Poraz bosse první části."
+},
+"boss-2":{
+"name":"Z řetězů ven",
+"text":"Poraz bosse druhé části."
+},
+"boss-3":{
+"name":"Nad mraky",
+"text":"Poraz bosse třetí části."
+},
+"clean-elite":{
+"name":"Ani škrábnutí",
+"text":"Poraz silného nepřítele beze ztráty života."
+},
+"clean-boss":{
+"name":"Bez úhony",
+"text":"Poraz bosse beze ztráty života."
+},
+"one-turn":{
+"name":"Jedním dechem",
+"text":"Vyhraj boj v prvním tahu."
+},
+"boss-quick":{
+"name":"Než se probudil",
+"text":"Poraz bosse do 4 tahů."
+},
+"long-fight":{
+"name":"Kdo vydrží déle",
+"text":"Vyhraj boj, který trval 15 tahů."
+},
+"last-life":{
+"name":"O vlásek",
+"text":"Vyhraj boj, když ti zbývají nejvýš 3 životy."
+},
+"light-150":{
+"name":"Vidět až z údolí",
+"text":"Ať jedno vzplanutí zazáří za 150."
+},
+"light-400":{
+"name":"Druhé slunce",
+"text":"Ať jedno vzplanutí zazáří za 400."
+},
+"three-blazes":{
+"name":"Třikrát za sebou",
+"text":"Ať lucerna v jednom tahu vzplane 3krát."
+},
+"blow-100":{
+"name":"Těžká ruka",
+"text":"Vezmi nepříteli 100 života jedinou akcí."
+},
+"blow-250":{
+"name":"Kámen na kameni",
+"text":"Vezmi nepříteli 250 života jedinou akcí."
+},
+"guard-100":{
+"name":"Zeď",
+"text":"Měj naráz obranu 100."
+},
+"might-15":{
+"name":"Síla vola",
+"text":"Měj v boji sílu 15."
+},
+"thorns-12":{
+"name":"Nedotýkat se",
+"text":"Měj v boji trny 12."
+},
+"played-15":{
+"name":"Rychlé prsty",
+"text":"Zahraj 15 karet v jednom tahu."
+},
+"hand-10":{
+"name":"Plné ruce",
+"text":"Drž naráz 9 karet."
+},
+"burnt-12":{
+"name":"Spal to všechno",
+"text":"Spal 12 karet v jednom boji."
+},
+"lit-6":{
+"name":"Delší knot",
+"text":"Jako Wick měj naráz 6 hořících plamenů."
+},
+"moths-40":{
+"name":"Hejno",
+"text":"Měj kolem světla 40 můr."
+},
+"tolls-5":{
+"name":"Zvonkohra",
+"text":"Měj naráz 5 visících zvonů."
+},
+"glass-30":{
+"name":"Skleněný dům",
+"text":"Stůj za sklem o síle 30."
+},
+"smoulder-50":{
+"name":"Pomalý oheň",
+"text":"Nech nepřítele doutnat za 50."
+},
+"wound-30":{
+"name":"Jako řešeto",
+"text":"Způsob jednomu nepříteli ránu 30."
+},
+"small-deck":{
+"name":"Tenký svazek",
+"text":"Dojdi na vrchol s nejvýš 15 kartami."
+},
+"big-deck":{
+"name":"Všechno, co mám",
+"text":"Dojdi na vrchol s aspoň 40 kartami."
+},
+"all-polished":{
+"name":"Bez poskvrnky",
+"text":"Dojdi na vrchol jen s vyleštěnými kartami."
+},
+"no-rare":{
+"name":"Obyčejné věci",
+"text":"Dojdi na vrchol celé věže bez vzácné karty."
+},
+"burdens-4":{
+"name":"Pod tíhou",
+"text":"Dojdi na vrchol se 4 břemeny v balíčku."
+},
+"full-life":{
+"name":"Čerstvě jako ráno",
+"text":"Dojdi na vrchol s plným životem."
+},
+"quick-top":{
+"name":"Nahoru jedním rázem",
+"text":"Dojdi na vrchol celé věže do 60 tahů."
+},
+"coins-600":{
+"name":"Těžké kapsy",
+"text":"Měj u sebe 600 mincí."
+},
+"keeps-20":{
+"name":"Každý háček plný",
+"text":"Měj u sebe 20 talismanů."
+},
+"runs-10":{
+"name":"Znovu",
+"text":"Dokonči 10 výstupů."
+},
+"runs-100":{
+"name":"A zase znovu",
+"text":"Dokonči 100 výstupů."
+},
+"days-7":{
+"name":"Každý večer",
+"text":"Stoupej na věž dne 7 dní po sobě."
+},
+"found-250":{
+"name":"Zvědavé oko",
+"text":"Potkej ve věži 250 různých věcí."
+},
+"found-600":{
+"name":"Nic skrytého",
+"text":"Potkej ve věži 600 různých věcí."
+},
+"keeps-few":{
+"name":"Prázdné háčky",
+"text":"Dojdi na vrchol celé věže s nejvýš 4 talismany."
+},
+"coins-none":{
+"name":"Nic pro převozníka",
+"text":"Dojdi na vrchol s nejvýš 5 mincemi."
+},
+"unpolished":{
+"name":"Tak, jak přišly",
+"text":"Dojdi na vrchol bez jediné vyleštěné karty."
+},
+"no-red":{
+"name":"Bez rudého plamene",
+"text":"Dojdi na vrchol bez jediné červené karty."
+},
+"rares-8":{
+"name":"Ruka plná divů",
+"text":"Dojdi na vrchol s 8 vzácnými kartami."
+},
+"fell-3":{
+"name":"Všichni naráz",
+"text":"Slož 3 nepřátele jedinou akcí."
+},
+"oil-8":{
+"name":"Po okraj",
+"text":"Měj naráz 8 kapek oleje."
+},
+"dim-8":{
+"name":"Sotva stín",
+"text":"Způsob jednomu nepříteli pohasnutí 8."
+},
+"vials-4":{
+"name":"Cinkání",
+"text":"Měj u sebe naráz 4 lahvičky."
+},
+"most-100":{
+"name":"Tlustá svíce",
+"text":"Měj plný život 100."
+}
+},
+"book":{
+"title":"Kniha",
+"of":"{{n}} z {{all}}",
+"any":"Ničí",
+"burden":"Břemena a další",
+"did":"Splněno",
+"again":"Vystoupat tudy znovu",
+"tabs":{
+"cards":"Karty",
+"keeps":"Talismany",
+"vials":"Lahvičky",
+"foes":"Nepřátelé",
+"deeds":"Činy",
+"past":"Minulé výstupy"
+},
+"none":{
+"cards":"Žádnou z nich ještě neznáš.",
+"keeps":"Zatím nemáš nalezený žádný talisman.",
+"vials":"Zatím nemáš nalezenou žádnou lahvičku.",
+"foes":"Zatím neznáš žádného nepřítele.",
+"past":"Zatím za sebou nemáš žádný výstup."
+},
+"life":"Život {{n}}."
+}
 }

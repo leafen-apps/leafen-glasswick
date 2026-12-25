@@ -1,476 +1,2795 @@
 {
-  "name": "Glasswick",
-  "tagline": "Beklim de toren die het licht verzwolg.",
-  "title": {
-    "climb": "Klimmen",
-    "go": "Verder klimmen",
-    "where": "Verdieping {{floor}} van {{all}} · {{hp}} leven",
-    "skip": "Ik ken dit soort spellen"
-  },
-  "sound": "Geluid",
-  "close": "Sluiten",
-  "back": "Terug",
-  "end": "Beurt klaar",
-  "endSure": "Druk nog eens om te beëindigen",
-  "you": "Jij",
-  "nameless": "Iemand",
-  "cut": "De server is niet bereikbaar. We proberen het opnieuw.",
-  "waiting": "Wachten op de server.",
-  "lost_one": "{{count}} zet van hier is teruggedraaid: je speelde elders verder.",
-  "lost_other": "{{count}} zetten van hier zijn teruggedraaid: je speelde elders verder.",
-  "changed": "De toren is veranderd. Je klim eindigde met {{score}} punten.",
-  "elsewhere": {
-    "title": "Je speelt elders",
-    "line": "Deze klim staat open op een ander scherm.",
-    "here": "Hier spelen"
-  },
-  "rekindled": "De lantaarn vat weer vlam. Je staat op met de helft van je leven.",
-  "floor": {
-    "of": "{{n}}/{{all}}"
-  },
-  "color": {
-    "r": "rode",
-    "s": "blauwe",
-    "a": "gouden",
-    "p": "witte"
-  },
-  "press": "Sleep de kaart omhoog of druk nog eens om die te spelen.",
-  "lamp": {
-    "r": "Rode vlammen: {{n}} schade aan alle vijanden.",
-    "rWhole": "Laait alles op, dan verzwakt het hen: ze slaan een kwart zachter.",
-    "s": "Blauwe vlammen: {{n}} dekking.",
-    "sWhole": "Laait alles op, dan krijgen alle vijanden ook 22 schade.",
-    "a": "Gouden vlammen: {{n}} kaarten extra.",
-    "aWhole": "Laait alles op, dan brengt het ook meer olie."
-  },
-  "oil_one": "{{count}} olie",
-  "oil_other": "{{count}} olie",
-  "pot": "Olie",
-  "pile": {
-    "draw": "Trekstapel",
-    "spent": "Gebruikte kaarten"
-  },
-  "deck": {
-    "title_one": "Je stapel · {{count}} kaart",
-    "title_other": "Je stapel · {{count}} kaarten",
-    "see_one": "Bekijk je stapel ({{count}} kaart)",
-    "see_other": "Bekijk je stapel ({{count}} kaarten)",
-    "line": "Tik op een kaart om die te lezen."
-  },
-  "hint": {
-    "drag": "Sleep een kaart op het beest.",
-    "guard": "Het gaat {{n}} schade doen. Blauw weert dat af.",
-    "lantern": "Elke kaart wordt een vlam. Bij vier laait de lantaarn op!",
-    "charge": "Het haalt diep adem. Straks komt een zware slag.",
-    "oil": "Kaarten kosten olie. Elke beurt drie druppels.",
-    "end": "Olie op? Beëindig je beurt. Er komen nieuwe kaarten.",
-    "join": "Gelijke kleuren bijeen branden veel feller.",
-    "two": "Kaarten van twee ontsteken twee vlammen.",
-    "gold": "Een gouden kaart. Goud kost weinig en trekt meer.",
-    "white": "Wit neemt de kleur ernaast aan.",
-    "shade": "Een schaduwvlam doet niets en scheidt je kleuren.",
-    "half": "Het slokte je vlammen op! Nu komt zijn zwaarste slag.",
-    "thorns": "Doornen: je treffers doen ook jou pijn.",
-    "dimmed": "Zwakte: je slaat een kwart zachter.",
-    "foeguard": "Het blauwe schild vangt je slagen op.",
-    "might": "Het verzamelt kracht. Elke slag wordt zwaarder.",
-    "wound": "Gewonde vijanden lijden meer per treffer.",
-    "vial": "Tik op een flesje. Het kost geen olie.",
-    "dark": "Het donker verdiept. Vijanden worden sterker."
-  },
-  "sign": {
-    "guard": "Dekking vangt slagen eerst op. Die van jou verdwijnt als je volgende beurt begint.",
-    "oil": "Met olie betaal je kaarten. Je krijgt drie druppels per beurt; wat overblijft, gaat verloren.",
-    "might": "Kracht komt bij elke treffer.",
-    "wound": "Wond komt bij elke treffer op deze vijand. Elke beurt geneest een derde.",
-    "dim": "Zwakte: treffers zijn zoveel beurten lang een kwart zwakker.",
-    "thorns": "Doornen: elke treffer met een kaart doet jou zoveel schade.",
-    "sun": "Telkens als de lantaarn oplaait, lijden alle vijanden ook zoveel schade.",
-    "halo": "Telkens als de lantaarn oplaait, krijg je ook zoveel dekking.",
-    "eye": "Zoveel kaarten trek je elke beurt extra.",
-    "white": "Een witte vlam neemt de kleur aan van de vlam ernaast.",
-    "shade": "Een schaduwvlam vult een plek en scheidt de kleuren.",
-    "charge": "Diepe adem: volgende beurt komt een heel zware slag."
-  },
-  "plan": {
-    "is": "Wat het gaat doen",
-    "hit": "Het gaat {{n}} schade doen.",
-    "hits": "Het gaat {{n}} schade doen, {{times}} keer.",
-    "guard": "Het gaat zich dekken.",
-    "might": "Het gaat kracht verzamelen.",
-    "dim": "Het gaat jou verzwakken.",
-    "thorns": "Het krijgt doornen.",
-    "shade": "Het zet een schaduwvlam in je lantaarn.",
-    "charge": "Het haalt diep adem: daarna komt een heel zware slag.",
-    "call": "Het roept zijn jongen.",
-    "none": "Het slaapt."
-  },
-  "do": {
-    "hit": "Doe {{n}} schade.",
-    "hitTimes": "Doe {{n}} schade, {{times}} keer.",
-    "hitAll": "Doe {{n}} schade aan alle vijanden.",
-    "hitAllTimes": "Doe {{n}} schade aan alle vijanden, {{times}} keer.",
-    "again": "Als de lantaarn deze beurt oplaaide, doe {{n}} schade extra.",
-    "hitwounds": "Doe {{n}} schade, en {{a}} extra voor elke wond.",
-    "hitlights": "Doe {{n}} schade, en {{a}} extra voor elke {{color}} vlam.",
-    "guard": "{{n}} dekking.",
-    "guardlights": "{{n}} dekking, en {{a}} extra voor elke {{color}} vlam.",
-    "snuff": "Doof de laatste vlam.",
-    "white": "De laatste vlam wordt wit en neemt de kleur ernaast aan.",
-    "cleanse": "Schaduwvlammen worden blauw.",
-    "now": "De lantaarn laait nu op.",
-    "draw_one": "Trek {{count}} kaart.",
-    "draw_other": "Trek {{count}} kaarten.",
-    "oil": "Krijg {{n}} olie.",
-    "might": "Krijg {{n}} kracht.",
-    "heal": "Genees {{n}}.",
-    "wound": "Wond {{n}}.",
-    "woundAll": "Wond {{n}} voor alle vijanden.",
-    "dim": "Zwakte {{count}}.",
-    "dimAll": "Zwakte {{count}} voor alle vijanden.",
-    "add": "Ontsteek nog een {{color}} vlam.",
-    "copy": "Ontsteek nog een vlam zoals de laatste.",
-    "fill": "Vul de lantaarn met gouden vlammen.",
-    "mightAlways": "Het hele gevecht lang {{n}} kracht extra.",
-    "sunAlways": "Het hele gevecht lang: laait de lantaarn op, dan ook {{n}} schade aan alle vijanden.",
-    "haloAlways": "Het hele gevecht lang: laait de lantaarn op, dan ook {{n}} dekking.",
-    "eyeAlways_one": "Trek het hele gevecht lang elke beurt {{count}} kaart extra.",
-    "eyeAlways_other": "Trek het hele gevecht lang elke beurt {{count}} kaarten extra."
-  },
-  "card": {
-    "lights_one": "Ontsteekt {{count}} vlam.",
-    "lights_other": "Ontsteekt {{count}} vlammen.",
-    "once": "Eén keer per gevecht.",
-    "slash": "Houw",
-    "ward": "Afweer",
-    "notch": "Kerf",
-    "breath": "Adem",
-    "sweep": "Zwaai",
-    "flurry": "Vlaag",
-    "heavyblow": "Zware slag",
-    "spark": "Vonk",
-    "longflame": "Lange vlam",
-    "afterglow": "Nagloed",
-    "reddawn": "Rode dageraad",
-    "backdraft": "Steekvlam",
-    "reopen": "Oude wond",
-    "kindle": "Aansteken",
-    "emberrain": "Vonkenregen",
-    "fallingstar": "Vallende ster",
-    "quickguard": "Snelle dekking",
-    "irondoor": "IJzeren deur",
-    "mist": "Koude mist",
-    "deepwell": "Diepe put",
-    "bluehour": "Blauw uur",
-    "pinchout": "Lont doven",
-    "shadowfeast": "Drink donker",
-    "rime": "Rijp",
-    "moonwater": "Maanwater",
-    "hightide": "Hoog water",
-    "oildrop": "Laatste drup",
-    "bleach": "Bleken",
-    "mark": "Merkteken",
-    "whiteflame": "Witte vlam",
-    "echo": "Echo",
-    "wardrum": "Krijgstrom",
-    "clearsight": "Heldere blik",
-    "halo": "Halo",
-    "sunfire": "Zonnevuur",
-    "highnoon": "Volle middag"
-  },
-  "vial": {
-    "drink": "Gebruiken",
-    "aim": "Tik op een vijand.",
-    "fire": "Vuur in een fles",
-    "fireText": "Doe 18 schade aan één vijand.",
-    "stone": "Steenstof",
-    "stoneText": "14 dekking.",
-    "oil": "Lampolie",
-    "oilText": "Krijg 2 olie.",
-    "sight": "Scherp oog",
-    "sightText": "Trek 3 kaarten.",
-    "mend": "Nieuwe huid",
-    "mendText": "Genees 12.",
-    "white": "Witte geest",
-    "whiteText": "Ontsteek twee witte vlammen. Ze nemen de kleur ernaast aan."
-  },
-  "keeps": "Aandenkens",
-  "keep": {
-    "title": "Neem één aandenken",
-    "whetstone": {
-      "name": "Wetsteen",
-      "text": "Begin elk gevecht met 1 kracht."
-    },
-    "bluecloak": {
-      "name": "Blauwe mantel",
-      "text": "Begin elk gevecht met 8 dekking."
-    },
-    "longwick": {
-      "name": "Lange lont",
-      "text": "In de eerste beurt van een gevecht 1 olie en 1 kaart extra."
-    },
-    "smalllantern": {
-      "name": "Kleine lantaarn",
-      "text": "De lantaarn draagt drie vlammen. Drie aaneen branden als vier."
-    },
-    "greatlantern": {
-      "name": "Grote lantaarn",
-      "text": "De lantaarn draagt vijf vlammen en begint elk gevecht met twee witte."
-    },
-    "ruby": {
-      "name": "Rood glas",
-      "text": "Twee of meer rode vlammen aaneen branden alsof er één meer is."
-    },
-    "sapphire": {
-      "name": "Blauw glas",
-      "text": "Twee of meer blauwe vlammen aaneen branden alsof er één meer is."
-    },
-    "amber": {
-      "name": "Gouden glas",
-      "text": "Twee of meer gouden vlammen aaneen branden alsof er één meer is."
-    },
-    "bread": {
-      "name": "Donker brood",
-      "text": "Genees 5 na elk gevecht."
-    },
-    "needle": {
-      "name": "Hete naald",
-      "text": "Als rood oplaait, wond 2 voor alle vijanden. Een gewonde vijand lijdt meer bij elke treffer."
-    },
-    "bell": {
-      "name": "Gebarsten klok",
-      "text": "De eerste keer oplaaien in elke beurt geeft 4 dekking."
-    },
-    "whitewax": {
-      "name": "Witte was",
-      "text": "Begin elk gevecht met één witte vlam. Die neemt de kleur ernaast aan."
-    }
-  },
-  "place": {
-    "fight": "Gevecht",
-    "elite": "Sterke vijand",
-    "event": "Iets vreemds",
-    "shop": "Winkel",
-    "chest": "Schat",
-    "rest": "Rustplaats",
-    "boss": "De nacht"
-  },
-  "map": {
-    "first": "Kies waar je heen gaat.",
-    "next": "Waarheen nu?",
-    "only": "Naar boven."
-  },
-  "cards": {
-    "title": "Neem één kaart",
-    "line": "Tik op een kaart om die te lezen.",
-    "take": "Nemen",
-    "none": "Geen nemen",
-    "have_one": "Je hebt {{count}} {{color}} kaart.",
-    "have_other": "Je hebt {{count}} {{color}} kaarten."
-  },
-  "choose": {
-    "polish": "Polijsten",
-    "polishLine": "Een gepolijste kaart blijft voorgoed sterker.",
-    "cut": "Verwijderen",
-    "cutLine": "Met minder kaarten komen de goede eerder terug.",
-    "copy": "Kopiëren",
-    "copyLine": "Je krijgt nog zo’n kaart."
-  },
-  "rest": {
-    "title": "Een stille hoek",
-    "heal": "Rusten",
-    "healText": "Genees {{n}}. Je hebt {{hp}} van {{most}}.",
-    "polish": "Kaart polijsten",
-    "polishText": "Maak één kaart voorgoed sterker.",
-    "bank": "Gloed bewaren",
-    "bankText": "Genees {{n}} en begin het volgende gevecht met twee witte vlammen."
-  },
-  "shop": {
-    "title": "De kaarsenkraam",
-    "line": "Tik op een kaart om die te lezen.",
-    "buy": "Koop voor {{n}}",
-    "cut": "Kaart verwijderen",
-    "cutText": "Haal één kaart uit je stapel.",
-    "leave": "Verder gaan"
-  },
-  "event": {
-    "well": {
-      "name": "De put",
-      "line": "Ver beneden glinstert iets.",
-      "0": "Afdalen",
-      "0Text": "Verlies 9 leven. Kies één van drie aandenkens.",
-      "1": "Drinken",
-      "1Text": "Genees 14.",
-      "2": "Voorbijlopen",
-      "2Text": "Er gebeurt niets."
-    },
-    "statue": {
-      "name": "Het blinde beeld",
-      "line": "De handen zijn open.",
-      "0": "Leg een kaart in de handen",
-      "0Text": "Verwijder één kaart uit je stapel.",
-      "1": "Neem de munten aan de voeten",
-      "1Text": "Krijg 30 munten."
-    },
-    "forge": {
-      "name": "De koude smidse",
-      "line": "Eén kool gloeit nog.",
-      "0": "Werk met zorg",
-      "0Text": "Kies één kaart om te polijsten.",
-      "1": "Blaas het vuur hoog op",
-      "1Text": "Verlies 8 leven. Twee willekeurige kaarten worden gepolijst."
-    },
-    "peddler": {
-      "name": "De marskramer",
-      "line": "Er hangen maskers aan het pak.",
-      "0": "Geef een jaar weg",
-      "0Text": "Je volle leven daalt met 6. Kies één van drie zeldzame kaarten.",
-      "1": "Draag het pak een eindje",
-      "1Text": "Krijg 25 munten."
-    },
-    "travellers": {
-      "name": "Reizigers bij een vuur",
-      "line": "Ze maken plaats voor je.",
-      "0": "Eet met hen mee",
-      "0Text": "Je volle leven stijgt met 6.",
-      "1": "Vraag om medicijn",
-      "1Text": "Krijg 2 flesjes."
-    },
-    "mirror": {
-      "name": "De gebroken spiegel",
-      "line": "Je lantaarn kijkt terug.",
-      "0": "Houd een kaart omhoog",
-      "0Text": "Kopieer één kaart uit je stapel.",
-      "1": "Kijk in je eigen ogen",
-      "1Text": "Genees 8."
-    }
-  },
-  "twist": {
-    "title": "Hoe ga je klimmen?",
-    "line": "Kies er één. Het geldt de hele klim.",
-    "gift": {
-      "name": "Een geschenk",
-      "text": "Begin met een aandenken."
-    },
-    "small": {
-      "name": "Kleine lantaarn",
-      "text": "Deze draagt drie vlammen, en drie aaneen branden als vier."
-    },
-    "great": {
-      "name": "Grote lantaarn",
-      "text": "Deze draagt vijf vlammen en begint met twee witte."
-    },
-    "shaded": {
-      "name": "Roet",
-      "text": "Elk gevecht begint met een schaduwvlam. Vijanden hebben een tiende minder leven."
-    },
-    "thin": {
-      "name": "Dun leven",
-      "text": "Je hebt hoogstens 42 leven en geneest 8 na elk gevecht."
-    },
-    "bright": {
-      "name": "Heldere nacht",
-      "text": "Rood en blauw laaien anderhalf keer zo sterk op. Vijanden doen 2 schade meer."
-    },
-    "mixed": {
-      "name": "Vreemde hand",
-      "text": "Vier van je eerste kaarten zijn andere. Je hebt hoogstens 46 leven."
-    },
-    "cold": {
-      "name": "Koude haarden",
-      "text": "Er is geen rust. In plaats daarvan ligt er een aandenken."
-    }
-  },
-  "night": {
-    "0": "Eerste nacht",
-    "1": "Tweede nacht",
-    "2": "Derde nacht",
-    "3": "Vierde nacht",
-    "0Text": "De zachtste klim.",
-    "1Text": "Sterkere vijanden. Schaduwvlammen vanaf verdieping 6. Score ×1,3",
-    "2Text": "Vijanden beginnen met dekking en slaan harder. Score ×1,65",
-    "3Text": "Het donker verdiept eerder. Score ×2"
-  },
-  "foe": {
-    "gnawer": "Knager",
-    "shellback": "Schildrug",
-    "ragwing": "Lompenvleugel",
-    "mirejaw": "Moerasmuil",
-    "briar": "Doornstruik",
-    "veil": "Sluier",
-    "antlered": "Geweidrager",
-    "coil": "Kettingkluwen",
-    "sleeper": "Knager",
-    "youngjaw": "Moerasmuil",
-    "brood": "Broedsel",
-    "pup": "Knager",
-    "flit": "Lompenvleugel",
-    "nighteater": "Nacht de Verslinder",
-    "nightbrood": "Nacht de Moeder",
-    "nightveil": "Nacht de Sluier"
-  },
-  "got": {
-    "polish": "Kaart gepolijst: {{name}}.",
-    "coins_one": "{{count}} munt",
-    "coins_other": "{{count}} munten",
-    "vial": "Je vond een flesje: {{name}}"
-  },
-  "over": {
-    "first": "Het eerste licht brandt",
-    "firstLine": "Maar de toren reikt veel hoger.",
-    "second": "Hoger en helderder",
-    "secondLine": "Nu kies je je eigen weg omhoog. Elke klim begint met nieuwe kaarten.",
-    "third": "Je kent de weg",
-    "thirdLine": "Helemaal boven wacht de nacht.",
-    "higher": "Hoger klimmen",
-    "title": "Eerste scherm",
-    "again": "Opnieuw klimmen",
-    "won": "De grote lamp brandt",
-    "wonLine": "De dageraad daalt langs de toren neer.",
-    "lost": "De lantaarn dooft",
-    "by": "{{foe}} velde je: {{n}} schade, {{held}} afgeweerd.",
-    "floors": "Verdiepingen beklommen: {{n}}",
-    "light": "Felst opgelaaid: {{n}}",
-    "top": "De top bereikt",
-    "life": "Leven over: {{n}}",
-    "quick_one": "In {{count}} beurt",
-    "quick_other": "In {{count}} beurten",
-    "newBest": "Je beste klim tot nu toe!",
-    "toBest": "Nog {{n}} punten tot je record."
-  },
-  "day": {
-    "title": "Toren van de dag",
-    "once": "Eén poging per dag",
-    "climb": "Toren beklimmen",
-    "done": "Vandaag haalde je {{score}} punten.",
-    "yesterday": "Gisteren bovenaan: {{name}}, {{score}}"
-  },
-  "week": {
-    "title": "Deze week",
-    "fresh": "Begint elke maandag opnieuw",
-    "together_one": "Samen beklommen jullie deze week {{count}} verdieping.",
-    "together_other": "Samen beklommen jullie deze week {{count}} verdiepingen."
-  },
-  "records": {
-    "title": "Jouw beklimmingen",
-    "best": "Record",
-    "runs": "Beklimmingen",
-    "wins": "Top bereikt",
-    "more": "Naam en records",
-    "nameless": "Laat mijn naam weg uit de ranglijsten",
-    "clear": "Mijn records wissen",
-    "clearSure": "Druk nog eens om ze allemaal te wissen"
-  },
-  "menu": {
-    "title": "Menu",
-    "sure": "Vraag het eerst als ik een beurt beëindig met speelbare kaarten",
-    "leave": "Naar het eerste scherm",
-    "give": "Deze klim opgeven",
-    "giveLine": "De klim eindigt hier. Je score tot nu toe blijft bewaard.",
-    "giveUp": "Opgeven"
-  },
-  "help": {
-    "title": "Hoe het werkt",
-    "lantern": "Elke kaart die je speelt, ontsteekt een vlam in de eigen kleur. Branden alle plekken, dan laait de lantaarn op: rood verbrandt alle vijanden, blauw dekt je, goud trekt kaarten en geeft olie. Hoe langer een rij van één kleur, hoe sterker."
-  }
+"name":"Glasswick",
+"tagline":"Beklim de toren die het licht verzwolg.",
+"title":{
+"climb":"Klimmen",
+"go":"Verder klimmen",
+"where":"Verdieping {{floor}} van {{all}} · {{hp}} leven",
+"skip":"Ik ken dit soort spellen",
+"skipped":"Dit is de korte toren. De hele toren en nog drie klimmers wachten op het eerste scherm."
+},
+"sound":"Geluid",
+"close":"Sluiten",
+"back":"Terug",
+"end":"Beurt klaar",
+"endSure":"Druk nog eens om te beëindigen",
+"you":"Jij",
+"nameless":"Iemand",
+"cut":"De server is niet bereikbaar. We proberen het opnieuw.",
+"cannot":"Deze klim kan zo niet verdergaan en eindigt waar hij was gebleven.",
+"waiting":"Wachten op de server.",
+"lost_one":"{{count}} zet van hier is teruggedraaid: je speelde elders verder.",
+"lost_other":"{{count}} zetten van hier zijn teruggedraaid: je speelde elders verder.",
+"changed":"De toren is veranderd. Je klim eindigde met {{score}} punten.",
+"changedDay":"De toren is veranderd. Je kunt hem opnieuw vanaf het begin beklimmen.",
+"elsewhere":{
+"title":"Je speelt elders",
+"line":"Deze klim staat open op een ander scherm.",
+"here":"Hier spelen"
+},
+"rekindled":"De lantaarn vat weer vlam. Je staat op met de helft van je leven.",
+"rekindledLast":"Ze vatte nog één keer vlam, voor het laatst. Val je weer, dan is de klim voorbij.",
+"floor":{
+"of":"{{n}}/{{all}}"
+},
+"color":{
+"r":"rode",
+"s":"blauwe",
+"a":"gouden",
+"p":"witte",
+"k":"schaduwzwarte",
+"n":"vlamloze"
+},
+"press":"Sleep de kaart omhoog of druk nog eens om die te spelen.",
+"lamp":{
+"r":"Rode vlammen: {{n}} schade aan alle vijanden.",
+"rWhole":"Laait alles op, dan verzwakt het hen: ze slaan een kwart zachter.",
+"s":"Blauwe vlammen: {{n}} dekking.",
+"sWhole":"Laait alles op, dan krijgen alle vijanden ook {{n}} schade.",
+"a":"Gouden vlammen: {{n}} kaarten extra.",
+"aWhole":"Laait alles op, dan brengt het ook meer olie."
+},
+"oil_one":"{{count}} olie",
+"oil_other":"{{count}} olie",
+"pot":"Olie",
+"pile":{
+"draw":"Trekstapel",
+"spent":"Gebruikte kaarten",
+"name":{
+"spent":"je gebruikte kaarten",
+"draw":"je trekstapel",
+"burnt":"de as",
+"hand":"je hand"
+}
+},
+"deck":{
+"title_one":"Je stapel · {{count}} kaart",
+"title_other":"Je stapel · {{count}} kaarten",
+"see_one":"Bekijk je stapel ({{count}} kaart)",
+"see_other":"Bekijk je stapel ({{count}} kaarten)",
+"line":"Tik op een kaart om die te lezen."
+},
+"hint":{
+"drag":"Sleep een kaart op het beest.",
+"guard":"Het gaat {{n}} schade doen. Blauw weert dat af.",
+"lantern":"Elke kaart die je speelt, wordt een vlam. Is de lantaarn vol, dan laait ze op!",
+"charge":"Het haalt diep adem. Straks komt een zware slag.",
+"oil":"Kaarten kosten olie. De kan loopt elke beurt weer vol.",
+"end":"Olie op? Beëindig je beurt. Er komen nieuwe kaarten.",
+"join":"Gelijke kleuren bijeen branden veel feller.",
+"two":"Kaarten van twee ontsteken twee vlammen.",
+"gold":"Een gouden kaart. Goud brengt je meer kaarten, of olie.",
+"white":"Wit neemt de kleur ernaast aan.",
+"shade":"Een schaduwvlam doet niets en scheidt je kleuren.",
+"half":"Het slokte je vlammen op! Nu komt zijn zwaarste slag.",
+"thorns":"Doornen: je treffers doen ook jou pijn.",
+"dimmed":"Zwakte: je slaat een kwart zachter.",
+"foeguard":"Het blauwe schild vangt je slagen op.",
+"might":"Het verzamelt kracht. Elke slag wordt zwaarder.",
+"wound":"Gewonde vijanden lijden meer per treffer.",
+"vial":"Tik op een flesje. Het kost geen olie.",
+"dark":"Het donker verdiept. Vijanden worden sterker.",
+"moths":"Laat vlammen branden als je beurt eindigt: voor elke vlam bijt elke mot. Oplaaien verbrandt de helft van je motten.",
+"tolls":"Over zoveel beurten luidt de klok. Telkens als de lantaarn oplaait, komt dat dichterbij.",
+"glass":"Glas houdt stand na dekking, en het blijft. Breek het zelf voor een geweldige slag.",
+"burden":"Een last neemt alleen plek in. In een winkel raak je hem kwijt.",
+"ask":"Kies een kaart.",
+"spark":"Laat de lantaarn oplaaien om dit gevecht te beëindigen, en je krijgt een sintel. Drie ervan openen de weg de nacht in.",
+"foedim":"Het is verzwakt: het slaat een tijdje een kwart zachter."
+},
+"sign":{
+"guard":"Dekking vangt slagen eerst op. Die van jou verdwijnt als je volgende beurt begint.",
+"oil":"Met olie betaal je kaarten. De kan loopt elke beurt weer vol; wat erin overblijft, gaat verloren.",
+"might":"Kracht komt bij elke treffer.",
+"wound":"Wond komt bij elke treffer op deze vijand. Elke beurt geneest een derde.",
+"dim":"Zwakte: treffers zijn zoveel beurten lang een kwart zwakker.",
+"thorns":"Doornen: elke treffer met een kaart doet jou zoveel schade.",
+"sun":"Telkens als de lantaarn oplaait, lijden alle vijanden ook zoveel schade.",
+"halo":"Telkens als de lantaarn oplaait, krijg je ook zoveel dekking.",
+"eye":"Zoveel kaarten trek je elke beurt extra.",
+"white":"Een witte vlam neemt de kleur aan van de vlam ernaast.",
+"shade":"Een schaduwvlam vult een plek en scheidt de kleuren.",
+"charge":"Diepe adem: volgende beurt komt een heel zware slag.",
+"surge":"Kracht voor alleen deze beurt: je rode kaarten en rode vlammen slaan harder.",
+"firm":"Je dekkingskaarten geven zoveel dekking extra.",
+"frail":"Broos: je kaarten geven een kwart minder dekking.",
+"lamp":"Zoveel olie extra per beurt.",
+"moths":"Motten. Als je beurt eindigt, bijt elke mot één keer voor elke vlam die nog brandt. Oplaaien verbrandt de helft en laat rood harder slaan.",
+"glass":"Glas. Het houdt stand na dekking en blijft tussen beurten. Wat een vijand ervan breekt, snijdt hem net zo diep.",
+"tolls":"Klokken en de beurten tot ze luiden. Telkens als de lantaarn oplaait, komen ze er één dichterbij. Twee of meer tegelijk verzwakken alle vijanden.",
+"smoulder":"Smeulen: het verliest zoveel leven als zijn beurt begint, daarna één minder.",
+"asleep":"Het slaapt tot het geraakt wordt.",
+"always":"Wat je kaarten de rest van dit gevecht doen.",
+"count":"Na zoveel kaarten van jou doet het iets."
+},
+"plan":{
+"is":"Wat het gaat doen",
+"hit":"Het gaat {{n}} schade doen.",
+"hits":"Het gaat {{n}} schade doen, {{times}} keer.",
+"guard":"Het gaat zich dekken.",
+"might":"Het gaat kracht verzamelen.",
+"dim":"Het gaat jou verzwakken.",
+"thorns":"Het krijgt doornen.",
+"shade":"Het zet een schaduwvlam in je lantaarn.",
+"charge":"Het haalt diep adem: daarna komt een heel zware slag.",
+"call":"Het roept zijn jongen.",
+"guardall":"Het gaat alle vijanden dekken: {{n}}.",
+"mightall":"Alle vijanden krijgen {{n}} kracht.",
+"heal":"Het geneest {{n}}.",
+"healall":"Alle vijanden genezen {{n}}.",
+"foul_one":"Het maakt {{count}} van je vlammen tot schaduw.",
+"foul_other":"Het maakt {{count}} van je vlammen tot schaduw.",
+"snuff_one":"Het dooft je laatste vlam.",
+"snuff_other":"Het dooft je laatste {{count}} vlammen.",
+"snuffAll":"Het dooft je hele lantaarn.",
+"give_one":"Het stopt {{name}} tussen je kaarten.",
+"give_other":"Het stopt {{count}} × {{name}} tussen je kaarten.",
+"steal":"Het steelt tot {{n}} munten.",
+"frail":"Het maakt je broos: je kaarten geven een kwart minder dekking.",
+"chain_one":"Volgende beurt trek je {{count}} kaart minder.",
+"chain_other":"Volgende beurt trek je {{count}} kaarten minder.",
+"cleanse":"Het schudt zijn wonden af.",
+"flee":"Het gaat ervandoor.",
+"die":"Het valt uiteen.",
+"sleep":"Het slaapt tot het geraakt wordt.",
+"guardBy":"Het gaat zich dekken: {{n}}.",
+"mightBy":"Het gaat kracht verzamelen: {{n}}.",
+"dimBy":"Het gaat jou verzwakken: {{n}}.",
+"thornsBy":"Het krijgt doornen: {{n}}.",
+"chargeBy":"Het haalt diep adem: daarna doet het {{n}} schade."
+},
+"do":{
+"hit":"Doe {{n}} schade.",
+"hitTimes":"Doe {{n}} schade, {{times}} keer.",
+"hitAll":"Doe {{n}} schade aan alle vijanden.",
+"hitAllTimes":"Doe {{n}} schade aan alle vijanden, {{times}} keer.",
+"again":"Als de lantaarn deze beurt oplaaide, doe {{n}} schade extra.",
+"hitwounds":"Doe {{n}} schade, en {{a}} extra voor elke wond.",
+"hitlights":"Doe {{n}} schade, en {{a}} extra voor elke {{color}} vlam.",
+"guard":"{{n}} dekking.",
+"guardlights":"{{n}} dekking, en {{a}} extra voor elke {{color}} vlam.",
+"snuff":"Doof de laatste vlam.",
+"white":"De laatste vlam die al brandt, wordt wit en neemt de kleur ernaast aan.",
+"cleanse":"Schaduwvlammen worden blauw.",
+"now":"De lantaarn laait nu op.",
+"draw_one":"Trek {{count}} kaart.",
+"draw_other":"Trek {{count}} kaarten.",
+"oil":"Krijg {{n}} olie.",
+"might":"Krijg {{n}} kracht.",
+"heal":"Genees {{n}}.",
+"wound":"Wond {{n}}.",
+"woundAll":"Wond {{n}} voor alle vijanden.",
+"dim":"Zwakte {{count}}.",
+"dimAll":"Zwakte {{count}} voor alle vijanden.",
+"add":"Ontsteek nog een {{color}} vlam.",
+"copy":"Ontsteek nog een vlam zoals de laatste.",
+"fill":"Vul de lantaarn met gouden vlammen.",
+"mightAlways":"Het hele gevecht lang {{n}} kracht extra.",
+"sunAlways":"Het hele gevecht lang: laait de lantaarn op, dan ook {{n}} schade aan alle vijanden.",
+"haloAlways":"Het hele gevecht lang: laait de lantaarn op, dan ook {{n}} dekking.",
+"eyeAlways_one":"Trek het hele gevecht lang elke beurt {{count}} kaart extra.",
+"eyeAlways_other":"Trek het hele gevecht lang elke beurt {{count}} kaarten extra.",
+"hitAny":"Doe {{n}} schade aan een willekeurige vijand.",
+"hitAnyTimes":"Doe {{n}} schade aan willekeurige vijanden, {{times}} keer.",
+"hitLow":"Doe {{n}} schade aan de zwakste vijand.",
+"hitLowTimes":"Doe {{n}} schade aan de zwakste vijand, {{times}} keer.",
+"lose":"Verlies {{n}} leven.",
+"mightLess":"Verlies {{n}} kracht.",
+"thorns":"Krijg {{n}} doornen.",
+"surge":"Krijg {{n}} kracht deze beurt.",
+"firm":"Je dekkingskaarten geven dit gevecht {{n}} dekking extra.",
+"woundLow":"Wond {{n}} voor de zwakste vijand.",
+"woundAny":"Wond {{n}} voor een willekeurige vijand.",
+"dimLow":"Zwakte {{n}} voor de zwakste vijand.",
+"dimAny":"Zwakte {{n}} voor een willekeurige vijand.",
+"smoulder":"Smeulen {{n}}.",
+"smoulderAll":"Smeulen {{n}} voor alle vijanden.",
+"smoulderAny":"Smeulen {{n}} voor een willekeurige vijand.",
+"smoulderLow":"Smeulen {{n}} voor de zwakste vijand.",
+"sap":"Ontneem het {{n}} kracht.",
+"sapAll":"Ontneem alle vijanden {{n}} kracht.",
+"strip":"Breek de dekking van de vijand.",
+"stripAll":"Breek de dekking van alle vijanden.",
+"addMany":"Ontsteek nog {{n}} {{color}} vlammen.",
+"fillWith":"Vul de lantaarn met {{color}} vlammen.",
+"snuffMany":"Doof de laatste {{n}} vlammen.",
+"snuffAll":"Doof alle vlammen.",
+"tint":"Alle {{from}} vlammen worden {{color}} vlammen.",
+"tintAll":"Alle vlammen worden {{color}} vlammen.",
+"stay":"De volgende keer dat de lantaarn oplaait, blijft de laatste vlam branden.",
+"makeHand":"Je krijgt {{n}} × {{card}} in je hand.",
+"makeDraw":"Schud {{n}} × {{card}} door je trekstapel.",
+"makeSpent":"Leg {{n}} × {{card}} bij je gebruikte kaarten.",
+"burn_one":"Verbrand {{count}} kaart uit je hand.",
+"burn_other":"Verbrand {{count}} kaarten uit je hand.",
+"burnAll":"Verbrand je hand.",
+"burnAny":"Verbrand een willekeurige kaart uit je hand.",
+"burnColor":"Verbrand alle {{color}} kaarten uit je hand.",
+"throw_one":"Gooi {{count}} kaart uit je hand weg.",
+"throw_other":"Gooi {{count}} kaarten uit je hand weg.",
+"throwAll":"Gooi je hand weg.",
+"throwAny":"Gooi een willekeurige kaart uit je hand weg.",
+"throwColor":"Gooi alle {{color}} kaarten uit je hand weg.",
+"pickHand":"Neem {{n}} uit {{pile}} in je hand.",
+"pickTop":"Leg {{n}} uit {{pile}} boven op je trekstapel.",
+"pickCopy":"Kopieer {{n}} uit {{pile}} naar je hand.",
+"shape":"Polijst een kaart in je hand voor dit gevecht.",
+"shapeAll":"Polijst je hele hand voor dit gevecht.",
+"free_one":"Je volgende kaart deze beurt kost niets.",
+"free_other":"Je volgende {{count}} kaarten deze beurt kosten niets.",
+"freeColor_one":"Je volgende {{color}} kaart deze beurt kost niets.",
+"freeColor_other":"Je volgende {{count}} {{color}} kaarten deze beurt kosten niets.",
+"twice_one":"Je volgende kaart deze beurt werkt dubbel.",
+"twice_other":"Je volgende {{count}} kaarten deze beurt werken dubbel.",
+"lampAlways":"Het hele gevecht lang {{n}} olie extra per beurt.",
+"roomAlways":"Het hele gevecht lang is er in de lantaarn plek voor {{n}} extra.",
+"endturn":"Je beurt eindigt.",
+"coins":"Krijg {{n}} munten.",
+"most":"Je volle leven stijgt met {{n}}.",
+"moth_one":"Roep {{count}} mot.",
+"moth_other":"Roep {{count}} motten.",
+"glass":"Blaas {{n}} glas.",
+"shatter":"Breek je glas: doe evenveel schade.",
+"shatterTimes":"Breek je glas: doe evenveel schade, {{times}} keer.",
+"shatterAll":"Breek je glas: doe evenveel schade aan alle vijanden.",
+"shatterAllTimes":"Breek je glas: doe evenveel schade aan alle vijanden, {{times}} keer.",
+"ring":"Breng elke klok {{n}} dichterbij.",
+"bite":"Elke mot bijt.",
+"biteTimes":"Elke mot bijt {{times}} keer.",
+"oilLess":"Verlies {{n}} olie.",
+"firmLess":"Je dekkingskaarten geven dit gevecht {{n}} dekking minder.",
+"drawSum":"Kaarten trekken: {{n}}.",
+"mothSum":"Motten roepen: {{n}}.",
+"coinsLess":"Verlies {{n}} munten.",
+"surgeThen":"Krijg {{n}} kracht in die beurt.",
+"twiceThen_one":"De volgende kaart in die beurt werkt dubbel.",
+"twiceThen_other":"De volgende {{count}} kaarten in die beurt werken dubbel.",
+"freeThen_one":"De volgende kaart in die beurt kost niets.",
+"freeThen_other":"De volgende {{count}} kaarten in die beurt kosten niets."
+},
+"card":{
+"lights_one":"Ontsteekt {{count}} vlam.",
+"lights_other":"Ontsteekt {{count}} vlammen.",
+"once":"Eén keer per gevecht.",
+"slash":"Houw",
+"ward":"Afweer",
+"notch":"Kerf",
+"breath":"Adem",
+"sweep":"Zwaai",
+"flurry":"Vlaag",
+"heavyblow":"Zware slag",
+"spark":"Vonk",
+"longflame":"Lange vlam",
+"afterglow":"Nagloed",
+"reddawn":"Rode dageraad",
+"backdraft":"Steekvlam",
+"reopen":"Oude wond",
+"kindle":"Aansteken",
+"emberrain":"Vonkenregen",
+"fallingstar":"Vallende ster",
+"quickguard":"Snelle dekking",
+"irondoor":"IJzeren deur",
+"mist":"Koude mist",
+"deepwell":"Diepe put",
+"bluehour":"Blauw uur",
+"pinchout":"Lont doven",
+"shadowfeast":"Drink donker",
+"rime":"Rijp",
+"moonwater":"Maanwater",
+"hightide":"Hoog water",
+"oildrop":"Laatste drup",
+"bleach":"Bleken",
+"mark":"Merkteken",
+"whiteflame":"Witte vlam",
+"echo":"Echo",
+"wardrum":"Krijgstrom",
+"clearsight":"Heldere blik",
+"halo":"Halo",
+"sunfire":"Zonnevuur",
+"highnoon":"Volle middag",
+"lowcut":"Lage houw",
+"sidestep":"Zijstap",
+"rake":"Kolen rakelen",
+"firstblow":"Eerste slag",
+"pry":"Openwrikken",
+"hookhaul":"Haak en ruk",
+"stair":"Houd de trap",
+"nightwatch":"Nachtwacht",
+"crosslight":"Kruislicht",
+"trim":"Lont snuiten",
+"pilot":"Waakvlam",
+"fuse":"Trage lont",
+"burngold":"Verbrand goud",
+"countfires":"Tel de vuren",
+"finecracks":"Haarscheurtjes",
+"pourout":"Alles uitgieten",
+"patchwork":"Lapwerk",
+"lastword":"Laatste woord",
+"coldfront":"Koufront",
+"rebuff":"Terugkaatsen",
+"stillwater":"Stil water",
+"thickcoat":"Dikke jas",
+"redthread":"Rode draad",
+"cooldown":"Afkoelen",
+"bellows":"Blaasbalg",
+"quickmatch":"Snelle lucifer",
+"relay":"Doorgeven",
+"setorder":"Orde scheppen",
+"opening":"Openingszet",
+"redtide":"Alles is rood",
+"turntide":"Het tij keren",
+"spreading":"Kruipende barst",
+"greatfire":"Groot vuur",
+"deepwinter":"Diepe winter",
+"unmoved":"Onbewogen",
+"wholeheart":"Heel het hart",
+"wildfire":"Wildvuur",
+"drinkfire":"Drink het vuur",
+"oldscars":"Oude littekens",
+"openhand":"Open hand",
+"goldneedles":"Gouden naalden",
+"eveningstar":"Avondster",
+"fleeting":"Verbrandt als je hem niet speelt.",
+"keeps":"Blijft in je hand.",
+"first":"Altijd in je eerste hand.",
+"stuck":"Niet speelbaar.",
+"unlit":"Ontsteekt geen vlam.",
+"x":"Verbruikt al je olie.",
+"burden":"Last",
+"sparehand":"Vrije hand",
+"borrowedoil":"Olie op de pof",
+"roadsalt":"Strooizout",
+"darkdeal":"Duistere koop",
+"darkstairs":"Het donker in",
+"whitewash":"Witkalk",
+"swapgoods":"Ruilwaar",
+"sharedsoup":"Gedeelde soep",
+"longrope":"Lang touw",
+"secondlook":"Kijk nog eens",
+"loosechange":"Kleingeld",
+"snowball":"Rollende sneeuw",
+"tavernbrawl":"Kroeggevecht",
+"travellight":"Licht reizen",
+"restawhile":"Even rusten",
+"passcup":"Verse snede",
+"holdcards":"Alles vasthouden",
+"ambush":"Van achter de deur",
+"walkingsong":"Wandellied",
+"wintercoat":"Winterjas",
+"fullmoon":"Volle maan",
+"doitagain":"Dubbelop",
+"hush":"Stilte",
+"smokesignals":"Rooksignalen",
+"biggerlamp":"Nog een plank",
+"oilspring":"Oliebron",
+"thickwalls":"Steen voor steen",
+"throwall":"Gooi alles",
+"oldfriends":"Uit de as",
+"shakeoff":"Afschudden",
+"wholepurse":"Tot de laatste drup",
+"laststand":"Rug tegen de muur",
+"sleepinggiant":"Wek de reus",
+"northernlights":"Noorderlicht",
+"emptyhands":"Lege handen",
+"hedgemaze":"Doornhaag",
+"peatfire":"Turfvuur",
+"freshair":"Frisse lucht",
+"ashes":"As",
+"leadweight":"Loden last",
+"deepsplinter":"Diepe splinter",
+"wetwick":"Natte lont",
+"coldwhisper":"Kil gefluister",
+"shakinghands":"Bevende handen",
+"leakingcan":"Lekke kan",
+"unpaidbill":"Open rekening",
+"baddream":"Boze droom",
+"deadweight":"Gebroken beeld",
+"oldgrief":"Oud verdriet",
+"shadowstain":"Schaduwvlek",
+"hunger":"Honger",
+"creepingrot":"Sluipende rot",
+"soot":"Roet",
+"cobweb":"Spinnenweb",
+"cinder":"Hete sintel",
+"matchhead":"Brandende lucifer",
+"dewdrop":"Dauwdruppel",
+"goldleaf":"Bladgoud",
+"scald":"Brandblaar",
+"cloakfold":"Mantelplooi",
+"opensleeve":"Open mouw",
+"cuphand":"Holle hand",
+"wingcut":"Vleugelsnede",
+"ashsweep":"Asveger",
+"coalpoke":"Pook in de kool",
+"cinderpinch":"Snuf sintels",
+"doublewick":"Dubbele lont",
+"shakelamp":"Schud de lamp",
+"brightedge":"Heldere snede",
+"lowburn":"Laag vuur",
+"lampswing":"Lampzwaai",
+"downlining":"Donzen voering",
+"dustveil":"Stofsluier",
+"wingwall":"Vleugelmuur",
+"stillhands":"Stille handen",
+"heavycloak":"Zware mantel",
+"shutters":"Luiken",
+"eyedust":"Stof in de ogen",
+"sugarwater":"Suikerwater",
+"lure":"Klein lokaas",
+"porchlight":"Portieklicht",
+"sortthrough":"Uitzoeken",
+"oilput":"Olie opzij",
+"dampcloth":"Vochtige doek",
+"unlitblade":"Lichtloos lemmet",
+"pinchwick":"Geknepen lont",
+"gnawclean":"Kaalgevreten",
+"fanembers":"Gloed aanwakkeren",
+"wingedflame":"Gevleugelde vlam",
+"tallflame":"Hoge vlam",
+"moltendrip":"Gloeiende drup",
+"beforeburst":"Voor het barst",
+"singedhand":"Geschroeide hand",
+"stirash":"Roer in de as",
+"singedwing":"Geschroeide vleugel",
+"longburn":"Lange brand",
+"sparkrain":"Vonkenbui",
+"tippedoil":"Omgestoten olie",
+"nestwall":"Nest in de muur",
+"cocoon":"Cocon",
+"chokedust":"Verstikkend stof",
+"nightlight":"Kleine uurtjes",
+"bareroom":"Kale kamer",
+"nightmilk":"Nachtmelk",
+"steadyhand":"Vaste hand",
+"manywings":"Vele vleugels",
+"warmash":"Warme as",
+"mothcharm":"Mottenamulet",
+"goldpollen":"Gouden stuifmeel",
+"readbylight":"Lezen bij lamplicht",
+"sweetsmoke":"Zoete rook",
+"borrowoil":"Geleende olie",
+"foundagain":"Teruggevonden",
+"comeback":"Ze komen terug",
+"twinpale":"Twee bleke vlammen",
+"evenhand":"Gelijke hand",
+"darkcall":"Roep in het donker",
+"hoodlamp":"Afgedekte lamp",
+"wingstorm":"Vleugelstorm",
+"wholeblaze":"Eén grote gloed",
+"ashgarden":"Astuin",
+"burningwings":"Brandende vleugels",
+"longnight":"Langste nacht",
+"intofire":"Het vuur in",
+"mothmantle":"Mottenmantel",
+"longsleep":"Lange slaap",
+"moonfilm":"Waas op de maan",
+"healdust":"Helend stof",
+"mothqueen":"Mottenkoningin",
+"widerlamp":"Wijdere lamp",
+"wingbeat":"Vleugelslag",
+"twinshadow":"Tweelingschaduw",
+"steadyoil":"Gestage olie",
+"wholebite":"Licht uit",
+"keptflame":"Bewaarde vlam",
+"moonrise":"Maansopgang",
+"swing":"Hamerzwaai",
+"brace":"Schrap staan",
+"handbell":"Handbel",
+"tug":"Ruk aan het touw",
+"deepbell":"Diepe klok",
+"crackedbell":"Gespleten klok",
+"sheepbells":"Schapenbellen",
+"widearc":"Wijde boog",
+"ironhead":"IJzeren kop",
+"backswing":"Terugzwaai",
+"clapper":"Losse klepel",
+"slowstep":"Trage stap",
+"waitingblow":"Wachtende slag",
+"shoulderin":"Schouder erin",
+"muffledbell":"Gedempte klok",
+"bronzewall":"Bronzen muur",
+"widestance":"Onder het juk",
+"waxrag":"Was en lap",
+"leanin":"Tegenleunen",
+"lowhum":"Lage bromtoon",
+"doorsill":"Drempel",
+"tinbell":"Blikken bel",
+"windchime":"Windgong",
+"handoverhand":"Hand over hand",
+"cuppedear":"Hand aan het oor",
+"chalkmark":"Krijtstreep",
+"thinbell":"Dunne klok",
+"barerope":"Kaal touw",
+"struckbronze":"Geslagen brons",
+"towerbell":"Torenklok",
+"twinbells":"Tweelingklokken",
+"secondblow":"Terwijl ze tollen",
+"nailhail":"Spijkerhagel",
+"rustbell":"Roestklok",
+"ropeburn":"Touwbrand",
+"pound":"Blijf beuken",
+"splinterbell":"Rondvliegende splinters",
+"heldhammer":"Nog zwaarder",
+"breakframe":"Breek het frame",
+"coldiron":"Geblust ijzer",
+"eveningbell":"Avondklok",
+"countstrokes":"Tel de slagen",
+"underbell":"In de klok",
+"bellskirt":"Stekelrand",
+"ringingears":"Tuitende oren",
+"towerwalls":"Dikke muren",
+"wetrope":"Nat touw",
+"twohands":"Beide handen",
+"wearythem":"Uitputten",
+"oldknees":"Oude knieën",
+"pullrope":"Hang aan het touw",
+"bellwatch":"Wakker bij de klok",
+"samehour":"Dubbele slag",
+"slowoil":"Olieklok",
+"middaybell":"Middagklok",
+"errand":"Klokkenmuis",
+"polishbronze":"Poets het brons",
+"lightyoke":"Leg het juk neer",
+"moonbell":"Maanklok",
+"plumbweight":"Dood gewicht",
+"greatbell":"De grote klok",
+"thirteenth":"Laatste slag",
+"secondpeal":"Tanden van de klok",
+"longpeal":"Lang gelui",
+"fullswing":"Volle zwaai",
+"swayingyoke":"Zwaaiend juk",
+"fallenbell":"Laat de klok vallen",
+"bareyoke":"Lege balk",
+"nightbell":"Nachtklok",
+"unhurried":"Zonder haast",
+"outsideknock":"Geklop van buiten",
+"lullaby":"Traag slaaplied",
+"stoppedhour":"Stilstaand uur",
+"alltogether":"Allemaal tegelijk",
+"tirelesshand":"Onvermoeibare hand",
+"goldtongue":"Gouden tong",
+"castanew":"Opnieuw gegoten",
+"goldenhour":"Gouden uur",
+"pipejab":"Pijpstoot",
+"apron":"Leren schort",
+"firstbreath":"Eerste adem",
+"glasstap":"Tik op het glas",
+"knockloose":"Loskloppen",
+"splinters":"Splinters",
+"glowingend":"Gloeiend uiteinde",
+"barehands":"Blote handen",
+"swingpipe":"Zwaai de pijp",
+"cinderthrow":"Schep vol gloed",
+"sparkspit":"Spattende vonken",
+"openstance":"Open houding",
+"setdown":"Zware gietlepel",
+"scorchmark":"Schroeiplek",
+"thinpane":"Dunne ruit",
+"gatherglass":"Glas ophalen",
+"doublewall":"Dubbele wand",
+"startover":"Overnieuw",
+"steamcloud":"Stoomwolk",
+"lowstool":"Laag krukje",
+"slowcooling":"Langzaam koelen",
+"foldedcloth":"Gevouwen doek",
+"deepbreath":"Lange adem",
+"burntfinger":"Verbrande vinger",
+"feedfurnace":"Voed de oven",
+"sweepup":"Bijeenvegen",
+"handfulsand":"Handvol zand",
+"sparkseed":"Vuurzaad",
+"quicktap":"Snelle tik",
+"leanonglass":"Leun erop",
+"secondgather":"Tweede laag",
+"feverblow":"Koortsblaas",
+"openfurnace":"Open oven",
+"moltenpour":"Gloeiend gieten",
+"fancoals":"Kolen aanwakkeren",
+"fulltoburst":"Tot barstens toe",
+"jaggededge":"Kartelrand",
+"feverheat":"Koortshitte",
+"whitehot":"Witheet",
+"brightshards":"Heldere scherven",
+"sharprim":"Scherpe rand",
+"bigbubble":"Grote bel",
+"annealed":"Trage oven",
+"safebehind":"Veilig erachter",
+"sealcrack":"Dicht de barst",
+"shelfrow":"Volle plank",
+"quench":"Blussen",
+"bluntit":"Klauw afstompen",
+"steadyhands":"Vaste handen",
+"sitdown":"Uitzitten",
+"meltagain":"Smelt het opnieuw",
+"fetchback":"Haal het terug",
+"wincing":"Ineenkrimpen",
+"savebreath":"Spaar je adem",
+"eyeforit":"Goed oog",
+"scrapbucket":"Scherfemmer",
+"goldrim":"Gouden rand",
+"heatcrack":"Hittebarst",
+"leftglow":"Laatste gloed",
+"clearcast":"Helder glas",
+"greatcrash":"Groot gerinkel",
+"lastheat":"Laatste hitte",
+"livingfurnace":"Levende oven",
+"blowandbreak":"Blaas en breek",
+"furnacemouth":"Ovenmond",
+"glassheart":"Glazen hart",
+"overblown":"Te ver geblazen",
+"glasshouse":"Glazen huis",
+"stainedlight":"Gekleurd licht",
+"manylayers":"Laag op laag",
+"sistershell":"Tweelingschaal",
+"glassscar":"Glaslitteken",
+"neverout":"Gaat nooit uit",
+"finework":"Fijn werk",
+"allbreath":"Al je adem",
+"widemouth":"Wijde mond",
+"ringingshards":"Rinkelende scherven",
+"prismlight":"Gebroken licht"
+},
+"vial":{
+"drink":"Gebruiken",
+"aim":"Tik op een vijand.",
+"fire":{
+"name":"Vuur in een fles"
+},
+"stone":{
+"name":"Steenstof"
+},
+"oil":{
+"name":"Lampolie"
+},
+"sight":{
+"name":"Scherp oog"
+},
+"mend":{
+"name":"Nieuwe huid"
+},
+"white":{
+"name":"Witte geest"
+},
+"auto":"Werkt vanzelf als je zou vallen: je staat op met {{n}}% van je leven.",
+"pour":"Weggieten",
+"full":"Je hebt geen plek voor meer flesjes.",
+"hail":{
+"name":"Hagel in een pot"
+},
+"fog":{
+"name":"Dikke mist"
+},
+"briarsap":{
+"name":"Doornsap"
+},
+"acid":{
+"name":"Etszuur"
+},
+"slowfire":{
+"name":"Traag vuur"
+},
+"courage":{
+"name":"Rode moed"
+},
+"rustwater":{
+"name":"Roestwater"
+},
+"bluewater":{
+"name":"Blauw water"
+},
+"redink":{
+"name":"Rode inkt"
+},
+"springwater":{
+"name":"Bronwater"
+},
+"matchjar":{
+"name":"Pot lucifers"
+},
+"quicklime":{
+"name":"Ongebluste kalk"
+},
+"runnerwax":{
+"name":"Loperswas"
+},
+"mothdust":{
+"name":"Mottenstof"
+},
+"bronzewater":{
+"name":"Bronswater"
+},
+"meltedglass":{
+"name":"Gesmolten glas"
+},
+"breather":{
+"name":"Gestolen adem"
+},
+"doubledram":{
+"name":"Dubbele slok"
+},
+"irontonic":{
+"name":"IJzertonicum"
+},
+"silverpolish":{
+"name":"Zilverpoets"
+},
+"mirrorwater":{
+"name":"Spiegelwater"
+},
+"ashtea":{
+"name":"Asthee"
+},
+"liquidgold":{
+"name":"Vloeibaar goud"
+},
+"midnightoil":{
+"name":"Middernachtolie"
+},
+"nectar":{
+"name":"Nachtnectar"
+},
+"echowater":{
+"name":"Echowater"
+},
+"coolingsalt":{
+"name":"Barstzout"
+},
+"lastember":{
+"name":"Laatste sintel"
+},
+"everoil":{
+"name":"Eindeloze olie"
+},
+"starwater":{
+"name":"Sterrenwater"
+},
+"sleepdraught":{
+"name":"Slaapdrank"
+},
+"giantmilk":{
+"name":"Reuzenmelk"
+},
+"stormjar":{
+"name":"Storm in een pot"
+},
+"redbargain":{
+"name":"Rode koop"
+},
+"sunjar":{
+"name":"Pot vol zon"
+},
+"sunset":{
+"name":"Avondrood in een fles"
+},
+"none":"Een plek voor een flesje. Misschien vind je er onderweg een."
+},
+"keeps":"Aandenkens",
+"keep":{
+"title":"Neem één aandenken",
+"whetstone":{
+"name":"Slijpsteen"
+},
+"bluecloak":{
+"name":"Blauwe mantel"
+},
+"longwick":{
+"name":"Lange lont"
+},
+"smalllantern":{
+"name":"Kleine lantaarn"
+},
+"greatlantern":{
+"name":"Grote lantaarn"
+},
+"ruby":{
+"name":"Rood glas"
+},
+"sapphire":{
+"name":"Blauw glas"
+},
+"amber":{
+"name":"Gouden glas"
+},
+"bread":{
+"name":"Donker brood"
+},
+"needle":{
+"name":"Hete naald"
+},
+"bell":{
+"name":"Gebarsten klok"
+},
+"whitewax":{
+"name":"Witte was"
+},
+"oilcan":{
+"name":"Koperen oliekan",
+"text":"De eerste keer per gevecht dat vier verbonden vlammen oplaaien, krijg je 1 olie en trek je 1 kaart."
+},
+"poker":{
+"name":"IJzeren pook",
+"text":"Heb je een rode kaart gespeeld en branden er twee verbonden vlammen, doe dan 3 schade aan een willekeurige vijand."
+},
+"tongs":{
+"name":"Kolentang",
+"text":"Laaien vier of meer verbonden vlammen op, ontsteek dan een witte vlam. Die neemt de kleur ernaast aan."
+},
+"frostkey":{
+"name":"Vorstsleutel",
+"text":"De eerste slag per beurt die je dekking helemaal opvangt, doet 6 schade aan alle vijanden."
+},
+"cellardoor":{
+"name":"Kelderdeur",
+"text":"Tot 10 van je dekking blijft als je beurt begint."
+},
+"matchcase":{
+"name":"Luciferdoos",
+"text":"Elke vierde keer dat de lantaarn oplaait, krijg je 1 olie en 1 kaart."
+},
+"smokering":{
+"name":"Rookring",
+"text":"Vanaf de tweede keer oplaaien in een beurt krijgen alle vijanden telkens 8 schade."
+},
+"rustnail":{
+"name":"Roestige spijker",
+"text":"Elk gevecht begint met wond 4 voor alle vijanden."
+},
+"redawl":{
+"name":"Rode priem",
+"text":"De eerste keer per beurt dat je een vijand verwondt, trek je 1 kaart."
+},
+"twocord":{
+"name":"Tweekleurig koord",
+"text":"De eerste blauwe kaart na een rode geeft elke beurt 3 kracht voor die beurt."
+},
+"none":"Laat ze liggen",
+"sandbag":{
+"name":"Zandzakje"
+},
+"candleend":{
+"name":"Kaarsstompjes"
+},
+"matchtin":{
+"name":"Blik lucifers"
+},
+"eyedropper":{
+"name":"Oogdruppelaar"
+},
+"gatelatch":{
+"name":"Poortklink"
+},
+"burninglens":{
+"name":"Brandglas"
+},
+"honeycomb":{
+"name":"Honingraat"
+},
+"snailshell":{
+"name":"Slakkenhuis"
+},
+"bluefeather":{
+"name":"Blauwe veer"
+},
+"saltpouch":{
+"name":"Zoutbuidel"
+},
+"brassbutton":{
+"name":"Koperen knoop"
+},
+"copperkettle":{
+"name":"Koperen ketel"
+},
+"luckypenny":{
+"name":"Schone cent"
+},
+"sootbrush":{
+"name":"Schoorsteenborstel"
+},
+"tinwhistle":{
+"name":"Tinnen fluitje"
+},
+"oilskin":{
+"name":"Oliekap"
+},
+"fishhook":{
+"name":"Vishaak"
+},
+"walkingstick":{
+"name":"Wandelstok"
+},
+"teatin":{
+"name":"Theeblik"
+},
+"wickerbasket":{
+"name":"Rieten mand"
+},
+"rustedkey":{
+"name":"Verroeste sleutel"
+},
+"peddlertoken":{
+"name":"Kramerspenning"
+},
+"chamois":{
+"name":"Zacht leer"
+},
+"bedwarmer":{
+"name":"Beddenpan"
+},
+"damprag":{
+"name":"Vochtige lap"
+},
+"gildedcomb":{
+"name":"Vergulde kam"
+},
+"coalscuttle":{
+"name":"Kolenkit"
+},
+"glassstopper":{
+"name":"Geslepen stop"
+},
+"paperbird":{
+"name":"Papieren vogel"
+},
+"nightlight":{
+"name":"Nachtlicht"
+},
+"lowcandle":{
+"name":"Walmende kaars"
+},
+"wornboots":{
+"name":"Versleten laarzen"
+},
+"sewingpin":{
+"name":"Naaispelden"
+},
+"shieldstrap":{
+"name":"Schildriem"
+},
+"pepperpot":{
+"name":"Peperpot"
+},
+"hailstone":{
+"name":"Eeuwige hagelsteen"
+},
+"sandtimer":{
+"name":"Zandloper"
+},
+"quiltlining":{
+"name":"Gewatteerde voering"
+},
+"tuningfork":{
+"name":"Stemvork"
+},
+"paintedeggs":{
+"name":"Beschilderde eieren"
+},
+"bramblecrown":{
+"name":"Doornenkroon"
+},
+"fogbottle":{
+"name":"Beslagen ruit"
+},
+"drumstick":{
+"name":"Trommelstok"
+},
+"embernail":{
+"name":"Gloeiende spijker"
+},
+"herbpouch":{
+"name":"Bosje kruiden"
+},
+"toppledcrown":{
+"name":"Omgevallen kroon"
+},
+"snuffbox":{
+"name":"Snuifdoos"
+},
+"polishingrag":{
+"name":"Polijstschijf"
+},
+"pavingstone":{
+"name":"Straatkei"
+},
+"keyring":{
+"name":"Sleutelring"
+},
+"rainhat":{
+"name":"Regenhoed"
+},
+"tornpage":{
+"name":"Uitgescheurde bladzij"
+},
+"waspjar":{
+"name":"Wespennest"
+},
+"emberpot":{
+"name":"Vuurpot"
+},
+"ragshears":{
+"name":"Lappenschaar"
+},
+"carriedcoal":{
+"name":"Meegedragen kool"
+},
+"glowingstub":{
+"name":"Gloeiend stompje"
+},
+"echoshell":{
+"name":"Echoschelp"
+},
+"grindwheel":{
+"name":"Slijpwiel"
+},
+"standingstone":{
+"name":"Staande steen"
+},
+"chimney":{
+"name":"Hoge schoorsteen"
+},
+"prism":{
+"name":"Prisma"
+},
+"ashurn":{
+"name":"Asurn"
+},
+"unbrokenmug":{
+"name":"Gave mok"
+},
+"hiddencandle":{
+"name":"Verborgen kaars"
+},
+"runnermedal":{
+"name":"Lopersmedaille"
+},
+"openedtrap":{
+"name":"Dichtgeklapte val"
+},
+"redflint":{
+"name":"Rode vuursteen"
+},
+"deepbowl":{
+"name":"Diepe kom"
+},
+"goldbalance":{
+"name":"Goudbalans"
+},
+"sunstone":{
+"name":"Zonnesteen"
+},
+"ramshorn":{
+"name":"Ramshoorn"
+},
+"coldiron":{
+"name":"Koud ijzer"
+},
+"brokenmirror":{
+"name":"Gebroken spiegel"
+},
+"emptyframe":{
+"name":"Lege lijst"
+},
+"heavysatchel":{
+"name":"Zware tas"
+},
+"fallencomet":{
+"name":"Gevallen komeet"
+},
+"falsebottom":{
+"name":"Dubbele bodem"
+},
+"clockhand":{
+"name":"Klokwijzer"
+},
+"fireflyjar":{
+"name":"Pot vuurvliegjes"
+},
+"bleachpowder":{
+"name":"Blekende zon"
+},
+"millwheel":{
+"name":"Molenrad"
+},
+"strangemap":{
+"name":"Vreemde kaart"
+},
+"threestrand":{
+"name":"Driedraadse lont"
+},
+"bankedstove":{
+"name":"Afgedekte kachel"
+},
+"weathercock":{
+"name":"Weerhaan"
+},
+"scarmap":{
+"name":"Gekerfde riem"
+},
+"candleclock":{
+"name":"Kaarsklok"
+},
+"blackoil":{
+"name":"Zwarte olie"
+},
+"crackedglobe":{
+"name":"Gebarsten lampbol"
+},
+"hollowbook":{
+"name":"Hol boek"
+},
+"stoneyoke":{
+"name":"Stenen juk"
+},
+"widebrazier":{
+"name":"Brede vuurkorf"
+},
+"keyholelamp":{
+"name":"Sleutelgatlamp"
+},
+"frozenhearth":{
+"name":"Bevroren haard"
+},
+"sealedheart":{
+"name":"Verzegeld hart"
+},
+"judgescales":{
+"name":"Rechtershamer"
+},
+"thirstysword":{
+"name":"Dorstig zwaard"
+},
+"raggedsack":{
+"name":"Rafelige zak"
+},
+"nailedcrate":{
+"name":"Dichtgespijkerde kist"
+},
+"razor":{
+"name":"Scheermes"
+},
+"twinmold":{
+"name":"Tweelingmal"
+},
+"dyevat":{
+"name":"Verfkuip"
+},
+"bannedseal":{
+"name":"Zegel van de balling"
+},
+"bareflame":{
+"name":"Naakte vlam"
+},
+"siegewall":{
+"name":"Torenschild"
+},
+"whitelightning":{
+"name":"Bevroren bliksem"
+},
+"weepingcandle":{
+"name":"Wenende kaars"
+},
+"gravedust":{
+"name":"Grafstof"
+},
+"twofacedmask":{
+"name":"Dubbel masker"
+},
+"bottlebelt":{
+"name":"Flessenriem"
+},
+"drinkinghorn":{
+"name":"Drinkhoorn"
+},
+"tallystick":{
+"name":"Kerfstok"
+},
+"letterstack":{
+"name":"Stapel brieven"
+},
+"broom":{
+"name":"Berkenbezem"
+},
+"loupe":{
+"name":"Juweliersloep"
+},
+"keymold":{
+"name":"Sleutelmal"
+},
+"coinpress":{
+"name":"Muntpers"
+},
+"windupsoldier":{
+"name":"Opwindsoldaat"
+},
+"foldingumbrella":{
+"name":"Vouwparaplu"
+},
+"rocketbox":{
+"name":"Kist vuurpijlen"
+},
+"oilcask":{
+"name":"Olievat"
+},
+"parcel":{
+"name":"Verlaat pakket"
+},
+"featherbed":{
+"name":"Veren bed"
+},
+"tweezers":{
+"name":"Zilveren pincet"
+},
+"shadowcup":{
+"name":"Schaduwbeker"
+},
+"blackegg":{
+"name":"Zwart ei"
+},
+"whisperjar":{
+"name":"Fluisterende pot"
+},
+"lastcoin":{
+"name":"Laatste koningsmunt"
+},
+"waxdouble":{
+"name":"Wassen dubbel"
+},
+"gianttooth":{
+"name":"Reuzentand"
+},
+"thornnest":{
+"name":"Nest van doornen"
+},
+"mirrorshard":{
+"name":"Spiegelscherf"
+},
+"dreamingstone":{
+"name":"Dromende steen"
+},
+"stoppedwatch":{
+"name":"Stilstaand horloge"
+},
+"redeye":{
+"name":"Rood oog"
+},
+"tameshadow":{
+"name":"Tamme schaduw"
+},
+"unsentletter":{
+"name":"Onverzonden brief"
+},
+"thiefglove":{
+"name":"Dievenhandschoen"
+},
+"frozentear":{
+"name":"Bevroren traan"
+},
+"drownedlantern":{
+"name":"Verdronken lantaarn"
+},
+"gauzeshade":{
+"name":"Gazen kap"
+},
+"dustjar":{
+"name":"Pot stof"
+},
+"feltring":{
+"name":"Vilten ring"
+},
+"papermoth":{
+"name":"Papieren mot"
+},
+"brasscomb":{
+"name":"Koperen kam"
+},
+"lampglass":{
+"name":"Gebarsten lampglas"
+},
+"silverpin":{
+"name":"Zilveren speld"
+},
+"coalscoop":{
+"name":"Kolenschep"
+},
+"widecage":{
+"name":"Wijde draadkooi"
+},
+"oldcloak":{
+"name":"Aangevreten mantel"
+},
+"yokebell":{
+"name":"Eikenhouten juk"
+},
+"ropeglove":{
+"name":"Versleten handschoen"
+},
+"beeswax":{
+"name":"Klomp bijenwas"
+},
+"ropeend":{
+"name":"Eind touw"
+},
+"bruisebell":{
+"name":"Gedeukte koebel"
+},
+"leadclapper":{
+"name":"Loden klepel"
+},
+"smallgong":{
+"name":"Kleine gong"
+},
+"deafcap":{
+"name":"Vilten muts"
+},
+"patientpurse":{
+"name":"Geduldige oliefles"
+},
+"stormtongue":{
+"name":"Stormklepel"
+},
+"oldpipe":{
+"name":"Oude blaaspijp"
+},
+"scorchedglove":{
+"name":"Geschroeide handschoen"
+},
+"glassbeads":{
+"name":"Kralensnoer"
+},
+"bluemarble":{
+"name":"Blauwe knikker"
+},
+"waterpail":{
+"name":"Wateremmer"
+},
+"windowlatch":{
+"name":"Raamklink"
+},
+"cinderpan":{
+"name":"Sintelpan"
+},
+"thickpane":{
+"name":"Dikke ruit"
+},
+"goldhammer":{
+"name":"Gouden hamer"
+},
+"furnacekey":{
+"name":"Ovensleutel"
+}
+},
+"place":{
+"fight":"Gevecht",
+"elite":"Sterke vijand",
+"event":"Iets vreemds",
+"shop":"Winkel",
+"chest":"Schat",
+"rest":"Rustplaats",
+"boss":"De nacht"
+},
+"map":{
+"first":"Kies waar je heen gaat.",
+"next":"Waarheen nu?",
+"only":"Naar boven."
+},
+"cards":{
+"title":"Neem één kaart",
+"line":"Kies er een.",
+"bring":"Neem één kaart mee",
+"trade":"In plaats van: {{card}}",
+"take":"Nemen",
+"none":"Geen nemen",
+"have_one":"Je hebt {{count}} {{color}} kaart.",
+"have_other":"Je hebt {{count}} {{color}} kaarten."
+},
+"choose":{
+"not":"Deze kaart kan niet gekozen worden.",
+"polish":"Polijsten",
+"polishLine":"Een gepolijste kaart blijft voorgoed sterker.",
+"cut":"Verwijderen",
+"cutLine":"Met minder kaarten komen de goede eerder terug.",
+"copy":"Kopiëren",
+"copyLine":"Je krijgt nog zo’n kaart.",
+"change":"Ruilen",
+"changeLine":"De kaart wordt een andere, willekeurige kaart.",
+"left_one":"Nog {{count}}.",
+"left_other":"Nog {{count}}."
+},
+"rest":{
+"title":"Een stille hoek",
+"heal":"Rusten",
+"healText":"Genees {{n}}. Je hebt {{hp}} van {{most}}.",
+"polish":"Kaart polijsten",
+"polishText":"Maak één kaart voorgoed sterker.",
+"bank":"Gloed bewaren"
+},
+"shop":{
+"title":"De kaarsenkraam",
+"line":"Tik op een kaart om die te lezen.",
+"buy":"Koop voor {{n}}",
+"cut":"Kaart verwijderen",
+"cutText":"Haal één kaart uit je stapel.",
+"leave":"Verder gaan"
+},
+"event":{
+"well":{
+"0":"Afdalen",
+"1":"Drinken",
+"2":"Voorbijlopen",
+"name":"De put",
+"line":"Ver beneden glinstert iets."
+},
+"statue":{
+"0":"Leg een kaart in de handen",
+"1":"Neem de munten aan de voeten",
+"name":"Het blinde beeld",
+"line":"De handen zijn open."
+},
+"forge":{
+"0":"Werk met zorg",
+"1":"Blaas het vuur hoog op",
+"name":"De koude smidse",
+"line":"Eén kool gloeit nog."
+},
+"peddler":{
+"0":"Geef een jaar weg",
+"1":"Draag het pak een eindje",
+"name":"De marskramer",
+"line":"Er hangen maskers aan het pak."
+},
+"travellers":{
+"0":"Eet met hen mee",
+"1":"Vraag om medicijn",
+"name":"Reizigers bij een vuur",
+"line":"Ze maken plaats voor je."
+},
+"mirror":{
+"0":"Houd een kaart omhoog",
+"1":"Kijk in je eigen ogen",
+"name":"De gebroken spiegel",
+"line":"Je lantaarn kijkt terug."
+},
+"altar":{
+"0":"Reik erin tot aan je schouder",
+"1":"Gooi je munten erin",
+"2":"Laat het branden",
+"name":"Het verzonken altaar",
+"line":"Onder het zwarte water brandt een licht."
+},
+"stillpool":{
+"0":"Vis met een kruimel licht",
+"1":"Waad erin met je staf",
+"2":"Loop eromheen",
+"name":"De stille poel",
+"line":"Iets langs keert zich om in de diepte."
+},
+"ferryman":{
+"0":"Betaal voor een droge plek",
+"1":"Neem een roeispaan",
+"2":"Pas een paar",
+"name":"De veerman",
+"line":"Zijn boot ligt vol oude schoenen."
+},
+"candlemaker":{
+"0":"Zit stil voor een wassen beeltenis",
+"1":"Geef haar een kaart om te rollen",
+"2":"Roer voor haar in de pot",
+"name":"De kaarsenmaakster",
+"line":"Ze heeft een lont nodig. Maakt niet uit welke."
+},
+"sleepinggiant":{
+"0":"Trek de losse tand",
+"1":"Doorzoek zijn zakken",
+"2":"Sluip verder op je tenen",
+"name":"De slapende reus",
+"line":"Je zag zijn knie aan voor een traptrede."
+},
+"wetlibrary":{
+"0":"Droog één goede bladzij",
+"1":"Waad naar de verste planken",
+"2":"Verbrand de droogste voor wat warmte",
+"name":"De verdronken bibliotheek",
+"line":"De boeken zijn dik geworden van het water."
+},
+"lostchild":{
+"0":"Breng het naar huis",
+"1":"Geef het wat van je vuur",
+"2":"Schud je hoofd",
+"name":"Het kind op de trap",
+"line":"Het zegt niets en steekt een hand uit."
+},
+"smalldoor":{
+"0":"Ga zitten en eet",
+"1":"Neem aan wat het je geeft",
+"name":"De kleine deur",
+"line":"Erachter staat een tafel, gedekt voor twee."
+},
+"wetchest":{
+"0":"Breek haar open",
+"1":"Werk er rustig aan",
+"2":"Laat haar met rust",
+"name":"De gezwollen kist",
+"line":"Het hout heeft zichzelf gesloten."
+},
+"leechbarrel":{
+"0":"Laat ze een beetje drinken",
+"1":"Gooi haar om",
+"2":"Rol haar de trap af",
+"name":"De ton",
+"line":"Ze zoemt en voelt warm aan."
+},
+"driftbottle":{
+"0":"Lees de brief",
+"1":"Houd de fles",
+"2":"Schrijf een antwoord",
+"name":"De drijvende fles",
+"line":"Er zit een brief in, zonder naam."
+},
+"sunkenbell":{
+"0":"Duik naar de lantaarn erin",
+"1":"Luid haar één keer",
+"2":"Luister vanaf de oever",
+"name":"De gezonken klok",
+"line":"Vissen zwemmen erin en eruit."
+},
+"mossbed":{
+"0":"Slaap tot je wakker wordt",
+"1":"Rust je ogen uit",
+"2":"Kijk eronder",
+"name":"Het bed van mos",
+"line":"Hier heeft iemand lang geslapen."
+},
+"swingingcage":{
+"0":"Draai de sleutel om",
+"1":"Neem alleen de sleutel",
+"2":"Geef je water door de tralies",
+"name":"De zwaaiende kooi",
+"line":"De sleutel zit in het slot. Er zit iets met zijn rug naar je toe."
+},
+"chainclerk":{
+"0":"Teken waar hij wijst",
+"1":"Betaal het tarief",
+"2":"Scheur de bladzij eruit",
+"name":"De klerk van de ketenen",
+"line":"Hij schrijft je naam voor je hem noemt."
+},
+"furnacemouth":{
+"0":"Gooi er een kaart in",
+"1":"Grijp in de kolen",
+"2":"Voer hem een aandenken",
+"name":"De ovenmond",
+"line":"Hij gaat open als je dichterbij komt."
+},
+"crowcourt":{
+"0":"Ga op de stoel zitten",
+"1":"Beken schuld",
+"2":"Spreek voor iemand anders",
+"name":"Het hof van kraaien",
+"line":"Twaalf kraaien en één lege stoel."
+},
+"mutebell":{
+"0":"Leen haar je stem",
+"1":"Sla erop met je vuist",
+"2":"Hang je last eraan",
+"3":"Laat haar zwijgen",
+"name":"De klok zonder klepel",
+"line":"Ze zou graag gehoord worden."
+},
+"chainbridge":{
+"0":"Ren",
+"1":"Kruip",
+"2":"Hak haar achter je los",
+"name":"De kettingbrug",
+"line":"Er zit meer gat in dan ketting."
+},
+"coinhammer":{
+"0":"Leg je hand ernaast",
+"1":"Leg er een kaart onder",
+"2":"Smeer de scharnieren",
+"name":"De munthamer",
+"line":"Hij slaat nog steeds wat eronder ligt."
+},
+"deadletters":{
+"0":"Neem die ene",
+"1":"Lees die van een vreemde",
+"2":"Warm je handen erboven",
+"name":"De kist met onbestelbare brieven",
+"line":"Eén is in jouw handschrift."
+},
+"stocks":{
+"0":"Laat hem gaan",
+"1":"Vraag waar hij het verstopte",
+"2":"Neem zijn laarzen",
+"name":"De dief in het blok",
+"line":"Hij glimlacht met alle vier zijn tanden."
+},
+"loosestone":{
+"0":"Trek hem eruit",
+"1":"Pak waar je bij kunt",
+"name":"De losse steen",
+"line":"Iets erachter zit al te kauwen."
+},
+"sootchoir":{
+"0":"Zing met hen mee",
+"1":"Ga zitten en luister",
+"2":"Blaas hun kaarsen uit",
+"name":"Het roetkoor",
+"line":"Ze zingen zonder hun mond te openen."
+},
+"scales":{
+"0":"Leg er een aandenken op",
+"1":"Leg er een jaar op",
+"2":"Breng haar met je hand in evenwicht",
+"name":"De geduldige weegschaal",
+"line":"Eén schaal is leeg."
+},
+"humjar":{
+"0":"Neem hem mee",
+"1":"Breek hem",
+"2":"Doe het deksel er weer op",
+"name":"De fluisterende pot",
+"line":"Hij weet wat je wilt horen."
+},
+"oilstore":{
+"0":"Vul elke fles",
+"1":"Wrijf het in je staf",
+"2":"Veeg op en verkoop de lappen",
+"name":"De olieopslag",
+"line":"Elke plank druipt."
+},
+"starcrumb":{
+"0":"Eet hem op",
+"1":"Wikkel hem in en neem hem mee",
+"2":"Slaap ernaast",
+"name":"Een kruimel van een ster",
+"line":"Hij heeft een gat door vier verdiepingen gebrand."
+},
+"moonbowl":{
+"0":"Drink de maan",
+"1":"Roer erin",
+"2":"Was je staf erin",
+"name":"De maan in een kom",
+"line":"Er zit geen raam boven."
+},
+"stoppedclock":{
+"0":"Haal haar van de muur",
+"1":"Wind haar op",
+"2":"Zit het uur uit",
+"name":"De stilstaande klok",
+"line":"Beide wijzers wijzen naar jou."
+},
+"glassgarden":{
+"0":"Pluk de huilende bloem",
+"1":"Loop er langzaam tussendoor",
+"2":"Zwaai met je staf",
+"name":"De glazen tuin",
+"line":"Niets hier heeft ooit gebogen."
+},
+"smallking":{
+"0":"Open zijn hand",
+"1":"Ruil geschenken met hem",
+"2":"Buig en laat een kaart achter",
+"name":"De kleine koning",
+"line":"Zijn kroon is te groot. Zijn hand is nog gesloten."
+},
+"thorncradle":{
+"0":"Til het nest eruit",
+"1":"Wieg haar een poosje",
+"2":"Schud de munten los",
+"name":"De doornenwieg",
+"line":"Ze wiegt als niemand kijkt."
+},
+"warmegg":{
+"0":"Neem een kleinere",
+"1":"Leun ertegenaan",
+"2":"Klop aan",
+"name":"Het warme ei",
+"line":"Het is zo groot als jij, en het droomt."
+},
+"walleye":{
+"0":"Staar terug",
+"1":"Vraag wat het ziet",
+"2":"Hang je sjaal eroverheen",
+"name":"Het oog in de muur",
+"line":"Het heeft niet geknipperd sinds je binnenkwam."
+},
+"whatitsees":{
+"0":"De jij die zich haastte",
+"1":"De jij die omkeek",
+"2":"De jij die losliet",
+"name":"Wat het ziet",
+"line":"Drie keer jij, op drie trappen."
+},
+"followshadow":{
+"0":"Voer hem",
+"1":"Draai je om en kijk hem aan",
+"2":"Loop sneller",
+"name":"De schaduw die volgt",
+"line":"Het is niet de jouwe. De jouwe is hier."
+},
+"lastlamplighter":{
+"0":"Houd zijn hand stil",
+"1":"Neem de lucifer",
+"2":"Neem zijn wacht over",
+"name":"De laatste lantaarnopsteker",
+"line":"Nog één lucifer, en handen die beven."
+},
+"statueyard":{
+"0":"Draag er een naar buiten",
+"1":"Stof er een af",
+"2":"Ga ertussen staan",
+"name":"Het beeldenhof",
+"line":"Het nieuwste kijkt verbaasd."
+},
+"blindwindow":{
+"0":"Wrik er een stuk uit",
+"1":"Wacht tot het als eerste gaat",
+"2":"Trek het gordijn dicht",
+"name":"Het raam zonder buiten",
+"line":"Iets erin doet je net te laat na."
+},
+"washstone":{
+"0":"Was alles weg",
+"1":"Was één kaart dun",
+"name":"De wassteen",
+"line":"Het water stroomt hier omhoog."
+},
+"collector":{
+"0":"Betaal wat hij zegt",
+"1":"Betwist elke regel",
+"2":"Bied bloed in plaats daarvan",
+"name":"De inner",
+"line":"Hij heeft je naam, en een kleine tas."
+},
+"bonesetter":{
+"0":"Laat het goed doen",
+"1":"Laat de leerling oefenen",
+"2":"Houd de lamp voor hen vast",
+"name":"De bottenzetter",
+"line":"De tafel is schoon. De vloer niet."
+},
+"oldsong":{
+"0":"Leer het opnieuw",
+"1":"Neurie mee",
+"2":"Zing het op je eigen manier",
+"name":"Wie het lied nog kent",
+"line":"Je bent het tweede couplet vergeten."
+},
+"twodoors":{
+"0":"De warme",
+"1":"De koude",
+"2":"Geen van beide",
+"name":"Twee deuren",
+"line":"Eén is warm. Eén is koud."
+},
+"needleseller":{
+"0":"Een brief naalden",
+"1":"Iets tegen de pijn",
+"2":"Rijg ze voor haar",
+"3":"Loop door",
+"name":"De naaldenverkoopster",
+"line":"Al haar naalden wijzen dezelfde kant op."
+},
+"sleepersdream":{
+"0":"Stap erin",
+"1":"Stap eroverheen",
+"2":"Maak de slaper zachtjes wakker",
+"name":"De droom van de slaper",
+"line":"Hij is over de vloer gestroomd."
+},
+"dreamshallow":{
+"0":"Ga dieper",
+"1":"Word wakker",
+"name":"Tot je enkels",
+"line":"De munten hier zijn van avond gemaakt."
+},
+"dreamdeep":{
+"0":"Houd je adem in",
+"1":"Word wakker",
+"name":"Kopje-onder",
+"line":"Iemand heeft dit voor je bewaard."
+},
+"breathingstair":{
+"0":"Klim mee met de adem",
+"1":"Ren tussen twee ademtochten",
+"2":"Schuif een kaart onder de losse tree",
+"name":"De ademende trap",
+"line":"Hij rijst en daalt onder je."
+}
+},
+"twist":{
+"title":"Hoe ga je klimmen?",
+"line":"Kies er één. Het geldt de hele klim.",
+"gift":{
+"name":"Een geschenk"
+},
+"small":{
+"name":"Kleine lantaarn"
+},
+"great":{
+"name":"Grote lantaarn"
+},
+"shaded":{
+"name":"Roet"
+},
+"thin":{
+"name":"Dun leven"
+},
+"bright":{
+"name":"Heldere nacht"
+},
+"mixed":{
+"name":"Vreemde hand"
+},
+"cold":{
+"name":"Koude haarden"
+},
+"strangers":{
+"name":"Vreemden"
+},
+"wide":{
+"name":"Ruime keuze"
+},
+"bargain":{
+"name":"De koop"
+},
+"hurried":{
+"name":"Haast"
+},
+"brittle":{
+"name":"Broze nacht"
+},
+"salve":{
+"name":"Trage zalf"
+},
+"sharp":{
+"name":"Gewet"
+},
+"purse":{
+"name":"Volle beurs"
+},
+"twotops":{
+"name":"Twee aan de top"
+},
+"hotblood":{
+"name":"Heet bloed"
+},
+"cellar":{
+"name":"Flesjeskelder"
+},
+"market":{
+"name":"Marktdag"
+},
+"pack":{
+"name":"Zware bepakking"
+},
+"thrifty":{
+"name":"Zuinige vlam"
+},
+"fullhands":{
+"name":"Volle handen"
+},
+"shutdoors":{
+"name":"Dichte deuren"
+},
+"rednight":{
+"name":"Rode nacht"
+},
+"bluenight":{
+"name":"Blauwe nacht"
+},
+"narrow":{
+"name":"Krappe keuze"
+},
+"fellows":{
+"name":"Reisgenoten"
+},
+"shortwick":{
+"name":"Korte lont"
+},
+"wings":{
+"name":"Vleugels"
+},
+"strongcompany":{
+"name":"Sterk gezelschap"
+},
+"threes":{
+"name":"In drievoud"
+},
+"hunt":{
+"name":"Jacht op aandenkens"
+},
+"treasures":{
+"name":"Alleen schatten"
+},
+"drafted":{
+"name":"Met de hand gekozen"
+},
+"heap":{
+"name":"Het allegaartje"
+},
+"eggshell":{
+"name":"Eierschaal"
+},
+"endless":{
+"name":"Zonder top"
+}
+},
+"night":{
+"less":"Een lichtere nacht",
+"more":"Een zwaardere nacht",
+"pick":"Welke nacht",
+"name":"Nacht {{n}}",
+"gentle":"De zachtste klim.",
+"all":"Alles wat de nachten hiervoor brengen, komt erbij.",
+"adds":{
+"hp":"Vijanden hebben {{n}}% meer leven.",
+"elite":"Sterke vijanden hebben nog eens {{n}}% meer leven.",
+"boss":"Bazen hebben nog eens {{n}}% meer leven.",
+"hit":"Vijanden slaan {{n}} harder.",
+"weary":"Na elke baas genees je een kwart minder.",
+"shade":"Vanaf de zesde verdieping van elk deel beginnen gevechten met een schaduwvlam.",
+"poor":"Je vindt {{n}}% minder munten.",
+"hard1":"Vijanden kennen een gemenere streek.",
+"hard2":"Sterke vijanden kennen een gemenere streek.",
+"hard3":"De bazen kennen een gemenere streek.",
+"guard":"Vijanden beginnen met {{n}} dekking.",
+"deepens":"Het donker verdiept zich {{n}} beurten eerder.",
+"wrath":"Valt er een vijand, dan krijgen de andere {{n}} kracht.",
+"cold":"Rusten geneest {{n}}% minder van je leven.",
+"gust":"Om de {{n}} beurten blaast een windvlaag je laatste vlam uit.",
+"spill":"Rood en blauw van de lantaarn branden {{n}}% zwakker.",
+"soot":"Brandt er een schaduwvlam mee bij het oplaaien, dan geneest elke vijand {{n}}.",
+"damp":"In de eerste beurt van een gevecht heb je {{n}} olie minder.",
+"gloom":"Tegen een baas begint je lantaarn met {{n}} schaduwvlammen."
+}
+},
+"foe":{
+"gnawer":"Knager",
+"shellback":"Schildrug",
+"ragwing":"Lompenvleugel",
+"mirejaw":"Moerasmuil",
+"briar":"Doornstruik",
+"veil":"Sluier",
+"antlered":"Geweidrager",
+"coil":"Kettingkluwen",
+"sleeper":"Knager",
+"youngshell":"Schildrug",
+"youngbox":"IJzeren kist",
+"youngstoker":"Koude stoker",
+"firemoth":"Roestmot",
+"youngstag":"Geweidrager",
+"youngjaw":"Moerasmuil",
+"brood":"Broedsel",
+"pup":"Knager",
+"flit":"Lompenvleugel",
+"nighteater":"Nacht de Verslinder",
+"nightbrood":"Nacht de Moeder",
+"nightveil":"Nacht de Sluier",
+"leechling":"Lichtzuiger",
+"snuffer":"Dover",
+"coldeel":"Koude aal",
+"wickthief":"Lontendief",
+"siltcrab":"Slibkrab",
+"turnkey":"Cipier",
+"cagebird":"Kooivogel",
+"chainhound":"Kettinghond",
+"rustmoth":"Roestmot",
+"strongbox":"IJzeren kist",
+"tallier":"Teller",
+"hangsack":"Hangzak",
+"sackling":"Zakjong",
+"sootmonk":"Roetmonnik",
+"smokechild":"Rookkind",
+"stoker":"Koude stoker",
+"giltrat":"Vergulde rat",
+"warden":"Kooiwachter",
+"inmate":"De gekooide",
+"lefthand":"Linkerhand",
+"righthand":"Rechterhand",
+"chainloom":"Kettinggetouw",
+"greatcage":"De Grote Kooi",
+"houndmaster":"De Kennelheer",
+"kennelhound":"Kennelhond",
+"coldfurnace":"De Koude Oven",
+"frostmote":"Vorstvlok",
+"redstork":"Rode ooievaar",
+"windkite":"Windvlieger",
+"longeye":"Langoog",
+"roofbeast":"Dakbeest",
+"emptyknight":"Lege ridder",
+"glassboar":"Glazen everzwijn",
+"moonmoth":"Maanmot",
+"bellhusk":"Klokhuls",
+"mourner":"Treurende",
+"fallenstar":"Gevallen ster",
+"elderowl":"Oude uil",
+"middleowl":"Slaperige uil",
+"youngowl":"Jonge uil",
+"starclock":"Sterrenklok",
+"blindmoon":"De Blinde Maan",
+"duskkeeper":"Hoeder van de schemering",
+"dawnkeeper":"Hoeder van de dageraad",
+"glassqueen":"De Glazen Koningin",
+"darklamp":"Duistere opsteker",
+"firstdark":"Het Eerste Donker",
+"nightling":"Nachtling",
+"ferryman":"Verdronken veerman"
+},
+"got":{
+"polish":"Kaart gepolijst: {{name}}.",
+"coins_one":"{{count}} munt",
+"coins_other":"{{count}} munten",
+"vial":"Je vond een flesje: {{name}}",
+"cut":"{{name}} is uit je stapel.",
+"losekeep":"Je bent {{name}} kwijt."
+},
+"over":{
+"first":"Het eerste licht brandt",
+"firstLine":"Maar de toren reikt veel hoger.",
+"second":"Hoger en helderder",
+"secondLine":"Nu kies je je eigen weg omhoog. En een van je kaarten gaat mee.",
+"third":"Je kent de weg",
+"thirdLine":"Helemaal boven wacht de nacht.",
+"higher":"Hoger klimmen",
+"title":"Eerste scherm",
+"again":"Opnieuw klimmen",
+"won":"De grote lamp brandt",
+"wonLine":"De dageraad daalt langs de toren neer.",
+"lost":"De lantaarn dooft",
+"lessonLost":"De weg omhoog is nog open. Probeer het nog eens.",
+"fourthLost":"De hele toren wacht.",
+"by":"{{foe}} velde je: {{n}} schade, {{held}} afgeweerd.",
+"floors":"Verdiepingen beklommen: {{n}}",
+"light":"Felst opgelaaid: {{n}}",
+"top":"De top bereikt",
+"life":"Leven over: {{n}}",
+"quick_one":"In {{count}} beurt",
+"quick_other":"In {{count}} beurten",
+"newBest":"Je beste klim tot nu toe!",
+"toBest":"Nog {{n}} punten tot je record.",
+"sparks":"Sintels naar boven gebracht: {{n}}",
+"deeds":"Nieuwe daden",
+"end":{
+"wick":"Wick hangt de oude lantaarn aan haar haak. Vannacht brandt er beneden in elke straat een licht.",
+"mora":"De motten vliegen allemaal tegelijk op, en voor het eerst gaan ze de ochtend tegemoet.",
+"tobin":"Tobin luidt de grote klok, één keer. Diep beneden antwoordt de ene klok na de andere.",
+"isolde":"Isolde ademt op het nieuwe glas van de lamp, en de zon valt er in kleuren doorheen."
+}
+},
+"day":{
+"title":"Toren van de dag",
+"once":"Eén poging per dag",
+"of":"Begonnen op {{day}}",
+"climb":"Toren beklimmen",
+"done":"Vandaag haalde je {{score}} punten.",
+"yesterday":"Gisteren bovenaan: {{name}}, {{score}}"
+},
+"week":{
+"none":"Deze week heeft nog niemand geklommen. Jij kunt de eerste zijn.",
+"title":"Deze week",
+"fresh":"Begint elke maandag opnieuw",
+"together_one":"Samen beklommen jullie deze week {{count}} verdieping.",
+"together_other":"Samen beklommen jullie deze week {{count}} verdiepingen."
+},
+"records":{
+"title":"Jouw beklimmingen",
+"best":"Record",
+"last":"Je laatste scores, ook die van de toren van de dag.",
+"runs":"Beklimmingen",
+"wins":"Top bereikt",
+"more":"Naam en records",
+"nameless":"Laat mijn naam weg uit de ranglijsten",
+"clear":"Mijn records wissen",
+"clearSure":"Druk nog eens om ze allemaal te wissen, ook de klim waar je mee bezig bent"
+},
+"menu":{
+"title":"Menu",
+"music":"Muziek",
+"sure":"Vraag het eerst als ik een beurt beëindig met speelbare kaarten",
+"fast":"Alles gaat sneller",
+"leave":"Naar het eerste scherm",
+"give":"Deze klim opgeven",
+"giveLine":"De klim eindigt hier. Je score tot nu toe blijft bewaard.",
+"giveLesson":"De klim eindigt hier. Er gaat niets verloren.",
+"giveUp":"Opgeven"
+},
+"help":{
+"title":"Hoe het werkt",
+"embers":"Wie na een rood oplaaien {{n}} leven of minder overhoudt, dooft uit.",
+"lantern":"Elke kaart die je speelt, ontsteekt een vlam in de eigen kleur. Branden alle plekken, dan laait de lantaarn op: rood verbrandt alle vijanden, blauw dekt je, goud trekt kaarten en geeft olie. Hoe langer een rij van één kleur, hoe sterker, tot vijf."
+},
+"act":{
+"1":"De Verdronken Verdiepingen",
+"2":"De Hangende Kooien",
+"3":"De Open Kroon",
+"4":"Binnen in de Nacht",
+"floor":"{{name}} · verdieping {{n}}",
+"n":"Deel {{n}}"
+},
+"hero":{
+"wick":{
+"name":"Wick",
+"line":"De lantaarnopsteker. Voegt vlammen van één kleur samen tot één grote gloed."
+},
+"mora":{
+"name":"Mora",
+"line":"De mottenhoedster. Houdt een klein licht brandend, en daarbij bijten haar motten."
+},
+"tobin":{
+"name":"Tobin",
+"line":"De klokkenluider. Hangt nu klokken op en laat ze alle op één moment neerkomen."
+},
+"isolde":{
+"name":"Isolde",
+"line":"Glasblaasster. Haar schaal van glas blijft, en snijdt wie haar breekt. Soms breekt ze die zelf het eerst."
+}
+},
+"say":{
+"plus":"{{n}} (+{{a}} per {{what}})",
+"per":"{{a}} per {{what}}",
+"if":"Als {{if}}: {{do}}",
+"ifAlso":"Ook, als {{if}}: {{do}}",
+"repeated":"{{n}} keer: {{do}}",
+"else":"Zo niet: {{do}}",
+"when":"Alleen als {{if}}.",
+"on":"{{on}}: {{do}}",
+"every":"{{on}}, elke {{n}} keer: {{do}}",
+"onceTurn":"{{on}}, één keer per beurt: {{do}}",
+"always":"Het hele gevecht lang. {{do}}",
+"held":"In je hand als de beurt eindigt: {{do}}",
+"next":"Volgende beurt: {{do}}",
+"toll_one":"Over {{count}} beurt luidt de klok: {{do}}",
+"toll_other":"Over {{count}} beurten luidt de klok: {{do}}",
+"all":"alle",
+"onceFight":"{{on}}, één keer per gevecht: {{do}}",
+"uses_one":"{{on}}, maar {{count}} keer: {{do}}",
+"uses_other":"{{on}}, maar {{count}} keer: {{do}}",
+"onIf":"{{on}}, mits {{if}}",
+"each":"Per {{what}}: {{do}}"
+},
+"count":{
+"r":"rode vlam",
+"s":"blauwe vlam",
+"a":"gouden vlam",
+"p":"witte vlam",
+"k":"schaduwvlam",
+"lit":"brandende vlam",
+"room":"vrije plek in de lantaarn",
+"hand":"kaart in je hand",
+"draw":"kaart in je trekstapel",
+"spent":"gebruikte kaart",
+"burnt":"verbrande kaart",
+"x":"verbruikte olie",
+"wound":"wond van de vijand",
+"dim":"beurt zwakte van de vijand",
+"smoulder":"smeulen van de vijand",
+"guard":"dekking",
+"might":"kracht",
+"oil":"olie over",
+"shone":"keer oplaaien deze beurt",
+"blazes":"keer oplaaien dit gevecht",
+"played":"kaart die je er deze beurt voor speelde",
+"red":"rode kaart die je deze beurt speelde",
+"blue":"blauwe kaart die je deze beurt speelde",
+"gold":"gouden kaart die je deze beurt speelde",
+"foes":"vijand die nog staat",
+"hurt":"keer dat je dit gevecht leven verloor",
+"gone":"10 leven dat je mist",
+"turn":"beurt van dit gevecht",
+"deck":"kaart in je stapel",
+"moths":"mot",
+"glass":"glas",
+"tolls":"hangende klok",
+"keeps":"aandenken"
+},
+"cond":{
+"joined":"{{n}} vlammen van één kleur naast elkaar branden",
+"last":"de laatste vlam een {{color}} vlam is",
+"will":"de vijand op het punt staat te slaan",
+"half":"je hooguit de helft van je leven hebt",
+"atleast":"{{what}}: {{n}} of meer",
+"below":"{{what}}: minder dan {{n}}",
+"none":"{{what}}: geen",
+"blazed":"de lantaarn deze beurt is opgelaaid",
+"few":{
+"r":"er minder dan {{n}} rode vlammen branden",
+"s":"er minder dan {{n}} blauwe vlammen branden",
+"a":"er minder dan {{n}} gouden vlammen branden",
+"p":"er minder dan {{n}} witte vlammen branden",
+"k":"er minder dan {{n}} schaduwvlammen branden",
+"lit":"er minder dan {{n}} vlammen branden",
+"hand":"je minder dan {{n}} kaarten in je hand hebt",
+"draw":"je trekstapel minder dan {{n}} kaarten telt",
+"spent":"je minder dan {{n}} gebruikte kaarten hebt",
+"burnt":"er minder dan {{n}} kaarten verbrand zijn",
+"wound":"de vijand minder dan {{n}} wonden heeft",
+"dim":"de vijand minder dan {{n}} beurten verzwakt is",
+"smoulder":"de vijand voor minder dan {{n}} smeult",
+"guard":"je minder dan {{n}} dekking hebt",
+"might":"je minder dan {{n}} kracht hebt",
+"oil":"je minder dan {{n}} olie over hebt",
+"shone":"de lantaarn deze beurt minder dan {{n}} keer is opgelaaid",
+"blazes":"de lantaarn dit gevecht minder dan {{n}} keer is opgelaaid",
+"played":"je er deze beurt minder dan {{n}} kaarten voor speelde",
+"red":"je deze beurt minder dan {{n}} rode kaarten speelde",
+"blue":"je deze beurt minder dan {{n}} blauwe kaarten speelde",
+"gold":"je deze beurt minder dan {{n}} gouden kaarten speelde",
+"foes":"er maar één vijand staat",
+"hurt":"je dit gevecht minder dan {{n}} keer leven verloor",
+"turn":"beurt {{n}} nog niet begonnen is",
+"deck":"je stapel minder dan {{n}} kaarten telt",
+"moths":"je minder dan {{n}} motten hebt",
+"glass":"je minder dan {{n}} glas hebt",
+"tolls":"er minder dan {{n}} klokken hangen"
+},
+"no":{
+"r":"er geen rode vlam brandt",
+"s":"er geen blauwe vlam brandt",
+"a":"er geen gouden vlam brandt",
+"p":"er geen witte vlam brandt",
+"k":"er geen schaduwvlam brandt",
+"lit":"er geen vlam brandt",
+"hand":"je hand leeg is",
+"draw":"je trekstapel leeg is",
+"spent":"je geen gebruikte kaarten hebt",
+"burnt":"er geen kaart verbrand is",
+"wound":"de vijand geen wond heeft",
+"dim":"de vijand niet verzwakt is",
+"smoulder":"de vijand niet smeult",
+"guard":"je geen dekking hebt",
+"might":"je geen kracht hebt",
+"oil":"je geen olie over hebt",
+"shone":"de lantaarn deze beurt niet is opgelaaid",
+"blazes":"de lantaarn dit gevecht niet is opgelaaid",
+"played":"het de eerste kaart van deze beurt is",
+"red":"je deze beurt geen rode kaart speelde",
+"blue":"je deze beurt geen blauwe kaart speelde",
+"gold":"je deze beurt geen gouden kaart speelde",
+"foes":"er geen vijand staat",
+"hurt":"je dit gevecht geen leven verloor",
+"turn":"het gevecht nog niet begonnen is",
+"deck":"je stapel leeg is",
+"moths":"je geen motten hebt",
+"glass":"je geen glas hebt",
+"tolls":"er geen klok hangt"
+},
+"at":{
+"r":"er minstens {{count}} rode vlammen branden",
+"s":"er minstens {{count}} blauwe vlammen branden",
+"a":"er minstens {{count}} gouden vlammen branden",
+"p":"er minstens {{count}} witte vlammen branden",
+"k":"er minstens {{count}} schaduwvlammen branden",
+"lit":"er minstens {{count}} vlammen branden",
+"hand":"je nog minstens {{count}} kaarten in je hand hebt",
+"draw":"je trekstapel minstens {{count}} kaarten telt",
+"spent":"je minstens {{count}} gebruikte kaarten hebt",
+"burnt":"er minstens {{count}} kaarten verbrand zijn",
+"wound":"de vijand minstens {{count}} wonden heeft",
+"dim":"de vijand minstens {{count}} beurten verzwakt is",
+"smoulder":"de vijand voor minstens {{count}} smeult",
+"guard":"je minstens {{count}} dekking hebt",
+"might":"je minstens {{count}} kracht hebt",
+"oil":"je minstens {{count}} olie over hebt",
+"shone":"de lantaarn deze beurt minstens {{count}} keer is opgelaaid",
+"blazes":"de lantaarn dit gevecht minstens {{count}} keer is opgelaaid",
+"played":"je er deze beurt minstens {{count}} kaarten voor speelde",
+"red":"je deze beurt minstens {{count}} rode kaarten speelde",
+"blue":"je deze beurt minstens {{count}} blauwe kaarten speelde",
+"gold":"je deze beurt minstens {{count}} gouden kaarten speelde",
+"foes":"er minstens {{count}} vijanden staan",
+"hurt":"je dit gevecht minstens {{count}} keer leven verloor",
+"turn":"het beurt {{count}} of later is",
+"deck":"je stapel minstens {{count}} kaarten telt",
+"moths":"je minstens {{count}} motten hebt",
+"glass":"je minstens {{count}} glas hebt",
+"tolls":"er minstens {{count}} klokken hangen"
+},
+"one":{
+"r":"er een rode vlam brandt",
+"s":"er een blauwe vlam brandt",
+"a":"er een gouden vlam brandt",
+"p":"er een witte vlam brandt",
+"k":"er een schaduwvlam brandt",
+"lit":"er een vlam brandt",
+"hand":"je nog een kaart in je hand hebt",
+"draw":"je trekstapel een kaart telt",
+"spent":"je een gebruikte kaart hebt",
+"burnt":"er een kaart verbrand is",
+"wound":"de vijand een wond heeft",
+"dim":"de vijand verzwakt is",
+"smoulder":"de vijand smeult",
+"guard":"je dekking hebt",
+"might":"je kracht hebt",
+"oil":"je olie over hebt",
+"shone":"de lantaarn deze beurt is opgelaaid",
+"blazes":"de lantaarn dit gevecht is opgelaaid",
+"played":"je er deze beurt een kaart voor speelde",
+"red":"je deze beurt een rode kaart speelde",
+"blue":"je deze beurt een blauwe kaart speelde",
+"gold":"je deze beurt een gouden kaart speelde",
+"foes":"er een vijand staat",
+"hurt":"je dit gevecht leven verloor",
+"turn":"het gevecht begonnen is",
+"deck":"je stapel een kaart telt",
+"moths":"je een mot hebt",
+"glass":"je glas hebt",
+"tolls":"er een klok hangt"
+}
+},
+"on":{
+"fight":"Als een gevecht begint",
+"turn":"Als je beurt begint",
+"end":"Als je beurt eindigt",
+"play":"Als je een kaart speelt",
+"play_r":"Als je een rode kaart speelt",
+"play_s":"Als je een blauwe kaart speelt",
+"play_a":"Als je een gouden kaart speelt",
+"shine":"Als de lantaarn oplaait",
+"whole":"Als vier of meer verbonden vlammen oplaaien",
+"hurt":"Als je leven verliest",
+"held":"Als je een slag helemaal opvangt",
+"kill":"Als een vijand valt",
+"burnt":"Als een kaart verbrandt",
+"shuffle":"Als je gebruikte kaarten worden geschud",
+"wounded":"Als je een vijand verwondt",
+"guarded":"Als je dekking krijgt",
+"drink":"Als je een flesje gebruikt",
+"ring":"Als een klok luidt",
+"shattered":"Als je glas breekt",
+"won":"Als het gevecht gewonnen is",
+"shine_r":"Als rood oplaait",
+"shine_s":"Als blauw oplaait",
+"shine_a":"Als goud oplaait",
+"take":"Als je het neemt",
+"floor":"Op elke verdieping",
+"rest":"Als je bij een rustplaats komt",
+"shop":"Als je bij een winkel komt",
+"event":"Als je op iets vreemds stuit",
+"chest":"Als je een kist opent",
+"polish":"Als je een kaart polijst",
+"card":"Als er een kaart bij je stapel komt",
+"boss":"Als een baas valt"
+},
+"climb":{
+"tower":"De hele toren",
+"full":"De korte toren"
+},
+"own":{
+"title":"Mijn eigen weg",
+"line":"Richt de klim in zoals jij wilt. Hij telt niet mee voor de ranglijsten.",
+"seed":"Torennummer",
+"any":"willekeurig",
+"go":"Mijn eigen weg: verdieping {{floor}} van {{all}}"
+},
+"more":{
+"oil_one":"{{count}} olie extra per beurt.",
+"oil_other":"{{count}} olie extra per beurt.",
+"oilLess":"{{n}} olie minder per beurt.",
+"hand_one":"{{count}} kaart extra per beurt.",
+"hand_other":"{{count}} kaarten extra per beurt.",
+"handLess_one":"{{count}} kaart minder per beurt.",
+"handLess_other":"{{count}} kaarten minder per beurt.",
+"first_one":"{{count}} kaart extra in de eerste beurt van een gevecht.",
+"first_other":"{{count}} kaarten extra in de eerste beurt van een gevecht.",
+"size":"In de lantaarn is plek voor {{n}} extra.",
+"sizeLess":"In de lantaarn is plek voor {{n}} minder.",
+"long":"Twee of meer verbonden {{color}} vlammen branden alsof het er één meer is.",
+"long3":"Drie verbonden vlammen branden als vier.",
+"blaze":"Rood en blauw van de lantaarn branden {{n}}% feller.",
+"blazeLess":"Rood en blauw van de lantaarn branden {{n}}% zwakker.",
+"blazeOf":"Laait de lantaarn op, dan branden {{color}} vlammen {{n}}% feller.",
+"blazeOfLess":"Laait de lantaarn op, dan branden {{color}} vlammen {{n}}% zwakker.",
+"offer_one":"Na een gevecht {{count}} kaart extra om uit te kiezen.",
+"offer_other":"Na een gevecht {{count}} kaarten extra om uit te kiezen.",
+"offerLess_one":"Na een gevecht {{count}} kaart minder om uit te kiezen.",
+"offerLess_other":"Na een gevecht {{count}} kaarten minder om uit te kiezen.",
+"vials_one":"Plek voor {{count}} flesje extra.",
+"vials_other":"Plek voor {{count}} flesjes extra.",
+"vialsLess":"Plek voor {{n}} flesje minder.",
+"price":"Winkels zijn {{n}}% duurder.",
+"priceLess":"Winkels zijn {{n}}% goedkoper.",
+"rest":"Rusten geneest {{n}}% meer van je volle leven.",
+"restLess":"Rusten geneest {{n}}% minder van je volle leven.",
+"coins":"Je vindt {{n}}% meer munten.",
+"coinsLess":"Je vindt {{n}}% minder munten.",
+"keepguard":"Tot {{n}} dekking blijft als je beurt begint.",
+"keepoil":"Olie die je niet gebruikt, blijft.",
+"keephand":"Kaarten die je niet speelt, blijven in je hand.",
+"glassmost":"Je kunt {{n}} glas meer dragen.",
+"nodraw":"Tijdens je beurt kun je geen kaarten trekken.",
+"norest":"Op een rustplaats kun je niet voor ‘Rusten’ kiezen.",
+"noshop":"Winkels zijn voor jou gesloten.",
+"nopolish":"Op een rustplaats kun je geen kaarten polijsten.",
+"nocoins":"Je vindt geen munten meer.",
+"noheal":"Je kunt niet genezen worden.",
+"foehp":"Vijanden hebben {{n}}% meer leven.",
+"foehpLess":"Vijanden hebben {{n}}% minder leven.",
+"foemight":"Vijanden slaan {{n}} harder.",
+"foemightLess":"Vijanden slaan {{n}} zachter.",
+"revive":"Als je zou vallen, sta je één keer op met {{n}}% van je leven.",
+"shade":"Elk gevecht begint met een schaduwvlam.",
+"cold":"Er is geen rust. In plaats daarvan ligt er een aandenken.",
+"strangers":"Je krijgt kaarten van alle helden aangeboden.",
+"glassmostLess":"Je kunt {{n}} glas minder dragen.",
+"two":"Aan de top wachten twee bazen.",
+"wings":"Je mag naar elke plek op de volgende verdieping.",
+"strong":"Vanaf de zesde verdieping van elk deel is de helft van de gevechten tegen sterke vijanden.",
+"threefold":"Elke kaart die je kiest, krijg je drie keer.",
+"hunt":"Gewone gevechten leveren een aandenken op in plaats van kaarten.",
+"rares":"Na gevechten krijg je alleen zeldzame kaarten aangeboden.",
+"endless":"De toren houdt nooit op. De drie delen komen telkens terug, en elke keer zijn alle vijanden sterker."
+},
+"way":{
+"nothing":"Er gebeurt niets.",
+"hp":"Verlies {{n}} leven.",
+"heal":"Genees {{n}}.",
+"healall":"Genees je hele leven.",
+"healpart":"Genees {{n}}% van je volle leven.",
+"most":"Je volle leven stijgt met {{n}}.",
+"mostLess":"Je volle leven daalt met {{n}}.",
+"mostpart":"Je volle leven daalt tot {{n}}%.",
+"coins_one":"Krijg {{count}} munt.",
+"coins_other":"Krijg {{count}} munten.",
+"pay_one":"Betaal {{count}} munt.",
+"pay_other":"Betaal {{count}} munten.",
+"vials_one":"Krijg {{count}} flesje.",
+"vials_other":"Krijg {{count}} flesjes.",
+"named":"Je krijgt: {{name}}.",
+"polish_one":"{{count}} willekeurige kaart wordt gepolijst.",
+"polish_other":"{{count}} willekeurige kaarten worden gepolijst.",
+"polishall":"Al je kaarten worden gepolijst.",
+"swap_one":"{{count}} van je eerste kaarten wordt een andere.",
+"swap_other":"{{count}} van je eerste kaarten worden andere.",
+"rare":"Kies een van drie zeldzame kaarten.",
+"cards":"Kies een van drie kaarten.",
+"cards2":"Kies een van drie ongewone kaarten.",
+"anycards":"Kies een van drie kaarten die van niemand zijn.",
+"card":"{{name}} komt bij je stapel.",
+"keep":"Kies een van drie aandenkens.",
+"keepBoss":"Kies een van drie aandenkens van een baas.",
+"gain_one":"Krijg {{count}} willekeurig aandenken.",
+"gain_other":"Krijg {{count}} willekeurige aandenkens.",
+"gainBoss":"Krijg een willekeurig aandenken van een baas.",
+"losekeep":"Verlies een willekeurig aandenken.",
+"cut_one":"Haal {{count}} kaart uit je stapel.",
+"cut_other":"Haal {{count}} kaarten uit je stapel.",
+"choosePolish_one":"Kies {{count}} kaart om te polijsten.",
+"choosePolish_other":"Kies {{count}} kaarten om te polijsten.",
+"copy_one":"Kopieer {{count}} kaart uit je stapel.",
+"copy_other":"Kopieer {{count}} kaarten uit je stapel.",
+"change_one":"Ruil {{count}} kaart uit je stapel voor een andere.",
+"change_other":"Ruil {{count}} kaarten uit je stapel voor andere.",
+"cutburdens":"Alle lasten verdwijnen uit je stapel.",
+"fight":"Gevecht: {{names}}.",
+"odds":"{{n}} op 100: {{do}}",
+"oddsElse":"Anders: {{do}}",
+"embers_one":"Het volgende gevecht begint met {{count}} witte vlam.",
+"embers_other":"Het volgende gevecht begint met {{count}} witte vlammen.",
+"go":"Zie wat er komt.",
+"needCoins":"Vereist {{n}} munten.",
+"needHp":"Vereist {{n}} leven.",
+"needKeeps":"Vereist een aandenken.",
+"needBurdens":"Vereist een last.",
+"needVials":"Vereist een flesje.",
+"cardMany":"{{n}} × {{name}} komt bij je stapel.",
+"draft_one":"Je stapel is leeg: kies {{count}} keer een van drie kaarten.",
+"draft_other":"Je stapel is leeg: kies {{count}} keer een van drie kaarten.",
+"heap_one":"Je stapel bestaat uit {{count}} willekeurige kaart.",
+"heap_other":"Je stapel bestaat uit {{count}} willekeurige kaarten."
+},
+"trait":{
+"rage":"Telkens als de lantaarn oplaait, krijgt het {{n}} kracht.",
+"idle":"Eindigt je beurt zonder oplaaien, dan krijgt het {{n}} kracht.",
+"hide":"In één beurt van jou verliest het hooguit {{n}} leven.",
+"shy":"Geen slag ontneemt het meer dan {{n}}.",
+"shell":"Zijn dekking verdwijnt niet als zijn beurt begint.",
+"split":"Als het valt, komen er twee kleinere uit.",
+"wrath":"Valt er een andere vijand, dan krijgt het {{n}} kracht.",
+"last":"Het doet nog iets terwijl het valt: {{do}}",
+"flameeater":"Laaien {{color}} vlammen op, dan geneest het {{n}} per vlam.",
+"count":"Na elke {{n}} kaarten die je speelt: {{do}}"
+},
+"ask":{
+"burn_one":"Kies {{count}} kaart om te verbranden",
+"burn_other":"Kies {{count}} kaarten om te verbranden",
+"throw_one":"Kies {{count}} kaart om weg te gooien",
+"throw_other":"Kies {{count}} kaarten om weg te gooien",
+"shape":"Kies een kaart om voor dit gevecht te polijsten",
+"hand_one":"Neem {{count}} kaart in je hand",
+"hand_other":"Neem {{count}} kaarten in je hand",
+"top_one":"Leg {{count}} kaart boven op je trekstapel",
+"top_other":"Leg {{count}} kaarten boven op je trekstapel",
+"copy_one":"Kopieer {{count}} kaart naar je hand",
+"copy_other":"Kopieer {{count}} kaarten naar je hand",
+"do":"Deze"
+},
+"spark":{
+"have":"Sintels: {{n}} van 3"
+},
+"deed":{
+"up-wick":{
+"name":"De weg van de opsteker",
+"text":"Bereik met Wick de top van de hele toren."
+},
+"up-mora":{
+"name":"De weg van de mot",
+"text":"Bereik met Mora de top van de hele toren."
+},
+"up-tobin":{
+"name":"De weg van de klok",
+"text":"Bereik met Tobin de top van de hele toren."
+},
+"up-isolde":{
+"name":"De weg van het glas",
+"text":"Bereik met Isolde de top van de hele toren."
+},
+"short-top":{
+"name":"Langs de korte trap",
+"text":"Bereik de top van de korte toren."
+},
+"first-dark":{
+"name":"Licht bij de wortel",
+"text":"Draag alle drie de sintels naar boven en maak een eind aan het Eerste Donker."
+},
+"night-5":{
+"name":"Vijf nachten",
+"text":"Bereik de top van de hele toren in nacht 5 of zwaarder."
+},
+"night-10":{
+"name":"Tien nachten",
+"text":"Bereik de top van de hele toren in nacht 10 of zwaarder."
+},
+"night-15":{
+"name":"Vijftien nachten",
+"text":"Bereik de top van de hele toren in nacht 15 of zwaarder."
+},
+"night-21":{
+"name":"De allerlangste nacht",
+"text":"Bereik de top van de hele toren in nacht 21."
+},
+"boss-1":{
+"name":"Uit het water",
+"text":"Versla de baas van het eerste deel."
+},
+"boss-2":{
+"name":"Uit de ketenen",
+"text":"Versla de baas van het tweede deel."
+},
+"boss-3":{
+"name":"Boven de wolken",
+"text":"Versla de baas van het derde deel."
+},
+"clean-elite":{
+"name":"Geen schrammetje",
+"text":"Versla een sterke vijand zonder leven te verliezen."
+},
+"clean-boss":{
+"name":"Ongedeerd",
+"text":"Versla een baas zonder leven te verliezen."
+},
+"one-turn":{
+"name":"In één adem",
+"text":"Win een gevecht in je eerste beurt."
+},
+"boss-quick":{
+"name":"Voor het wakker werd",
+"text":"Versla een baas binnen 4 beurten."
+},
+"long-fight":{
+"name":"De langste adem",
+"text":"Win een gevecht dat 15 beurten duurde."
+},
+"last-life":{
+"name":"Op het nippertje",
+"text":"Win een gevecht met 3 leven of minder over."
+},
+"light-150":{
+"name":"Te zien vanuit het dal",
+"text":"Laat de lantaarn in één keer met 150 oplaaien."
+},
+"light-400":{
+"name":"Een tweede zon",
+"text":"Laat de lantaarn in één keer met 400 oplaaien."
+},
+"three-blazes":{
+"name":"Drie op een rij",
+"text":"Laat de lantaarn 3 keer oplaaien in één beurt."
+},
+"blow-100":{
+"name":"Zware hand",
+"text":"Ontneem een vijand 100 leven met één zet."
+},
+"blow-250":{
+"name":"Niets blijft overeind",
+"text":"Ontneem een vijand 250 leven met één zet."
+},
+"guard-100":{
+"name":"De muur",
+"text":"Heb 100 dekking tegelijk."
+},
+"might-15":{
+"name":"Sterk als een os",
+"text":"Heb 15 kracht in een gevecht."
+},
+"thorns-12":{
+"name":"Niet aanraken",
+"text":"Heb 12 doornen in een gevecht."
+},
+"played-15":{
+"name":"Vlugge vingers",
+"text":"Speel 15 kaarten in één beurt."
+},
+"hand-10":{
+"name":"Beide handen vol",
+"text":"Heb 9 kaarten tegelijk in je hand."
+},
+"burnt-12":{
+"name":"Verbrand alles",
+"text":"Verbrand 12 kaarten in één gevecht."
+},
+"lit-6":{
+"name":"Een langere lont",
+"text":"Laat met Wick 6 vlammen tegelijk branden."
+},
+"moths-40":{
+"name":"De zwerm",
+"text":"Heb 40 motten rond het licht."
+},
+"tolls-5":{
+"name":"Carillon",
+"text":"Heb 5 hangende klokken tegelijk."
+},
+"glass-30":{
+"name":"Het glazen huis",
+"text":"Sta achter 30 glas."
+},
+"smoulder-50":{
+"name":"Smeulend vuur",
+"text":"Laat een vijand voor 50 smeulen."
+},
+"wound-30":{
+"name":"Zo lek als een mandje",
+"text":"Geef een vijand 30 wonden."
+},
+"small-deck":{
+"name":"Een dun bundeltje",
+"text":"Bereik een top met 15 kaarten of minder."
+},
+"big-deck":{
+"name":"Alles wat ik heb",
+"text":"Bereik een top met 40 kaarten of meer."
+},
+"all-polished":{
+"name":"Smetteloos",
+"text":"Bereik een top met al je kaarten gepolijst."
+},
+"no-rare":{
+"name":"Eenvoudige dingen",
+"text":"Bereik de top van de hele toren zonder zeldzame kaart."
+},
+"burdens-4":{
+"name":"Gebukt onder de last",
+"text":"Bereik een top met 4 lasten in je stapel."
+},
+"full-life":{
+"name":"Fris als de ochtend",
+"text":"Bereik een top met al je leven."
+},
+"quick-top":{
+"name":"In één ruk omhoog",
+"text":"Bereik de top van de hele toren binnen 60 beurten."
+},
+"coins-600":{
+"name":"Zware zakken",
+"text":"Draag 600 munten bij je."
+},
+"keeps-20":{
+"name":"Elke haak bezet",
+"text":"Draag 20 aandenkens bij je."
+},
+"runs-10":{
+"name":"Nog eens",
+"text":"Maak 10 klimtochten af."
+},
+"runs-100":{
+"name":"En nog eens",
+"text":"Maak 100 klimtochten af."
+},
+"days-7":{
+"name":"Elke avond",
+"text":"Beklim de toren van de dag op 7 dagen achter elkaar."
+},
+"found-250":{
+"name":"Een nieuwsgierig oog",
+"text":"Kom 250 verschillende dingen tegen in de toren."
+},
+"found-600":{
+"name":"Niets verborgen",
+"text":"Kom 600 verschillende dingen tegen in de toren."
+},
+"keeps-few":{
+"name":"Lege haken",
+"text":"Bereik de top van de hele toren met 4 aandenkens of minder."
+},
+"coins-none":{
+"name":"Niets voor de veerman",
+"text":"Bereik de top met 5 munten of minder."
+},
+"unpolished":{
+"name":"Zoals ze kwamen",
+"text":"Bereik de top zonder gepolijste kaart."
+},
+"no-red":{
+"name":"Geen rode vlam",
+"text":"Bereik de top zonder ook maar één rode kaart."
+},
+"rares-8":{
+"name":"Een hand vol wonderen",
+"text":"Bereik de top met 8 zeldzame kaarten."
+},
+"fell-3":{
+"name":"Allemaal tegelijk",
+"text":"Vel 3 vijanden met één zet."
+},
+"oil-8":{
+"name":"Tot de rand",
+"text":"Heb 8 olie tegelijk."
+},
+"dim-8":{
+"name":"Amper nog een schim",
+"text":"Stapel 8 zwakte op één vijand."
+},
+"vials-4":{
+"name":"Gerinkel",
+"text":"Draag 4 flesjes tegelijk."
+},
+"most-100":{
+"name":"Dik in de was",
+"text":"Heb een vol leven van 100."
+}
+},
+"book":{
+"title":"Het boek",
+"of":"{{n}} van {{all}}",
+"any":"Van iedereen",
+"burden":"Lasten en meer",
+"did":"Gedaan",
+"again":"Deze opnieuw beklimmen",
+"tabs":{
+"cards":"Kaarten",
+"keeps":"Aandenkens",
+"vials":"Flesjes",
+"foes":"Vijanden",
+"deeds":"Daden",
+"past":"Eerdere klimtochten"
+},
+"none":{
+"cards":"Je bent hier nog niets van tegengekomen.",
+"keeps":"Je hebt nog geen aandenken gevonden.",
+"vials":"Je hebt nog geen flesje gevonden.",
+"foes":"Je bent nog geen vijand tegengekomen.",
+"past":"Je hebt nog geen klim achter de rug."
+},
+"life":"{{n}} leven."
+}
 }

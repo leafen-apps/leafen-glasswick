@@ -1,487 +1,2846 @@
 {
-  "name": "Glasswick",
-  "tagline": "Sube a la torre que se tragó la luz.",
-  "title": {
-    "climb": "Subir",
-    "go": "Seguir subiendo",
-    "where": "Piso {{floor}} de {{all}} · {{hp}} de vida",
-    "skip": "Ya conozco juegos como este"
-  },
-  "sound": "Sonido",
-  "close": "Cerrar",
-  "back": "Volver",
-  "end": "Fin del turno",
-  "endSure": "Pulsa otra vez para terminar",
-  "you": "Tú",
-  "nameless": "Alguien",
-  "cut": "No se llega al servidor. Probando de nuevo.",
-  "waiting": "Esperando al servidor.",
-  "lost_one": "Se deshizo {{count}} jugada hecha aquí: seguiste jugando en otro sitio.",
-  "lost_many": "Se deshicieron {{count}} de jugadas hechas aquí: seguiste jugando en otro sitio.",
-  "lost_other": "Se deshicieron {{count}} jugadas hechas aquí: seguiste jugando en otro sitio.",
-  "changed": "La torre ha cambiado. Tu subida terminó con {{score}} puntos.",
-  "elsewhere": {
-    "title": "Estás jugando en otro sitio",
-    "line": "Esta subida está abierta en otra pantalla.",
-    "here": "Jugar aquí"
-  },
-  "rekindled": "El farol vuelve a prender. Te levantas con la mitad de tu vida.",
-  "floor": {
-    "of": "{{n}}/{{all}}"
-  },
-  "color": {
-    "r": "rojo",
-    "s": "azul",
-    "a": "dorado",
-    "p": "blanco"
-  },
-  "press": "Arrástrala hacia arriba o púlsala otra vez para jugarla.",
-  "lamp": {
-    "r": "Llamas rojas: {{n}} de daño a todos los enemigos.",
-    "rWhole": "Una llamarada completa los debilita: golpean un cuarto menos.",
-    "s": "Llamas azules: {{n}} de guardia.",
-    "sWhole": "Una llamarada completa también hace 22 de daño a todos los enemigos.",
-    "a": "Llamas doradas: {{n}} cartas más.",
-    "aWhole": "Una llamarada completa también trae más aceite."
-  },
-  "oil_one": "{{count}} de aceite",
-  "oil_many": "{{count}} de aceite",
-  "oil_other": "{{count}} de aceite",
-  "pot": "Aceite",
-  "pile": {
-    "draw": "Cartas por robar",
-    "spent": "Cartas usadas"
-  },
-  "deck": {
-    "title_one": "Tu mazo · {{count}} carta",
-    "title_many": "Tu mazo · {{count}} de cartas",
-    "title_other": "Tu mazo · {{count}} cartas",
-    "see_one": "Ver tu mazo ({{count}} carta)",
-    "see_many": "Ver tu mazo ({{count}} de cartas)",
-    "see_other": "Ver tu mazo ({{count}} cartas)",
-    "line": "Toca una carta para leerla."
-  },
-  "hint": {
-    "drag": "Lleva una carta a la bestia.",
-    "guard": "Va a hacerte {{n}} de daño. Lo azul lo para.",
-    "lantern": "Cada carta es una llama. ¡Con cuatro, llega la llamarada!",
-    "charge": "Toma mucho aire. Luego vendrá un golpe fuerte.",
-    "oil": "Jugar gasta aceite. Hay tres gotas por turno.",
-    "end": "¿Sin aceite? Termina el turno. Vendrán más cartas.",
-    "join": "Los colores iguales juntos arden mucho más.",
-    "two": "Una carta de dos gotas da dos llamas.",
-    "gold": "Llegó una carta dorada. Cuesta poco y roba más.",
-    "white": "La llama blanca toma el color vecino.",
-    "shade": "Una llama de sombra solo separa los colores.",
-    "half": "¡Se tragó tus llamas! Viene su mayor golpe.",
-    "thorns": "Espinas: tus golpes de carta te hieren.",
-    "dimmed": "Debilidad: tus golpes hacen un cuarto menos.",
-    "foeguard": "El escudo azul para antes tus golpes.",
-    "might": "Reúne fuerza. Cada golpe suyo será mayor.",
-    "wound": "Un enemigo herido sufre más cada golpe.",
-    "vial": "Toca un frasco. No gasta aceite.",
-    "dark": "Crece la oscuridad. El enemigo gana fuerza."
-  },
-  "sign": {
-    "guard": "La guardia recibe los golpes primero. La tuya se va al empezar tu próximo turno.",
-    "oil": "El aceite paga las cartas. Recibes tres gotas por turno; lo que sobra se pierde.",
-    "might": "La fuerza se suma a cada golpe.",
-    "wound": "La herida se suma a cada golpe que recibe este enemigo. Un tercio se cura cada turno.",
-    "dim": "Debilidad: los golpes hacen un cuarto menos durante estos turnos.",
-    "thorns": "Espinas: cada golpe de una carta te hace este daño.",
-    "sun": "Cada llamarada hace además este daño a todos los enemigos.",
-    "halo": "Cada llamarada da además esta guardia.",
-    "eye": "Robas estas cartas de más cada turno.",
-    "white": "Una llama blanca toma el color de la llama de al lado.",
-    "shade": "Una llama de sombra ocupa un sitio y separa los colores.",
-    "charge": "Aliento hondo: un golpe muy fuerte llega en el próximo turno."
-  },
-  "plan": {
-    "is": "Lo que va a hacer",
-    "hit": "Hará {{n}} de daño.",
-    "hits": "Hará {{n}} de daño, {{times}} veces.",
-    "guard": "Se pondrá en guardia.",
-    "might": "Reunirá fuerza.",
-    "dim": "Te debilitará.",
-    "thorns": "Le crecerán espinas.",
-    "shade": "Pondrá una llama de sombra en tu farol.",
-    "charge": "Toma mucho aire: después viene un golpe muy fuerte.",
-    "call": "Llamará a sus crías.",
-    "none": "Está durmiendo."
-  },
-  "do": {
-    "hit": "Haz {{n}} de daño.",
-    "hitTimes": "Haz {{n}} de daño, {{times}} veces.",
-    "hitAll": "Haz {{n}} de daño a todos los enemigos.",
-    "hitAllTimes": "Haz {{n}} de daño a todos los enemigos, {{times}} veces.",
-    "again": "Si hubo llamarada este turno, haz {{n}} de daño más.",
-    "hitwounds": "Haz {{n}} de daño, y {{a}} más por cada herida.",
-    "hitlights": "Haz {{n}} de daño, y {{a}} más por cada llama de color {{color}}.",
-    "guard": "{{n}} de guardia.",
-    "guardlights": "{{n}} de guardia, y {{a}} más por cada llama de color {{color}}.",
-    "snuff": "Apaga la última llama.",
-    "white": "La última llama se vuelve blanca y toma el color de al lado.",
-    "cleanse": "Las llamas de sombra se vuelven azules.",
-    "now": "La llamarada llega ahora.",
-    "draw_one": "Roba {{count}} carta.",
-    "draw_many": "Roba {{count}} de cartas.",
-    "draw_other": "Roba {{count}} cartas.",
-    "oil": "Gana {{n}} de aceite.",
-    "might": "Gana {{n}} de fuerza.",
-    "heal": "Cura {{n}}.",
-    "wound": "Herida {{n}}.",
-    "woundAll": "Herida {{n}} a todos los enemigos.",
-    "dim": "Debilidad {{count}}.",
-    "dimAll": "Debilidad {{count}} a todos los enemigos.",
-    "add": "Enciende otra llama de color {{color}}.",
-    "copy": "Enciende otra llama como la última.",
-    "fill": "Llena el farol de llamas doradas.",
-    "mightAlways": "Durante todo el combate, {{n}} más de fuerza.",
-    "sunAlways": "Durante todo el combate, cada llamarada hace además {{n}} de daño a todos los enemigos.",
-    "haloAlways": "Durante todo el combate, cada llamarada da además {{n}} de guardia.",
-    "eyeAlways_one": "Durante todo el combate, roba {{count}} carta más cada turno.",
-    "eyeAlways_many": "Durante todo el combate, roba {{count}} de cartas más cada turno.",
-    "eyeAlways_other": "Durante todo el combate, roba {{count}} cartas más cada turno."
-  },
-  "card": {
-    "lights_one": "Enciende {{count}} llama.",
-    "lights_many": "Enciende {{count}} de llamas.",
-    "lights_other": "Enciende {{count}} llamas.",
-    "once": "Una vez por combate.",
-    "slash": "Tajo",
-    "ward": "Resguardo",
-    "notch": "Muesca",
-    "breath": "Aliento",
-    "sweep": "Barrido",
-    "flurry": "Ráfaga",
-    "heavyblow": "Golpe pesado",
-    "spark": "Chispa",
-    "longflame": "Llama larga",
-    "afterglow": "Rescoldo",
-    "reddawn": "Alba roja",
-    "backdraft": "Contrafuego",
-    "reopen": "Vieja herida",
-    "kindle": "Prender",
-    "emberrain": "Lluvia ígnea",
-    "fallingstar": "Estrella fugaz",
-    "quickguard": "Guardia veloz",
-    "irondoor": "Puerta férrea",
-    "mist": "Niebla fría",
-    "deepwell": "Pozo hondo",
-    "bluehour": "Hora azul",
-    "pinchout": "Apagar mecha",
-    "shadowfeast": "Beber sombra",
-    "rime": "Escarcha",
-    "moonwater": "Agua de luna",
-    "hightide": "Marea alta",
-    "oildrop": "Última gota",
-    "bleach": "Desteñir",
-    "mark": "Marca",
-    "whiteflame": "Llama blanca",
-    "echo": "Eco",
-    "wardrum": "Tambor",
-    "clearsight": "Vista clara",
-    "halo": "Halo",
-    "sunfire": "Fuego solar",
-    "highnoon": "Mediodía"
-  },
-  "vial": {
-    "drink": "Usar",
-    "aim": "Toca a un enemigo.",
-    "fire": "Fuego en frasco",
-    "fireText": "Haz 18 de daño a un enemigo.",
-    "stone": "Polvo de piedra",
-    "stoneText": "14 de guardia.",
-    "oil": "Aceite de farol",
-    "oilText": "Gana 2 de aceite.",
-    "sight": "Ojo agudo",
-    "sightText": "Roba 3 cartas.",
-    "mend": "Piel nueva",
-    "mendText": "Cura 12.",
-    "white": "Espíritu blanco",
-    "whiteText": "Enciende dos llamas blancas. Toman el color de al lado."
-  },
-  "keeps": "Recuerdos",
-  "keep": {
-    "title": "Toma un recuerdo",
-    "whetstone": {
-      "name": "Piedra de afilar",
-      "text": "Empiezas cada combate con 1 de fuerza."
-    },
-    "bluecloak": {
-      "name": "Capa azul",
-      "text": "Empiezas cada combate con 8 de guardia."
-    },
-    "longwick": {
-      "name": "Mecha larga",
-      "text": "En el primer turno de un combate, 1 más de aceite y 1 carta más."
-    },
-    "smalllantern": {
-      "name": "Farol pequeño",
-      "text": "El farol lleva tres llamas. Tres juntas arden como cuatro."
-    },
-    "greatlantern": {
-      "name": "Farol grande",
-      "text": "El farol lleva cinco llamas y empieza cada combate con dos blancas."
-    },
-    "ruby": {
-      "name": "Vidrio rojo",
-      "text": "Dos o más llamas rojas juntas arden como si hubiera una más."
-    },
-    "sapphire": {
-      "name": "Vidrio azul",
-      "text": "Dos o más llamas azules juntas arden como si hubiera una más."
-    },
-    "amber": {
-      "name": "Vidrio dorado",
-      "text": "Dos o más llamas doradas juntas arden como si hubiera una más."
-    },
-    "bread": {
-      "name": "Pan negro",
-      "text": "Cura 5 después de cada combate."
-    },
-    "needle": {
-      "name": "Aguja candente",
-      "text": "Con cada llamarada roja, herida 2 a todos los enemigos. Un enemigo herido sufre más con cada golpe."
-    },
-    "bell": {
-      "name": "Campana rota",
-      "text": "La primera llamarada de cada turno da 4 de guardia."
-    },
-    "whitewax": {
-      "name": "Cera blanca",
-      "text": "Empiezas cada combate con una llama blanca. Toma el color de al lado."
-    }
-  },
-  "place": {
-    "fight": "Combate",
-    "elite": "Enemigo fuerte",
-    "event": "Algo extraño",
-    "shop": "Tienda",
-    "chest": "Tesoro",
-    "rest": "Lugar de descanso",
-    "boss": "La noche"
-  },
-  "map": {
-    "first": "Elige adónde ir.",
-    "next": "¿Y ahora, adónde?",
-    "only": "Arriba."
-  },
-  "cards": {
-    "title": "Toma una carta",
-    "line": "Toca una carta para leerla.",
-    "take": "Tomarla",
-    "none": "No tomar ninguna",
-    "have_one": "Tienes {{count}} carta de color {{color}}.",
-    "have_many": "Tienes {{count}} de cartas de color {{color}}.",
-    "have_other": "Tienes {{count}} cartas de color {{color}}."
-  },
-  "choose": {
-    "polish": "Pulir",
-    "polishLine": "Una carta pulida es más fuerte para siempre.",
-    "cut": "Quitar",
-    "cutLine": "Con menos cartas, las buenas vuelven antes.",
-    "copy": "Copiar",
-    "copyLine": "Recibes otra carta igual."
-  },
-  "rest": {
-    "title": "Un rincón tranquilo",
-    "heal": "Descansar",
-    "healText": "Cura {{n}}. Tienes {{hp}} de {{most}}.",
-    "polish": "Pulir una carta",
-    "polishText": "Haz una carta más fuerte para siempre.",
-    "bank": "Guardar las brasas",
-    "bankText": "Cura {{n}} y empieza el próximo combate con dos llamas blancas."
-  },
-  "shop": {
-    "title": "El puesto de velas",
-    "line": "Toca una carta para leerla.",
-    "buy": "Comprar por {{n}}",
-    "cut": "Quitar una carta",
-    "cutText": "Saca una carta de tu mazo.",
-    "leave": "Seguir"
-  },
-  "event": {
-    "well": {
-      "name": "El pozo",
-      "line": "Algo brilla muy abajo.",
-      "0": "Bajar",
-      "0Text": "Pierdes 9 de vida. Eliges uno de tres recuerdos.",
-      "1": "Beber",
-      "1Text": "Cura 14.",
-      "2": "Pasar de largo",
-      "2Text": "No ocurre nada."
-    },
-    "statue": {
-      "name": "La estatua ciega",
-      "line": "Tiene las manos abiertas.",
-      "0": "Dejar una carta en sus manos",
-      "0Text": "Quitas una carta de tu mazo.",
-      "1": "Tomar las monedas a sus pies",
-      "1Text": "Ganas 30 monedas."
-    },
-    "forge": {
-      "name": "La fragua fría",
-      "line": "Un carbón aún brilla.",
-      "0": "Trabajar con cuidado",
-      "0Text": "Eliges una carta para pulir.",
-      "1": "Avivar mucho el fuego",
-      "1Text": "Pierdes 8 de vida. Se pulen dos cartas al azar."
-    },
-    "peddler": {
-      "name": "El buhonero",
-      "line": "De su fardo cuelgan máscaras.",
-      "0": "Entregar un año",
-      "0Text": "Tu vida máxima baja 6. Eliges una de tres cartas raras.",
-      "1": "Llevarle el fardo un rato",
-      "1Text": "Ganas 25 monedas."
-    },
-    "travellers": {
-      "name": "Viajeros junto al fuego",
-      "line": "Te hacen sitio.",
-      "0": "Compartir su comida",
-      "0Text": "Tu vida máxima sube 6.",
-      "1": "Pedir medicina",
-      "1Text": "Ganas 2 frascos."
-    },
-    "mirror": {
-      "name": "El espejo roto",
-      "line": "Tu farol te devuelve la mirada.",
-      "0": "Mostrarle una carta",
-      "0Text": "Copias una carta de tu mazo.",
-      "1": "Mirarte a los ojos",
-      "1Text": "Cura 8."
-    }
-  },
-  "twist": {
-    "title": "¿Cómo vas a subir?",
-    "line": "Elige una opción. Dura toda la subida.",
-    "gift": {
-      "name": "Un regalo",
-      "text": "Empiezas con un recuerdo."
-    },
-    "small": {
-      "name": "Farol pequeño",
-      "text": "Lleva tres llamas, y tres juntas arden como cuatro."
-    },
-    "great": {
-      "name": "Farol grande",
-      "text": "Lleva cinco llamas y empieza con dos blancas."
-    },
-    "shaded": {
-      "name": "Hollín",
-      "text": "Cada combate empieza con una llama de sombra. Los enemigos tienen un décimo menos de vida."
-    },
-    "thin": {
-      "name": "Vida frágil",
-      "text": "Tienes 42 de vida como máximo y recuperas 8 después de cada combate."
-    },
-    "bright": {
-      "name": "Noche clara",
-      "text": "Las llamaradas rojas y azules arden un 50 % más. Los enemigos hacen 2 más de daño."
-    },
-    "mixed": {
-      "name": "Mano extraña",
-      "text": "Cuatro de tus primeras cartas son otras. Tienes 46 de vida como máximo."
-    },
-    "cold": {
-      "name": "Hogueras frías",
-      "text": "No hay descanso. En su lugar te espera un recuerdo."
-    }
-  },
-  "night": {
-    "0": "Primera noche",
-    "1": "Segunda noche",
-    "2": "Tercera noche",
-    "3": "Cuarta noche",
-    "0Text": "La subida más suave.",
-    "1Text": "Enemigos más fuertes. Llamas de sombra desde el piso 6. Puntos ×1,3",
-    "2Text": "Los enemigos empiezan con guardia y golpean más fuerte. Puntos ×1,65",
-    "3Text": "La oscuridad crece antes. Puntos ×2"
-  },
-  "foe": {
-    "gnawer": "Roedor",
-    "shellback": "Caparazón",
-    "ragwing": "Alajirón",
-    "mirejaw": "Fauces de cieno",
-    "briar": "Zarzal",
-    "veil": "Velo",
-    "antlered": "Astado",
-    "coil": "Cadena",
-    "sleeper": "Roedor",
-    "youngjaw": "Fauces de cieno",
-    "brood": "Cría",
-    "pup": "Roedor",
-    "flit": "Alajirón",
-    "nighteater": "Noche la Devoradora",
-    "nightbrood": "Noche la Madre",
-    "nightveil": "Noche el Velo"
-  },
-  "got": {
-    "polish": "Carta pulida: {{name}}.",
-    "coins_one": "{{count}} moneda",
-    "coins_many": "{{count}} de monedas",
-    "coins_other": "{{count}} monedas",
-    "vial": "Encontraste un frasco: {{name}}"
-  },
-  "over": {
-    "first": "La primera luz está encendida",
-    "firstLine": "Pero la torre sube mucho más.",
-    "second": "Más alto y más claro",
-    "secondLine": "Ahora eliges tu propio camino. Cada subida empieza con cartas nuevas.",
-    "third": "Ya conoces el camino",
-    "thirdLine": "La noche espera en lo más alto.",
-    "higher": "Subir más alto",
-    "title": "Primera pantalla",
-    "again": "Subir otra vez",
-    "won": "La gran lámpara arde",
-    "wonLine": "El alba se extiende torre abajo.",
-    "lost": "El farol se apaga",
-    "by": "Te venció: {{foe}}. {{n}} de daño, {{held}} parado.",
-    "floors": "Pisos subidos: {{n}}",
-    "light": "Mayor llamarada: {{n}}",
-    "top": "Llegaste a la cima",
-    "life": "Vida restante: {{n}}",
-    "quick_one": "En {{count}} turno",
-    "quick_many": "En {{count}} de turnos",
-    "quick_other": "En {{count}} turnos",
-    "newBest": "¡Tu mejor subida hasta ahora!",
-    "toBest": "A {{n}} puntos de tu récord."
-  },
-  "day": {
-    "title": "La torre del día",
-    "once": "Un intento al día",
-    "climb": "Subir la de hoy",
-    "done": "Hoy llegaste a {{score}} puntos.",
-    "yesterday": "En cabeza ayer: {{name}}, {{score}}"
-  },
-  "week": {
-    "title": "Esta semana",
-    "fresh": "Empieza de nuevo cada lunes",
-    "together_one": "Pisos subidos entre todos esta semana: {{count}}.",
-    "together_many": "Pisos subidos entre todos esta semana: {{count}}.",
-    "together_other": "Pisos subidos entre todos esta semana: {{count}}."
-  },
-  "records": {
-    "title": "Tus subidas",
-    "best": "Récord",
-    "runs": "Subidas",
-    "wins": "En la cima",
-    "more": "Nombre y récords",
-    "nameless": "No mostrar mi nombre en las clasificaciones",
-    "clear": "Borrar mis récords",
-    "clearSure": "Pulsa otra vez para borrarlos todos"
-  },
-  "menu": {
-    "title": "Menú",
-    "sure": "Preguntar antes de terminar un turno con cartas jugables",
-    "leave": "Ir a la primera pantalla",
-    "give": "Abandonar esta subida",
-    "giveLine": "La subida termina aquí. Se guardan los puntos que llevas.",
-    "giveUp": "Abandonar"
-  },
-  "help": {
-    "title": "Cómo funciona",
-    "lantern": "Cada carta que juegas enciende una llama de su color. Cuando todos los sitios están encendidos, llega la llamarada: el rojo quema a todos los enemigos, el azul te da guardia, el dorado roba cartas y da aceite. Cuantas más llamas seguidas de un color, más fuerte."
-  }
+"name":"Glasswick",
+"tagline":"Sube a la torre que se tragó la luz.",
+"title":{
+"climb":"Subir",
+"go":"Seguir subiendo",
+"where":"Piso {{floor}} de {{all}} · {{hp}} de vida",
+"skip":"Ya conozco juegos como este",
+"skipped":"Esta es la torre corta. La torre entera y tres escaladores más te esperan en la primera pantalla."
+},
+"sound":"Sonido",
+"close":"Cerrar",
+"back":"Volver",
+"end":"Fin del turno",
+"endSure":"Pulsa otra vez para terminar",
+"you":"Tú",
+"nameless":"Alguien",
+"cut":"No se llega al servidor. Probando de nuevo.",
+"cannot":"Esta subida no puede seguir tal como quedó, así que termina donde estaba.",
+"waiting":"Esperando al servidor.",
+"lost_many":"Se deshicieron {{count}} de jugadas hechas aquí: seguiste jugando en otro sitio.",
+"lost_one":"Se deshizo {{count}} jugada hecha aquí: seguiste jugando en otro sitio.",
+"lost_other":"Se deshicieron {{count}} jugadas hechas aquí: seguiste jugando en otro sitio.",
+"changed":"La torre ha cambiado. Tu subida terminó con {{score}} puntos.",
+"changedDay":"La torre ha cambiado. Puedes volver a subirla desde el principio.",
+"elsewhere":{
+"title":"Estás jugando en otro sitio",
+"line":"Esta subida está abierta en otra pantalla.",
+"here":"Jugar aquí"
+},
+"rekindled":"El farol vuelve a prender. Te levantas con la mitad de tu vida.",
+"rekindledLast":"Prendió una vez más, la última. Si vuelves a caer, la subida se acaba.",
+"floor":{
+"of":"{{n}}/{{all}}"
+},
+"color":{
+"r":"rojo",
+"s":"azul",
+"a":"dorado",
+"p":"blanco",
+"k":"sombra",
+"n":"apagado"
+},
+"press":"Arrástrala hacia arriba o púlsala otra vez para jugarla.",
+"lamp":{
+"r":"Llamas rojas: {{n}} de daño a todos los enemigos.",
+"rWhole":"Una llamarada completa los debilita: golpean un cuarto menos.",
+"s":"Llamas azules: {{n}} de guardia.",
+"sWhole":"Una llamarada completa también hace {{n}} de daño a todos los enemigos.",
+"a":"Llamas doradas: {{n}} cartas más.",
+"aWhole":"Una llamarada completa también trae más aceite."
+},
+"oil_many":"{{count}} de aceite",
+"oil_one":"{{count}} de aceite",
+"oil_other":"{{count}} de aceite",
+"pot":"Aceite",
+"pile":{
+"draw":"Cartas por robar",
+"spent":"Cartas usadas",
+"name":{
+"spent":"tus cartas usadas",
+"draw":"tu mazo de robo",
+"burnt":"las cenizas",
+"hand":"tu mano"
+}
+},
+"deck":{
+"title_many":"Tu mazo · {{count}} de cartas",
+"title_one":"Tu mazo · {{count}} carta",
+"title_other":"Tu mazo · {{count}} cartas",
+"see_many":"Ver tu mazo ({{count}} de cartas)",
+"see_one":"Ver tu mazo ({{count}} carta)",
+"see_other":"Ver tu mazo ({{count}} cartas)",
+"line":"Toca una carta para leerla."
+},
+"hint":{
+"drag":"Lleva una carta a la bestia.",
+"guard":"Va a hacerte {{n}} de daño. Lo azul lo para.",
+"lantern":"Cada carta que juegas es una llama. ¡Con el farol lleno, llega la llamarada!",
+"charge":"Toma mucho aire. Luego vendrá un golpe fuerte.",
+"oil":"Las cartas cuestan aceite. La alcuza se llena de nuevo cada turno.",
+"end":"¿Sin aceite? Termina el turno. Vendrán más cartas.",
+"join":"Los colores iguales juntos arden mucho más.",
+"two":"Una carta de dos gotas da dos llamas.",
+"gold":"Llegó una carta dorada. El dorado trae más cartas, o aceite.",
+"white":"La llama blanca toma el color vecino.",
+"shade":"Una llama de sombra solo separa los colores.",
+"half":"¡Se tragó tus llamas! Viene su mayor golpe.",
+"thorns":"Espinas: tus golpes de carta te hieren.",
+"dimmed":"Debilidad: tus golpes hacen un cuarto menos.",
+"foeguard":"El escudo azul para antes tus golpes.",
+"might":"Reúne fuerza. Cada golpe suyo será mayor.",
+"wound":"Un enemigo herido sufre más cada golpe.",
+"vial":"Toca un frasco. No gasta aceite.",
+"dark":"Crece la oscuridad. El enemigo gana fuerza.",
+"moths":"Deja llamas encendidas al terminar el turno: cada una manda a todas tus polillas a morder. Una llamarada quema la mitad.",
+"tolls":"La campana suena dentro de esos turnos. Cada llamarada la acerca.",
+"glass":"El vidrio aguanta después de la guardia, y se queda. Rómpelo tú para dar un gran golpe.",
+"burden":"Una carga solo ocupa sitio. En una tienda pueden quitártela.",
+"ask":"Elige una carta.",
+"spark":"Termina este combate con una llamarada y te llevas una brasa. Tres de ellas abren el camino hacia la noche.",
+"foedim":"Está debilitado: sus golpes hacen un cuarto menos durante un tiempo."
+},
+"sign":{
+"guard":"La guardia recibe los golpes primero. La tuya se va al empezar tu próximo turno.",
+"oil":"El aceite paga las cartas. La alcuza se llena de nuevo cada turno; lo que queda en ella se pierde.",
+"might":"La fuerza se suma a cada golpe.",
+"wound":"La herida se suma a cada golpe que recibe este enemigo. Un tercio se cura cada turno.",
+"dim":"Debilidad: los golpes hacen un cuarto menos durante estos turnos.",
+"thorns":"Espinas: cada golpe de una carta te hace este daño.",
+"sun":"Cada llamarada hace además este daño a todos los enemigos.",
+"halo":"Cada llamarada da además esta guardia.",
+"eye":"Robas estas cartas de más cada turno.",
+"white":"Una llama blanca toma el color de la llama de al lado.",
+"shade":"Una llama de sombra ocupa un sitio y separa los colores.",
+"charge":"Aliento hondo: un golpe muy fuerte llega en el próximo turno.",
+"surge":"Fuerza solo para este turno: tus cartas rojas y la llamarada roja golpean más fuerte.",
+"firm":"Tus cartas de guardia dan todo esto de más.",
+"frail":"Fragilidad: tus cartas dan un cuarto menos de guardia.",
+"lamp":"Este aceite de más cada turno.",
+"moths":"Polillas. Al terminar tu turno, cada llama aún encendida las manda a todas a morder una vez. Una llamarada quema la mitad, y con ellas el rojo golpea más fuerte.",
+"glass":"Vidrio. Aguanta después de la guardia y se queda de un turno a otro. Lo que un enemigo rompe de él lo corta en la misma medida.",
+"tolls":"Las campanas y los turnos que faltan para que suenen. Cada llamarada las acerca uno. Dos o más a la vez aturden a todos los enemigos.",
+"smoulder":"Combustión: pierde esa vida al empezar su turno, y luego uno menos.",
+"asleep":"Duerme hasta que lo golpeen.",
+"always":"Lo que hacen tus cartas durante el resto de este combate.",
+"count":"Tras ese número de cartas tuyas, hará algo."
+},
+"plan":{
+"is":"Lo que va a hacer",
+"hit":"Hará {{n}} de daño.",
+"hits":"Hará {{n}} de daño, {{times}} veces.",
+"guard":"Se pondrá en guardia.",
+"might":"Reunirá fuerza.",
+"dim":"Te debilitará.",
+"thorns":"Le crecerán espinas.",
+"shade":"Pondrá una llama de sombra en tu farol.",
+"charge":"Toma mucho aire: después viene un golpe muy fuerte.",
+"call":"Llamará a sus crías.",
+"guardall":"Protegerá a todos los enemigos: {{n}}.",
+"mightall":"Todos los enemigos ganarán {{n}} de fuerza.",
+"heal":"Se curará {{n}}.",
+"healall":"Todos los enemigos se curarán {{n}}.",
+"foul_many":"Convertirá {{count}} de tus llamas en sombra.",
+"foul_one":"Convertirá {{count}} de tus llamas en sombra.",
+"foul_other":"Convertirá {{count}} de tus llamas en sombra.",
+"snuff_many":"Apagará tus últimas {{count}} llamas.",
+"snuff_one":"Apagará tu última llama.",
+"snuff_other":"Apagará tus últimas {{count}} llamas.",
+"snuffAll":"Apagará todo tu farol.",
+"give_many":"Meterá {{count}} × {{name}} entre tus cartas.",
+"give_one":"Meterá {{name}} entre tus cartas.",
+"give_other":"Meterá {{count}} × {{name}} entre tus cartas.",
+"steal":"Robará hasta {{n}} monedas.",
+"frail":"Te volverá frágil: tus cartas darán un cuarto menos de guardia.",
+"chain_many":"Robarás {{count}} cartas menos en el próximo turno.",
+"chain_one":"Robarás {{count}} carta menos en el próximo turno.",
+"chain_other":"Robarás {{count}} cartas menos en el próximo turno.",
+"cleanse":"Se sacudirá las heridas.",
+"flee":"Huirá.",
+"die":"Se hará pedazos.",
+"sleep":"Duerme hasta que lo golpeen.",
+"guardBy":"Se pondrá en guardia: {{n}}.",
+"mightBy":"Reunirá fuerza: {{n}}.",
+"dimBy":"Te debilitará: {{n}}.",
+"thornsBy":"Le crecerán espinas: {{n}}.",
+"chargeBy":"Toma mucho aire: su próximo golpe hará {{n}} de daño."
+},
+"do":{
+"hit":"Haz {{n}} de daño.",
+"hitTimes":"Haz {{n}} de daño, {{times}} veces.",
+"hitAll":"Haz {{n}} de daño a todos los enemigos.",
+"hitAllTimes":"Haz {{n}} de daño a todos los enemigos, {{times}} veces.",
+"again":"Si hubo llamarada este turno, haz {{n}} de daño más.",
+"hitwounds":"Haz {{n}} de daño, y {{a}} más por cada herida.",
+"hitlights":"Haz {{n}} de daño, y {{a}} más por cada llama de color {{color}}.",
+"guard":"{{n}} de guardia.",
+"guardlights":"{{n}} de guardia, y {{a}} más por cada llama de color {{color}}.",
+"snuff":"Apaga la última llama.",
+"white":"La última llama ya encendida se vuelve blanca y toma el color de al lado.",
+"cleanse":"Las llamas de sombra se vuelven azules.",
+"now":"La llamarada llega ahora.",
+"draw_many":"Roba {{count}} de cartas.",
+"draw_one":"Roba {{count}} carta.",
+"draw_other":"Roba {{count}} cartas.",
+"oil":"Gana {{n}} de aceite.",
+"might":"Gana {{n}} de fuerza.",
+"heal":"Cura {{n}}.",
+"wound":"Herida {{n}}.",
+"woundAll":"Herida {{n}} a todos los enemigos.",
+"dim":"Debilidad {{count}}.",
+"dimAll":"Debilidad {{count}} a todos los enemigos.",
+"add":"Enciende otra llama de color {{color}}.",
+"copy":"Enciende otra llama como la última.",
+"fill":"Llena el farol de llamas doradas.",
+"mightAlways":"Durante todo el combate, {{n}} más de fuerza.",
+"sunAlways":"Durante todo el combate, cada llamarada hace además {{n}} de daño a todos los enemigos.",
+"haloAlways":"Durante todo el combate, cada llamarada da además {{n}} de guardia.",
+"eyeAlways_many":"Durante todo el combate, roba {{count}} de cartas más cada turno.",
+"eyeAlways_one":"Durante todo el combate, roba {{count}} carta más cada turno.",
+"eyeAlways_other":"Durante todo el combate, roba {{count}} cartas más cada turno.",
+"hitAny":"Haz {{n}} de daño a un enemigo al azar.",
+"hitAnyTimes":"Haz {{n}} de daño a un enemigo al azar, {{times}} veces.",
+"hitLow":"Haz {{n}} de daño al enemigo más débil.",
+"hitLowTimes":"Haz {{n}} de daño al enemigo más débil, {{times}} veces.",
+"lose":"Pierde {{n}} de vida.",
+"mightLess":"Pierde {{n}} de fuerza.",
+"thorns":"Gana {{n}} de espinas.",
+"surge":"Gana {{n}} de fuerza este turno.",
+"firm":"Tus cartas de guardia dan {{n}} más durante este combate.",
+"woundLow":"Herida {{n}} al enemigo más débil.",
+"woundAny":"Herida {{n}} a un enemigo al azar.",
+"dimLow":"Debilidad {{n}} al enemigo más débil.",
+"dimAny":"Debilidad {{n}} a un enemigo al azar.",
+"smoulder":"Combustión {{n}}.",
+"smoulderAll":"Combustión {{n}} a todos los enemigos.",
+"smoulderAny":"Combustión {{n}} a un enemigo al azar.",
+"smoulderLow":"Combustión {{n}} al enemigo más débil.",
+"sap":"Quítale {{n}} de fuerza.",
+"sapAll":"Quita {{n}} de fuerza a todos los enemigos.",
+"strip":"Rompe su guardia.",
+"stripAll":"Rompe la guardia de todos los enemigos.",
+"addMany":"Enciende {{n}} llamas más de color {{color}}.",
+"fillWith":"Llena el farol de llamas de color {{color}}.",
+"snuffMany":"Apaga las últimas {{n}} llamas.",
+"snuffAll":"Apaga todas las llamas.",
+"tint":"Las llamas de color {{from}} pasan a color {{color}}.",
+"tintAll":"Todas las llamas pasan a color {{color}}.",
+"stay":"La próxima llamarada deja encendida la última llama.",
+"makeHand":"Pon {{n}} × {{card}} en tu mano.",
+"makeDraw":"Baraja {{n}} × {{card}} en tu mazo de robo.",
+"makeSpent":"Pon {{n}} × {{card}} entre tus cartas usadas.",
+"burn_many":"Consume {{count}} cartas de tu mano.",
+"burn_one":"Consume {{count}} carta de tu mano.",
+"burn_other":"Consume {{count}} cartas de tu mano.",
+"burnAll":"Consume toda tu mano.",
+"burnAny":"Consume una carta de tu mano al azar.",
+"burnColor":"Consume todas las cartas de color {{color}} de tu mano.",
+"throw_many":"Descarta {{count}} cartas.",
+"throw_one":"Descarta {{count}} carta.",
+"throw_other":"Descarta {{count}} cartas.",
+"throwAll":"Descarta toda tu mano.",
+"throwAny":"Descarta una carta al azar.",
+"throwColor":"Descarta todas las cartas de color {{color}}.",
+"pickHand":"Lleva a tu mano {{n}} de {{pile}}.",
+"pickTop":"Pon {{n}} de {{pile}} encima de tu mazo de robo.",
+"pickCopy":"Copia en tu mano {{n}} de {{pile}}.",
+"shape":"Pule una carta de tu mano para este combate.",
+"shapeAll":"Pule toda tu mano para este combate.",
+"free_many":"Tus próximas {{count}} cartas de este turno no cuestan nada.",
+"free_one":"Tu próxima carta de este turno no cuesta nada.",
+"free_other":"Tus próximas {{count}} cartas de este turno no cuestan nada.",
+"freeColor_many":"Tus próximas {{count}} cartas de color {{color}} de este turno no cuestan nada.",
+"freeColor_one":"Tu próxima carta de color {{color}} de este turno no cuesta nada.",
+"freeColor_other":"Tus próximas {{count}} cartas de color {{color}} de este turno no cuestan nada.",
+"twice_many":"Tus próximas {{count}} cartas de este turno lo hacen todo dos veces.",
+"twice_one":"Tu próxima carta de este turno lo hace todo dos veces.",
+"twice_other":"Tus próximas {{count}} cartas de este turno lo hacen todo dos veces.",
+"lampAlways":"Durante todo el combate, {{n}} más de aceite cada turno.",
+"roomAlways":"Durante todo el combate, sitios de más en el farol: {{n}}.",
+"endturn":"Tu turno termina.",
+"coins":"Gana {{n}} monedas.",
+"most":"Tu vida máxima sube {{n}}.",
+"moth_many":"Llama a {{count}} polillas.",
+"moth_one":"Llama a {{count}} polilla.",
+"moth_other":"Llama a {{count}} polillas.",
+"glass":"Sopla {{n}} de vidrio.",
+"shatter":"Rompe tu vidrio: haz ese mismo daño.",
+"shatterTimes":"Rompe tu vidrio: haz ese mismo daño, {{times}} veces.",
+"shatterAll":"Rompe tu vidrio: haz ese mismo daño a todos los enemigos.",
+"shatterAllTimes":"Rompe tu vidrio: haz ese mismo daño a todos los enemigos, {{times}} veces.",
+"ring":"Acerca {{n}} cada campana.",
+"bite":"Todas las polillas muerden.",
+"biteTimes":"Todas las polillas muerden {{times}} veces.",
+"oilLess":"Pierde {{n}} de aceite.",
+"firmLess":"Tus cartas de guardia dan {{n}} menos durante este combate.",
+"drawSum":"Cartas que robas: {{n}}.",
+"mothSum":"Polillas que llamas: {{n}}.",
+"coinsLess":"Pierde {{n}} monedas.",
+"surgeThen":"Gana {{n}} de fuerza en ese turno.",
+"twiceThen_many":"Las próximas {{count}} cartas de ese turno lo hacen todo dos veces.",
+"twiceThen_one":"La próxima carta de ese turno lo hace todo dos veces.",
+"twiceThen_other":"Las próximas {{count}} cartas de ese turno lo hacen todo dos veces.",
+"freeThen_many":"Las próximas {{count}} cartas de ese turno no cuestan nada.",
+"freeThen_one":"La próxima carta de ese turno no cuesta nada.",
+"freeThen_other":"Las próximas {{count}} cartas de ese turno no cuestan nada."
+},
+"card":{
+"lights_many":"Esta carta enciende {{count}} llamas.",
+"lights_one":"Esta carta enciende {{count}} llama.",
+"lights_other":"Esta carta enciende {{count}} llamas.",
+"once":"Una vez por combate.",
+"slash":"Tajo",
+"ward":"Resguardo",
+"notch":"Muesca",
+"breath":"Aliento",
+"sweep":"Barrido",
+"flurry":"Ráfaga",
+"heavyblow":"Golpe pesado",
+"spark":"Chispa",
+"longflame":"Llama larga",
+"afterglow":"Rescoldo",
+"reddawn":"Alba roja",
+"backdraft":"Contrafuego",
+"reopen":"Vieja herida",
+"kindle":"Prender",
+"emberrain":"Lluvia ígnea",
+"fallingstar":"Estrella fugaz",
+"quickguard":"Guardia veloz",
+"irondoor":"Puerta férrea",
+"mist":"Niebla fría",
+"deepwell":"Pozo hondo",
+"bluehour":"Hora azul",
+"pinchout":"Apagar mecha",
+"shadowfeast":"Beber sombra",
+"rime":"Escarcha",
+"moonwater":"Agua de luna",
+"hightide":"Marea alta",
+"oildrop":"Última gota",
+"bleach":"Desteñir",
+"mark":"Marca",
+"whiteflame":"Llama blanca",
+"echo":"Eco",
+"wardrum":"Tambor",
+"clearsight":"Vista clara",
+"halo":"Halo",
+"sunfire":"Fuego solar",
+"highnoon":"Mediodía",
+"lowcut":"Corte bajo",
+"sidestep":"Paso al lado",
+"rake":"Remover ascuas",
+"firstblow":"Primer golpe",
+"pry":"Hacer palanca",
+"hookhaul":"Gancho y tirón",
+"stair":"Guardar la escalera",
+"nightwatch":"Ronda nocturna",
+"crosslight":"Luz cruzada",
+"trim":"Recortar mecha",
+"pilot":"Llama piloto",
+"fuse":"Mecha lenta",
+"burngold":"Quemar el oro",
+"countfires":"Contar los fuegos",
+"finecracks":"Grietas finas",
+"pourout":"Verterlo todo",
+"patchwork":"Remiendos",
+"lastword":"Última palabra",
+"coldfront":"Frente frío",
+"rebuff":"Rebote",
+"stillwater":"Agua mansa",
+"thickcoat":"Abrigo grueso",
+"redthread":"Hilo rojo",
+"cooldown":"Enfriarse",
+"bellows":"Fuelle",
+"quickmatch":"Cerilla pronta",
+"relay":"Pasar el fuego",
+"setorder":"Poner en orden",
+"opening":"Apertura",
+"redtide":"Todo es rojo",
+"turntide":"Cambiar la marea",
+"spreading":"Grieta que corre",
+"greatfire":"Gran fuego",
+"deepwinter":"Pleno invierno",
+"unmoved":"Inconmovible",
+"wholeheart":"Corazón entero",
+"wildfire":"Fuego sin freno",
+"drinkfire":"Beber el fuego",
+"oldscars":"Cicatrices viejas",
+"openhand":"Mano abierta",
+"goldneedles":"Agujas de oro",
+"eveningstar":"Lucero",
+"fleeting":"Se consume si no la juegas.",
+"keeps":"Se queda en tu mano.",
+"first":"Siempre en tu primera mano.",
+"stuck":"No se puede jugar.",
+"unlit":"No enciende ninguna llama.",
+"x":"Gasta todo tu aceite.",
+"burden":"Carga",
+"sparehand":"Mano de sobra",
+"borrowedoil":"Aceite fiado",
+"roadsalt":"Sal de camino",
+"darkdeal":"Trato oscuro",
+"darkstairs":"Hacia lo oscuro",
+"whitewash":"Encalar",
+"swapgoods":"Trueque",
+"sharedsoup":"Sopa compartida",
+"longrope":"Cuerda larga",
+"secondlook":"Mirar otra vez",
+"loosechange":"Calderilla",
+"snowball":"Nieve que rueda",
+"tavernbrawl":"Riña de taberna",
+"travellight":"Viajar ligero",
+"restawhile":"Descanso breve",
+"passcup":"Filo nuevo",
+"holdcards":"Guardarlo todo",
+"ambush":"Tras la puerta",
+"walkingsong":"Canción de camino",
+"wintercoat":"Abrigo de invierno",
+"fullmoon":"Luna llena",
+"doitagain":"Por partida doble",
+"hush":"Silencio",
+"smokesignals":"Señales de humo",
+"biggerlamp":"Un estante más",
+"oilspring":"Fuente de aceite",
+"thickwalls":"Ladrillo a ladrillo",
+"throwall":"Lanzarlo todo",
+"oldfriends":"De las cenizas",
+"shakeoff":"Sacudírselo",
+"wholepurse":"Hasta la última gota",
+"laststand":"Contra la pared",
+"sleepinggiant":"Despertar al gigante",
+"northernlights":"Aurora boreal",
+"emptyhands":"Manos vacías",
+"hedgemaze":"Seto de espinas",
+"peatfire":"Fuego de turba",
+"freshair":"Aire fresco",
+"ashes":"Cenizas",
+"leadweight":"Peso de plomo",
+"deepsplinter":"Astilla honda",
+"wetwick":"Mecha mojada",
+"coldwhisper":"Susurro frío",
+"shakinghands":"Manos temblorosas",
+"leakingcan":"Alcuza rota",
+"unpaidbill":"Cuenta sin pagar",
+"baddream":"Mal sueño",
+"deadweight":"Estatua rota",
+"oldgrief":"Vieja pena",
+"shadowstain":"Mancha de sombra",
+"hunger":"Hambre",
+"creepingrot":"Podredumbre lenta",
+"soot":"Tizne",
+"cobweb":"Telaraña",
+"cinder":"Pavesa ardiente",
+"matchhead":"Cerilla encendida",
+"dewdrop":"Gota de rocío",
+"goldleaf":"Pan de oro",
+"scald":"Escaldar",
+"cloakfold":"Pliegue de capa",
+"opensleeve":"Manga abierta",
+"cuphand":"Mano ahuecada",
+"wingcut":"Corte de ala",
+"ashsweep":"Barrer ceniza",
+"coalpoke":"Hurgar el carbón",
+"cinderpinch":"Pizca de ascuas",
+"doublewick":"Mecha doble",
+"shakelamp":"Agitar la lámpara",
+"brightedge":"Filo brillante",
+"lowburn":"Fuego bajo",
+"lampswing":"Vaivén de lámpara",
+"downlining":"Forro de plumón",
+"dustveil":"Velo de polvo",
+"wingwall":"Muro de alas",
+"stillhands":"Manos quietas",
+"heavycloak":"Capa pesada",
+"shutters":"Postigos",
+"eyedust":"Polvo en los ojos",
+"sugarwater":"Agua con azúcar",
+"lure":"Pequeño cebo",
+"porchlight":"Luz del porche",
+"sortthrough":"Rebuscar",
+"oilput":"Aceite guardado",
+"dampcloth":"Paño húmedo",
+"unlitblade":"Hoja sin luz",
+"pinchwick":"Mecha pellizcada",
+"gnawclean":"Roer a fondo",
+"fanembers":"Avivar brasas",
+"wingedflame":"Llama alada",
+"tallflame":"Llama alta",
+"moltendrip":"Gota fundida",
+"beforeburst":"Antes de estallar",
+"singedhand":"Mano chamuscada",
+"stirash":"Remover ceniza",
+"singedwing":"Ala chamuscada",
+"longburn":"Arder despacio",
+"sparkrain":"Lluvia de chispas",
+"tippedoil":"Aceite volcado",
+"nestwall":"Nido en el muro",
+"cocoon":"Capullo",
+"chokedust":"Polvo asfixiante",
+"nightlight":"Madrugada",
+"bareroom":"Cuarto desnudo",
+"nightmilk":"Leche nocturna",
+"steadyhand":"Pulso firme",
+"manywings":"Muchas alas",
+"warmash":"Ceniza tibia",
+"mothcharm":"Amuleto de polilla",
+"goldpollen":"Polen de oro",
+"readbylight":"Leer a la lámpara",
+"sweetsmoke":"Humo dulce",
+"borrowoil":"Aceite prestado",
+"foundagain":"Reencontrado",
+"comeback":"Ellas vuelven",
+"twinpale":"Pálidas gemelas",
+"evenhand":"Mano pareja",
+"darkcall":"Llamada a oscuras",
+"hoodlamp":"Lámpara velada",
+"wingstorm":"Tormenta de alas",
+"wholeblaze":"Una gran hoguera",
+"ashgarden":"Jardín de ceniza",
+"burningwings":"Alas en llamas",
+"longnight":"La noche más larga",
+"intofire":"Hacia el fuego",
+"mothmantle":"Manto de polillas",
+"longsleep":"Sueño largo",
+"moonfilm":"Luna empañada",
+"healdust":"Polvo curativo",
+"mothqueen":"Reina polilla",
+"widerlamp":"Lámpara más ancha",
+"wingbeat":"Aleteo",
+"twinshadow":"Sombra gemela",
+"steadyoil":"Aceite constante",
+"wholebite":"Luces fuera",
+"keptflame":"Llama guardada",
+"moonrise":"Sale la luna",
+"swing":"Golpe de mazo",
+"brace":"Plantarse",
+"handbell":"Campanilla",
+"tug":"Tirar del cordón",
+"deepbell":"Campana grave",
+"crackedbell":"Campana partida",
+"sheepbells":"Cencerros",
+"widearc":"Arco amplio",
+"ironhead":"Cabeza de hierro",
+"backswing":"Golpe de vuelta",
+"clapper":"Badajo suelto",
+"slowstep":"Paso lento",
+"waitingblow":"Golpe en espera",
+"shoulderin":"Meter el hombro",
+"muffledbell":"Campana sorda",
+"bronzewall":"Muro de bronce",
+"widestance":"Bajo el yugo",
+"waxrag":"Cera y trapo",
+"leanin":"Echar el peso",
+"lowhum":"Zumbido grave",
+"doorsill":"Umbral",
+"tinbell":"Campana de lata",
+"windchime":"Móvil de viento",
+"handoverhand":"Mano sobre mano",
+"cuppedear":"Aguzar el oído",
+"chalkmark":"Marca de tiza",
+"thinbell":"Campana fina",
+"barerope":"Cuerda desnuda",
+"struckbronze":"Bronce herido",
+"towerbell":"Campana mayor",
+"twinbells":"Campanas gemelas",
+"secondblow":"Mientras vacilan",
+"nailhail":"Lluvia de clavos",
+"rustbell":"Campana oxidada",
+"ropeburn":"Quemazón de soga",
+"pound":"Seguir golpeando",
+"splinterbell":"Astillas al vuelo",
+"heldhammer":"Más pesado aún",
+"breakframe":"Romper el marco",
+"coldiron":"Hierro templado",
+"eveningbell":"Toque de queda",
+"countstrokes":"Contar los toques",
+"underbell":"Bajo la campana",
+"bellskirt":"Borde con púas",
+"ringingears":"Oídos que zumban",
+"towerwalls":"Muros gruesos",
+"wetrope":"Soga mojada",
+"twohands":"A dos manos",
+"wearythem":"Desgastarlos",
+"oldknees":"Rodillas viejas",
+"pullrope":"Colgarse de la soga",
+"bellwatch":"Vela de campanario",
+"samehour":"Doble toque",
+"slowoil":"Campana de aceite",
+"middaybell":"Toque de mediodía",
+"errand":"Ratón campanero",
+"polishbronze":"Bruñir el bronce",
+"lightyoke":"Soltar el yugo",
+"moonbell":"Campana de luna",
+"plumbweight":"Peso muerto",
+"greatbell":"La gran campana",
+"thirteenth":"Último toque",
+"secondpeal":"Dientes de campana",
+"longpeal":"Repique largo",
+"fullswing":"A todo vuelo",
+"swayingyoke":"Yugo oscilante",
+"fallenbell":"Soltar la campana",
+"bareyoke":"Viga vacía",
+"nightbell":"Campana nocturna",
+"unhurried":"Sin prisa",
+"outsideknock":"Llaman desde fuera",
+"lullaby":"Nana lenta",
+"stoppedhour":"Hora detenida",
+"alltogether":"Todas a una",
+"tirelesshand":"Mano incansable",
+"goldtongue":"Badajo de oro",
+"castanew":"Fundir de nuevo",
+"goldenhour":"Hora dorada",
+"pipejab":"Punta de caña",
+"apron":"Mandil de cuero",
+"firstbreath":"Primer soplo",
+"glasstap":"Tocar el vidrio",
+"knockloose":"Desprenderlo",
+"splinters":"Esquirlas",
+"glowingend":"Punta al rojo",
+"barehands":"Manos desnudas",
+"swingpipe":"Girar la caña",
+"cinderthrow":"Palada de brasas",
+"sparkspit":"Chispas que saltan",
+"openstance":"Guardia abierta",
+"setdown":"Cucharón pesado",
+"scorchmark":"Marca de quemado",
+"thinpane":"Hoja delgada",
+"gatherglass":"Recoger vidrio",
+"doublewall":"Doble pared",
+"startover":"Volver a empezar",
+"steamcloud":"Nube de vapor",
+"lowstool":"Banqueta baja",
+"slowcooling":"Enfriado lento",
+"foldedcloth":"Paño doblado",
+"deepbreath":"Soplo largo",
+"burntfinger":"Dedo quemado",
+"feedfurnace":"Cebar el horno",
+"sweepup":"Barrer los restos",
+"handfulsand":"Puñado de arena",
+"sparkseed":"Semilla de fuego",
+"quicktap":"Toque rápido",
+"leanonglass":"Apoyarse en él",
+"secondgather":"Segunda recogida",
+"feverblow":"Golpe febril",
+"openfurnace":"Horno abierto",
+"moltenpour":"Colada ardiente",
+"fancoals":"Aventar carbones",
+"fulltoburst":"A punto de reventar",
+"jaggededge":"Borde mellado",
+"feverheat":"Calor de fiebre",
+"whitehot":"Al rojo blanco",
+"brightshards":"Añicos brillantes",
+"sharprim":"Borde cortante",
+"bigbubble":"Gran burbuja",
+"annealed":"Horno lento",
+"safebehind":"A salvo detrás",
+"sealcrack":"Sellar la grieta",
+"shelfrow":"Estante lleno",
+"quench":"Templar",
+"bluntit":"Embotar la garra",
+"steadyhands":"Manos firmes",
+"sitdown":"Esperar sentado",
+"meltagain":"Fundirlo otra vez",
+"fetchback":"Ir a buscarlo",
+"wincing":"Mueca",
+"savebreath":"Guardar el aliento",
+"eyeforit":"Buen ojo",
+"scrapbucket":"Cubo de restos",
+"goldrim":"Borde de oro",
+"heatcrack":"Grieta de calor",
+"leftglow":"Último fulgor",
+"clearcast":"Vidrio claro",
+"greatcrash":"Gran estrépito",
+"lastheat":"Último calor",
+"livingfurnace":"Horno vivo",
+"blowandbreak":"Soplar y romper",
+"furnacemouth":"Boca del horno",
+"glassheart":"Corazón de vidrio",
+"overblown":"Soplado de más",
+"glasshouse":"Casa de vidrio",
+"stainedlight":"Luz de vidriera",
+"manylayers":"Capa sobre capa",
+"sistershell":"Coraza gemela",
+"glassscar":"Cicatriz de vidrio",
+"neverout":"Nunca se apaga",
+"finework":"Obra fina",
+"allbreath":"Todo tu aliento",
+"widemouth":"Boca ancha",
+"ringingshards":"Añicos sonoros",
+"prismlight":"Luz partida"
+},
+"vial":{
+"drink":"Usar",
+"aim":"Toca a un enemigo.",
+"fire":{
+"name":"Fuego en frasco"
+},
+"stone":{
+"name":"Polvo de piedra"
+},
+"oil":{
+"name":"Aceite de farol"
+},
+"sight":{
+"name":"Ojo agudo"
+},
+"mend":{
+"name":"Piel nueva"
+},
+"white":{
+"name":"Espíritu blanco"
+},
+"auto":"Se usa solo cuando vas a caer: te levantas con el {{n}} % de tu vida.",
+"pour":"Vaciar",
+"full":"No te cabe ningún frasco más.",
+"hail":{
+"name":"Granizo en tarro"
+},
+"fog":{
+"name":"Niebla espesa"
+},
+"briarsap":{
+"name":"Savia de zarza"
+},
+"acid":{
+"name":"Ácido de grabar"
+},
+"slowfire":{
+"name":"Fuego lento"
+},
+"courage":{
+"name":"Valor rojo"
+},
+"rustwater":{
+"name":"Agua de óxido"
+},
+"bluewater":{
+"name":"Agua azul"
+},
+"redink":{
+"name":"Tinta roja"
+},
+"springwater":{
+"name":"Agua de manantial"
+},
+"matchjar":{
+"name":"Tarro de cerillas"
+},
+"quicklime":{
+"name":"Cal viva"
+},
+"runnerwax":{
+"name":"Cera de corredor"
+},
+"mothdust":{
+"name":"Polvo de polilla"
+},
+"bronzewater":{
+"name":"Agua de bronce"
+},
+"meltedglass":{
+"name":"Vidrio fundido"
+},
+"breather":{
+"name":"Aliento robado"
+},
+"doubledram":{
+"name":"Trago doble"
+},
+"irontonic":{
+"name":"Tónico de hierro"
+},
+"silverpolish":{
+"name":"Lustre de plata"
+},
+"mirrorwater":{
+"name":"Agua de espejo"
+},
+"ashtea":{
+"name":"Té de ceniza"
+},
+"liquidgold":{
+"name":"Oro líquido"
+},
+"midnightoil":{
+"name":"Aceite de medianoche"
+},
+"nectar":{
+"name":"Néctar nocturno"
+},
+"echowater":{
+"name":"Agua de eco"
+},
+"coolingsalt":{
+"name":"Sal quebradora"
+},
+"lastember":{
+"name":"Última brasa"
+},
+"everoil":{
+"name":"Aceite sin fin"
+},
+"starwater":{
+"name":"Agua de estrella"
+},
+"sleepdraught":{
+"name":"Bebedizo de sueño"
+},
+"giantmilk":{
+"name":"Leche de gigante"
+},
+"stormjar":{
+"name":"Tarro de tormenta"
+},
+"redbargain":{
+"name":"Trato rojo"
+},
+"sunjar":{
+"name":"Tarro de sol"
+},
+"sunset":{
+"name":"Ocaso en frasco"
+},
+"none":"Un sitio para un frasco. Quizá encuentres alguno por el camino."
+},
+"keeps":"Recuerdos",
+"keep":{
+"title":"Toma un recuerdo",
+"whetstone":{
+"name":"Rueda de afilar"
+},
+"bluecloak":{
+"name":"Capa azul"
+},
+"longwick":{
+"name":"Mecha larga"
+},
+"smalllantern":{
+"name":"Farol pequeño"
+},
+"greatlantern":{
+"name":"Farol grande"
+},
+"ruby":{
+"name":"Vidrio rojo"
+},
+"sapphire":{
+"name":"Vidrio azul"
+},
+"amber":{
+"name":"Vidrio dorado"
+},
+"bread":{
+"name":"Pan negro"
+},
+"needle":{
+"name":"Aguja candente"
+},
+"bell":{
+"name":"Campana rota"
+},
+"whitewax":{
+"name":"Cera blanca"
+},
+"oilcan":{
+"name":"Alcuza de latón",
+"text":"La primera llamarada de cuatro llamas juntas en cada combate da 1 de aceite y te hace robar 1 carta."
+},
+"poker":{
+"name":"Atizador de hierro",
+"text":"Tras jugar una carta roja, si hay dos llamas juntas encendidas, haz 3 de daño a un enemigo al azar."
+},
+"tongs":{
+"name":"Tenazas de brasas",
+"text":"Cuando arden cuatro o más llamas juntas en una llamarada, enciende una llama blanca. Toma el color de al lado."
+},
+"frostkey":{
+"name":"Llave de escarcha",
+"text":"El primer golpe de cada turno que tu guardia para entero hace 6 de daño a todos los enemigos."
+},
+"cellardoor":{
+"name":"Puerta del sótano",
+"text":"Hasta 10 de tu guardia se queda al empezar tu turno."
+},
+"matchcase":{
+"name":"Caja de fósforos",
+"text":"Una de cada cuatro llamaradas da 1 de aceite y 1 carta."
+},
+"smokering":{
+"name":"Aro de humo",
+"text":"Desde la segunda, cada llamarada del mismo turno hace 8 de daño a todos los enemigos."
+},
+"rustnail":{
+"name":"Clavo oxidado",
+"text":"Cada combate empieza con herida 4 en todos los enemigos."
+},
+"redawl":{
+"name":"Punzón rojo",
+"text":"La primera vez en cada turno que hieres a un enemigo, roba 1 carta."
+},
+"twocord":{
+"name":"Cordón bicolor",
+"text":"En cada turno, la primera carta azul que juegas después de una roja da 3 de fuerza para ese turno."
+},
+"none":"Dejarlos",
+"sandbag":{
+"name":"Saquito de arena"
+},
+"candleend":{
+"name":"Cabos de vela"
+},
+"matchtin":{
+"name":"Lata de cerillas"
+},
+"eyedropper":{
+"name":"Cuentagotas"
+},
+"gatelatch":{
+"name":"Pestillo de verja"
+},
+"burninglens":{
+"name":"Lente ardiente"
+},
+"honeycomb":{
+"name":"Panal"
+},
+"snailshell":{
+"name":"Concha de caracol"
+},
+"bluefeather":{
+"name":"Pluma azul"
+},
+"saltpouch":{
+"name":"Bolsita de sal"
+},
+"brassbutton":{
+"name":"Botón de latón"
+},
+"copperkettle":{
+"name":"Tetera de cobre"
+},
+"luckypenny":{
+"name":"Penique limpio"
+},
+"sootbrush":{
+"name":"Cepillo de chimenea"
+},
+"tinwhistle":{
+"name":"Flautín de hojalata"
+},
+"oilskin":{
+"name":"Capucha encerada"
+},
+"fishhook":{
+"name":"Anzuelo"
+},
+"walkingstick":{
+"name":"Bastón"
+},
+"teatin":{
+"name":"Lata de té"
+},
+"wickerbasket":{
+"name":"Cesta de mimbre"
+},
+"rustedkey":{
+"name":"Llave herrumbrosa"
+},
+"peddlertoken":{
+"name":"Ficha del buhonero"
+},
+"chamois":{
+"name":"Cuero suave"
+},
+"bedwarmer":{
+"name":"Calentador de cama"
+},
+"damprag":{
+"name":"Trapo húmedo"
+},
+"gildedcomb":{
+"name":"Peine dorado"
+},
+"coalscuttle":{
+"name":"Cubo de carbón"
+},
+"glassstopper":{
+"name":"Tapón tallado"
+},
+"paperbird":{
+"name":"Pájaro de papel"
+},
+"nightlight":{
+"name":"Luz de noche"
+},
+"lowcandle":{
+"name":"Vela agonizante"
+},
+"wornboots":{
+"name":"Botas gastadas"
+},
+"sewingpin":{
+"name":"Alfileres"
+},
+"shieldstrap":{
+"name":"Correa de escudo"
+},
+"pepperpot":{
+"name":"Pimentero"
+},
+"hailstone":{
+"name":"Granizo eterno"
+},
+"sandtimer":{
+"name":"Reloj de arena"
+},
+"quiltlining":{
+"name":"Forro acolchado"
+},
+"tuningfork":{
+"name":"Diapasón"
+},
+"paintedeggs":{
+"name":"Huevos pintados"
+},
+"bramblecrown":{
+"name":"Corona de zarzas"
+},
+"fogbottle":{
+"name":"Cristal empañado"
+},
+"drumstick":{
+"name":"Baqueta"
+},
+"embernail":{
+"name":"Clavo de brasa"
+},
+"herbpouch":{
+"name":"Manojo de hierbas"
+},
+"toppledcrown":{
+"name":"Corona volcada"
+},
+"snuffbox":{
+"name":"Tabaquera"
+},
+"polishingrag":{
+"name":"Rueda de bruñir"
+},
+"pavingstone":{
+"name":"Adoquín"
+},
+"keyring":{
+"name":"Manojo de llaves"
+},
+"rainhat":{
+"name":"Sombrero de lluvia"
+},
+"tornpage":{
+"name":"Página arrancada"
+},
+"waspjar":{
+"name":"Avispero"
+},
+"emberpot":{
+"name":"Brasero de mano"
+},
+"ragshears":{
+"name":"Tijeras de trapero"
+},
+"carriedcoal":{
+"name":"Carbón llevado"
+},
+"glowingstub":{
+"name":"Cabo encendido"
+},
+"echoshell":{
+"name":"Caracola de eco"
+},
+"grindwheel":{
+"name":"Muela"
+},
+"standingstone":{
+"name":"Piedra erguida"
+},
+"chimney":{
+"name":"Chimenea alta"
+},
+"prism":{
+"name":"Prisma"
+},
+"ashurn":{
+"name":"Urna de cenizas"
+},
+"unbrokenmug":{
+"name":"Taza sin mella"
+},
+"hiddencandle":{
+"name":"Vela escondida"
+},
+"runnermedal":{
+"name":"Medalla de corredor"
+},
+"openedtrap":{
+"name":"Cepo saltado"
+},
+"redflint":{
+"name":"Pedernal rojo"
+},
+"deepbowl":{
+"name":"Cuenco hondo"
+},
+"goldbalance":{
+"name":"Balanza de oro"
+},
+"sunstone":{
+"name":"Piedra de sol"
+},
+"ramshorn":{
+"name":"Cuerno de carnero"
+},
+"coldiron":{
+"name":"Hierro frío"
+},
+"brokenmirror":{
+"name":"Espejo roto"
+},
+"emptyframe":{
+"name":"Marco vacío"
+},
+"heavysatchel":{
+"name":"Zurrón pesado"
+},
+"fallencomet":{
+"name":"Cometa caído"
+},
+"falsebottom":{
+"name":"Doble fondo"
+},
+"clockhand":{
+"name":"Aguja de reloj"
+},
+"fireflyjar":{
+"name":"Tarro de luciérnagas"
+},
+"bleachpowder":{
+"name":"Sol que destiñe"
+},
+"millwheel":{
+"name":"Rueda de molino"
+},
+"strangemap":{
+"name":"Mapa extraño"
+},
+"threestrand":{
+"name":"Mecha de tres hebras"
+},
+"bankedstove":{
+"name":"Estufa cubierta"
+},
+"weathercock":{
+"name":"Veleta"
+},
+"scarmap":{
+"name":"Cinturón con muescas"
+},
+"candleclock":{
+"name":"Vela de las horas"
+},
+"blackoil":{
+"name":"Aceite negro"
+},
+"crackedglobe":{
+"name":"Globo agrietado"
+},
+"hollowbook":{
+"name":"Libro hueco"
+},
+"stoneyoke":{
+"name":"Yugo de piedra"
+},
+"widebrazier":{
+"name":"Brasero ancho"
+},
+"keyholelamp":{
+"name":"Farol de cerradura"
+},
+"frozenhearth":{
+"name":"Hogar helado"
+},
+"sealedheart":{
+"name":"Corazón sellado"
+},
+"judgescales":{
+"name":"Mazo del juez"
+},
+"thirstysword":{
+"name":"Espada sedienta"
+},
+"raggedsack":{
+"name":"Saco harapiento"
+},
+"nailedcrate":{
+"name":"Cajón clavado"
+},
+"razor":{
+"name":"Navaja de barbero"
+},
+"twinmold":{
+"name":"Molde gemelo"
+},
+"dyevat":{
+"name":"Tina de tinte"
+},
+"bannedseal":{
+"name":"Sello del proscrito"
+},
+"bareflame":{
+"name":"Llama desnuda"
+},
+"siegewall":{
+"name":"Escudo torre"
+},
+"whitelightning":{
+"name":"Rayo congelado"
+},
+"weepingcandle":{
+"name":"Vela que llora"
+},
+"gravedust":{
+"name":"Polvo de tumba"
+},
+"twofacedmask":{
+"name":"Máscara de dos caras"
+},
+"bottlebelt":{
+"name":"Cinto de frascos"
+},
+"drinkinghorn":{
+"name":"Cuerno de beber"
+},
+"tallystick":{
+"name":"Palo de cuentas"
+},
+"letterstack":{
+"name":"Fajo de cartas"
+},
+"broom":{
+"name":"Escoba de abedul"
+},
+"loupe":{
+"name":"Lupa de joyero"
+},
+"keymold":{
+"name":"Molde de llave"
+},
+"coinpress":{
+"name":"Prensa de monedas"
+},
+"windupsoldier":{
+"name":"Soldado de cuerda"
+},
+"foldingumbrella":{
+"name":"Paraguas plegable"
+},
+"rocketbox":{
+"name":"Caja de cohetes"
+},
+"oilcask":{
+"name":"Barril de aceite"
+},
+"parcel":{
+"name":"Paquete tardío"
+},
+"featherbed":{
+"name":"Lecho de plumas"
+},
+"tweezers":{
+"name":"Pinzas de plata"
+},
+"shadowcup":{
+"name":"Copa de sombra"
+},
+"blackegg":{
+"name":"Huevo negro"
+},
+"whisperjar":{
+"name":"Tarro que susurra"
+},
+"lastcoin":{
+"name":"Última moneda del rey"
+},
+"waxdouble":{
+"name":"Doble de cera"
+},
+"gianttooth":{
+"name":"Diente de gigante"
+},
+"thornnest":{
+"name":"Nido de espinas"
+},
+"mirrorshard":{
+"name":"Trozo de espejo"
+},
+"dreamingstone":{
+"name":"Piedra que sueña"
+},
+"stoppedwatch":{
+"name":"Reloj parado"
+},
+"redeye":{
+"name":"Ojo rojo"
+},
+"tameshadow":{
+"name":"Sombra mansa"
+},
+"unsentletter":{
+"name":"Carta sin enviar"
+},
+"thiefglove":{
+"name":"Guante de ladrón"
+},
+"frozentear":{
+"name":"Lágrima helada"
+},
+"drownedlantern":{
+"name":"Farol ahogado"
+},
+"gauzeshade":{
+"name":"Pantalla de gasa"
+},
+"dustjar":{
+"name":"Tarro de polvo"
+},
+"feltring":{
+"name":"Aro de fieltro"
+},
+"papermoth":{
+"name":"Polilla de papel"
+},
+"brasscomb":{
+"name":"Peine de latón"
+},
+"lampglass":{
+"name":"Tubo agrietado"
+},
+"silverpin":{
+"name":"Alfiler de plata"
+},
+"coalscoop":{
+"name":"Pala de carbón"
+},
+"widecage":{
+"name":"Jaula ancha"
+},
+"oldcloak":{
+"name":"Capa apolillada"
+},
+"yokebell":{
+"name":"Yugo de roble"
+},
+"ropeglove":{
+"name":"Guante gastado"
+},
+"beeswax":{
+"name":"Terrón de cera"
+},
+"ropeend":{
+"name":"Cabo de soga"
+},
+"bruisebell":{
+"name":"Cencerro abollado"
+},
+"leadclapper":{
+"name":"Badajo de plomo"
+},
+"smallgong":{
+"name":"Gong pequeño"
+},
+"deafcap":{
+"name":"Gorro de fieltro"
+},
+"patientpurse":{
+"name":"Alcuza paciente"
+},
+"stormtongue":{
+"name":"Badajo de tormenta"
+},
+"oldpipe":{
+"name":"Caña vieja"
+},
+"scorchedglove":{
+"name":"Guante chamuscado"
+},
+"glassbeads":{
+"name":"Sarta de cuentas"
+},
+"bluemarble":{
+"name":"Canica azul"
+},
+"waterpail":{
+"name":"Cubo de agua"
+},
+"windowlatch":{
+"name":"Pestillo de ventana"
+},
+"cinderpan":{
+"name":"Bandeja de ceniza"
+},
+"thickpane":{
+"name":"Cristal grueso"
+},
+"goldhammer":{
+"name":"Martillo de oro"
+},
+"furnacekey":{
+"name":"Llave del horno"
+}
+},
+"place":{
+"fight":"Combate",
+"elite":"Enemigo fuerte",
+"event":"Algo extraño",
+"shop":"Tienda",
+"chest":"Tesoro",
+"rest":"Lugar de descanso",
+"boss":"La noche"
+},
+"map":{
+"first":"Elige adónde ir.",
+"next":"¿Y ahora, adónde?",
+"only":"Arriba."
+},
+"cards":{
+"title":"Toma una carta",
+"line":"Elige una de estas.",
+"bring":"Llévate una carta",
+"trade":"En lugar de: {{card}}",
+"take":"Tomarla",
+"none":"No tomar ninguna",
+"have_many":"Tienes {{count}} de cartas de color {{color}}.",
+"have_one":"Tienes {{count}} carta de color {{color}}.",
+"have_other":"Tienes {{count}} cartas de color {{color}}."
+},
+"choose":{
+"not":"Esta carta no se puede elegir.",
+"polish":"Pulir",
+"polishLine":"Una carta pulida es más fuerte para siempre.",
+"cut":"Quitar",
+"cutLine":"Con menos cartas, las buenas vuelven antes.",
+"copy":"Copiar",
+"copyLine":"Recibes otra carta igual.",
+"change":"Cambiar",
+"changeLine":"Se convierte en otra carta al azar.",
+"left_many":"Faltan {{count}}.",
+"left_one":"Falta {{count}}.",
+"left_other":"Faltan {{count}}."
+},
+"rest":{
+"title":"Un rincón tranquilo",
+"heal":"Descansar",
+"healText":"Cura {{n}}. Tienes {{hp}} de {{most}}.",
+"polish":"Pulir una carta",
+"polishText":"Haz una carta más fuerte para siempre.",
+"bank":"Cubrir el fuego"
+},
+"shop":{
+"title":"El puesto de velas",
+"line":"Toca una carta para leerla.",
+"buy":"Comprar por {{n}}",
+"cut":"Quitar una carta",
+"cutText":"Saca una carta de tu mazo.",
+"leave":"Seguir"
+},
+"event":{
+"well":{
+"0":"Bajar",
+"1":"Beber",
+"2":"Pasar de largo",
+"name":"El pozo",
+"line":"Algo brilla muy abajo."
+},
+"statue":{
+"0":"Dejar una carta en sus manos",
+"1":"Tomar las monedas a sus pies",
+"name":"La estatua ciega",
+"line":"Tiene las manos abiertas."
+},
+"forge":{
+"0":"Trabajar con cuidado",
+"1":"Avivar mucho el fuego",
+"name":"La fragua fría",
+"line":"Un carbón aún brilla."
+},
+"peddler":{
+"0":"Entregar un año",
+"1":"Llevarle el fardo un rato",
+"name":"El buhonero",
+"line":"De su fardo cuelgan máscaras."
+},
+"travellers":{
+"0":"Compartir su comida",
+"1":"Pedir medicina",
+"name":"Viajeros junto al fuego",
+"line":"Te hacen sitio."
+},
+"mirror":{
+"0":"Mostrarle una carta",
+"1":"Mirarte a los ojos",
+"name":"El espejo roto",
+"line":"Tu farol te devuelve la mirada."
+},
+"altar":{
+"0":"Meter el brazo hasta el hombro",
+"1":"Echar tus monedas",
+"2":"Dejarla arder",
+"name":"El altar hundido",
+"line":"Una luz arde bajo el agua negra."
+},
+"stillpool":{
+"0":"Pescar con una migaja de luz",
+"1":"Entrar en el agua con tu cayado",
+"2":"Dar un rodeo",
+"name":"La poza quieta",
+"line":"Algo largo se da la vuelta en el fondo."
+},
+"ferryman":{
+"0":"Pagar un asiento seco",
+"1":"Tomar un remo",
+"2":"Probarte un par",
+"name":"El barquero",
+"line":"Su barca está llena de zapatos viejos."
+},
+"candlemaker":{
+"0":"Posar para un retrato de cera",
+"1":"Darle una carta para enrollar",
+"2":"Remover la olla por ella",
+"name":"La cerera",
+"line":"Necesita una mecha. Cualquiera."
+},
+"sleepinggiant":{
+"0":"Arrancarle el diente flojo",
+"1":"Registrarle los bolsillos",
+"2":"Seguir de puntillas",
+"name":"El gigante dormido",
+"line":"Tomaste su rodilla por un escalón."
+},
+"wetlibrary":{
+"0":"Secar una buena página",
+"1":"Vadear hasta los estantes del fondo",
+"2":"Quemar los más secos para entrar en calor",
+"name":"La biblioteca anegada",
+"line":"Los libros se han hinchado de agua."
+},
+"lostchild":{
+"0":"Llevarle a casa",
+"1":"Darle un poco de tu fuego",
+"2":"Negar con la cabeza",
+"name":"La criatura de la escalera",
+"line":"No dice nada y tiende una mano."
+},
+"smalldoor":{
+"0":"Sentarte a comer",
+"1":"Aceptar lo que te da",
+"name":"La puertecita",
+"line":"Detrás, una mesa puesta para dos."
+},
+"wetchest":{
+"0":"Romperlo",
+"1":"Abrirlo con paciencia",
+"2":"Dejarlo estar",
+"name":"El cofre hinchado",
+"line":"La madera se ha cerrado sola."
+},
+"leechbarrel":{
+"0":"Dejar que beban un poco",
+"1":"Volcarlo",
+"2":"Echarlo a rodar escaleras abajo",
+"name":"El barril",
+"line":"Zumba, y está tibio al tacto."
+},
+"driftbottle":{
+"0":"Leerla",
+"1":"Quedarte la botella",
+"2":"Escribir una respuesta",
+"name":"La botella a la deriva",
+"line":"Dentro hay una carta, y ningún nombre."
+},
+"sunkenbell":{
+"0":"Bucear por el farol que hay dentro",
+"1":"Tocarla una vez",
+"2":"Escuchar desde la orilla",
+"name":"La campana hundida",
+"line":"Los peces entran y salen de ella."
+},
+"mossbed":{
+"0":"Dormir hasta despertar",
+"1":"Descansar los ojos",
+"2":"Mirar debajo",
+"name":"El lecho de musgo",
+"line":"Alguien ha dormido aquí mucho tiempo."
+},
+"swingingcage":{
+"0":"Girar la llave",
+"1":"Llevarte solo la llave",
+"2":"Pasarle tu agua",
+"name":"La jaula que se mece",
+"line":"La llave está puesta. Algo te da la espalda."
+},
+"chainclerk":{
+"0":"Firmar donde señala",
+"1":"Pagar la tasa",
+"2":"Arrancar la página",
+"name":"El escribano de las cadenas",
+"line":"Escribe tu nombre antes de que lo digas."
+},
+"furnacemouth":{
+"0":"Echar una carta",
+"1":"Meter la mano en las ascuas",
+"2":"Darle un recuerdo",
+"name":"La boca del horno",
+"line":"Se abre cuando te acercas."
+},
+"crowcourt":{
+"0":"Sentarte en la silla",
+"1":"Declararte culpable",
+"2":"Hablar por otro",
+"name":"El tribunal de los cuervos",
+"line":"Doce cuervos y una silla vacía."
+},
+"mutebell":{
+"0":"Prestarle tu voz",
+"1":"Golpearla con el puño",
+"2":"Colgar de ella tu carga",
+"3":"Dejarla en silencio",
+"name":"La campana sin lengua",
+"line":"Le gustaría que la oyeran."
+},
+"chainbridge":{
+"0":"Correr",
+"1":"Arrastrarte",
+"2":"Cortarlo a tu paso",
+"name":"El puente de cadenas",
+"line":"Tiene más huecos que cadenas."
+},
+"coinhammer":{
+"0":"Acercar la mano",
+"1":"Poner una carta debajo",
+"2":"Aceitar sus juntas",
+"name":"El martillo de monedas",
+"line":"Aún acuña lo que le pongan debajo."
+},
+"deadletters":{
+"0":"Tomar esa",
+"1":"Leer la de un extraño",
+"2":"Calentarte las manos sobre ellas",
+"name":"La caja de cartas muertas",
+"line":"Una tiene tu letra."
+},
+"stocks":{
+"0":"Soltarlo",
+"1":"Preguntar dónde lo escondió",
+"2":"Quitarle las botas",
+"name":"El ladrón en el cepo",
+"line":"Sonríe con sus cuatro dientes."
+},
+"loosestone":{
+"0":"Sacarla",
+"1":"Tomar lo que alcances",
+"name":"La piedra suelta",
+"line":"Detrás, algo ya está masticando."
+},
+"sootchoir":{
+"0":"Cantar con ellos",
+"1":"Sentarte a escuchar",
+"2":"Apagarles las velas",
+"name":"El coro de hollín",
+"line":"Cantan sin abrir la boca."
+},
+"scales":{
+"0":"Poner un recuerdo",
+"1":"Poner un año",
+"2":"Igualarla con la mano",
+"name":"La balanza paciente",
+"line":"Un platillo está vacío."
+},
+"humjar":{
+"0":"Llevártelo",
+"1":"Romperlo",
+"2":"Volver a taparlo",
+"name":"El tarro que susurra",
+"line":"Sabe lo que quieres oír."
+},
+"oilstore":{
+"0":"Llenar todas las botellas",
+"1":"Frotar con él tu cayado",
+"2":"Limpiar y vender los trapos",
+"name":"El almacén de aceite",
+"line":"Todos los estantes gotean."
+},
+"starcrumb":{
+"0":"Comértela",
+"1":"Envolverla y llevártela",
+"2":"Dormir a su lado",
+"name":"Una migaja de estrella",
+"line":"Ha abierto a fuego un agujero en cuatro pisos."
+},
+"moonbowl":{
+"0":"Beberte la luna",
+"1":"Removerla",
+"2":"Lavar en ella tu cayado",
+"name":"La luna en un cuenco",
+"line":"No hay ninguna ventana encima."
+},
+"stoppedclock":{
+"0":"Descolgarlo de la pared",
+"1":"Darle cuerda",
+"2":"Esperar a que pase la hora",
+"name":"El reloj parado",
+"line":"Sus dos agujas te señalan."
+},
+"glassgarden":{
+"0":"Cortar la flor que llora",
+"1":"Pasar despacio entre las flores",
+"2":"Blandir tu cayado",
+"name":"El jardín de vidrio",
+"line":"Aquí nada se ha doblado jamás."
+},
+"smallking":{
+"0":"Abrirle la mano",
+"1":"Intercambiar regalos con él",
+"2":"Inclinarte y dejar una carta",
+"name":"El rey pequeño",
+"line":"La corona le queda grande. Su mano sigue cerrada."
+},
+"thorncradle":{
+"0":"Sacar el nido",
+"1":"Mecerla un rato",
+"2":"Sacudirla para soltar las monedas",
+"name":"La cuna de espinas",
+"line":"Se mece cuando nadie mira."
+},
+"warmegg":{
+"0":"Llevarte uno más pequeño",
+"1":"Apoyarte en él",
+"2":"Llamar con los nudillos",
+"name":"El huevo tibio",
+"line":"Es tan alto como tú, y está soñando."
+},
+"walleye":{
+"0":"Sostenerle la mirada",
+"1":"Preguntarle qué ve",
+"2":"Colgarle encima tu bufanda",
+"name":"El ojo en la pared",
+"line":"No ha parpadeado desde que entraste."
+},
+"whatitsees":{
+"0":"Quien se dio prisa",
+"1":"Quien miró atrás",
+"2":"Quien soltó la mano",
+"name":"Lo que ve",
+"line":"Tres veces tú, en tres escaleras."
+},
+"followshadow":{
+"0":"Darle de comer",
+"1":"Volverte y plantarle cara",
+"2":"Andar más rápido",
+"name":"La sombra que te sigue",
+"line":"No es la tuya. La tuya está aquí."
+},
+"lastlamplighter":{
+"0":"Sujetarle la mano",
+"1":"Tomar la cerilla",
+"2":"Hacer su guardia",
+"name":"El último farolero",
+"line":"Le queda una cerilla, y le tiemblan las manos."
+},
+"statueyard":{
+"0":"Llevarte una",
+"1":"Quitarle el polvo a una",
+"2":"Quedarte de pie entre ellas",
+"name":"El patio de las estatuas",
+"line":"La más nueva parece sorprendida."
+},
+"blindwindow":{
+"0":"Arrancar un trozo",
+"1":"Esperar a que se vaya primero",
+"2":"Correr la cortina",
+"name":"La ventana sin afuera",
+"line":"Algo ahí dentro te imita con retraso."
+},
+"washstone":{
+"0":"Lavarlo todo",
+"1":"Lavar una carta hasta gastarla",
+"name":"La piedra de lavar",
+"line":"Aquí el agua corre hacia arriba."
+},
+"collector":{
+"0":"Pagar lo que dice",
+"1":"Discutir cada línea",
+"2":"Ofrecer sangre a cambio",
+"name":"El cobrador",
+"line":"Tiene tu nombre y una bolsa pequeña."
+},
+"bonesetter":{
+"0":"Que lo hagan bien",
+"1":"Dejar que practique la aprendiz",
+"2":"Sostenerles la lámpara",
+"name":"El componedor de huesos",
+"line":"La mesa está limpia. El suelo, no."
+},
+"oldsong":{
+"0":"Aprenderla de nuevo",
+"1":"Tararear con él",
+"2":"Cantarla a tu manera",
+"name":"El que sabe la canción",
+"line":"Has olvidado la segunda estrofa."
+},
+"twodoors":{
+"0":"La cálida",
+"1":"La fría",
+"2":"Ninguna",
+"name":"Dos puertas",
+"line":"Una está caliente. Otra está fría."
+},
+"needleseller":{
+"0":"Un papel de agujas",
+"1":"Algo para el dolor",
+"2":"Enhebrarlas por ella",
+"3":"Seguir andando",
+"name":"La vendedora de agujas",
+"line":"Todas sus agujas apuntan hacia el mismo lado."
+},
+"sleepersdream":{
+"0":"Entrar",
+"1":"Pasar por encima",
+"2":"Despertar con cariño a quien duerme",
+"name":"El sueño del durmiente",
+"line":"Se ha derramado por el suelo."
+},
+"dreamshallow":{
+"0":"Ir más hondo",
+"1":"Despertar",
+"name":"Hasta los tobillos",
+"line":"Aquí las monedas están hechas de atardecer."
+},
+"dreamdeep":{
+"0":"Contener el aliento",
+"1":"Despertar",
+"name":"Por encima de la cabeza",
+"line":"Alguien te estaba guardando esto."
+},
+"breathingstair":{
+"0":"Subir con el aliento",
+"1":"Correr entre un aliento y otro",
+"2":"Meter una carta bajo el escalón suelto",
+"name":"La escalera que respira",
+"line":"Sube y baja bajo tus pies."
+}
+},
+"twist":{
+"title":"¿Cómo vas a subir?",
+"line":"Elige una opción. Dura toda la subida.",
+"gift":{
+"name":"Un regalo"
+},
+"small":{
+"name":"Farol pequeño"
+},
+"great":{
+"name":"Farol grande"
+},
+"shaded":{
+"name":"Hollín"
+},
+"thin":{
+"name":"Vida frágil"
+},
+"bright":{
+"name":"Noche clara"
+},
+"mixed":{
+"name":"Mano extraña"
+},
+"cold":{
+"name":"Hogueras frías"
+},
+"strangers":{
+"name":"Extraños"
+},
+"wide":{
+"name":"Amplia elección"
+},
+"bargain":{
+"name":"El trato"
+},
+"hurried":{
+"name":"Con prisa"
+},
+"brittle":{
+"name":"Noche quebradiza"
+},
+"salve":{
+"name":"Ungüento lento"
+},
+"sharp":{
+"name":"Filo listo"
+},
+"purse":{
+"name":"Bolsa llena"
+},
+"twotops":{
+"name":"Dos en la cima"
+},
+"hotblood":{
+"name":"Sangre caliente"
+},
+"cellar":{
+"name":"Bodega de frascos"
+},
+"market":{
+"name":"Día de mercado"
+},
+"pack":{
+"name":"Mochila pesada"
+},
+"thrifty":{
+"name":"Llama ahorradora"
+},
+"fullhands":{
+"name":"Manos llenas"
+},
+"shutdoors":{
+"name":"Puertas cerradas"
+},
+"rednight":{
+"name":"Noche roja"
+},
+"bluenight":{
+"name":"Noche azul"
+},
+"narrow":{
+"name":"Poco donde elegir"
+},
+"fellows":{
+"name":"Gente del camino"
+},
+"shortwick":{
+"name":"Mecha corta"
+},
+"wings":{
+"name":"Alas"
+},
+"strongcompany":{
+"name":"Compañía fuerte"
+},
+"threes":{
+"name":"De tres en tres"
+},
+"hunt":{
+"name":"Caza de recuerdos"
+},
+"treasures":{
+"name":"Solo tesoros"
+},
+"drafted":{
+"name":"Elegidas a mano"
+},
+"heap":{
+"name":"El montón"
+},
+"eggshell":{
+"name":"Cáscara de huevo"
+},
+"endless":{
+"name":"Sin cima"
+}
+},
+"night":{
+"less":"Una noche más fácil",
+"more":"Una noche más dura",
+"pick":"Qué noche",
+"name":"Noche {{n}}",
+"gentle":"La subida más suave.",
+"all":"A esto se suma todo lo que traen las noches anteriores.",
+"adds":{
+"hp":"Los enemigos tienen un {{n}} % más de vida.",
+"elite":"Los enemigos fuertes tienen aún un {{n}} % más de vida.",
+"boss":"Los jefes tienen aún un {{n}} % más de vida.",
+"hit":"Los enemigos hacen {{n}} más de daño.",
+"weary":"Te curas un cuarto menos después de cada jefe.",
+"shade":"Desde el sexto piso de cada parte, los combates empiezan con una llama de sombra.",
+"poor":"Encuentras un {{n}} % menos de monedas.",
+"hard1":"Los enemigos saben una treta peor.",
+"hard2":"Los enemigos fuertes saben una treta peor.",
+"hard3":"Los jefes saben una treta peor.",
+"guard":"Los enemigos empiezan con {{n}} de guardia.",
+"deepens":"La oscuridad crece {{n}} turnos antes.",
+"wrath":"Cuando cae un enemigo, los demás ganan {{n}} de fuerza.",
+"cold":"Descansar cura un {{n}} % menos de tu vida.",
+"gust":"Cada {{n}} turnos, un viento apaga tu última llama.",
+"spill":"El rojo y el azul del farol arden un {{n}} % menos.",
+"soot":"Cuando una llama de sombra arde en una llamarada, todos los enemigos se curan {{n}}.",
+"damp":"Tienes {{n}} menos de aceite en el primer turno de un combate.",
+"gloom":"Contra un jefe, tu farol empieza con {{n}} llamas de sombra."
+}
+},
+"foe":{
+"gnawer":"Roedor",
+"shellback":"Caparazón",
+"ragwing":"Alajirón",
+"mirejaw":"Fauces de cieno",
+"briar":"Zarzal",
+"veil":"Velo",
+"antlered":"Astado",
+"coil":"Cadena",
+"sleeper":"Roedor",
+"youngshell":"Caparazón",
+"youngbox":"Arca de hierro",
+"youngstoker":"Fogonero frío",
+"firemoth":"Polilla de óxido",
+"youngstag":"Astado",
+"youngjaw":"Fauces de cieno",
+"brood":"Cría",
+"pup":"Roedor",
+"flit":"Alajirón",
+"nighteater":"Noche la Devoradora",
+"nightbrood":"Noche la Madre",
+"nightveil":"Noche el Velo",
+"leechling":"Sanguijuela de luz",
+"snuffer":"Apagavelas",
+"coldeel":"Anguila fría",
+"wickthief":"Robamechas",
+"siltcrab":"Cangrejo de limo",
+"turnkey":"Carcelero",
+"cagebird":"Pájaro de jaula",
+"chainhound":"Perro encadenado",
+"rustmoth":"Polilla de óxido",
+"strongbox":"Arca de hierro",
+"tallier":"Contador",
+"hangsack":"Saco colgante",
+"sackling":"Saquillo",
+"sootmonk":"Monje de hollín",
+"smokechild":"Niño de humo",
+"stoker":"Fogonero frío",
+"giltrat":"Rata dorada",
+"warden":"Guardián de jaulas",
+"inmate":"El Enjaulado",
+"lefthand":"Mano izquierda",
+"righthand":"Mano derecha",
+"chainloom":"Telar de cadenas",
+"greatcage":"La Gran Jaula",
+"houndmaster":"El Señor de la perrera",
+"kennelhound":"Sabueso",
+"coldfurnace":"El Horno frío",
+"frostmote":"Mota de escarcha",
+"redstork":"Cigüeña roja",
+"windkite":"Cometa de viento",
+"longeye":"Ojo largo",
+"roofbeast":"Bestia del tejado",
+"emptyknight":"Caballero vacío",
+"glassboar":"Jabalí de vidrio",
+"moonmoth":"Polilla lunar",
+"bellhusk":"Campana hueca",
+"mourner":"Plañidera",
+"fallenstar":"Estrella caída",
+"elderowl":"Búho viejo",
+"middleowl":"Búho soñoliento",
+"youngowl":"Búho joven",
+"starclock":"Reloj de estrellas",
+"blindmoon":"La Luna ciega",
+"duskkeeper":"Guardián del ocaso",
+"dawnkeeper":"Guardián del alba",
+"glassqueen":"La Reina de vidrio",
+"darklamp":"Farolero oscuro",
+"firstdark":"La Primera Oscuridad",
+"nightling":"Cría de la noche",
+"ferryman":"Barquero ahogado"
+},
+"got":{
+"polish":"Carta pulida: {{name}}.",
+"coins_many":"{{count}} de monedas",
+"coins_one":"{{count}} moneda",
+"coins_other":"{{count}} monedas",
+"vial":"Encontraste un frasco: {{name}}",
+"cut":"Carta que sale de tu mazo: {{name}}.",
+"losekeep":"Recuerdo perdido: {{name}}."
+},
+"over":{
+"first":"La primera luz está encendida",
+"firstLine":"Pero la torre sube mucho más.",
+"second":"Más alto y más claro",
+"secondLine":"Ahora eliges tu propio camino. Y una de tus cartas va contigo.",
+"third":"Ya conoces el camino",
+"thirdLine":"La noche espera en lo más alto.",
+"higher":"Subir más alto",
+"title":"Primera pantalla",
+"again":"Subir otra vez",
+"won":"La gran lámpara arde",
+"wonLine":"El alba se extiende torre abajo.",
+"lost":"El farol se apaga",
+"lessonLost":"El camino de subida sigue abierto. Inténtalo una vez más.",
+"fourthLost":"La torre entera te espera.",
+"by":"Te venció: {{foe}}. {{n}} de daño, {{held}} parado.",
+"floors":"Pisos subidos: {{n}}",
+"light":"Mayor llamarada: {{n}}",
+"top":"Llegaste a la cima",
+"life":"Vida restante: {{n}}",
+"quick_many":"En {{count}} de turnos",
+"quick_one":"En {{count}} turno",
+"quick_other":"En {{count}} turnos",
+"newBest":"¡Tu mejor subida hasta ahora!",
+"toBest":"A {{n}} puntos de tu récord.",
+"sparks":"Brasas subidas: {{n}}",
+"deeds":"Nuevas hazañas",
+"end":{
+"wick":"Wick cuelga el viejo farol de su gancho. Esta noche, allá abajo, no queda una calle sin luz.",
+"mora":"Las polillas alzan el vuelo todas a una y, por primera vez, van hacia la mañana.",
+"tobin":"Tobin hace sonar la gran campana una sola vez. Muy abajo, las demás le responden, una tras otra.",
+"isolde":"Isolde echa su aliento sobre el vidrio nuevo de la lámpara, y el sol lo atraviesa hecho colores."
+}
+},
+"day":{
+"title":"La torre del día",
+"once":"Un intento al día",
+"of":"Empezada el {{day}}",
+"climb":"Subir la de hoy",
+"done":"Hoy llegaste a {{score}} puntos.",
+"yesterday":"En cabeza ayer: {{name}}, {{score}}"
+},
+"week":{
+"none":"Aún no hay subidas esta semana. La tuya podría ser la primera.",
+"title":"Esta semana",
+"fresh":"Empieza de nuevo cada lunes",
+"together_many":"Pisos subidos entre todos esta semana: {{count}}.",
+"together_one":"Pisos subidos entre todos esta semana: {{count}}.",
+"together_other":"Pisos subidos entre todos esta semana: {{count}}."
+},
+"records":{
+"title":"Tus subidas",
+"best":"Récord",
+"last":"Tus últimas puntuaciones, incluidas las de la torre del día.",
+"runs":"Subidas",
+"wins":"En la cima",
+"more":"Nombre y récords",
+"nameless":"No mostrar mi nombre en las clasificaciones",
+"clear":"Borrar mis récords",
+"clearSure":"Pulsa otra vez para borrarlos todos, junto con la subida en curso"
+},
+"menu":{
+"title":"Menú",
+"music":"Música",
+"sure":"Preguntar antes de terminar un turno con cartas jugables",
+"fast":"Todo va más rápido",
+"leave":"Ir a la primera pantalla",
+"give":"Abandonar esta subida",
+"giveLine":"La subida termina aquí. Se guardan los puntos que llevas.",
+"giveLesson":"La subida termina aquí. No se pierde nada.",
+"giveUp":"Abandonar"
+},
+"help":{
+"title":"Cómo funciona",
+"embers":"A quien una llamarada roja deje con {{n}} de vida o menos, se consume.",
+"lantern":"Cada carta que juegas enciende una llama de su color. Cuando todos los sitios están encendidos, llega la llamarada: el rojo quema a todos los enemigos, el azul te da guardia, el dorado roba cartas y da aceite. Cuantas más llamas seguidas de un color, más fuerte, hasta cinco."
+},
+"act":{
+"1":"Los Pisos anegados",
+"2":"Las Jaulas colgantes",
+"3":"La Corona abierta",
+"4":"Dentro de la Noche",
+"floor":"{{name}} · piso {{n}}",
+"n":"Parte {{n}}"
+},
+"hero":{
+"wick":{
+"name":"Wick",
+"line":"El farolero. Junta llamas de un mismo color en una gran llamarada."
+},
+"mora":{
+"name":"Mora",
+"line":"La guardiana de polillas. Mantiene viva una pequeña luz, y a su lumbre muerden sus polillas."
+},
+"tobin":{
+"name":"Tobin",
+"line":"El campanero. Cuelga campanas ahora y las deja caer todas en un mismo instante."
+},
+"isolde":{
+"name":"Isolde",
+"line":"La sopladora de vidrio. Su coraza de vidrio se queda y corta a quien la rompe. Puede que la rompa ella antes."
+}
+},
+"say":{
+"plus":"{{n}} (+{{a}} por {{what}})",
+"per":"{{a}} por {{what}}",
+"if":"Si {{if}}: {{do}}",
+"ifAlso":"Además, si {{if}}: {{do}}",
+"repeated":"{{n}} veces: {{do}}",
+"else":"Si no: {{do}}",
+"when":"Solo si {{if}}.",
+"on":"{{on}}: {{do}}",
+"every":"{{on}}, cada {{n}} veces: {{do}}",
+"onceTurn":"{{on}}, una vez por turno: {{do}}",
+"always":"Durante todo el combate. {{do}}",
+"held":"Si está en tu mano al terminar el turno: {{do}}",
+"next":"Próximo turno: {{do}}",
+"toll_many":"En {{count}} turnos suena la campana: {{do}}",
+"toll_one":"En {{count}} turno suena la campana: {{do}}",
+"toll_other":"En {{count}} turnos suena la campana: {{do}}",
+"all":"todo",
+"onceFight":"{{on}}, una vez por combate: {{do}}",
+"uses_many":"{{on}}, solo {{count}} veces: {{do}}",
+"uses_one":"{{on}}, solo {{count}} vez: {{do}}",
+"uses_other":"{{on}}, solo {{count}} veces: {{do}}",
+"onIf":"{{on}}, si {{if}}",
+"each":"Por cada {{what}}: {{do}}"
+},
+"count":{
+"r":"llama roja",
+"s":"llama azul",
+"a":"llama dorada",
+"p":"llama blanca",
+"k":"llama de sombra",
+"lit":"llama encendida",
+"room":"sitio libre del farol",
+"hand":"carta en mano",
+"draw":"carta de tu mazo de robo",
+"spent":"carta usada",
+"burnt":"carta consumida",
+"x":"gota de aceite gastada",
+"wound":"herida del enemigo",
+"dim":"turno que le queda de debilidad",
+"smoulder":"punto de combustión",
+"guard":"punto de guardia",
+"might":"punto de fuerza",
+"oil":"gota de aceite restante",
+"shone":"llamarada de este turno",
+"blazes":"llamarada de este combate",
+"played":"carta jugada antes que ella este turno",
+"red":"carta roja jugada este turno",
+"blue":"carta azul jugada este turno",
+"gold":"carta dorada jugada este turno",
+"foes":"enemigo en pie",
+"hurt":"vez que perdiste vida en este combate",
+"gone":"decena de vida que te falta",
+"turn":"turno de este combate",
+"deck":"carta de tu mazo",
+"moths":"polilla",
+"glass":"punto de vidrio",
+"tolls":"campana colgada",
+"keeps":"recuerdo"
+},
+"cond":{
+"joined":"hay {{n}} llamas del mismo color juntas",
+"last":"la última llama es de color {{color}}",
+"will":"el enemigo está a punto de golpear",
+"half":"tienes la mitad de tu vida o menos",
+"atleast":"{{what}}: {{n}} o más",
+"below":"{{what}}: menos de {{n}}",
+"none":"{{what}}: 0",
+"blazed":"hubo llamarada este turno",
+"few":{
+"r":"hay menos de {{n}} llamas rojas encendidas",
+"s":"hay menos de {{n}} llamas azules encendidas",
+"a":"hay menos de {{n}} llamas doradas encendidas",
+"p":"hay menos de {{n}} llamas blancas encendidas",
+"k":"hay menos de {{n}} llamas de sombra encendidas",
+"lit":"hay menos de {{n}} llamas encendidas",
+"hand":"tienes menos de {{n}} cartas en mano",
+"draw":"tu mazo de robo tiene menos de {{n}} cartas",
+"spent":"tienes menos de {{n}} cartas usadas",
+"burnt":"se han consumido menos de {{n}} cartas",
+"wound":"el enemigo tiene menos de {{n}} heridas",
+"dim":"al enemigo le quedan menos de {{n}} turnos de debilidad",
+"smoulder":"el enemigo tiene menos de {{n}} de combustión",
+"guard":"tienes menos de {{n}} de guardia",
+"might":"tienes menos de {{n}} de fuerza",
+"oil":"te quedan menos de {{n}} de aceite",
+"shone":"hubo menos de {{n}} llamaradas este turno",
+"blazes":"hubo menos de {{n}} llamaradas en este combate",
+"played":"jugaste menos de {{n}} cartas antes que ella este turno",
+"red":"jugaste menos de {{n}} cartas rojas este turno",
+"blue":"jugaste menos de {{n}} cartas azules este turno",
+"gold":"jugaste menos de {{n}} cartas doradas este turno",
+"foes":"solo queda un enemigo en pie",
+"hurt":"perdiste vida menos de {{n}} veces en este combate",
+"turn":"aún no ha llegado el turno {{n}}",
+"deck":"tu mazo tiene menos de {{n}} cartas",
+"moths":"tienes menos de {{n}} polillas",
+"glass":"tienes menos de {{n}} de vidrio",
+"tolls":"cuelgan menos de {{n}} campanas"
+},
+"no":{
+"r":"no hay ninguna llama roja encendida",
+"s":"no hay ninguna llama azul encendida",
+"a":"no hay ninguna llama dorada encendida",
+"p":"no hay ninguna llama blanca encendida",
+"k":"no hay ninguna llama de sombra encendida",
+"lit":"no hay ninguna llama encendida",
+"hand":"tu mano está vacía",
+"draw":"tu mazo de robo está vacío",
+"spent":"no tienes cartas usadas",
+"burnt":"no se ha consumido ninguna carta",
+"wound":"el enemigo no tiene heridas",
+"dim":"el enemigo no está debilitado",
+"smoulder":"el enemigo no tiene combustión",
+"guard":"no tienes guardia",
+"might":"no tienes fuerza",
+"oil":"no te queda aceite",
+"shone":"no hubo llamarada este turno",
+"blazes":"no hubo llamarada en este combate",
+"played":"es la primera carta del turno",
+"red":"no jugaste cartas rojas este turno",
+"blue":"no jugaste cartas azules este turno",
+"gold":"no jugaste cartas doradas este turno",
+"foes":"no queda ningún enemigo en pie",
+"hurt":"no has perdido vida en este combate",
+"turn":"el combate no ha empezado",
+"deck":"tu mazo está vacío",
+"moths":"no tienes polillas",
+"glass":"no tienes vidrio",
+"tolls":"no cuelga ninguna campana"
+},
+"at":{
+"r":"hay al menos {{count}} llamas rojas encendidas",
+"s":"hay al menos {{count}} llamas azules encendidas",
+"a":"hay al menos {{count}} llamas doradas encendidas",
+"p":"hay al menos {{count}} llamas blancas encendidas",
+"k":"hay al menos {{count}} llamas de sombra encendidas",
+"lit":"hay al menos {{count}} llamas encendidas",
+"hand":"aún tienes al menos {{count}} cartas en mano",
+"draw":"tu mazo de robo tiene al menos {{count}} cartas",
+"spent":"tienes al menos {{count}} cartas usadas",
+"burnt":"se han consumido al menos {{count}} cartas",
+"wound":"el enemigo tiene al menos {{count}} heridas",
+"dim":"al enemigo le quedan al menos {{count}} turnos de debilidad",
+"smoulder":"el enemigo tiene al menos {{count}} de combustión",
+"guard":"tienes al menos {{count}} de guardia",
+"might":"tienes al menos {{count}} de fuerza",
+"oil":"te quedan al menos {{count}} de aceite",
+"shone":"hubo al menos {{count}} llamaradas este turno",
+"blazes":"hubo al menos {{count}} llamaradas en este combate",
+"played":"jugaste al menos {{count}} cartas antes que ella este turno",
+"red":"jugaste al menos {{count}} cartas rojas este turno",
+"blue":"jugaste al menos {{count}} cartas azules este turno",
+"gold":"jugaste al menos {{count}} cartas doradas este turno",
+"foes":"hay al menos {{count}} enemigos en pie",
+"hurt":"perdiste vida al menos {{count}} veces en este combate",
+"turn":"es el turno {{count}} o posterior",
+"deck":"tu mazo tiene al menos {{count}} cartas",
+"moths":"tienes al menos {{count}} polillas",
+"glass":"tienes al menos {{count}} de vidrio",
+"tolls":"cuelgan al menos {{count}} campanas"
+},
+"one":{
+"r":"hay una llama roja encendida",
+"s":"hay una llama azul encendida",
+"a":"hay una llama dorada encendida",
+"p":"hay una llama blanca encendida",
+"k":"hay una llama de sombra encendida",
+"lit":"hay una llama encendida",
+"hand":"aún tienes una carta en mano",
+"draw":"tu mazo de robo tiene una carta",
+"spent":"tienes una carta usada",
+"burnt":"se ha consumido una carta",
+"wound":"el enemigo tiene una herida",
+"dim":"el enemigo está debilitado",
+"smoulder":"el enemigo tiene combustión",
+"guard":"tienes guardia",
+"might":"tienes fuerza",
+"oil":"te queda aceite",
+"shone":"hubo llamarada este turno",
+"blazes":"hubo llamarada en este combate",
+"played":"jugaste una carta antes que ella este turno",
+"red":"jugaste una carta roja este turno",
+"blue":"jugaste una carta azul este turno",
+"gold":"jugaste una carta dorada este turno",
+"foes":"hay un enemigo en pie",
+"hurt":"has perdido vida en este combate",
+"turn":"el combate ha empezado",
+"deck":"tu mazo tiene una carta",
+"moths":"tienes una polilla",
+"glass":"tienes vidrio",
+"tolls":"cuelga una campana"
+}
+},
+"on":{
+"fight":"Al empezar un combate",
+"turn":"Al empezar tu turno",
+"end":"Al terminar tu turno",
+"play":"Al jugar una carta",
+"play_r":"Al jugar una carta roja",
+"play_s":"Al jugar una carta azul",
+"play_a":"Al jugar una carta dorada",
+"shine":"Con cada llamarada",
+"whole":"Cuando arden cuatro o más llamas juntas en una llamarada",
+"hurt":"Cuando pierdes vida",
+"held":"Cuando paras un golpe entero",
+"kill":"Cuando cae un enemigo",
+"burnt":"Cuando se consume una carta",
+"shuffle":"Cuando se barajan tus cartas usadas",
+"wounded":"Cuando hieres a un enemigo",
+"guarded":"Cuando ganas guardia",
+"drink":"Cuando usas un frasco",
+"ring":"Cuando suena una campana",
+"shattered":"Cuando se rompe tu vidrio",
+"won":"Al ganar el combate",
+"shine_r":"Con cada llamarada roja",
+"shine_s":"Con cada llamarada azul",
+"shine_a":"Con cada llamarada dorada",
+"take":"Al tomarlo",
+"floor":"En cada piso",
+"rest":"Al llegar a un descanso",
+"shop":"Al llegar a una tienda",
+"event":"Al dar con algo extraño",
+"chest":"Al abrir un tesoro",
+"polish":"Al pulir una carta",
+"card":"Cuando una carta entra en tu mazo",
+"boss":"Cuando cae un jefe"
+},
+"climb":{
+"tower":"La torre entera",
+"full":"La torre corta"
+},
+"own":{
+"title":"A mi manera",
+"line":"Prepara la subida como quieras. No cuenta para las clasificaciones.",
+"seed":"Número de torre",
+"any":"cualquiera",
+"go":"A mi manera: piso {{floor}} de {{all}}"
+},
+"more":{
+"oil_many":"{{count}} más de aceite cada turno.",
+"oil_one":"{{count}} más de aceite cada turno.",
+"oil_other":"{{count}} más de aceite cada turno.",
+"oilLess":"{{n}} menos de aceite cada turno.",
+"hand_many":"{{count}} cartas más cada turno.",
+"hand_one":"{{count}} carta más cada turno.",
+"hand_other":"{{count}} cartas más cada turno.",
+"handLess_many":"{{count}} cartas menos cada turno.",
+"handLess_one":"{{count}} carta menos cada turno.",
+"handLess_other":"{{count}} cartas menos cada turno.",
+"first_many":"{{count}} cartas más en el primer turno de un combate.",
+"first_one":"{{count}} carta más en el primer turno de un combate.",
+"first_other":"{{count}} cartas más en el primer turno de un combate.",
+"size":"Sitios de más en el farol: {{n}}.",
+"sizeLess":"Sitios de menos en el farol: {{n}}.",
+"long":"Dos o más llamas juntas de color {{color}} arden como si hubiera una más.",
+"long3":"Tres llamas juntas arden como cuatro.",
+"blaze":"El rojo y el azul del farol arden un {{n}} % más.",
+"blazeLess":"El rojo y el azul del farol arden un {{n}} % menos.",
+"blazeOf":"En la llamarada, el {{color}} arde un {{n}} % más.",
+"blazeOfLess":"En la llamarada, el {{color}} arde un {{n}} % menos.",
+"offer_many":"{{count}} cartas más para elegir tras un combate.",
+"offer_one":"{{count}} carta más para elegir tras un combate.",
+"offer_other":"{{count}} cartas más para elegir tras un combate.",
+"offerLess_many":"{{count}} cartas menos para elegir tras un combate.",
+"offerLess_one":"{{count}} carta menos para elegir tras un combate.",
+"offerLess_other":"{{count}} cartas menos para elegir tras un combate.",
+"vials_many":"Sitio para {{count}} frascos más.",
+"vials_one":"Sitio para {{count}} frasco más.",
+"vials_other":"Sitio para {{count}} frascos más.",
+"vialsLess":"Sitios de menos para frascos: {{n}}.",
+"price":"Las tiendas son un {{n}} % más caras.",
+"priceLess":"Las tiendas son un {{n}} % más baratas.",
+"rest":"Descansar cura un {{n}} % más de tu vida máxima.",
+"restLess":"Descansar cura un {{n}} % menos de tu vida máxima.",
+"coins":"Encuentras un {{n}} % más de monedas.",
+"coinsLess":"Encuentras un {{n}} % menos de monedas.",
+"keepguard":"Hasta {{n}} de guardia se queda al empezar tu turno.",
+"keepoil":"El aceite que no usas se queda.",
+"keephand":"Las cartas que no juegas se quedan en tu mano.",
+"glassmost":"Puedes tener {{n}} más de vidrio.",
+"nodraw":"No puedes robar cartas durante tu turno.",
+"norest":"No puedes elegir «Descansar» en un descanso.",
+"noshop":"Las tiendas están cerradas para ti.",
+"nopolish":"No puedes pulir cartas en un descanso.",
+"nocoins":"Ya no encuentras monedas.",
+"noheal":"Nada puede curarte.",
+"foehp":"Los enemigos tienen un {{n}} % más de vida.",
+"foehpLess":"Los enemigos tienen un {{n}} % menos de vida.",
+"foemight":"Los enemigos hacen {{n}} más de daño.",
+"foemightLess":"Los enemigos hacen {{n}} menos de daño.",
+"revive":"Una sola vez, cuando vas a caer, te levantas con el {{n}} % de tu vida.",
+"shade":"Cada combate empieza con una llama de sombra.",
+"cold":"No hay descanso. En su lugar te espera un recuerdo.",
+"strangers":"Se te ofrecen cartas de todos los héroes.",
+"glassmostLess":"Puedes tener {{n}} menos de vidrio.",
+"two":"En la cima esperan dos jefes.",
+"wings":"Puedes ir a cualquier lugar del piso siguiente.",
+"strong":"Desde el sexto piso de cada parte, la mitad de los combates son contra enemigos fuertes.",
+"threefold":"Cada carta que eliges llega por triplicado.",
+"hunt":"Los combates comunes dejan un recuerdo en lugar de cartas.",
+"rares":"Tras los combates solo se ofrecen cartas raras.",
+"endless":"La torre no termina nunca. Sus tres partes vuelven una y otra vez, y a cada vuelta todos los enemigos son más fuertes."
+},
+"way":{
+"nothing":"No ocurre nada.",
+"hp":"Pierdes {{n}} de vida.",
+"heal":"Te curas {{n}}.",
+"healall":"Recuperas toda tu vida.",
+"healpart":"Recuperas el {{n}} % de tu vida máxima.",
+"most":"Tu vida máxima sube {{n}}.",
+"mostLess":"Tu vida máxima baja {{n}}.",
+"mostpart":"Tu vida máxima baja al {{n}} %.",
+"coins_many":"Ganas {{count}} monedas.",
+"coins_one":"Ganas {{count}} moneda.",
+"coins_other":"Ganas {{count}} monedas.",
+"pay_many":"Pagas {{count}} monedas.",
+"pay_one":"Pagas {{count}} moneda.",
+"pay_other":"Pagas {{count}} monedas.",
+"vials_many":"Ganas {{count}} frascos.",
+"vials_one":"Ganas {{count}} frasco.",
+"vials_other":"Ganas {{count}} frascos.",
+"named":"Ganas {{name}}.",
+"polish_many":"Se pulen {{count}} cartas al azar.",
+"polish_one":"Se pule {{count}} carta al azar.",
+"polish_other":"Se pulen {{count}} cartas al azar.",
+"polishall":"Se pulen todas tus cartas.",
+"swap_many":"{{count}} de tus primeras cartas se convierten en otras.",
+"swap_one":"{{count}} de tus primeras cartas se convierte en otra.",
+"swap_other":"{{count}} de tus primeras cartas se convierten en otras.",
+"rare":"Eliges una de tres cartas raras.",
+"cards":"Eliges una de tres cartas.",
+"cards2":"Eliges una de tres cartas poco comunes.",
+"anycards":"Eliges una de tres cartas que no son de nadie.",
+"card":"{{name}} entra en tu mazo.",
+"keep":"Eliges uno de tres recuerdos.",
+"keepBoss":"Eliges uno de tres recuerdos de jefe.",
+"gain_many":"Ganas {{count}} recuerdos al azar.",
+"gain_one":"Ganas {{count}} recuerdo al azar.",
+"gain_other":"Ganas {{count}} recuerdos al azar.",
+"gainBoss":"Ganas un recuerdo de jefe al azar.",
+"losekeep":"Pierdes un recuerdo al azar.",
+"cut_many":"Quitas {{count}} cartas de tu mazo.",
+"cut_one":"Quitas {{count}} carta de tu mazo.",
+"cut_other":"Quitas {{count}} cartas de tu mazo.",
+"choosePolish_many":"Eliges {{count}} cartas para pulir.",
+"choosePolish_one":"Eliges {{count}} carta para pulir.",
+"choosePolish_other":"Eliges {{count}} cartas para pulir.",
+"copy_many":"Copias {{count}} cartas de tu mazo.",
+"copy_one":"Copias {{count}} carta de tu mazo.",
+"copy_other":"Copias {{count}} cartas de tu mazo.",
+"change_many":"Cambias {{count}} cartas de tu mazo por otras.",
+"change_one":"Cambias {{count}} carta de tu mazo por otra.",
+"change_other":"Cambias {{count}} cartas de tu mazo por otras.",
+"cutburdens":"Todas las cargas salen de tu mazo.",
+"fight":"Combate: {{names}}.",
+"odds":"{{n}} de cada 100: {{do}}",
+"oddsElse":"En otro caso: {{do}}",
+"embers_many":"El próximo combate empieza con {{count}} llamas blancas.",
+"embers_one":"El próximo combate empieza con {{count}} llama blanca.",
+"embers_other":"El próximo combate empieza con {{count}} llamas blancas.",
+"go":"A ver qué pasa.",
+"needCoins":"Necesitas {{n}} monedas.",
+"needHp":"Necesitas {{n}} de vida.",
+"needKeeps":"Necesitas un recuerdo.",
+"needBurdens":"Necesitas una carga.",
+"needVials":"Necesitas un frasco.",
+"cardMany":"{{n}} × {{name}} entran en tu mazo.",
+"draft_many":"Tu mazo está vacío: elige una de tres cartas, {{count}} veces.",
+"draft_one":"Tu mazo está vacío: elige una de tres cartas, {{count}} vez.",
+"draft_other":"Tu mazo está vacío: elige una de tres cartas, {{count}} veces.",
+"heap_many":"Tu mazo es de {{count}} cartas al azar.",
+"heap_one":"Tu mazo es de {{count}} carta al azar.",
+"heap_other":"Tu mazo es de {{count}} cartas al azar."
+},
+"trait":{
+"rage":"Cada llamarada le da {{n}} de fuerza.",
+"idle":"Si tu turno termina sin llamarada, gana {{n}} de fuerza.",
+"hide":"Pierde como mucho {{n}} de vida en cada uno de tus turnos.",
+"shy":"Ningún golpe le quita más de {{n}}.",
+"shell":"Su guardia no se va al empezar su turno.",
+"split":"Al caer, salen de él dos más pequeños.",
+"wrath":"Cuando cae otro enemigo, gana {{n}} de fuerza.",
+"last":"Al caer: {{do}}",
+"flameeater":"Cuando arde el {{color}} en una llamarada, se cura {{n}} por cada llama.",
+"count":"Cada {{n}} cartas que juegas: {{do}}"
+},
+"ask":{
+"burn_many":"Elige {{count}} cartas para consumir",
+"burn_one":"Elige {{count}} carta para consumir",
+"burn_other":"Elige {{count}} cartas para consumir",
+"throw_many":"Elige {{count}} cartas para descartar",
+"throw_one":"Elige {{count}} carta para descartar",
+"throw_other":"Elige {{count}} cartas para descartar",
+"shape":"Elige una carta para pulir en este combate",
+"hand_many":"Lleva {{count}} cartas a tu mano",
+"hand_one":"Lleva {{count}} carta a tu mano",
+"hand_other":"Lleva {{count}} cartas a tu mano",
+"top_many":"Pon {{count}} cartas encima de tu mazo de robo",
+"top_one":"Pon {{count}} carta encima de tu mazo de robo",
+"top_other":"Pon {{count}} cartas encima de tu mazo de robo",
+"copy_many":"Copia {{count}} cartas en tu mano",
+"copy_one":"Copia {{count}} carta en tu mano",
+"copy_other":"Copia {{count}} cartas en tu mano",
+"do":"Esta"
+},
+"spark":{
+"have":"Brasas: {{n}} de 3"
+},
+"deed":{
+"up-wick":{
+"name":"El camino del farolero",
+"text":"Llega a la cima de la torre entera con Wick."
+},
+"up-mora":{
+"name":"El camino de la polilla",
+"text":"Llega a la cima de la torre entera con Mora."
+},
+"up-tobin":{
+"name":"El camino de la campana",
+"text":"Llega a la cima de la torre entera con Tobin."
+},
+"up-isolde":{
+"name":"El camino de vidrio",
+"text":"Llega a la cima de la torre entera con Isolde."
+},
+"short-top":{
+"name":"Por la escalera corta",
+"text":"Llega a la cima de la torre corta."
+},
+"first-dark":{
+"name":"Luz en la raíz",
+"text":"Sube las tres brasas y acaba con la Primera Oscuridad."
+},
+"night-5":{
+"name":"Cinco noches",
+"text":"Llega a la cima de la torre entera en la noche 5 o más dura."
+},
+"night-10":{
+"name":"Diez noches",
+"text":"Llega a la cima de la torre entera en la noche 10 o más dura."
+},
+"night-15":{
+"name":"Quince noches",
+"text":"Llega a la cima de la torre entera en la noche 15 o más dura."
+},
+"night-21":{
+"name":"La noche más larga de todas",
+"text":"Llega a la cima de la torre entera en la noche 21."
+},
+"boss-1":{
+"name":"Fuera del agua",
+"text":"Vence al jefe de la primera parte."
+},
+"boss-2":{
+"name":"Fuera de las cadenas",
+"text":"Vence al jefe de la segunda parte."
+},
+"boss-3":{
+"name":"Sobre las nubes",
+"text":"Vence al jefe de la tercera parte."
+},
+"clean-elite":{
+"name":"Ni un rasguño",
+"text":"Vence a un enemigo fuerte sin perder vida."
+},
+"clean-boss":{
+"name":"Intacto",
+"text":"Vence a un jefe sin perder vida."
+},
+"one-turn":{
+"name":"De un solo aliento",
+"text":"Gana un combate en tu primer turno."
+},
+"boss-quick":{
+"name":"Antes de que despertara",
+"text":"Vence a un jefe en 4 turnos o menos."
+},
+"long-fight":{
+"name":"Quien más aguanta",
+"text":"Gana un combate que haya durado 15 turnos."
+},
+"last-life":{
+"name":"Por un hilo",
+"text":"Gana un combate con 3 de vida o menos."
+},
+"light-150":{
+"name":"Se ve desde el valle",
+"text":"Haz que una sola llamarada brille por 150."
+},
+"light-400":{
+"name":"Un segundo sol",
+"text":"Haz que una sola llamarada brille por 400."
+},
+"three-blazes":{
+"name":"Tres seguidas",
+"text":"Consigue 3 llamaradas en un turno."
+},
+"blow-100":{
+"name":"Mano pesada",
+"text":"Quita 100 de vida a un enemigo de una sola vez."
+},
+"blow-250":{
+"name":"Nada queda en pie",
+"text":"Quita 250 de vida a un enemigo de una sola vez."
+},
+"guard-100":{
+"name":"El muro",
+"text":"Ten 100 de guardia a la vez."
+},
+"might-15":{
+"name":"Fuerte como un buey",
+"text":"Ten 15 de fuerza en un combate."
+},
+"thorns-12":{
+"name":"No tocar",
+"text":"Ten 12 de espinas en un combate."
+},
+"played-15":{
+"name":"Dedos rápidos",
+"text":"Juega 15 cartas en un turno."
+},
+"hand-10":{
+"name":"Con las manos llenas",
+"text":"Ten 9 cartas en la mano a la vez."
+},
+"burnt-12":{
+"name":"Que arda todo",
+"text":"Consume 12 cartas en un combate."
+},
+"lit-6":{
+"name":"Una mecha más larga",
+"text":"Con Wick, ten 6 llamas encendidas a la vez."
+},
+"moths-40":{
+"name":"El enjambre",
+"text":"Ten 40 polillas alrededor de la luz."
+},
+"tolls-5":{
+"name":"Carillón",
+"text":"Ten 5 campanas colgadas a la vez."
+},
+"glass-30":{
+"name":"La casa de vidrio",
+"text":"Resguárdate tras 30 de vidrio."
+},
+"smoulder-50":{
+"name":"Fuego lento",
+"text":"Lleva a un enemigo a 50 de combustión."
+},
+"wound-30":{
+"name":"Como un colador",
+"text":"Causa 30 heridas a un enemigo."
+},
+"small-deck":{
+"name":"Un hatillo ligero",
+"text":"Llega a una cima con 15 cartas o menos."
+},
+"big-deck":{
+"name":"Todo lo que tengo",
+"text":"Llega a una cima con 40 cartas o más."
+},
+"all-polished":{
+"name":"Sin una mancha",
+"text":"Llega a una cima con todas las cartas pulidas."
+},
+"no-rare":{
+"name":"Cosas sencillas",
+"text":"Llega a la cima de la torre entera sin cartas raras."
+},
+"burdens-4":{
+"name":"Bajo el peso",
+"text":"Llega a una cima con 4 cargas en tu mazo."
+},
+"full-life":{
+"name":"Como la mañana",
+"text":"Llega a una cima con toda tu vida."
+},
+"quick-top":{
+"name":"De un tirón",
+"text":"Llega a la cima de la torre entera en 60 turnos o menos."
+},
+"coins-600":{
+"name":"Bolsillos pesados",
+"text":"Lleva 600 monedas."
+},
+"keeps-20":{
+"name":"Ni un gancho libre",
+"text":"Lleva 20 recuerdos."
+},
+"runs-10":{
+"name":"Otra vez",
+"text":"Completa 10 subidas."
+},
+"runs-100":{
+"name":"Y otra vez",
+"text":"Completa 100 subidas."
+},
+"days-7":{
+"name":"Cada anochecer",
+"text":"Sube a la torre del día 7 días seguidos."
+},
+"found-250":{
+"name":"Mirada curiosa",
+"text":"Encuentra 250 cosas distintas en la torre."
+},
+"found-600":{
+"name":"Nada oculto",
+"text":"Encuentra 600 cosas distintas en la torre."
+},
+"keeps-few":{
+"name":"Perchas vacías",
+"text":"Llega a la cima de la torre entera con 4 recuerdos o menos."
+},
+"coins-none":{
+"name":"Nada para el barquero",
+"text":"Llega a la cima con 5 monedas o menos."
+},
+"unpolished":{
+"name":"Tal como vinieron",
+"text":"Llega a la cima sin ninguna carta pulida."
+},
+"no-red":{
+"name":"Sin llama roja",
+"text":"Llega a la cima sin una sola carta roja."
+},
+"rares-8":{
+"name":"Una mano de maravillas",
+"text":"Llega a la cima con 8 cartas raras."
+},
+"fell-3":{
+"name":"Todos a la vez",
+"text":"Derriba a 3 enemigos de una sola vez."
+},
+"oil-8":{
+"name":"Hasta el borde",
+"text":"Ten 8 de aceite a la vez."
+},
+"dim-8":{
+"name":"Apenas una sombra",
+"text":"Acumula 8 de debilidad en un enemigo."
+},
+"vials-4":{
+"name":"Tintineo",
+"text":"Lleva 4 frascos a la vez."
+},
+"most-100":{
+"name":"Cirio grueso",
+"text":"Ten 100 de vida máxima."
+}
+},
+"book":{
+"title":"El libro",
+"of":"{{n}} de {{all}}",
+"any":"De todos",
+"burden":"Cargas y más",
+"did":"Logrado",
+"again":"Subir otra vez a esta",
+"tabs":{
+"cards":"Cartas",
+"keeps":"Recuerdos",
+"vials":"Frascos",
+"foes":"Enemigos",
+"deeds":"Hazañas",
+"past":"Subidas pasadas"
+},
+"none":{
+"cards":"Aún no has encontrado ninguna.",
+"keeps":"Aún no has encontrado ningún recuerdo.",
+"vials":"Aún no has encontrado ningún frasco.",
+"foes":"Aún no has encontrado ningún enemigo.",
+"past":"Aún no hay ninguna subida a tus espaldas."
+},
+"life":"Vida {{n}}."
+}
 }

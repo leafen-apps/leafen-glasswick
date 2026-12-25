@@ -1,0 +1,242 @@
+{
+ "en": {
+  "card": {
+   "swing": "Mallet Swing",
+   "brace": "Dig In",
+   "handbell": "Hand Bell",
+   "tug": "Tug the Cord",
+   "deepbell": "Deep Bell",
+   "crackedbell": "Split Bell",
+   "sheepbells": "Sheep Bells",
+   "widearc": "Wide Arc",
+   "ironhead": "Iron Head",
+   "backswing": "Back Swing",
+   "clapper": "Loose Clapper",
+   "slowstep": "Slow Step",
+   "waitingblow": "Waiting Blow",
+   "shoulderin": "Shoulder In",
+   "muffledbell": "Muffled Bell",
+   "bronzewall": "Bronze Wall",
+   "widestance": "Under the Yoke",
+   "waxrag": "Wax and Rag",
+   "leanin": "Lean In",
+   "lowhum": "Low Hum",
+   "doorsill": "Door Sill",
+   "tinbell": "Tin Bell",
+   "windchime": "Wind Chime",
+   "handoverhand": "Hand Over Hand",
+   "cuppedear": "Cupped Ear",
+   "chalkmark": "Chalk Mark",
+   "thinbell": "Thin Bell",
+   "barerope": "Bare Rope",
+   "struckbronze": "Struck Bronze",
+   "towerbell": "Tower Bell",
+   "twinbells": "Twin Bells",
+   "secondblow": "While They Reel",
+   "nailhail": "Hail of Nails",
+   "rustbell": "Rust Bell",
+   "ropeburn": "Rope Burn",
+   "pound": "Keep Pounding",
+   "splinterbell": "Flying Splinters",
+   "heldhammer": "Heavier Still",
+   "breakframe": "Break the Frame",
+   "coldiron": "Quenched Iron",
+   "eveningbell": "Evening Bell",
+   "countstrokes": "Count the Strokes",
+   "underbell": "Hide in the Bell",
+   "bellskirt": "Spiked Rim",
+   "ringingears": "Ringing Ears",
+   "towerwalls": "Thick Walls",
+   "wetrope": "Wet Rope",
+   "twohands": "Both Hands",
+   "wearythem": "Wear Them Down",
+   "oldknees": "Old Knees",
+   "pullrope": "Hang on the Rope",
+   "bellwatch": "Awake at the Bell",
+   "samehour": "Struck Twice",
+   "slowoil": "Oil Bell",
+   "middaybell": "Midday Bell",
+   "errand": "Bell Mouse",
+   "polishbronze": "Polish the Bronze",
+   "lightyoke": "Set the Yoke Down",
+   "moonbell": "Moon Bell",
+   "plumbweight": "Dead Weight",
+   "greatbell": "The Great Bell",
+   "thirteenth": "Last Stroke",
+   "secondpeal": "Teeth of the Bell",
+   "longpeal": "Long Peal",
+   "fullswing": "Full Swing",
+   "swayingyoke": "Swaying Yoke",
+   "fallenbell": "Drop the Bell",
+   "bareyoke": "Empty Beam",
+   "nightbell": "Night Bell",
+   "unhurried": "Unhurried",
+   "outsideknock": "Knock From Outside",
+   "lullaby": "Slow Lullaby",
+   "stoppedhour": "Stopped Hour",
+   "alltogether": "All Together",
+   "tirelesshand": "Tireless Hand",
+   "goldtongue": "Golden Tongue",
+   "castanew": "Cast Anew",
+   "goldenhour": "Golden Hour"
+  },
+  "keep": {
+   "yokebell": {
+    "name": "Oak Yoke"
+   },
+   "ropeglove": {
+    "name": "Worn Glove"
+   },
+   "beeswax": {
+    "name": "Lump of Beeswax"
+   },
+   "ropeend": {
+    "name": "Rope End"
+   },
+   "bruisebell": {
+    "name": "Dented Cowbell"
+   },
+   "leadclapper": {
+    "name": "Lead Clapper"
+   },
+   "smallgong": {
+    "name": "Small Gong"
+   },
+   "deafcap": {
+    "name": "Felt Cap"
+   },
+   "patientpurse": {
+    "name": "Patient Oil Flask"
+   },
+   "stormtongue": {
+    "name": "Storm Tongue"
+   }
+  },
+  "hero": {
+   "tobin": {
+    "name": "Tobin",
+    "line": "The bell ringer. Hangs bells now, and lets them all come down in one moment."
+   }
+  }
+ },
+ "ko": {
+  "card": {
+   "swing": "나무메 치기",
+   "brace": "버티고 서기",
+   "handbell": "손종",
+   "tug": "줄 당기기",
+   "deepbell": "깊은 종",
+   "crackedbell": "갈라진 종",
+   "sheepbells": "양 떼 방울",
+   "widearc": "넓은 호",
+   "ironhead": "쇠머리",
+   "backswing": "되돌려 치기",
+   "clapper": "빠진 종추",
+   "slowstep": "느린 걸음",
+   "waitingblow": "기다린 한 방",
+   "shoulderin": "어깨로 밀기",
+   "muffledbell": "감싼 종",
+   "bronzewall": "청동 벽",
+   "widestance": "멍에 아래",
+   "waxrag": "밀랍과 헝겊",
+   "leanin": "몸 기울이기",
+   "lowhum": "낮은 울림",
+   "doorsill": "문지방",
+   "tinbell": "양철 방울",
+   "windchime": "바람 종",
+   "handoverhand": "번갈아 당기기",
+   "cuppedear": "귀 기울이기",
+   "chalkmark": "분필 자국",
+   "thinbell": "얇은 종",
+   "barerope": "맨 밧줄",
+   "struckbronze": "두드린 청동",
+   "towerbell": "탑의 종",
+   "twinbells": "쌍둥이 종",
+   "secondblow": "비틀거릴 때",
+   "nailhail": "쏟아지는 못",
+   "rustbell": "녹슨 종",
+   "ropeburn": "밧줄에 쓸리기",
+   "pound": "거듭 치기",
+   "splinterbell": "튀는 쇳조각",
+   "heldhammer": "더 무겁게",
+   "breakframe": "틀 부수기",
+   "coldiron": "식은 쇠",
+   "eveningbell": "저녁 종",
+   "countstrokes": "종소리 세기",
+   "underbell": "종 속에 숨기",
+   "bellskirt": "가시 테두리",
+   "ringingears": "먹먹한 귀",
+   "towerwalls": "두꺼운 벽",
+   "wetrope": "젖은 밧줄",
+   "twohands": "두 손으로",
+   "wearythem": "지치게 하기",
+   "oldknees": "오래된 무릎",
+   "pullrope": "밧줄에 매달리기",
+   "bellwatch": "종소리에 깨기",
+   "samehour": "두 번 치기",
+   "slowoil": "기름 종",
+   "middaybell": "한낮의 종",
+   "errand": "종탑의 쥐",
+   "polishbronze": "청동 닦기",
+   "lightyoke": "멍에 내려놓기",
+   "moonbell": "달 종",
+   "plumbweight": "묵직한 추",
+   "greatbell": "큰 종",
+   "thirteenth": "마지막 종소리",
+   "secondpeal": "종의 이빨",
+   "longpeal": "긴 울림",
+   "fullswing": "온몸으로 치기",
+   "swayingyoke": "흔들리는 멍에",
+   "fallenbell": "종 떨어뜨리기",
+   "bareyoke": "빈 들보",
+   "nightbell": "밤의 종",
+   "unhurried": "서두르지 않기",
+   "outsideknock": "밖에서 두드리기",
+   "lullaby": "느린 자장가",
+   "stoppedhour": "멈춘 시간",
+   "alltogether": "한꺼번에",
+   "tirelesshand": "지치지 않는 손",
+   "goldtongue": "금빛 종추",
+   "castanew": "다시 부어 만들기",
+   "goldenhour": "황금 시간"
+  },
+  "keep": {
+   "yokebell": {
+    "name": "참나무 멍에"
+   },
+   "ropeglove": {
+    "name": "닳은 장갑"
+   },
+   "beeswax": {
+    "name": "밀랍 한 덩이"
+   },
+   "ropeend": {
+    "name": "밧줄 토막"
+   },
+   "bruisebell": {
+    "name": "찌그러진 소 방울"
+   },
+   "leadclapper": {
+    "name": "납 종추"
+   },
+   "smallgong": {
+    "name": "작은 징"
+   },
+   "deafcap": {
+    "name": "펠트 모자"
+   },
+   "patientpurse": {
+    "name": "느긋한 기름병"
+   },
+   "stormtongue": {
+    "name": "폭풍의 종추"
+   }
+  },
+  "hero": {
+   "tobin": {
+    "name": "토빈",
+    "line": "종지기예요. 종을 미리 걸어 두고, 한순간에 모두 울려요."
+   }
+  }
+ }
+}

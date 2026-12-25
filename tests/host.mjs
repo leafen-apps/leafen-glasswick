@@ -1,18 +1,26 @@
 // A small stand-in for Leafen around the built worker: the Extism calls, the
 // app's SQLite file and people's names, as docs/leafen-guide.md describes them.
 // It is for trying the worker here; it is no Leafen, and never in the package.
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 import { WASI } from "node:wasi";
 
 const here = (name) => new URL(`../${name}`, import.meta.url);
 export const manifest = JSON.parse(readFileSync(here("leafen-service-app.json")));
 
-export async function openHost({ people = { dana: "Dana" } } = {}) {
+/** Takes the steps of data/ in the order of their numbers, those after one or all. */
+export function steps(data, after = 0, to = Infinity) {
+  for (const n of readdirSync(here("data")).map((name) => /^(\d+)\.sql$/.exec(name)?.[1]).filter(Boolean).map(Number).sort((a, b) => a - b)) if (n > after && n <= to) data.exec(readFileSync(here(`data/${n}.sql`), "utf8"));
+}
+
+/** from: a file of what was kept before, which is written on in. later: how much later than it is it is there, in milliseconds, so that days can go by. */
+export async function openHost({ people = { dana: "Dana" }, before = "", later = () => 0, from = "" } = {}) {
   if (!existsSync(here("workers/main.wasm"))) throw new Error("Build the worker first: AGENTS.md says how.");
   const module = await WebAssembly.compile(readFileSync(here("workers/main.wasm")));
-  const data = new DatabaseSync(":memory:");
-  data.exec(readFileSync(here("data/1.sql"), "utf8"));
+  const data = new DatabaseSync(from || ":memory:");
+  // What an earlier version kept is there before the later steps are taken.
+  if (!from) steps(data, 0, before ? 1 : Infinity);
+  if (before) { data.exec(before); steps(data, 1); }
 
   const one = ({ kind, sql, args, expectChanges }) => {
     if (args.some((each) => typeof each === "boolean")) throw new Error("a value that isn't one of SQLite's");
@@ -48,7 +56,7 @@ export async function openHost({ people = { dana: "Dana" } } = {}) {
     const block = (offset) => { for (const [at, bytes] of kept) if (offset >= at && offset < at + BigInt(bytes.length || 1)) return [bytes, Number(offset - at)]; throw new Error("no such memory"); };
     const view = (offset) => { const [bytes, at] = block(offset); return [new DataView(bytes.buffer, bytes.byteOffset), at]; };
     const told = new TextEncoder().encode(JSON.stringify({
-      action, input, by: "person", now: new Date().toISOString(), language: "ko",
+      action, input, by: "person", now: new Date(Date.now() + later()).toISOString(), language: "ko",
       ...(person ? { person: { id: person, name: people[person] } } : {}),
     }));
     const answering = (does) => (offset) => {
@@ -78,8 +86,11 @@ export async function openHost({ people = { dana: "Dana" } } = {}) {
       })),
     };
     const wasi = new WASI({ version: "preview1" });
-    const instance = await WebAssembly.instantiate(module, {
-      ...wasi.getImportObject(), "extism:host/env": env,
+    const imports = wasi.getImportObject(), { clock_time_get: clock } = imports.wasi_snapshot_preview1;
+    let instance = null;
+    imports.wasi_snapshot_preview1 = { ...imports.wasi_snapshot_preview1, clock_time_get(id, exact, at) { const said = clock(id, exact, at); if (id === 0) { const view = new DataView(instance.exports.memory.buffer); view.setBigUint64(at, view.getBigUint64(at, true) + BigInt(Math.round(later())) * 1000000n, true); } return said; } };
+    instance = await WebAssembly.instantiate(module, {
+      ...imports, "extism:host/env": env,
       "extism:host/user": new Proxy(user, { get: (has, name) => has[name] ?? (() => { throw new Error(`${name} isn't here`); }), has: () => true }),
     });
     wasi.initialize(instance);

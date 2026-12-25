@@ -1,0 +1,28 @@
+{
+ "en": {
+  "act": {
+   "1": "The Drowned Floors"
+  },
+  "foe": {
+   "leechling": "Light Leech",
+   "snuffer": "Snuffer",
+   "coldeel": "Cold Eel",
+   "wickthief": "Wick Thief",
+   "siltcrab": "Silt Crab",
+   "ferryman": "Drowned Ferryman"
+  }
+ },
+ "ko": {
+  "act": {
+   "1": "물에 잠긴 층"
+  },
+  "foe": {
+   "leechling": "불거머리",
+   "snuffer": "불끄개",
+   "coldeel": "찬물장어",
+   "wickthief": "심지도둑",
+   "siltcrab": "펄게",
+   "ferryman": "물에 잠긴 뱃사공"
+  }
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "en": {
+  "card": {
+   "pipejab": "Pipe Jab",
+   "apron": "Leather Apron",
+   "firstbreath": "First Breath",
+   "glasstap": "Tap the Glass",
+   "knockloose": "Knock It Loose",
+   "splinters": "Splinters",
+   "glowingend": "Glowing End",
+   "barehands": "Bare Hands",
+   "swingpipe": "Swing the Pipe",
+   "cinderthrow": "Shovel of Embers",
+   "sparkspit": "Spitting Sparks",
+   "openstance": "Open Stance",
+   "setdown": "Heavy Ladle",
+   "scorchmark": "Scorch Mark",
+   "thinpane": "Thin Pane",
+   "gatherglass": "Gather Glass",
+   "doublewall": "Double Wall",
+   "startover": "Start Over",
+   "steamcloud": "Steam Cloud",
+   "lowstool": "Low Stool",
+   "slowcooling": "Slow Cooling",
+   "foldedcloth": "Folded Cloth",
+   "deepbreath": "Long Breath",
+   "burntfinger": "Burnt Finger",
+   "feedfurnace": "Feed the Furnace",
+   "sweepup": "Sweep Up",
+   "handfulsand": "Handful of Sand",
+   "sparkseed": "Seed of Fire",
+   "quicktap": "Quick Tap",
+   "leanonglass": "Lean on It",
+   "secondgather": "Second Gather",
+   "feverblow": "Fever Blow",
+   "openfurnace": "Open Furnace",
+   "moltenpour": "Molten Pour",
+   "fancoals": "Fan the Coals",
+   "fulltoburst": "Full to Burst",
+   "jaggededge": "Jagged Edge",
+   "feverheat": "Fever Heat",
+   "whitehot": "White Hot",
+   "brightshards": "Bright Shards",
+   "sharprim": "Sharp Rim",
+   "bigbubble": "Big Bubble",
+   "annealed": "Slow Oven",
+   "safebehind": "Safe Behind It",
+   "sealcrack": "Seal the Crack",
+   "shelfrow": "Full Shelf",
+   "quench": "Quench",
+   "bluntit": "Blunt the Claw",
+   "steadyhands": "Steady Hands",
+   "sitdown": "Sit It Out",
+   "meltagain": "Melt It Again",
+   "fetchback": "Fetch It Back",
+   "wincing": "Wince",
+   "savebreath": "Save Your Breath",
+   "eyeforit": "Good Eye",
+   "scrapbucket": "Scrap Bucket",
+   "goldrim": "Gold Rim",
+   "heatcrack": "Heat Crack",
+   "leftglow": "Last Glow",
+   "clearcast": "Clear Glass",
+   "greatcrash": "Great Crash",
+   "lastheat": "Last of the Heat",
+   "livingfurnace": "Living Furnace",
+   "blowandbreak": "Blow and Break",
+   "furnacemouth": "Furnace Mouth",
+   "glassheart": "Glass Heart",
+   "overblown": "Overblown",
+   "glasshouse": "Glass House",
+   "stainedlight": "Stained Light",
+   "manylayers": "Layer on Layer",
+   "sistershell": "Twin Shell",
+   "glassscar": "Glass Scar",
+   "neverout": "Never Goes Out",
+   "finework": "Fine Work",
+   "allbreath": "All Your Breath",
+   "widemouth": "Wide Mouth",
+   "ringingshards": "Ringing Shards",
+   "prismlight": "Split Light"
+  },
+  "keep": {
+   "oldpipe": {
+    "name": "Old Blowpipe"
+   },
+   "scorchedglove": {
+    "name": "Scorched Glove"
+   },
+   "glassbeads": {
+    "name": "String of Beads"
+   },
+   "bluemarble": {
+    "name": "Blue Marble"
+   },
+   "waterpail": {
+    "name": "Water Pail"
+   },
+   "windowlatch": {
+    "name": "Window Latch"
+   },
+   "cinderpan": {
+    "name": "Cinder Pan"
+   },
+   "thickpane": {
+    "name": "Thick Pane"
+   },
+   "goldhammer": {
+    "name": "Gold Hammer"
+   },
+   "furnacekey": {
+    "name": "Furnace Key"
+   }
+  },
+  "hero": {
+   "isolde": {
+    "name": "Isolde",
+    "line": "Glassblower. Her shell of glass stays, and cuts whoever breaks it. She may break it first."
+   }
+  }
+ },
+ "ko": {
+  "card": {
+   "pipejab": "대롱 찌르기",
+   "apron": "가죽 앞치마",
+   "firstbreath": "첫 숨",
+   "glasstap": "유리 두드리기",
+   "knockloose": "떼어 내기",
+   "splinters": "유리 가시",
+   "glowingend": "달아오른 끝",
+   "barehands": "맨손",
+   "swingpipe": "대롱 휘두르기",
+   "cinderthrow": "잉걸불 한 삽",
+   "sparkspit": "튀는 불똥",
+   "openstance": "열린 자세",
+   "setdown": "무거운 국자",
+   "scorchmark": "그을린 자국",
+   "thinpane": "얇은 유리",
+   "gatherglass": "유리 뜨기",
+   "doublewall": "겹벽",
+   "startover": "처음부터",
+   "steamcloud": "피어난 김",
+   "lowstool": "낮은 걸상",
+   "slowcooling": "천천히 식히기",
+   "foldedcloth": "접은 헝겊",
+   "deepbreath": "깊은 숨",
+   "burntfinger": "덴 손가락",
+   "feedfurnace": "가마에 불 먹이기",
+   "sweepup": "쓸어 담기",
+   "handfulsand": "모래 한 줌",
+   "sparkseed": "불의 씨",
+   "quicktap": "가벼운 톡",
+   "leanonglass": "기대어 밀기",
+   "secondgather": "다시 뜨기",
+   "feverblow": "열오른 한 방",
+   "openfurnace": "열린 가마",
+   "moltenpour": "녹은 유리 붓기",
+   "fancoals": "숯불 부치기",
+   "fulltoburst": "터질 듯이",
+   "jaggededge": "삐죽한 날",
+   "feverheat": "끓는 열",
+   "whitehot": "하얗게 달군 쇠",
+   "brightshards": "빛나는 조각",
+   "sharprim": "날 선 테두리",
+   "bigbubble": "커다란 방울",
+   "annealed": "식힘 가마",
+   "safebehind": "유리 뒤에서",
+   "sealcrack": "금 메우기",
+   "shelfrow": "가득한 선반",
+   "quench": "담금질",
+   "bluntit": "발톱 무디게",
+   "steadyhands": "흔들림 없는 손",
+   "sitdown": "주저앉아 버티기",
+   "meltagain": "다시 녹이기",
+   "fetchback": "되가져오기",
+   "wincing": "움찔",
+   "savebreath": "숨 아끼기",
+   "eyeforit": "밝은 눈",
+   "scrapbucket": "부스러기 통",
+   "goldrim": "금테",
+   "heatcrack": "열에 간 금",
+   "leftglow": "남은 빛",
+   "clearcast": "맑은 유리",
+   "greatcrash": "와장창",
+   "lastheat": "마지막 열기",
+   "livingfurnace": "살아 있는 가마",
+   "blowandbreak": "불고 깨고",
+   "furnacemouth": "가마 아가리",
+   "glassheart": "유리 심장",
+   "overblown": "넘치게 분 유리",
+   "glasshouse": "유리 집",
+   "stainedlight": "물든 빛",
+   "manylayers": "겹겹이",
+   "sistershell": "쌍둥이 껍질",
+   "glassscar": "유리 흉터",
+   "neverout": "꺼지지 않는 가마",
+   "finework": "섬세한 솜씨",
+   "allbreath": "숨을 다해",
+   "widemouth": "넓은 입구",
+   "ringingshards": "울리는 조각",
+   "prismlight": "갈라진 빛"
+  },
+  "keep": {
+   "oldpipe": {
+    "name": "낡은 대롱"
+   },
+   "scorchedglove": {
+    "name": "그을린 장갑"
+   },
+   "glassbeads": {
+    "name": "유리구슬 줄"
+   },
+   "bluemarble": {
+    "name": "푸른 구슬"
+   },
+   "waterpail": {
+    "name": "물동이"
+   },
+   "windowlatch": {
+    "name": "창문 걸쇠"
+   },
+   "cinderpan": {
+    "name": "재받이"
+   },
+   "thickpane": {
+    "name": "두꺼운 유리"
+   },
+   "goldhammer": {
+    "name": "금망치"
+   },
+   "furnacekey": {
+    "name": "가마 열쇠"
+   }
+  },
+  "hero": {
+   "isolde": {
+    "name": "이졸데",
+    "line": "유리 장인이에요. 유리를 불어 몸에 두르고, 때가 오면 깨뜨려요."
+   }
+  }
+ }
+}

@@ -1,0 +1,704 @@
+{
+ "en": {
+  "event": {
+   "altar": {
+    "0": "Reach in to the shoulder",
+    "1": "Drop your coins in",
+    "2": "Leave it burning",
+    "name": "The sunken altar",
+    "line": "A light burns under the black water."
+   },
+   "stillpool": {
+    "0": "Fish with a crumb of light",
+    "1": "Wade in with your crook",
+    "2": "Go around",
+    "name": "The still pool",
+    "line": "Something long turns over beneath."
+   },
+   "ferryman": {
+    "0": "Pay for a dry seat",
+    "1": "Take an oar",
+    "2": "Try on a pair",
+    "name": "The ferryman",
+    "line": "His boat is full of old shoes."
+   },
+   "candlemaker": {
+    "0": "Sit still for a wax likeness",
+    "1": "Give her a card to roll",
+    "2": "Stir the pot for her",
+    "name": "The candle maker",
+    "line": "She needs a wick. Any wick."
+   },
+   "sleepinggiant": {
+    "0": "Pull the loose tooth",
+    "1": "Go through his pockets",
+    "2": "Tiptoe on",
+    "name": "The sleeping giant",
+    "line": "You took his knee for a stair."
+   },
+   "wetlibrary": {
+    "0": "Dry one good page",
+    "1": "Wade to the far shelves",
+    "2": "Burn the driest for warmth",
+    "name": "The drowned library",
+    "line": "The books have grown thick with water."
+   },
+   "lostchild": {
+    "0": "Walk it home",
+    "1": "Give it some of your fire",
+    "2": "Shake your head",
+    "name": "The child on the stair",
+    "line": "It says nothing, and holds out a hand."
+   },
+   "smalldoor": {
+    "0": "Sit down and eat",
+    "1": "Accept what it gives you",
+    "name": "The small door",
+    "line": "Behind it, a table laid for two."
+   },
+   "wetchest": {
+    "0": "Break it open",
+    "1": "Work at it slowly",
+    "2": "Let it be",
+    "name": "The swollen chest",
+    "line": "The wood has shut itself."
+   },
+   "leechbarrel": {
+    "0": "Let them drink a little",
+    "1": "Tip it over",
+    "2": "Roll it downstairs",
+    "name": "The barrel",
+    "line": "It hums, and it is warm to the touch."
+   },
+   "driftbottle": {
+    "0": "Read it",
+    "1": "Keep the bottle",
+    "2": "Write an answer",
+    "name": "The drifting bottle",
+    "line": "There is a letter in it, and no name."
+   },
+   "sunkenbell": {
+    "0": "Dive for the lantern inside",
+    "1": "Ring it once",
+    "2": "Listen from the bank",
+    "name": "The sunken bell",
+    "line": "Fish swim in and out of it."
+   },
+   "mossbed": {
+    "0": "Sleep till you wake",
+    "1": "Rest your eyes",
+    "2": "Look under it",
+    "name": "The bed of moss",
+    "line": "Someone has slept here a long time."
+   },
+   "swingingcage": {
+    "0": "Turn the key",
+    "1": "Take only the key",
+    "2": "Pass your water through",
+    "name": "The swinging cage",
+    "line": "The key is in the lock. Something sits with its back to you."
+   },
+   "chainclerk": {
+    "0": "Sign where he points",
+    "1": "Pay the fee",
+    "2": "Tear out the page",
+    "name": "The clerk of chains",
+    "line": "He writes your name before you give it."
+   },
+   "furnacemouth": {
+    "0": "Throw a card in",
+    "1": "Reach into the coals",
+    "2": "Feed it a keepsake",
+    "name": "The furnace mouth",
+    "line": "It opens when you come near."
+   },
+   "crowcourt": {
+    "0": "Sit in the chair",
+    "1": "Plead guilty",
+    "2": "Speak for someone else",
+    "name": "The court of crows",
+    "line": "Twelve crows, and one empty chair."
+   },
+   "mutebell": {
+    "0": "Lend it your voice",
+    "1": "Strike it with your fist",
+    "2": "Hang your burden on it",
+    "3": "Leave it silent",
+    "name": "The bell with no tongue",
+    "line": "It would like to be heard."
+   },
+   "chainbridge": {
+    "0": "Run",
+    "1": "Crawl",
+    "2": "Cut it down behind you",
+    "name": "The chain bridge",
+    "line": "It has more gaps than chain."
+   },
+   "coinhammer": {
+    "0": "Lay your hand near it",
+    "1": "Lay a card under it",
+    "2": "Oil its joints",
+    "name": "The coin hammer",
+    "line": "It still stamps whatever is laid under it."
+   },
+   "deadletters": {
+    "0": "Take that one",
+    "1": "Read a stranger's",
+    "2": "Warm your hands over them",
+    "name": "The box of dead letters",
+    "line": "One has your handwriting."
+   },
+   "stocks": {
+    "0": "Let him go",
+    "1": "Ask where he hid it",
+    "2": "Take his boots",
+    "name": "The thief in the stocks",
+    "line": "He smiles with all four of his teeth."
+   },
+   "loosestone": {
+    "0": "Pull it out",
+    "1": "Take what you can reach",
+    "name": "The loose stone",
+    "line": "Something behind it is already chewing."
+   },
+   "sootchoir": {
+    "0": "Sing with them",
+    "1": "Sit and listen",
+    "2": "Blow out their candles",
+    "name": "The soot choir",
+    "line": "They sing without opening their mouths."
+   },
+   "scales": {
+    "0": "Lay a keepsake there",
+    "1": "Lay a year there",
+    "2": "Even it with your hand",
+    "name": "The patient scales",
+    "line": "One side is empty."
+   },
+   "humjar": {
+    "0": "Take it with you",
+    "1": "Break it",
+    "2": "Put the lid back",
+    "name": "The whispering jar",
+    "line": "It knows what you want to hear."
+   },
+   "oilstore": {
+    "0": "Fill every bottle",
+    "1": "Rub it into your crook",
+    "2": "Wipe up and sell the rags",
+    "name": "The oil store",
+    "line": "Every shelf drips."
+   },
+   "starcrumb": {
+    "0": "Eat it",
+    "1": "Wrap it and take it along",
+    "2": "Sleep beside it",
+    "name": "A crumb of a star",
+    "line": "It has burned a hole through four floors."
+   },
+   "moonbowl": {
+    "0": "Drink the moon",
+    "1": "Stir it",
+    "2": "Wash your crook in it",
+    "name": "The moon in a bowl",
+    "line": "There is no window above it."
+   },
+   "stoppedclock": {
+    "0": "Take it off the wall",
+    "1": "Wind it",
+    "2": "Sit out the hour",
+    "name": "The stopped clock",
+    "line": "Both its hands point at you."
+   },
+   "glassgarden": {
+    "0": "Pick the crying flower",
+    "1": "Walk between slowly",
+    "2": "Swing your crook",
+    "name": "The glass garden",
+    "line": "Nothing here has ever bent."
+   },
+   "smallking": {
+    "0": "Open his hand",
+    "1": "Trade gifts with him",
+    "2": "Bow, and leave a card",
+    "name": "The small king",
+    "line": "His crown is too large. His hand is still closed."
+   },
+   "thorncradle": {
+    "0": "Lift out the nest",
+    "1": "Rock it a while",
+    "2": "Shake the coins loose",
+    "name": "The cradle of thorns",
+    "line": "It rocks when no one looks."
+   },
+   "warmegg": {
+    "0": "Take a smaller one",
+    "1": "Lean against it",
+    "2": "Knock",
+    "name": "The warm egg",
+    "line": "It is as tall as you, and it is dreaming."
+   },
+   "walleye": {
+    "0": "Stare back",
+    "1": "Ask what it sees",
+    "2": "Hang your scarf over it",
+    "name": "The eye in the wall",
+    "line": "It has not blinked since you came in."
+   },
+   "whatitsees": {
+    "0": "The one who hurried",
+    "1": "The one who looked back",
+    "2": "The one who let go",
+    "name": "What it sees",
+    "line": "Three of you, on three stairs."
+   },
+   "followshadow": {
+    "0": "Feed it",
+    "1": "Turn and face it",
+    "2": "Walk faster",
+    "name": "The shadow that follows",
+    "line": "It is not yours. Yours is here."
+   },
+   "lastlamplighter": {
+    "0": "Steady his hand",
+    "1": "Take the match",
+    "2": "Stand his watch",
+    "name": "The last lamplighter",
+    "line": "One match left, and hands that shake."
+   },
+   "statueyard": {
+    "0": "Carry one out",
+    "1": "Dust one off",
+    "2": "Stand among them",
+    "name": "The yard of statues",
+    "line": "The newest one looks surprised."
+   },
+   "blindwindow": {
+    "0": "Pry out a piece",
+    "1": "Wait for it to go first",
+    "2": "Draw the curtain",
+    "name": "The window with no outside",
+    "line": "Something in it is late in copying you."
+   },
+   "washstone": {
+    "0": "Wash it all away",
+    "1": "Wash one card thin",
+    "name": "The washing stone",
+    "line": "The water here runs upward."
+   },
+   "collector": {
+    "0": "Pay what he says",
+    "1": "Argue every line",
+    "2": "Offer blood instead",
+    "name": "The collector",
+    "line": "He has your name, and a small bag."
+   },
+   "bonesetter": {
+    "0": "Have it done well",
+    "1": "Let the pupil practise",
+    "2": "Hold the lamp for them",
+    "name": "The bone setter",
+    "line": "The table is clean. The floor isn't."
+   },
+   "oldsong": {
+    "0": "Learn it anew",
+    "1": "Hum along",
+    "2": "Sing it your own way",
+    "name": "The one who knows the song",
+    "line": "You have forgotten the second verse."
+   },
+   "twodoors": {
+    "0": "The warm one",
+    "1": "The cold one",
+    "2": "Neither",
+    "name": "Two doors",
+    "line": "One is warm. One is cold."
+   },
+   "needleseller": {
+    "0": "A paper of needles",
+    "1": "Something for the pain",
+    "2": "Thread them for her",
+    "3": "Walk on",
+    "name": "The needle seller",
+    "line": "All her needles point the same way."
+   },
+   "sleepersdream": {
+    "0": "Step in",
+    "1": "Step over it",
+    "2": "Wake them kindly",
+    "name": "The sleeper's dream",
+    "line": "It has spilled out over the floor."
+   },
+   "dreamshallow": {
+    "0": "Go deeper",
+    "1": "Wake up",
+    "name": "Ankle deep",
+    "line": "The coins here are made of evening."
+   },
+   "dreamdeep": {
+    "0": "Hold your breath",
+    "1": "Wake up",
+    "name": "Over your head",
+    "line": "Someone has been keeping this for you."
+   },
+   "breathingstair": {
+    "0": "Go up with the breath",
+    "1": "Run between breaths",
+    "2": "Slip a card under the loose step",
+    "name": "The breathing stair",
+    "line": "It rises and falls under you."
+   }
+  }
+ },
+ "ko": {
+  "event": {
+   "altar": {
+    "0": "어깨까지 손을 넣기",
+    "1": "동전을 떨어뜨리기",
+    "2": "타게 두기",
+    "name": "가라앉은 제단",
+    "line": "검은 물 밑에서 불빛 하나가 타요."
+   },
+   "stillpool": {
+    "0": "불빛 부스러기로 낚기",
+    "1": "지팡이를 들고 들어가기",
+    "2": "돌아서 가기",
+    "name": "잔잔한 웅덩이",
+    "line": "무언가 긴 것이 밑에서 몸을 뒤집어요."
+   },
+   "ferryman": {
+    "0": "삯을 내고 마른 자리에 앉기",
+    "1": "노를 잡기",
+    "2": "한 켤레 신어 보기",
+    "name": "뱃사공",
+    "line": "배에 헌 신발이 가득해요."
+   },
+   "candlemaker": {
+    "0": "밀랍 본을 뜨게 가만히 앉기",
+    "1": "말아 쓸 카드 한 장 주기",
+    "2": "솥을 저어 주기",
+    "name": "초 만드는 이",
+    "line": "심지가 하나 모자라대요. 무엇이든 좋대요."
+   },
+   "sleepinggiant": {
+    "0": "흔들리는 이를 뽑기",
+    "1": "주머니를 뒤지기",
+    "2": "발끝으로 지나가기",
+    "name": "잠든 거인",
+    "line": "계단인 줄 알았는데 무릎이었어요."
+   },
+   "wetlibrary": {
+    "0": "좋은 장 하나를 말리기",
+    "1": "먼 책장까지 헤치고 가기",
+    "2": "마른 것을 태워 몸 녹이기",
+    "name": "물에 잠긴 서재",
+    "line": "책들이 물을 먹어 통통해졌어요."
+   },
+   "lostchild": {
+    "0": "집까지 데려다주기",
+    "1": "불을 조금 나누어 주기",
+    "2": "고개를 젓기",
+    "name": "계단의 아이",
+    "line": "말없이 손을 내밀어요."
+   },
+   "smalldoor": {
+    "0": "앉아서 먹기",
+    "1": "아이가 주는 것을 받기",
+    "name": "작은 문",
+    "line": "안에는 두 사람 몫의 상이 차려져 있어요."
+   },
+   "wetchest": {
+    "0": "부숴서 열기",
+    "1": "천천히 달래 보기",
+    "2": "그대로 두기",
+    "name": "부푼 궤짝",
+    "line": "나무가 불어 저절로 잠겼어요."
+   },
+   "leechbarrel": {
+    "0": "조금 마시게 두기",
+    "1": "통을 엎기",
+    "2": "아래로 굴려 버리기",
+    "name": "나무통",
+    "line": "웅웅거리고, 만지면 따뜻해요."
+   },
+   "driftbottle": {
+    "0": "읽기",
+    "1": "병만 챙기기",
+    "2": "답장 쓰기",
+    "name": "떠내려온 병",
+    "line": "편지가 들어 있는데 이름이 없어요."
+   },
+   "sunkenbell": {
+    "0": "안에 걸린 등을 가지러 잠수하기",
+    "1": "한 번 울리기",
+    "2": "물가에서 듣기",
+    "name": "물에 잠긴 종",
+    "line": "물고기들이 드나들어요."
+   },
+   "mossbed": {
+    "0": "깰 때까지 자기",
+    "1": "눈만 붙이기",
+    "2": "밑을 들추기",
+    "name": "이끼 침대",
+    "line": "누군가 여기서 오래 잤어요."
+   },
+   "swingingcage": {
+    "0": "열쇠 돌리기",
+    "1": "열쇠만 빼 가기",
+    "2": "물을 넣어 주기",
+    "name": "흔들리는 새장",
+    "line": "열쇠가 꽂혀 있고, 무언가 등을 돌리고 앉아 있어요."
+   },
+   "chainclerk": {
+    "0": "가리키는 곳에 서명하기",
+    "1": "수수료 내기",
+    "2": "그 장을 찢기",
+    "name": "사슬 서기",
+    "line": "이름을 말하기도 전에 적고 있어요."
+   },
+   "furnacemouth": {
+    "0": "카드 한 장 던져 넣기",
+    "1": "숯 속에 손 넣기",
+    "2": "간직품을 먹이기",
+    "name": "화덕의 입",
+    "line": "다가가면 입을 벌려요."
+   },
+   "crowcourt": {
+    "0": "의자에 앉기",
+    "1": "죄를 인정하기",
+    "2": "다른 이를 변호하기",
+    "name": "까마귀 재판",
+    "line": "까마귀 열둘과 빈 의자 하나."
+   },
+   "mutebell": {
+    "0": "목소리를 빌려주기",
+    "1": "주먹으로 치기",
+    "2": "짐을 걸어 두기",
+    "3": "조용히 두고 가기",
+    "name": "혀 없는 종",
+    "line": "한 번쯤 울려 보고 싶은가 봐요."
+   },
+   "chainbridge": {
+    "0": "달리기",
+    "1": "기어가기",
+    "2": "건넌 뒤 끊어 버리기",
+    "name": "사슬 다리",
+    "line": "사슬보다 틈이 많아요."
+   },
+   "coinhammer": {
+    "0": "손을 가까이 대기",
+    "1": "카드를 밑에 놓기",
+    "2": "이음매에 기름칠하기",
+    "name": "동전 망치",
+    "line": "밑에 놓는 것은 무엇이든 찍어 내요."
+   },
+   "deadletters": {
+    "0": "그 편지를 챙기기",
+    "1": "모르는 이의 것을 읽기",
+    "2": "태워서 손 녹이기",
+    "name": "부치지 못한 편지함",
+    "line": "그중 하나는 내 글씨예요."
+   },
+   "stocks": {
+    "0": "풀어 주기",
+    "1": "어디 숨겼는지 묻기",
+    "2": "신발을 벗겨 가기",
+    "name": "칼을 쓴 도둑",
+    "line": "이 네 개를 다 보이며 웃어요."
+   },
+   "loosestone": {
+    "0": "돌을 빼기",
+    "1": "손 닿는 만큼 꺼내기",
+    "name": "헐거운 돌",
+    "line": "뒤에서 벌써 무언가 갉고 있어요."
+   },
+   "sootchoir": {
+    "0": "함께 부르기",
+    "1": "앉아서 듣기",
+    "2": "촛불을 불어 끄기",
+    "name": "그을음 합창단",
+    "line": "입을 다문 채 노래해요."
+   },
+   "scales": {
+    "0": "간직품을 올리기",
+    "1": "한 해를 올리기",
+    "2": "손으로 맞춰 보기",
+    "name": "기다리는 저울",
+    "line": "한쪽이 비어 있어요."
+   },
+   "humjar": {
+    "0": "들고 가기",
+    "1": "깨뜨리기",
+    "2": "뚜껑을 덮기",
+    "name": "속삭이는 단지",
+    "line": "내가 듣고 싶은 말을 알아요."
+   },
+   "oilstore": {
+    "0": "병마다 채우기",
+    "1": "지팡이에 바르기",
+    "2": "닦아서 걸레를 팔기",
+    "name": "기름 창고",
+    "line": "선반마다 뚝뚝 떨어져요."
+   },
+   "starcrumb": {
+    "0": "먹기",
+    "1": "싸서 가져가기",
+    "2": "곁에서 자기",
+    "name": "별 부스러기",
+    "line": "네 층을 뚫고 떨어졌어요."
+   },
+   "moonbowl": {
+    "0": "달을 마시기",
+    "1": "휘젓기",
+    "2": "지팡이를 씻기",
+    "name": "그릇에 담긴 달",
+    "line": "위에는 창이 없는데요."
+   },
+   "stoppedclock": {
+    "0": "벽에서 떼어 가기",
+    "1": "태엽을 감기",
+    "2": "한 시간 앉아 있기",
+    "name": "멈춘 시계",
+    "line": "두 바늘이 모두 나를 가리켜요."
+   },
+   "glassgarden": {
+    "0": "우는 꽃을 꺾기",
+    "1": "사이로 천천히 걷기",
+    "2": "지팡이를 휘두르기",
+    "name": "유리 정원",
+    "line": "한 번도 휘어 본 적 없는 것들이에요."
+   },
+   "smallking": {
+    "0": "손을 펴 보기",
+    "1": "선물을 맞바꾸기",
+    "2": "절하고 카드 한 장 두기",
+    "name": "작은 왕",
+    "line": "왕관은 너무 크고, 손은 아직 쥐고 있어요."
+   },
+   "thorncradle": {
+    "0": "둥지를 꺼내기",
+    "1": "잠시 흔들어 주기",
+    "2": "동전만 털어 내기",
+    "name": "가시 요람",
+    "line": "아무도 안 볼 때 흔들려요."
+   },
+   "warmegg": {
+    "0": "작은 것을 가져가기",
+    "1": "기대어 쉬기",
+    "2": "두드려 보기",
+    "name": "따뜻한 알",
+    "line": "키가 나만 하고, 꿈을 꾸고 있어요."
+   },
+   "walleye": {
+    "0": "마주 보기",
+    "1": "무엇이 보이냐고 묻기",
+    "2": "목도리로 덮기",
+    "name": "벽 속의 눈",
+    "line": "들어온 뒤로 한 번도 깜빡이지 않아요."
+   },
+   "whatitsees": {
+    "0": "서두른 나",
+    "1": "돌아본 나",
+    "2": "놓아준 나",
+    "name": "눈이 본 것",
+    "line": "세 계단에 선 세 사람의 나."
+   },
+   "followshadow": {
+    "0": "먹이를 주기",
+    "1": "돌아서서 맞서기",
+    "2": "걸음을 재촉하기",
+    "name": "따라오는 그림자",
+    "line": "내 것이 아니에요. 내 것은 여기 있어요."
+   },
+   "lastlamplighter": {
+    "0": "손을 잡아 주기",
+    "1": "성냥을 받기",
+    "2": "하룻밤 대신 서기",
+    "name": "마지막 등지기",
+    "line": "성냥은 하나 남았고, 손이 떨려요."
+   },
+   "statueyard": {
+    "0": "하나를 메고 나가기",
+    "1": "먼지를 털어 주기",
+    "2": "사이에 가만히 서 있기",
+    "name": "석상 마당",
+    "line": "가장 새것은 놀란 얼굴이에요."
+   },
+   "blindwindow": {
+    "0": "한 조각 떼어 내기",
+    "1": "먼저 움직이길 기다리기",
+    "2": "커튼을 치기",
+    "name": "바깥 없는 창",
+    "line": "안에 비친 것이 한 박자 늦게 따라 해요."
+   },
+   "washstone": {
+    "0": "모두 씻어 내기",
+    "1": "카드 한 장을 닳도록 빨기",
+    "name": "빨래하는 돌",
+    "line": "이곳의 물은 위로 흘러요."
+   },
+   "collector": {
+    "0": "달라는 대로 내기",
+    "1": "한 줄씩 따지기",
+    "2": "피로 대신하기",
+    "name": "거두는 이",
+    "line": "내 이름과 작은 자루를 가지고 있어요."
+   },
+   "bonesetter": {
+    "0": "제대로 받기",
+    "1": "제자에게 맡기기",
+    "2": "등을 들어 주기",
+    "name": "뼈 맞추는 이",
+    "line": "탁자는 깨끗해요. 바닥은 아니고요."
+   },
+   "oldsong": {
+    "0": "처음부터 다시 배우기",
+    "1": "흥얼거리기",
+    "2": "내 식대로 부르기",
+    "name": "노래를 아는 이",
+    "line": "둘째 절이 생각나지 않아요."
+   },
+   "twodoors": {
+    "0": "따뜻한 문",
+    "1": "차가운 문",
+    "2": "둘 다 아니에요",
+    "name": "두 문",
+    "line": "하나는 따뜻하고 하나는 차가워요."
+   },
+   "needleseller": {
+    "0": "바늘 한 쌈",
+    "1": "아픔을 덜 것",
+    "2": "실을 꿰어 주기",
+    "3": "그냥 가기",
+    "name": "바늘 장수",
+    "line": "바늘이 모두 한쪽을 가리켜요."
+   },
+   "sleepersdream": {
+    "0": "들어가 보기",
+    "1": "넘어서 가기",
+    "2": "살며시 깨우기",
+    "name": "잠든 이의 꿈",
+    "line": "바닥까지 흘러넘쳤어요."
+   },
+   "dreamshallow": {
+    "0": "더 깊이 가기",
+    "1": "깨어나기",
+    "name": "발목까지",
+    "line": "여기 동전은 저녁으로 만들어졌어요."
+   },
+   "dreamdeep": {
+    "0": "숨을 참기",
+    "1": "깨어나기",
+    "name": "머리 위까지",
+    "line": "누군가 이걸 맡아 두고 있었어요."
+   },
+   "breathingstair": {
+    "0": "숨에 맞춰 오르기",
+    "1": "숨 사이로 달리기",
+    "2": "헐거운 단 밑에 카드 끼우기",
+    "name": "숨 쉬는 계단",
+    "line": "발밑에서 오르내려요."
+   }
+  }
+ }
+}

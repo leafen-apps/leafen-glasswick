@@ -1,0 +1,23 @@
+{
+ "acts": {"1":{"easy":[["gnawer"],["shellback"],["ragwing","ragwing"],["leechling","leechling","leechling"]],"mid":[["snuffer"],["coldeel"],["mirejaw"],["wickthief","gnawer"],["briar"],["siltcrab","leechling"]],"hard":[["veil","gnawer"],["snuffer","ragwing"],["coldeel","shellback"],["mirejaw","ragwing"],["briar","leechling","leechling"]],"elite":[["antlered"],["coil"],["ferryman"]],"boss":[["nighteater"],["nightbrood"],["nightveil"]]}},
+ "foes": {
+  "gnawer": {"hp":[40,46],"body":"stand","moves":{"a":[["hit",10,1]],"b":[["hit",6,1],["shade",1]]},"plan":["a","b"],"hard":{"moves":{"b":[["hit",6,1],["shade",2]]}}},
+  "shellback": {"hp":[54,59],"body":"crawl","moves":{"a":[["guard",10],["hit",7,1]],"b":[["hit",15,1]]},"plan":["a","b"],"hard":{"moves":{"a":[["guard",10],["thorns",1],["hit",8,1]]}}},
+  "ragwing": {"hp":[31,35],"body":"fly","moves":{"a":[["hit",4,2]],"b":[["hit",8,1]],"c":[["might",2]]},"plan":["a","b","c"],"hard":{"moves":{"c":[["might",2],["snuff",1]]}}},
+  "mirejaw": {"hp":[81,88],"body":"crawl","moves":{"a":[["hit",11,1]],"b":[["charge"]],"c":[["hit",28,1]]},"plan":["a","b","c"],"hard":{"moves":{"b":[["charge"],["guard",12]]}}},
+  "briar": {"hp":[58,64],"body":"stand","thorns":2,"moves":{"a":[["hit",12,1]],"b":[["guard",9],["thorns",1]],"c":[["hit",5,3]]},"plan":["a","b","c"],"hard":{"moves":{"c":[["frail",1],["hit",5,3]]}}},
+  "veil": {"hp":[72,77],"body":"float","moves":{"a":[["dim",2],["shade",1],["hit",5,1]],"b":[["hit",15,1]],"c":[["hit",7,2]]},"plan":["a","b","c"],"hard":{"moves":{"b":[["shade",1],["hit",15,1]]}}},
+  "antlered": {"hp":[132,140],"body":"great","rage":1,"moves":{"a":[["hit",16,1]],"b":[["guard",14],["hit",10,1]],"c":[["hit",9,2]]},"plan":["a","b","c"],"hard":{"moves":{"b":[["guard",14],["snuff",1],["hit",10,1]]}}},
+  "coil": {"hp":[122,130],"body":"great","moves":{"a":[["hit",8,2]],"b":[["might",3],["guard",10]],"c":[["hit",19,1]]},"plan":["b","a","c"],"hard":{"moves":{"c":[["chain",1],["hit",19,1]]}}},
+  "ferryman": {"hp":[126,134],"body":"great","count":5,"counted":[["snuff",1],["guard",5]],"moves":{"a":[["hit",15,1]],"b":[["steal",10],["guard",10],["hit",9,1]],"c":[["charge"]],"d":[["frail",2],["hit",25,1]]},"plan":["b","a","c","d"],"hard":{"moves":{"a":[["foul",1],["hit",16,1]]}}},
+  "brood": {"hp":[22,22],"body":"swarm","art":"gnawer","moves":{"a":[["hit",6,1]]},"plan":["a"],"hard":{"moves":{"a":[["hit",7,1]]}}},
+  "nighteater": {"hp":[350,350],"body":"great","moves":{"a":[["hit",17,1]],"b":[["guard",12],["shade",2],["hit",6,1]],"c":[["hit",8,3]],"d":[["charge"]],"e":[["hit",40,1]],"f":[["shade",1],["hit",15,1]]},"plan":["a","b","c"],"half":{"do":[["snuff","all"],["might",2]],"plan":["d","e","f","c"]},"hard":{"moves":{"c":[["heal",10],["hit",8,3]],"e":[["hit",45,1]]}}},
+  "nightbrood": {"hp":[365,365],"body":"great","moves":{"a":[["hit",16,1]],"b":[["call","brood"],["guard",10]],"c":[["hit",7,3]],"d":[["charge"]],"e":[["hit",36,1]],"f":[["call","brood"],["hit",10,1]]},"plan":["b","a","c"],"half":{"do":[["snuff","all"],["might",2]],"plan":["d","e","f","c"]},"hard":{"moves":{"a":[["mightall",1],["hit",16,1]],"e":[["hit",41,1]]}}},
+  "nightveil": {"hp":[300,300],"body":"great","moves":{"a":[["hit",5,4]],"b":[["dim",2],["hit",12,1]],"c":[["guard",24],["might",2]],"d":[["charge"]],"e":[["hit",11,3]],"f":[["dim",1],["hit",16,1]]},"plan":["a","b","c"],"half":{"do":[["snuff","all"],["might",2]],"plan":["d","e","f","a"]},"hard":{"moves":{"b":[["dim",2],["give","soot",1],["hit",13,1]],"e":[["hit",12,3]]}}},
+  "leechling": {"hp":[15,18],"body":"swarm","moves":{"a":[["hit",4,1],["heal",3]],"b":[["hit",6,1]]},"plan":["a","b"],"hard":{"moves":{"b":[["hit",6,1],["snuff",1]]}}},
+  "snuffer": {"hp":[58,63],"body":"stand","moves":{"a":[["snuff",1],["hit",8,1]],"b":[["hit",13,1]],"c":[["snuff",1],["guard",8],["hit",6,1]]},"plan":["a","b","c"],"hard":{"moves":{"b":[["foul",1],["hit",14,1]]}}},
+  "coldeel": {"hp":[62,68],"body":"crawl","flameeater":{"s":5},"moves":{"a":[["hit",6,2]],"b":[["guard",8],["hit",8,1]],"c":[["hit",14,1]]},"plan":["a","b","c"],"hard":{"moves":{"c":[["chain",1],["hit",14,1]]},"flameeater":{"s":7}}},
+  "wickthief": {"hp":[40,44],"body":"stand","at":[{"hp":50,"do":[["flee"]],"plan":["c"]}],"moves":{"a":[["steal",12],["hit",5,1]],"b":[["steal",8],["snuff",1],["hit",4,1]],"c":[["flee"]]},"plan":["a","b","a","c"],"hard":{"moves":{"a":[["steal",18],["dim",1],["hit",5,1]]}}},
+  "siltcrab": {"hp":[66,72],"body":"crawl","sleep":4,"shell":12,"moves":{"a":[["hit",17,1]],"b":[["hit",8,2]],"c":[["guard",12],["hit",8,1]]},"plan":["a","c","b"],"hard":{"moves":{"c":[["guard",12],["give","cobweb",1],["hit",8,1]]},"sleep":3}}
+ }
+}

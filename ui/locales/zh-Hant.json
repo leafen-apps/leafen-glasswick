@@ -1,465 +1,2744 @@
 {
-  "name": "Glasswick",
-  "tagline": "登上那座吞沒光明的高塔。",
-  "title": {
-    "climb": "登塔",
-    "go": "繼續登塔",
-    "where": "第 {{floor}} 層／共 {{all}} 層 · 生命 {{hp}}",
-    "skip": "我玩過這類遊戲"
-  },
-  "sound": "音效",
-  "close": "關閉",
-  "back": "返回",
-  "end": "結束回合",
-  "endSure": "再按一次就結束",
-  "you": "你",
-  "nameless": "某人",
-  "cut": "連不上伺服器，正在重試。",
-  "waiting": "正在等待伺服器。",
-  "lost_other": "你在別的地方接著玩了，所以這裡的 {{count}} 步已經取消。",
-  "changed": "塔的樣貌變了。你這趟登塔以 {{score}} 分結束。",
-  "elsewhere": {
-    "title": "你正在別的地方玩",
-    "line": "這趟登塔已在另一個畫面開啟。",
-    "here": "在這裡玩"
-  },
-  "rekindled": "提燈又亮了起來。你帶著一半的生命起身。",
-  "floor": {
-    "of": "{{n}}/{{all}}"
-  },
-  "color": {
-    "r": "紅",
-    "s": "藍",
-    "a": "金",
-    "p": "白"
-  },
-  "press": "往上拖，或再按一次，就能打出。",
-  "lamp": {
-    "r": "紅焰：對所有敵人造成 {{n}} 點傷害。",
-    "rWhole": "全燈熾燃會讓敵人變弱：攻擊減輕四分之一。",
-    "s": "藍焰：格擋 {{n}}。",
-    "sWhole": "全燈熾燃還會對所有敵人造成 22 點傷害。",
-    "a": "金焰：多抽 {{n}} 張牌。",
-    "aWhole": "全燈熾燃還會帶來更多燈油。"
-  },
-  "oil_other": "{{count}} 燈油",
-  "pot": "燈油",
-  "pile": {
-    "draw": "還沒抽的牌",
-    "spent": "用過的牌"
-  },
-  "deck": {
-    "title_other": "你的牌組 · {{count}} 張",
-    "see_other": "看看牌組（{{count}} 張）",
-    "line": "點一下牌，就能看說明。"
-  },
-  "hint": {
-    "drag": "把牌拖到野獸身上。",
-    "guard": "牠要打你 {{n}} 點。藍牌可以格擋。",
-    "lantern": "打出的牌會變成火焰。滿四朵，提燈就會熾燃！",
-    "charge": "牠深深吸了一口氣。下回合會有重擊。",
-    "oil": "出牌要花燈油。每回合有三滴。",
-    "end": "燈油用完了？那就結束回合，下回合會有新牌。",
-    "join": "同色的火焰相鄰，會燒得旺上許多。",
-    "two": "花兩滴油的牌，會點亮兩朵火焰。",
-    "gold": "金牌來了。金牌省油，還能多抽牌。",
-    "white": "白焰會染上旁邊火焰的顏色。",
-    "shade": "影焰沒有作用，還會把顏色隔開。",
-    "half": "牠吞掉了你的火焰！最重的一擊就要來了。",
-    "thorns": "荊棘：每次用牌攻擊，你也會受傷。",
-    "dimmed": "你變得黯淡：攻擊減輕四分之一。",
-    "foeguard": "藍色盾牌會先擋下你的攻擊。",
-    "might": "牠在凝聚力量。之後每一擊都會更重。",
-    "wound": "帶著創傷的敵人，每次挨打都更痛。",
-    "vial": "點一下藥瓶就能使用，不花燈油。",
-    "dark": "黑暗更深了。敵人每回合都會變強。"
-  },
-  "sign": {
-    "guard": "格擋會先承受攻擊。你的格擋會在你下個回合開始時消失。",
-    "oil": "出牌要花燈油。每回合有三滴，沒用完就會消失。",
-    "might": "每次攻擊都會加上力量。",
-    "wound": "這個敵人每次挨打，都會多受創傷數值的傷害。創傷每回合消退三分之一。",
-    "dim": "黯淡：在這麼多回合內，攻擊減輕四分之一。",
-    "thorns": "荊棘：每次用牌攻擊，你都會受到這麼多傷害。",
-    "sun": "每次熾燃，也會對所有敵人造成這麼多傷害。",
-    "halo": "每次熾燃，也會給你這麼多格擋。",
-    "eye": "你每回合會多抽這麼多張牌。",
-    "white": "白焰會染上旁邊火焰的顏色。",
-    "shade": "影焰會占去一個位置，把顏色隔開。",
-    "charge": "深深吸氣：下回合會有非常重的一擊。"
-  },
-  "plan": {
-    "is": "牠的下一步",
-    "hit": "牠會造成 {{n}} 點傷害。",
-    "hits": "牠會造成 {{n}} 點傷害，連續 {{times}} 次。",
-    "guard": "牠會保護自己。",
-    "might": "牠會凝聚力量。",
-    "dim": "牠會讓你變得黯淡。",
-    "thorns": "牠會長出荊棘。",
-    "shade": "牠會在你的提燈裡放進一朵影焰。",
-    "charge": "牠深深吸了一口氣：接著是非常重的一擊。",
-    "call": "牠會呼喚幼獸。",
-    "none": "牠睡著了。"
-  },
-  "do": {
-    "hit": "造成 {{n}} 點傷害。",
-    "hitTimes": "造成 {{n}} 點傷害，連續 {{times}} 次。",
-    "hitAll": "對所有敵人造成 {{n}} 點傷害。",
-    "hitAllTimes": "對所有敵人造成 {{n}} 點傷害，連續 {{times}} 次。",
-    "again": "若提燈在本回合熾燃過，再造成 {{n}} 點傷害。",
-    "hitwounds": "造成 {{n}} 點傷害，每點創傷再加 {{a}} 點。",
-    "hitlights": "造成 {{n}} 點傷害，每朵{{color}}色火焰再加 {{a}} 點。",
-    "guard": "格擋 {{n}}。",
-    "guardlights": "格擋 {{n}}，每朵{{color}}色火焰再加 {{a}}。",
-    "snuff": "熄滅最後一朵火焰。",
-    "white": "最後一朵火焰變白，並染上旁邊火焰的顏色。",
-    "cleanse": "影焰變成藍焰。",
-    "now": "提燈立刻熾燃。",
-    "draw_other": "抽 {{count}} 張牌。",
-    "oil": "獲得 {{n}} 燈油。",
-    "might": "獲得 {{n}} 力量。",
-    "heal": "回復 {{n}} 點生命。",
-    "wound": "給予 {{n}} 創傷。",
-    "woundAll": "給予所有敵人 {{n}} 創傷。",
-    "dim": "使其黯淡 {{count}} 回合。",
-    "dimAll": "使所有敵人黯淡 {{count}} 回合。",
-    "add": "再點亮一朵{{color}}色火焰。",
-    "copy": "再點亮一朵和最後一朵相同的火焰。",
-    "fill": "用金焰填滿提燈。",
-    "mightAlways": "整場戰鬥中，力量增加 {{n}}。",
-    "sunAlways": "整場戰鬥中，每次熾燃也會對所有敵人造成 {{n}} 點傷害。",
-    "haloAlways": "整場戰鬥中，每次熾燃也會給你 {{n}} 格擋。",
-    "eyeAlways_other": "整場戰鬥中，每回合多抽 {{count}} 張牌。"
-  },
-  "card": {
-    "lights_other": "點亮 {{count}} 朵火焰。",
-    "once": "每場戰鬥限用一次。",
-    "slash": "揮斬",
-    "ward": "守護",
-    "notch": "刻痕",
-    "breath": "喘息",
-    "sweep": "橫掃",
-    "flurry": "連斬",
-    "heavyblow": "重擊",
-    "spark": "火星",
-    "longflame": "長焰",
-    "afterglow": "餘暉",
-    "reddawn": "赤紅黎明",
-    "backdraft": "回燃",
-    "reopen": "舊傷",
-    "kindle": "點火",
-    "emberrain": "餘燼之雨",
-    "fallingstar": "流星",
-    "quickguard": "迅捷格擋",
-    "irondoor": "鐵門",
-    "mist": "寒霧",
-    "deepwell": "深井",
-    "bluehour": "藍色時刻",
-    "pinchout": "捻熄",
-    "shadowfeast": "飲下黑暗",
-    "rime": "霜",
-    "moonwater": "月之水",
-    "hightide": "滿潮",
-    "oildrop": "最後一滴",
-    "bleach": "漂白",
-    "mark": "記號",
-    "whiteflame": "白焰",
-    "echo": "回音",
-    "wardrum": "戰鼓",
-    "clearsight": "清明之眼",
-    "halo": "光暈",
-    "sunfire": "太陽之火",
-    "highnoon": "正午"
-  },
-  "vial": {
-    "drink": "使用",
-    "aim": "點選一個敵人。",
-    "fire": "瓶中之火",
-    "fireText": "對一個敵人造成 18 點傷害。",
-    "stone": "石粉",
-    "stoneText": "格擋 14。",
-    "oil": "一瓶燈油",
-    "oilText": "獲得 2 燈油。",
-    "sight": "銳利之眼",
-    "sightText": "抽 3 張牌。",
-    "mend": "新生肌膚",
-    "mendText": "回復 12 點生命。",
-    "white": "白色精魂",
-    "whiteText": "點亮兩朵白焰。它們會染上旁邊火焰的顏色。"
-  },
-  "keeps": "信物",
-  "keep": {
-    "title": "選一件信物",
-    "whetstone": {
-      "name": "磨刀石",
-      "text": "每場戰鬥開始時有 1 力量。"
-    },
-    "bluecloak": {
-      "name": "藍斗篷",
-      "text": "每場戰鬥開始時有 8 格擋。"
-    },
-    "longwick": {
-      "name": "長燈芯",
-      "text": "每場戰鬥的第一回合，多 1 燈油、多 1 張牌。"
-    },
-    "smalllantern": {
-      "name": "小提燈",
-      "text": "提燈能放三朵火焰。三朵相連，威力等同四朵。"
-    },
-    "greatlantern": {
-      "name": "大提燈",
-      "text": "提燈能放五朵火焰，每場戰鬥開始時有兩朵白焰。"
-    },
-    "ruby": {
-      "name": "紅玻璃",
-      "text": "兩朵以上的紅焰相連時，威力會多算一朵。"
-    },
-    "sapphire": {
-      "name": "藍玻璃",
-      "text": "兩朵以上的藍焰相連時，威力會多算一朵。"
-    },
-    "amber": {
-      "name": "金玻璃",
-      "text": "兩朵以上的金焰相連時，威力會多算一朵。"
-    },
-    "bread": {
-      "name": "黑麵包",
-      "text": "每場戰鬥後回復 5 點生命。"
-    },
-    "needle": {
-      "name": "燒紅的針",
-      "text": "紅焰熾燃時，給予所有敵人 2 創傷。帶著創傷的敵人，每次挨打都更痛。"
-    },
-    "bell": {
-      "name": "裂開的鐘",
-      "text": "每回合第一次熾燃會給你 4 格擋。"
-    },
-    "whitewax": {
-      "name": "白蠟",
-      "text": "每場戰鬥開始時有一朵白焰。它會染上旁邊火焰的顏色。"
-    }
-  },
-  "place": {
-    "fight": "戰鬥",
-    "elite": "強敵",
-    "event": "奇異的事",
-    "shop": "商店",
-    "chest": "寶物",
-    "rest": "休息處",
-    "boss": "夜"
-  },
-  "map": {
-    "first": "選擇要去的地方。",
-    "next": "接下來去哪裡？",
-    "only": "往上走吧。"
-  },
-  "cards": {
-    "title": "選一張牌",
-    "line": "點一下牌，就能看說明。",
-    "take": "收下",
-    "none": "都不拿",
-    "have_other": "你有 {{count}} 張{{color}}色的牌。"
-  },
-  "choose": {
-    "polish": "打磨",
-    "polishLine": "打磨過的牌會永遠更強。",
-    "cut": "移除",
-    "cutLine": "牌越少，好牌越快回到手上。",
-    "copy": "複製",
-    "copyLine": "你會多一張相同的牌。"
-  },
-  "rest": {
-    "title": "安靜的角落",
-    "heal": "休息",
-    "healText": "回復 {{n}} 點生命。你現在有 {{hp}}/{{most}}。",
-    "polish": "打磨一張牌",
-    "polishText": "讓一張牌永遠更強。",
-    "bank": "埋住餘燼",
-    "bankText": "回復 {{n}} 點生命，下一場戰鬥開始時有兩朵白焰。"
-  },
-  "shop": {
-    "title": "賣蠟燭的人",
-    "line": "點一下牌，就能看說明。",
-    "buy": "用 {{n}} 買下",
-    "cut": "移除一張牌",
-    "cutText": "從牌組裡拿掉一張牌。",
-    "leave": "繼續走"
-  },
-  "event": {
-    "well": {
-      "name": "水井",
-      "line": "深處有東西在發亮。",
-      "0": "爬下去",
-      "0Text": "失去 9 點生命。從三件信物中選一件。",
-      "1": "喝一口",
-      "1Text": "回復 14 點生命。",
-      "2": "走過去",
-      "2Text": "什麼事也沒有。"
-    },
-    "statue": {
-      "name": "盲眼雕像",
-      "line": "它的雙手攤開著。",
-      "0": "把一張牌放在它手上",
-      "0Text": "從牌組移除一張牌。",
-      "1": "拿走它腳邊的硬幣",
-      "1Text": "獲得 30 枚硬幣。"
-    },
-    "forge": {
-      "name": "冷掉的鍛爐",
-      "line": "還有一塊炭亮著。",
-      "0": "細心打磨",
-      "0Text": "選一張牌打磨。",
-      "1": "把火吹旺",
-      "1Text": "失去 8 點生命。隨機打磨兩張牌。"
-    },
-    "peddler": {
-      "name": "行商",
-      "line": "行囊上掛著一張張面具。",
-      "0": "用一年壽命交換",
-      "0Text": "生命上限減少 6。從三張稀有牌中選一張。",
-      "1": "幫忙背一段路",
-      "1Text": "獲得 25 枚硬幣。"
-    },
-    "travellers": {
-      "name": "火堆旁的旅人",
-      "line": "他們挪出位置給你。",
-      "0": "一起用餐",
-      "0Text": "生命上限增加 6。",
-      "1": "要一些藥",
-      "1Text": "獲得 2 個藥瓶。"
-    },
-    "mirror": {
-      "name": "破掉的鏡子",
-      "line": "你的提燈正回望著你。",
-      "0": "舉起一張牌",
-      "0Text": "複製牌組裡的一張牌。",
-      "1": "望進自己的雙眼",
-      "1Text": "回復 8 點生命。"
-    }
-  },
-  "twist": {
-    "title": "你要怎麼登塔？",
-    "line": "選一種，整趟登塔都有效。",
-    "gift": {
-      "name": "禮物",
-      "text": "帶著一件信物出發。"
-    },
-    "small": {
-      "name": "小提燈",
-      "text": "能放三朵火焰，三朵相連，威力等同四朵。"
-    },
-    "great": {
-      "name": "大提燈",
-      "text": "能放五朵火焰，開始時有兩朵白焰。"
-    },
-    "shaded": {
-      "name": "煤灰",
-      "text": "每場戰鬥開始時有一朵影焰。敵人的生命少十分之一。"
-    },
-    "thin": {
-      "name": "微薄的生命",
-      "text": "生命上限是 42，每場戰鬥後回復 8 點。"
-    },
-    "bright": {
-      "name": "明亮的夜",
-      "text": "紅焰與藍焰熾燃時增強一半。敵人每次攻擊多 2 點傷害。"
-    },
-    "mixed": {
-      "name": "陌生的手牌",
-      "text": "起始牌中有四張換成別的牌。生命上限是 46。"
-    },
-    "cold": {
-      "name": "冷卻的爐火",
-      "text": "沒有休息處。那裡改放一件信物。"
-    }
-  },
-  "night": {
-    "0": "第一夜",
-    "1": "第二夜",
-    "2": "第三夜",
-    "3": "第四夜",
-    "0Text": "最溫和的一趟。",
-    "1Text": "敵人更強。從第 6 層起會有影焰。分數 ×1.3",
-    "2Text": "敵人一開始就有格擋，攻擊也更重。分數 ×1.65",
-    "3Text": "黑暗更早變深。分數 ×2"
-  },
-  "foe": {
-    "gnawer": "啃咬者",
-    "shellback": "負殼獸",
-    "ragwing": "襤褸之翼",
-    "mirejaw": "泥沼大口",
-    "briar": "荊棘人",
-    "veil": "面紗者",
-    "antlered": "燭角鹿",
-    "coil": "鎖鏈蛇",
-    "sleeper": "啃咬者",
-    "youngjaw": "泥沼大口",
-    "brood": "幼獸",
-    "pup": "啃咬者",
-    "flit": "襤褸之翼",
-    "nighteater": "吞食之夜",
-    "nightbrood": "生育之夜",
-    "nightveil": "帷幕之夜"
-  },
-  "got": {
-    "polish": "打磨好了：{{name}}",
-    "coins_other": "{{count}} 枚硬幣",
-    "vial": "你找到一個藥瓶：{{name}}"
-  },
-  "over": {
-    "first": "第一盞燈亮了",
-    "firstLine": "但塔還高得很。",
-    "second": "更高，也更亮",
-    "secondLine": "現在，往上的路由你自己選。每趟登塔都從新的牌開始。",
-    "third": "你認得路了",
-    "thirdLine": "夜就在最頂端等著。",
-    "higher": "往更高處",
-    "title": "主畫面",
-    "again": "再登一次",
-    "won": "大燈燃起",
-    "wonLine": "曙光沿著高塔灑落。",
-    "lost": "提燈熄滅了",
-    "by": "你敗給了{{foe}}：傷害 {{n}}，擋下 {{held}}。",
-    "floors": "登上的樓層：{{n}}",
-    "light": "最強的熾燃：{{n}}",
-    "top": "抵達塔頂",
-    "life": "剩餘生命：{{n}}",
-    "quick_other": "用了 {{count}} 回合",
-    "newBest": "這是你目前最好的一趟！",
-    "toBest": "離你的最佳成績還差 {{n}} 分。"
-  },
-  "day": {
-    "title": "今日之塔",
-    "once": "一天一次機會",
-    "climb": "登上今日之塔",
-    "done": "你今天拿到 {{score}} 分。",
-    "yesterday": "昨天第一名：{{name}}，{{score}} 分"
-  },
-  "week": {
-    "title": "本週",
-    "fresh": "每週一重新開始",
-    "together_other": "本週大家一起登上了 {{count}} 層。"
-  },
-  "records": {
-    "title": "你的登塔紀錄",
-    "best": "最佳",
-    "runs": "登塔次數",
-    "wins": "登頂次數",
-    "more": "名字與紀錄",
-    "nameless": "排行榜上不要顯示我的名字",
-    "clear": "刪除我的紀錄",
-    "clearSure": "再按一次就全部刪除"
-  },
-  "menu": {
-    "title": "選單",
-    "sure": "還有牌能打時，結束回合前先問我",
-    "leave": "回到主畫面",
-    "give": "放棄這趟登塔",
-    "giveLine": "登塔就到這裡。目前的分數會保留。",
-    "giveUp": "放棄"
-  },
-  "help": {
-    "title": "玩法",
-    "lantern": "你打出的每張牌，都會點亮一朵同色的火焰。所有位置都亮起時，提燈就會熾燃：紅焰灼燒所有敵人，藍焰保護你，金焰讓你抽牌並獲得燈油。同一種顏色連得越長，威力越強。"
-  }
+"name":"Glasswick",
+"tagline":"登上那座吞沒光明的高塔。",
+"title":{
+"climb":"登塔",
+"go":"繼續登塔",
+"where":"第 {{floor}} 層／共 {{all}} 層 · 生命 {{hp}}",
+"skip":"我玩過這類遊戲",
+"skipped":"這是短塔。完整的高塔和另外三位登塔者，都在主畫面等你。"
+},
+"sound":"音效",
+"close":"關閉",
+"back":"返回",
+"end":"結束回合",
+"endSure":"再按一次就結束",
+"you":"你",
+"nameless":"某人",
+"cut":"連不上伺服器，正在重試。",
+"cannot":"這趟登塔沒辦法照原樣繼續，只好在原地結束。",
+"waiting":"正在等待伺服器。",
+"lost_other":"你在別的地方接著玩了，所以這裡的 {{count}} 步已經取消。",
+"changed":"塔的樣貌變了。你這趟登塔以 {{score}} 分結束。",
+"changedDay":"塔的樣貌變了。你可以從頭再登一次。",
+"elsewhere":{
+"title":"你正在別的地方玩",
+"line":"這趟登塔已在另一個畫面開啟。",
+"here":"在這裡玩"
+},
+"rekindled":"提燈又亮了起來。你帶著一半的生命起身。",
+"rekindledLast":"燈又亮了一次，也是最後一次。再倒下，這趟登塔就結束了。",
+"floor":{
+"of":"{{n}}/{{all}}"
+},
+"color":{
+"r":"紅",
+"s":"藍",
+"a":"金",
+"p":"白",
+"k":"影",
+"n":"無"
+},
+"press":"往上拖，或再按一次，就能打出。",
+"lamp":{
+"r":"紅焰：對所有敵人造成 {{n}} 點傷害。",
+"rWhole":"全燈熾燃會讓敵人變弱：攻擊減輕四分之一。",
+"s":"藍焰：格擋 {{n}}。",
+"sWhole":"全燈熾燃還會對所有敵人造成 {{n}} 點傷害。",
+"a":"金焰：多抽 {{n}} 張牌。",
+"aWhole":"全燈熾燃還會帶來更多燈油。"
+},
+"oil_other":"{{count}} 燈油",
+"pot":"燈油",
+"pile":{
+"draw":"還沒抽的牌",
+"spent":"用過的牌",
+"name":{
+"spent":"用過的牌",
+"draw":"還沒抽的牌",
+"burnt":"灰燼",
+"hand":"手牌"
+}
+},
+"deck":{
+"title_other":"你的牌組 · {{count}} 張",
+"see_other":"看看牌組（{{count}} 張）",
+"line":"點一下牌，就能看說明。"
+},
+"hint":{
+"drag":"把牌拖到野獸身上。",
+"guard":"牠要打你 {{n}} 點。藍牌可以格擋。",
+"lantern":"打出的每張牌都會變成火焰。提燈滿了，就會熾燃！",
+"charge":"牠深深吸了一口氣。下回合會有重擊。",
+"oil":"出牌要花燈油。油罐每回合都會重新裝滿。",
+"end":"燈油用完了？那就結束回合，下回合會有新牌。",
+"join":"同色的火焰相鄰，會燒得旺上許多。",
+"two":"花兩滴油的牌，會點亮兩朵火焰。",
+"gold":"金牌來了。金色會帶給你更多牌，或更多燈油。",
+"white":"白焰會染上旁邊火焰的顏色。",
+"shade":"影焰沒有作用，還會把顏色隔開。",
+"half":"牠吞掉了你的火焰！最重的一擊就要來了。",
+"thorns":"荊棘：每次用牌攻擊，你也會受傷。",
+"dimmed":"你變得黯淡：攻擊減輕四分之一。",
+"foeguard":"藍色盾牌會先擋下你的攻擊。",
+"might":"牠在凝聚力量。之後每一擊都會更重。",
+"wound":"帶著創傷的敵人，每次挨打都更痛。",
+"vial":"點一下藥瓶就能使用，不花燈油。",
+"dark":"黑暗更深了。敵人每回合都會變強。",
+"moths":"讓火焰亮著結束回合：每朵火焰都會讓所有飛蛾撲咬一次。熾燃會燒掉一半的飛蛾。",
+"tolls":"再過這麼多回合，鐘就會響。每次熾燃都會讓它提早。",
+"glass":"玻璃在格擋之後承受攻擊，而且會一直留著。親手打碎它，就是沉重的一擊。",
+"burden":"負擔只會占位子。商店可以把它移除。",
+"ask":"選一張牌。",
+"spark":"用熾燃結束這場戰鬥，就能得到一顆火種。集滿三顆，通往夜的路就會打開。",
+"foedim":"牠現在變得黯淡了：有一陣子，攻擊會減輕四分之一。"
+},
+"sign":{
+"guard":"格擋會先承受攻擊。你的格擋會在你下個回合開始時消失。",
+"oil":"出牌要花燈油。油罐每回合重新裝滿，沒用完的就沒了。",
+"might":"每次攻擊都會加上力量。",
+"wound":"這個敵人每次挨打，都會多受創傷數值的傷害。創傷每回合消退三分之一。",
+"dim":"黯淡：在這麼多回合內，攻擊減輕四分之一。",
+"thorns":"荊棘：每次用牌攻擊，你都會受到這麼多傷害。",
+"sun":"每次熾燃，也會對所有敵人造成這麼多傷害。",
+"halo":"每次熾燃，也會給你這麼多格擋。",
+"eye":"你每回合會多抽這麼多張牌。",
+"white":"白焰會染上旁邊火焰的顏色。",
+"shade":"影焰會占去一個位置，把顏色隔開。",
+"charge":"深深吸氣：下回合會有非常重的一擊。",
+"surge":"只在這回合有效的力量：你的紅牌和紅焰會打得更重。",
+"firm":"你的格擋牌會多給這麼多格擋。",
+"frail":"脆弱：你的牌給的格擋減少四分之一。",
+"lamp":"每回合多這麼多燈油。",
+"moths":"飛蛾。你的回合結束時，每朵亮著的火焰都會讓每隻飛蛾撲咬一次。熾燃會燒掉一半的飛蛾，並讓紅焰打得更重。",
+"glass":"玻璃。在格擋之後承受攻擊，換回合也不會消失。敵人打碎多少，自己就被割傷多少。",
+"tolls":"掛著的鐘，以及離響起還有幾回合。每次熾燃都會提早一回合。兩口以上同時響起，會讓所有敵人黯淡。",
+"smoulder":"悶燒：牠的回合開始時失去這麼多生命，之後減少一點。",
+"asleep":"牠會一直睡到挨打為止。",
+"always":"你的牌在這場戰鬥剩下的時間裡持續的效果。",
+"count":"你再打出這麼多張牌之後，牠就會有動作。"
+},
+"plan":{
+"is":"牠的下一步",
+"hit":"牠會造成 {{n}} 點傷害。",
+"hits":"牠會造成 {{n}} 點傷害，連續 {{times}} 次。",
+"guard":"牠會保護自己。",
+"might":"牠會凝聚力量。",
+"dim":"牠會讓你變得黯淡。",
+"thorns":"牠會長出荊棘。",
+"shade":"牠會在你的提燈裡放進一朵影焰。",
+"charge":"牠深深吸了一口氣：接著是非常重的一擊。",
+"call":"牠會呼喚幼獸。",
+"guardall":"牠會讓所有敵人獲得格擋：{{n}}。",
+"mightall":"所有敵人會獲得 {{n}} 力量。",
+"heal":"牠會回復 {{n}} 點生命。",
+"healall":"所有敵人會回復 {{n}} 點生命。",
+"foul_other":"牠會把你的 {{count}} 朵火焰變成影焰。",
+"snuff_other":"牠會熄滅你最後的 {{count}} 朵火焰。",
+"snuffAll":"牠會熄滅你整盞提燈。",
+"give_other":"牠會把 {{count}} 張「{{name}}」混進你的牌裡。",
+"steal":"牠會偷走最多 {{n}} 枚硬幣。",
+"frail":"牠會讓你變得脆弱：你的牌給的格擋減少四分之一。",
+"chain_other":"你下回合會少抽 {{count}} 張牌。",
+"cleanse":"牠會甩掉身上的創傷。",
+"flee":"牠會逃跑。",
+"die":"牠會散掉。",
+"sleep":"牠會一直睡到挨打為止。",
+"guardBy":"牠會保護自己：{{n}}。",
+"mightBy":"牠會凝聚力量：{{n}}。",
+"dimBy":"牠會讓你變得黯淡：{{n}}。",
+"thornsBy":"牠會長出荊棘：{{n}}。",
+"chargeBy":"牠深深吸了一口氣：接著會造成 {{n}} 點傷害。"
+},
+"do":{
+"hit":"造成 {{n}} 點傷害。",
+"hitTimes":"造成 {{n}} 點傷害，連續 {{times}} 次。",
+"hitAll":"對所有敵人造成 {{n}} 點傷害。",
+"hitAllTimes":"對所有敵人造成 {{n}} 點傷害，連續 {{times}} 次。",
+"again":"若提燈在本回合熾燃過，再造成 {{n}} 點傷害。",
+"hitwounds":"造成 {{n}} 點傷害，每點創傷再加 {{a}} 點。",
+"hitlights":"造成 {{n}} 點傷害，每朵{{color}}色火焰再加 {{a}} 點。",
+"guard":"格擋 {{n}}。",
+"guardlights":"格擋 {{n}}，每朵{{color}}色火焰再加 {{a}}。",
+"snuff":"熄滅最後一朵火焰。",
+"white":"已點亮的最後一朵火焰變白，並染上旁邊火焰的顏色。",
+"cleanse":"影焰變成藍焰。",
+"now":"提燈立刻熾燃。",
+"draw_other":"抽 {{count}} 張牌。",
+"oil":"獲得 {{n}} 燈油。",
+"might":"獲得 {{n}} 力量。",
+"heal":"回復 {{n}} 點生命。",
+"wound":"給予 {{n}} 創傷。",
+"woundAll":"給予所有敵人 {{n}} 創傷。",
+"dim":"使其黯淡 {{count}} 回合。",
+"dimAll":"使所有敵人黯淡 {{count}} 回合。",
+"add":"再點亮一朵{{color}}色火焰。",
+"copy":"再點亮一朵和最後一朵相同的火焰。",
+"fill":"用金焰填滿提燈。",
+"mightAlways":"整場戰鬥中，力量增加 {{n}}。",
+"sunAlways":"整場戰鬥中，每次熾燃也會對所有敵人造成 {{n}} 點傷害。",
+"haloAlways":"整場戰鬥中，每次熾燃也會給你 {{n}} 格擋。",
+"eyeAlways_other":"整場戰鬥中，每回合多抽 {{count}} 張牌。",
+"hitAny":"對隨機一個敵人造成 {{n}} 點傷害。",
+"hitAnyTimes":"對隨機敵人造成 {{n}} 點傷害，連續 {{times}} 次。",
+"hitLow":"對生命最少的敵人造成 {{n}} 點傷害。",
+"hitLowTimes":"對生命最少的敵人造成 {{n}} 點傷害，連續 {{times}} 次。",
+"lose":"失去 {{n}} 點生命。",
+"mightLess":"失去 {{n}} 力量。",
+"thorns":"獲得 {{n}} 荊棘。",
+"surge":"本回合獲得 {{n}} 力量。",
+"firm":"這場戰鬥中，你的格擋牌多給 {{n}} 格擋。",
+"woundLow":"給予生命最少的敵人 {{n}} 創傷。",
+"woundAny":"給予隨機一個敵人 {{n}} 創傷。",
+"dimLow":"使生命最少的敵人黯淡 {{n}} 回合。",
+"dimAny":"使隨機一個敵人黯淡 {{n}} 回合。",
+"smoulder":"給予 {{n}} 悶燒。",
+"smoulderAll":"給予所有敵人 {{n}} 悶燒。",
+"smoulderAny":"給予隨機一個敵人 {{n}} 悶燒。",
+"smoulderLow":"給予生命最少的敵人 {{n}} 悶燒。",
+"sap":"奪走牠 {{n}} 力量。",
+"sapAll":"奪走所有敵人 {{n}} 力量。",
+"strip":"打破牠的格擋。",
+"stripAll":"打破所有敵人的格擋。",
+"addMany":"再點亮 {{n}} 朵{{color}}焰。",
+"fillWith":"用{{color}}焰填滿提燈。",
+"snuffMany":"熄滅最後 {{n}} 朵火焰。",
+"snuffAll":"熄滅所有火焰。",
+"tint":"{{from}}焰變成{{color}}焰。",
+"tintAll":"所有火焰變成{{color}}焰。",
+"stay":"下次熾燃時，最後一朵火焰會留下來。",
+"makeHand":"把 {{n}} 張「{{card}}」加入手牌。",
+"makeDraw":"把 {{n}} 張「{{card}}」洗進還沒抽的牌。",
+"makeSpent":"把 {{n}} 張「{{card}}」放進用過的牌。",
+"burn_other":"燒掉 {{count}} 張手牌。",
+"burnAll":"燒掉所有手牌。",
+"burnAny":"隨機燒掉一張手牌。",
+"burnColor":"燒掉手中所有{{color}}色牌。",
+"throw_other":"丟掉 {{count}} 張手牌。",
+"throwAll":"丟掉所有手牌。",
+"throwAny":"隨機丟掉一張手牌。",
+"throwColor":"丟掉手中所有{{color}}色牌。",
+"pickHand":"從{{pile}}裡選 {{n}} 張加入手牌。",
+"pickTop":"從{{pile}}裡選 {{n}} 張放到牌堆最上面。",
+"pickCopy":"從{{pile}}裡選 {{n}} 張，複製到手牌。",
+"shape":"這場戰鬥中，打磨一張手牌。",
+"shapeAll":"這場戰鬥中，打磨所有手牌。",
+"free_other":"本回合接下來的 {{count}} 張牌不花燈油。",
+"freeColor_other":"本回合接下來的 {{count}} 張{{color}}色牌不花燈油。",
+"twice_other":"本回合接下來的 {{count}} 張牌，效果會發動兩次。",
+"lampAlways":"整場戰鬥中，每回合多 {{n}} 燈油。",
+"roomAlways":"整場戰鬥中，提燈能多放 {{n}} 朵火焰。",
+"endturn":"你的回合結束。",
+"coins":"獲得 {{n}} 枚硬幣。",
+"most":"生命上限增加 {{n}}。",
+"moth_other":"喚來 {{count}} 隻飛蛾。",
+"glass":"吹出 {{n}} 玻璃。",
+"shatter":"打碎你的玻璃：造成等量傷害。",
+"shatterTimes":"打碎你的玻璃：造成等量傷害，連續 {{times}} 次。",
+"shatterAll":"打碎你的玻璃：對所有敵人造成等量傷害。",
+"shatterAllTimes":"打碎你的玻璃：對所有敵人造成等量傷害，連續 {{times}} 次。",
+"ring":"所有的鐘提早 {{n}} 回合。",
+"bite":"每隻飛蛾撲咬一次。",
+"biteTimes":"每隻飛蛾撲咬 {{times}} 次。",
+"oilLess":"失去 {{n}} 燈油。",
+"firmLess":"這場戰鬥中，你的格擋牌少給 {{n}} 格擋。",
+"drawSum":"抽牌：{{n}} 張。",
+"mothSum":"喚來飛蛾：{{n}} 隻。",
+"coinsLess":"失去 {{n}} 枚硬幣。",
+"surgeThen":"那一回合獲得 {{n}} 力量。",
+"twiceThen_other":"那一回合接下來的 {{count}} 張牌，效果會發動兩次。",
+"freeThen_other":"那一回合接下來的 {{count}} 張牌不花燈油。"
+},
+"card":{
+"lights_other":"點亮 {{count}} 朵火焰。",
+"once":"每場戰鬥限用一次。",
+"slash":"揮斬",
+"ward":"守護",
+"notch":"刻痕",
+"breath":"喘息",
+"sweep":"橫掃",
+"flurry":"連斬",
+"heavyblow":"重擊",
+"spark":"火星",
+"longflame":"長焰",
+"afterglow":"餘暉",
+"reddawn":"赤紅黎明",
+"backdraft":"回燃",
+"reopen":"舊傷",
+"kindle":"點火",
+"emberrain":"餘燼之雨",
+"fallingstar":"流星",
+"quickguard":"迅捷格擋",
+"irondoor":"鐵門",
+"mist":"寒霧",
+"deepwell":"深井",
+"bluehour":"藍色時刻",
+"pinchout":"捻熄",
+"shadowfeast":"飲下黑暗",
+"rime":"霜",
+"moonwater":"月之水",
+"hightide":"滿潮",
+"oildrop":"最後一滴",
+"bleach":"漂白",
+"mark":"記號",
+"whiteflame":"白焰",
+"echo":"回音",
+"wardrum":"戰鼓",
+"clearsight":"清明之眼",
+"halo":"光暈",
+"sunfire":"太陽之火",
+"highnoon":"正午",
+"lowcut":"低斬",
+"sidestep":"側身閃避",
+"rake":"耙炭",
+"firstblow":"先發一擊",
+"pry":"撬開",
+"hookhaul":"鉤拉",
+"stair":"死守階梯",
+"nightwatch":"守夜",
+"crosslight":"交錯之光",
+"trim":"修剪燈芯",
+"pilot":"母火",
+"fuse":"慢引線",
+"burngold":"焚金",
+"countfires":"數火",
+"finecracks":"細裂紋",
+"pourout":"傾盡",
+"patchwork":"拼布",
+"lastword":"最後一句話",
+"coldfront":"寒流",
+"rebuff":"彈開",
+"stillwater":"靜水",
+"thickcoat":"厚外套",
+"redthread":"紅線",
+"cooldown":"冷靜下來",
+"bellows":"風箱",
+"quickmatch":"快火柴",
+"relay":"傳下去",
+"setorder":"排好次序",
+"opening":"起手",
+"redtide":"一片赤紅",
+"turntide":"扭轉潮汐",
+"spreading":"蔓延的裂痕",
+"greatfire":"大火",
+"deepwinter":"深冬",
+"unmoved":"不為所動",
+"wholeheart":"全心全意",
+"wildfire":"野火",
+"drinkfire":"飲火",
+"oldscars":"舊疤",
+"openhand":"攤開的手",
+"goldneedles":"金針",
+"eveningstar":"晚星",
+"fleeting":"沒打出就化為灰燼。",
+"keeps":"留在手中。",
+"first":"一定在起始手牌裡。",
+"stuck":"無法打出。",
+"unlit":"不點亮火焰。",
+"x":"用光所有燈油。",
+"burden":"負擔",
+"sparehand":"空著的手",
+"borrowedoil":"賒來的油",
+"roadsalt":"路鹽",
+"darkdeal":"暗中交易",
+"darkstairs":"走下黑暗",
+"whitewash":"刷白",
+"swapgoods":"換貨",
+"sharedsoup":"分著喝的湯",
+"longrope":"長繩",
+"secondlook":"再看一眼",
+"loosechange":"零錢",
+"snowball":"滾雪",
+"tavernbrawl":"酒館鬥毆",
+"travellight":"輕裝上路",
+"restawhile":"歇一會兒",
+"passcup":"新磨的刃",
+"holdcards":"全部抱住",
+"ambush":"門後偷襲",
+"walkingsong":"走路的歌",
+"wintercoat":"冬衣",
+"fullmoon":"滿月",
+"doitagain":"再來一遍",
+"hush":"噓",
+"smokesignals":"狼煙",
+"biggerlamp":"多一層架子",
+"oilspring":"油泉",
+"thickwalls":"一磚一瓦",
+"throwall":"全丟出去",
+"oldfriends":"灰中歸來",
+"shakeoff":"抖掉",
+"wholepurse":"一滴不剩",
+"laststand":"背水一戰",
+"sleepinggiant":"叫醒巨人",
+"northernlights":"北極光",
+"emptyhands":"兩手空空",
+"hedgemaze":"荊棘樹籬",
+"peatfire":"泥炭火",
+"freshair":"新鮮空氣",
+"ashes":"灰",
+"leadweight":"鉛塊",
+"deepsplinter":"深深的刺",
+"wetwick":"濕燈芯",
+"coldwhisper":"冰冷低語",
+"shakinghands":"發抖的手",
+"leakingcan":"漏油的罐子",
+"unpaidbill":"欠帳",
+"baddream":"惡夢",
+"deadweight":"破碎的雕像",
+"oldgrief":"舊日哀傷",
+"shadowstain":"影漬",
+"hunger":"飢餓",
+"creepingrot":"蔓延的腐朽",
+"soot":"煤灰",
+"cobweb":"蜘蛛網",
+"cinder":"燙手的炭渣",
+"matchhead":"劃亮的火柴",
+"dewdrop":"露珠",
+"goldleaf":"金箔",
+"scald":"燙傷",
+"cloakfold":"斗篷皺褶",
+"opensleeve":"敞開的袖子",
+"cuphand":"攏手護火",
+"wingcut":"翅刃",
+"ashsweep":"掃灰",
+"coalpoke":"撥炭",
+"cinderpinch":"一撮炭渣",
+"doublewick":"雙燈芯",
+"shakelamp":"搖燈",
+"brightedge":"亮刃",
+"lowburn":"微火",
+"lampswing":"甩燈",
+"downlining":"絨毛內裡",
+"dustveil":"塵幕",
+"wingwall":"翅牆",
+"stillhands":"靜止的手",
+"heavycloak":"厚重斗篷",
+"shutters":"百葉窗",
+"eyedust":"眼中塵",
+"sugarwater":"糖水",
+"lure":"小誘餌",
+"porchlight":"門廊燈",
+"sortthrough":"挑揀",
+"oilput":"存下的油",
+"dampcloth":"濕布",
+"unlitblade":"無光之刃",
+"pinchwick":"捻住的燈芯",
+"gnawclean":"啃乾淨",
+"fanembers":"搧旺餘燼",
+"wingedflame":"帶翅的火",
+"tallflame":"高焰",
+"moltendrip":"熔滴",
+"beforeburst":"爆開之前",
+"singedhand":"燙焦的手",
+"stirash":"攪灰",
+"singedwing":"燒焦的翅",
+"longburn":"久燃",
+"sparkrain":"火花雨",
+"tippedoil":"打翻的油",
+"nestwall":"牆裡的巢",
+"cocoon":"繭",
+"chokedust":"嗆人的塵",
+"nightlight":"夜半時分",
+"bareroom":"空房間",
+"nightmilk":"夜之乳",
+"steadyhand":"穩住的手",
+"manywings":"眾翅",
+"warmash":"溫熱的灰",
+"mothcharm":"飛蛾護符",
+"goldpollen":"金花粉",
+"readbylight":"燈下讀書",
+"sweetsmoke":"甜煙",
+"borrowoil":"借來的油",
+"foundagain":"失而復得",
+"comeback":"牠們回來了",
+"twinpale":"蒼白雙焰",
+"evenhand":"不偏不倚",
+"darkcall":"暗中呼喚",
+"hoodlamp":"罩住的燈",
+"wingstorm":"翅之風暴",
+"wholeblaze":"一場大熾",
+"ashgarden":"灰之園",
+"burningwings":"燃燒的翅",
+"longnight":"最長的夜",
+"intofire":"投身火中",
+"mothmantle":"蛾翅披風",
+"longsleep":"長眠",
+"moonfilm":"月上薄翳",
+"healdust":"療傷粉",
+"mothqueen":"蛾后",
+"widerlamp":"更寬的燈",
+"wingbeat":"振翅",
+"twinshadow":"雙影",
+"steadyoil":"綿綿燈油",
+"wholebite":"熄燈",
+"keptflame":"留住的火",
+"moonrise":"月出",
+"swing":"揮槌",
+"brace":"站穩腳步",
+"handbell":"手搖鈴",
+"tug":"拉繩",
+"deepbell":"低沉的鐘",
+"crackedbell":"裂開的鐘",
+"sheepbells":"羊鈴",
+"widearc":"大弧",
+"ironhead":"鐵頭",
+"backswing":"回槌",
+"clapper":"鬆脫的鐘舌",
+"slowstep":"慢步",
+"waitingblow":"蓄勢一擊",
+"shoulderin":"肩撞",
+"muffledbell":"悶鐘",
+"bronzewall":"青銅牆",
+"widestance":"軛下",
+"waxrag":"蠟與布",
+"leanin":"傾身",
+"lowhum":"低鳴",
+"doorsill":"門檻",
+"tinbell":"錫鈴",
+"windchime":"風鈴",
+"handoverhand":"雙手交替",
+"cuppedear":"攏耳",
+"chalkmark":"粉筆記號",
+"thinbell":"薄鐘",
+"barerope":"光禿的繩",
+"struckbronze":"敲響的青銅",
+"towerbell":"塔鐘",
+"twinbells":"雙鐘",
+"secondblow":"趁牠踉蹌",
+"nailhail":"釘雨",
+"rustbell":"鏽鐘",
+"ropeburn":"繩子燙手",
+"pound":"不停地敲",
+"splinterbell":"飛濺的碎片",
+"heldhammer":"越舉越沉",
+"breakframe":"砸爛架子",
+"coldiron":"淬過的鐵",
+"eveningbell":"晚鐘",
+"countstrokes":"數鐘聲",
+"underbell":"躲進鐘裡",
+"bellskirt":"帶刺的鐘緣",
+"ringingears":"耳鳴",
+"towerwalls":"厚牆",
+"wetrope":"濕繩",
+"twohands":"雙手齊上",
+"wearythem":"慢慢磨垮",
+"oldknees":"老膝蓋",
+"pullrope":"吊在繩上",
+"bellwatch":"鐘旁不眠",
+"samehour":"連敲兩下",
+"slowoil":"油鐘",
+"middaybell":"午鐘",
+"errand":"鐘鼠",
+"polishbronze":"擦亮青銅",
+"lightyoke":"放下軛",
+"moonbell":"月鐘",
+"plumbweight":"死沉",
+"greatbell":"大鐘",
+"thirteenth":"最後一響",
+"secondpeal":"鐘之齒",
+"longpeal":"長鳴",
+"fullswing":"全力一揮",
+"swayingyoke":"搖晃的軛",
+"fallenbell":"砸下大鐘",
+"bareyoke":"空梁",
+"nightbell":"夜鐘",
+"unhurried":"不慌不忙",
+"outsideknock":"外頭的敲擊",
+"lullaby":"緩慢的搖籃曲",
+"stoppedhour":"停住的時辰",
+"alltogether":"齊鳴",
+"tirelesshand":"不倦的手",
+"goldtongue":"金舌",
+"castanew":"重鑄",
+"goldenhour":"黃金時刻",
+"pipejab":"鐵管突刺",
+"apron":"皮圍裙",
+"firstbreath":"第一口氣",
+"glasstap":"輕敲玻璃",
+"knockloose":"敲下來",
+"splinters":"碎片",
+"glowingend":"燒紅的管頭",
+"barehands":"空手",
+"swingpipe":"揮鐵管",
+"cinderthrow":"一鏟炭火",
+"sparkspit":"噴濺的火星",
+"openstance":"門戶大開",
+"setdown":"沉重的勺子",
+"scorchmark":"焦痕",
+"thinpane":"薄片",
+"gatherglass":"取料",
+"doublewall":"雙層壁",
+"startover":"從頭再來",
+"steamcloud":"蒸氣",
+"lowstool":"矮凳",
+"slowcooling":"慢慢冷卻",
+"foldedcloth":"摺好的布",
+"deepbreath":"長長一口氣",
+"burntfinger":"燙傷的手指",
+"feedfurnace":"替爐子添火",
+"sweepup":"掃成一堆",
+"handfulsand":"一把沙",
+"sparkseed":"火之種",
+"quicktap":"快敲",
+"leanonglass":"靠上去",
+"secondgather":"二次取料",
+"feverblow":"高燒一擊",
+"openfurnace":"敞開的爐",
+"moltenpour":"熔流傾瀉",
+"fancoals":"搧炭",
+"fulltoburst":"滿到要爆",
+"jaggededge":"鋸齒邊",
+"feverheat":"高燒",
+"whitehot":"白熱",
+"brightshards":"明亮碎片",
+"sharprim":"銳利的邊",
+"bigbubble":"大氣泡",
+"annealed":"慢爐",
+"safebehind":"躲在後面",
+"sealcrack":"封住裂縫",
+"shelfrow":"滿滿一架",
+"quench":"淬火",
+"bluntit":"磨鈍利爪",
+"steadyhands":"穩穩的手",
+"sitdown":"坐著等",
+"meltagain":"重新熔化",
+"fetchback":"拿回來",
+"wincing":"皺眉忍痛",
+"savebreath":"省口氣",
+"eyeforit":"好眼力",
+"scrapbucket":"廢料桶",
+"goldrim":"金邊",
+"heatcrack":"熱裂",
+"leftglow":"最後的餘光",
+"clearcast":"清透玻璃",
+"greatcrash":"轟然碎裂",
+"lastheat":"最後的熱",
+"livingfurnace":"活爐",
+"blowandbreak":"吹了就碎",
+"furnacemouth":"爐口",
+"glassheart":"玻璃心",
+"overblown":"吹過頭",
+"glasshouse":"玻璃屋",
+"stainedlight":"彩色的光",
+"manylayers":"層層疊疊",
+"sistershell":"雙生殼",
+"glassscar":"玻璃疤痕",
+"neverout":"永不熄滅",
+"finework":"細活",
+"allbreath":"用盡一口氣",
+"widemouth":"寬口",
+"ringingshards":"鳴響碎片",
+"prismlight":"分光"
+},
+"vial":{
+"drink":"使用",
+"aim":"點選一個敵人。",
+"fire":{
+"name":"瓶中之火"
+},
+"stone":{
+"name":"石粉"
+},
+"oil":{
+"name":"一瓶燈油"
+},
+"sight":{
+"name":"銳利之眼"
+},
+"mend":{
+"name":"新生肌膚"
+},
+"white":{
+"name":"白色精魂"
+},
+"auto":"倒下時會自動使用：你帶著 {{n}}% 的生命起身。",
+"pour":"倒掉",
+"full":"你放不下更多藥瓶了。",
+"hail":{
+"name":"罐中冰雹"
+},
+"fog":{
+"name":"濃霧"
+},
+"briarsap":{
+"name":"荊棘汁"
+},
+"acid":{
+"name":"蝕刻酸"
+},
+"slowfire":{
+"name":"慢火"
+},
+"courage":{
+"name":"紅色勇氣"
+},
+"rustwater":{
+"name":"鏽水"
+},
+"bluewater":{
+"name":"藍水"
+},
+"redink":{
+"name":"紅墨水"
+},
+"springwater":{
+"name":"泉水"
+},
+"matchjar":{
+"name":"一罐火柴"
+},
+"quicklime":{
+"name":"生石灰"
+},
+"runnerwax":{
+"name":"跑者蠟"
+},
+"mothdust":{
+"name":"蛾粉"
+},
+"bronzewater":{
+"name":"青銅水"
+},
+"meltedglass":{
+"name":"熔化的玻璃"
+},
+"breather":{
+"name":"偷來的一口氣"
+},
+"doubledram":{
+"name":"雙份酒"
+},
+"irontonic":{
+"name":"鐵質補藥"
+},
+"silverpolish":{
+"name":"擦銀膏"
+},
+"mirrorwater":{
+"name":"鏡水"
+},
+"ashtea":{
+"name":"灰茶"
+},
+"liquidgold":{
+"name":"液態黃金"
+},
+"midnightoil":{
+"name":"午夜燈油"
+},
+"nectar":{
+"name":"夜之蜜"
+},
+"echowater":{
+"name":"回音水"
+},
+"coolingsalt":{
+"name":"裂紋鹽"
+},
+"lastember":{
+"name":"最後的火種"
+},
+"everoil":{
+"name":"用不完的油"
+},
+"starwater":{
+"name":"星水"
+},
+"sleepdraught":{
+"name":"安眠藥水"
+},
+"giantmilk":{
+"name":"巨人之乳"
+},
+"stormjar":{
+"name":"風暴罐"
+},
+"redbargain":{
+"name":"紅色交易"
+},
+"sunjar":{
+"name":"一罐太陽"
+},
+"sunset":{
+"name":"瓶中落日"
+},
+"none":"放藥瓶的地方。路上或許會找到幾瓶。"
+},
+"keeps":"信物",
+"keep":{
+"title":"選一件信物",
+"whetstone":{
+"name":"圓磨石"
+},
+"bluecloak":{
+"name":"藍斗篷"
+},
+"longwick":{
+"name":"長燈芯"
+},
+"smalllantern":{
+"name":"小提燈"
+},
+"greatlantern":{
+"name":"大提燈"
+},
+"ruby":{
+"name":"紅玻璃"
+},
+"sapphire":{
+"name":"藍玻璃"
+},
+"amber":{
+"name":"金玻璃"
+},
+"bread":{
+"name":"黑麵包"
+},
+"needle":{
+"name":"燒紅的針"
+},
+"bell":{
+"name":"裂開的鐘"
+},
+"whitewax":{
+"name":"白蠟"
+},
+"oilcan":{
+"name":"黃銅油罐",
+"text":"每場戰鬥中，第一次有四朵相連的火焰熾燃時，獲得 1 燈油並抽 1 張牌。"
+},
+"poker":{
+"name":"鐵撥火棒",
+"text":"打出紅牌後，若有兩朵相連的火焰亮著，對隨機一個敵人造成 3 點傷害。"
+},
+"tongs":{
+"name":"炭火夾",
+"text":"四朵以上相連的火焰熾燃時，點亮一朵白焰。它會染上旁邊火焰的顏色。"
+},
+"frostkey":{
+"name":"霜之鑰匙",
+"text":"每回合你的格擋第一次完全擋下攻擊時，對所有敵人造成 6 點傷害。"
+},
+"cellardoor":{
+"name":"地窖門",
+"text":"你的回合開始時，最多保留 10 格擋。"
+},
+"matchcase":{
+"name":"火柴盒",
+"text":"每第四次熾燃，獲得 1 燈油和 1 張牌。"
+},
+"smokering":{
+"name":"煙圈",
+"text":"每回合從第二次熾燃起，每次對所有敵人造成 8 點傷害。"
+},
+"rustnail":{
+"name":"生鏽的釘子",
+"text":"每場戰鬥開始時，所有敵人帶有 4 創傷。"
+},
+"redawl":{
+"name":"紅錐子",
+"text":"每回合你第一次給予敵人創傷時，抽 1 張牌。"
+},
+"twocord":{
+"name":"雙色繩",
+"text":"每回合在紅牌之後打出的第一張藍牌，給你當回合 3 力量。"
+},
+"none":"都留下",
+"sandbag":{
+"name":"小沙包"
+},
+"candleend":{
+"name":"蠟燭頭"
+},
+"matchtin":{
+"name":"一盒火柴"
+},
+"eyedropper":{
+"name":"滴眼瓶"
+},
+"gatelatch":{
+"name":"門閂"
+},
+"burninglens":{
+"name":"聚火鏡"
+},
+"honeycomb":{
+"name":"蜂巢"
+},
+"snailshell":{
+"name":"蝸牛殼"
+},
+"bluefeather":{
+"name":"藍羽毛"
+},
+"saltpouch":{
+"name":"鹽袋"
+},
+"brassbutton":{
+"name":"黃銅鈕扣"
+},
+"copperkettle":{
+"name":"銅水壺"
+},
+"luckypenny":{
+"name":"乾淨的銅板"
+},
+"sootbrush":{
+"name":"煙囪刷"
+},
+"tinwhistle":{
+"name":"錫哨子"
+},
+"oilskin":{
+"name":"油布兜帽"
+},
+"fishhook":{
+"name":"魚鉤"
+},
+"walkingstick":{
+"name":"手杖"
+},
+"teatin":{
+"name":"茶葉罐"
+},
+"wickerbasket":{
+"name":"柳條籃"
+},
+"rustedkey":{
+"name":"生鏽的鑰匙"
+},
+"peddlertoken":{
+"name":"行商的憑牌"
+},
+"chamois":{
+"name":"軟皮革"
+},
+"bedwarmer":{
+"name":"暖床爐"
+},
+"damprag":{
+"name":"濕抹布"
+},
+"gildedcomb":{
+"name":"鍍金梳"
+},
+"coalscuttle":{
+"name":"煤斗"
+},
+"glassstopper":{
+"name":"雕花瓶塞"
+},
+"paperbird":{
+"name":"紙鳥"
+},
+"nightlight":{
+"name":"小夜燈"
+},
+"lowcandle":{
+"name":"將熄的蠟燭"
+},
+"wornboots":{
+"name":"舊靴子"
+},
+"sewingpin":{
+"name":"大頭針"
+},
+"shieldstrap":{
+"name":"盾帶"
+},
+"pepperpot":{
+"name":"胡椒罐"
+},
+"hailstone":{
+"name":"不融的冰雹"
+},
+"sandtimer":{
+"name":"沙漏"
+},
+"quiltlining":{
+"name":"鋪棉內裡"
+},
+"tuningfork":{
+"name":"音叉"
+},
+"paintedeggs":{
+"name":"彩蛋"
+},
+"bramblecrown":{
+"name":"荊棘冠"
+},
+"fogbottle":{
+"name":"起霧的玻璃"
+},
+"drumstick":{
+"name":"鼓棒"
+},
+"embernail":{
+"name":"炭火釘"
+},
+"herbpouch":{
+"name":"一束藥草"
+},
+"toppledcrown":{
+"name":"滾落的王冠"
+},
+"snuffbox":{
+"name":"鼻菸盒"
+},
+"polishingrag":{
+"name":"拋光輪"
+},
+"pavingstone":{
+"name":"鋪路石"
+},
+"keyring":{
+"name":"鑰匙圈"
+},
+"rainhat":{
+"name":"雨帽"
+},
+"tornpage":{
+"name":"撕下的書頁"
+},
+"waspjar":{
+"name":"虎頭蜂窩"
+},
+"emberpot":{
+"name":"火種罐"
+},
+"ragshears":{
+"name":"裁布剪刀"
+},
+"carriedcoal":{
+"name":"隨身的炭"
+},
+"glowingstub":{
+"name":"發光的燭頭"
+},
+"echoshell":{
+"name":"回音貝"
+},
+"grindwheel":{
+"name":"砂輪"
+},
+"standingstone":{
+"name":"立石"
+},
+"chimney":{
+"name":"高煙囪"
+},
+"prism":{
+"name":"稜鏡"
+},
+"ashurn":{
+"name":"灰甕"
+},
+"unbrokenmug":{
+"name":"沒缺角的杯子"
+},
+"hiddencandle":{
+"name":"藏起的蠟燭"
+},
+"runnermedal":{
+"name":"跑者獎牌"
+},
+"openedtrap":{
+"name":"彈開的捕獸夾"
+},
+"redflint":{
+"name":"紅燧石"
+},
+"deepbowl":{
+"name":"深碗"
+},
+"goldbalance":{
+"name":"金天平"
+},
+"sunstone":{
+"name":"日長石"
+},
+"ramshorn":{
+"name":"公羊角"
+},
+"coldiron":{
+"name":"冷鐵"
+},
+"brokenmirror":{
+"name":"破鏡"
+},
+"emptyframe":{
+"name":"空畫框"
+},
+"heavysatchel":{
+"name":"沉重的背包"
+},
+"fallencomet":{
+"name":"墜落的彗星"
+},
+"falsebottom":{
+"name":"夾層"
+},
+"clockhand":{
+"name":"時鐘指針"
+},
+"fireflyjar":{
+"name":"螢火蟲罐"
+},
+"bleachpowder":{
+"name":"褪色的太陽"
+},
+"millwheel":{
+"name":"水車"
+},
+"strangemap":{
+"name":"奇怪的地圖"
+},
+"threestrand":{
+"name":"三股燈芯"
+},
+"bankedstove":{
+"name":"封火的爐子"
+},
+"weathercock":{
+"name":"風信雞"
+},
+"scarmap":{
+"name":"刻痕腰帶"
+},
+"candleclock":{
+"name":"燭鐘"
+},
+"blackoil":{
+"name":"黑油"
+},
+"crackedglobe":{
+"name":"裂開的燈罩"
+},
+"hollowbook":{
+"name":"挖空的書"
+},
+"stoneyoke":{
+"name":"石軛"
+},
+"widebrazier":{
+"name":"寬火盆"
+},
+"keyholelamp":{
+"name":"鑰匙孔燈"
+},
+"frozenhearth":{
+"name":"冰封的爐膛"
+},
+"sealedheart":{
+"name":"封存的心"
+},
+"judgescales":{
+"name":"法官的木槌"
+},
+"thirstysword":{
+"name":"嗜血之劍"
+},
+"raggedsack":{
+"name":"破布袋"
+},
+"nailedcrate":{
+"name":"釘死的木箱"
+},
+"razor":{
+"name":"理髮師的剃刀"
+},
+"twinmold":{
+"name":"雙生模具"
+},
+"dyevat":{
+"name":"染缸"
+},
+"bannedseal":{
+"name":"亡命之徒的印章"
+},
+"bareflame":{
+"name":"裸火"
+},
+"siegewall":{
+"name":"塔盾"
+},
+"whitelightning":{
+"name":"凍住的閃電"
+},
+"weepingcandle":{
+"name":"流淚的蠟燭"
+},
+"gravedust":{
+"name":"墓土"
+},
+"twofacedmask":{
+"name":"雙面面具"
+},
+"bottlebelt":{
+"name":"藥瓶腰帶"
+},
+"drinkinghorn":{
+"name":"角杯"
+},
+"tallystick":{
+"name":"計數棒"
+},
+"letterstack":{
+"name":"一疊信"
+},
+"broom":{
+"name":"樺木掃帚"
+},
+"loupe":{
+"name":"珠寶匠的放大鏡"
+},
+"keymold":{
+"name":"鑰匙模"
+},
+"coinpress":{
+"name":"壓幣機"
+},
+"windupsoldier":{
+"name":"發條士兵"
+},
+"foldingumbrella":{
+"name":"摺疊傘"
+},
+"rocketbox":{
+"name":"一箱煙火"
+},
+"oilcask":{
+"name":"油桶"
+},
+"parcel":{
+"name":"遲到的包裹"
+},
+"featherbed":{
+"name":"羽毛床"
+},
+"tweezers":{
+"name":"銀鑷子"
+},
+"shadowcup":{
+"name":"影杯"
+},
+"blackegg":{
+"name":"黑蛋"
+},
+"whisperjar":{
+"name":"低語罐"
+},
+"lastcoin":{
+"name":"國王的最後一枚硬幣"
+},
+"waxdouble":{
+"name":"蠟替身"
+},
+"gianttooth":{
+"name":"巨人之牙"
+},
+"thornnest":{
+"name":"荊棘窩"
+},
+"mirrorshard":{
+"name":"鏡子碎片"
+},
+"dreamingstone":{
+"name":"作夢的石頭"
+},
+"stoppedwatch":{
+"name":"停走的懷錶"
+},
+"redeye":{
+"name":"紅眼"
+},
+"tameshadow":{
+"name":"馴服的影子"
+},
+"unsentletter":{
+"name":"沒寄出的信"
+},
+"thiefglove":{
+"name":"竊賊手套"
+},
+"frozentear":{
+"name":"凍住的淚"
+},
+"drownedlantern":{
+"name":"沉沒的提燈"
+},
+"gauzeshade":{
+"name":"紗罩"
+},
+"dustjar":{
+"name":"一罐塵粉"
+},
+"feltring":{
+"name":"毛氈圈"
+},
+"papermoth":{
+"name":"紙蛾"
+},
+"brasscomb":{
+"name":"黃銅梳"
+},
+"lampglass":{
+"name":"裂了的燈玻璃"
+},
+"silverpin":{
+"name":"銀別針"
+},
+"coalscoop":{
+"name":"煤鏟"
+},
+"widecage":{
+"name":"寬鐵絲籠"
+},
+"oldcloak":{
+"name":"蟲蛀的斗篷"
+},
+"yokebell":{
+"name":"橡木軛"
+},
+"ropeglove":{
+"name":"磨舊的手套"
+},
+"beeswax":{
+"name":"一塊蜂蠟"
+},
+"ropeend":{
+"name":"繩頭"
+},
+"bruisebell":{
+"name":"凹掉的牛鈴"
+},
+"leadclapper":{
+"name":"鉛鐘舌"
+},
+"smallgong":{
+"name":"小鑼"
+},
+"deafcap":{
+"name":"毛氈帽"
+},
+"patientpurse":{
+"name":"耐心的油壺"
+},
+"stormtongue":{
+"name":"風暴之舌"
+},
+"oldpipe":{
+"name":"舊吹管"
+},
+"scorchedglove":{
+"name":"燒焦的手套"
+},
+"glassbeads":{
+"name":"一串珠子"
+},
+"bluemarble":{
+"name":"藍彈珠"
+},
+"waterpail":{
+"name":"水桶"
+},
+"windowlatch":{
+"name":"窗閂"
+},
+"cinderpan":{
+"name":"炭渣盤"
+},
+"thickpane":{
+"name":"厚玻璃板"
+},
+"goldhammer":{
+"name":"金鎚"
+},
+"furnacekey":{
+"name":"爐鑰匙"
+}
+},
+"place":{
+"fight":"戰鬥",
+"elite":"強敵",
+"event":"奇異的事",
+"shop":"商店",
+"chest":"寶物",
+"rest":"休息處",
+"boss":"夜"
+},
+"map":{
+"first":"選擇要去的地方。",
+"next":"接下來去哪裡？",
+"only":"往上走吧。"
+},
+"cards":{
+"title":"選一張牌",
+"line":"從這些牌裡選一張。",
+"bring":"帶上一張牌",
+"trade":"換下的牌：{{card}}",
+"take":"收下",
+"none":"都不拿",
+"have_other":"你有 {{count}} 張{{color}}色的牌。"
+},
+"choose":{
+"not":"這張牌不能選。",
+"polish":"打磨",
+"polishLine":"打磨過的牌會永遠更強。",
+"cut":"移除",
+"cutLine":"牌越少，好牌越快回到手上。",
+"copy":"複製",
+"copyLine":"你會多一張相同的牌。",
+"change":"替換",
+"changeLine":"隨機變成另一張牌。",
+"left_other":"還要選 {{count}} 張"
+},
+"rest":{
+"title":"安靜的角落",
+"heal":"休息",
+"healText":"回復 {{n}} 點生命。你現在有 {{hp}}/{{most}}。",
+"polish":"打磨一張牌",
+"polishText":"讓一張牌永遠更強。",
+"bank":"埋住餘燼"
+},
+"shop":{
+"title":"賣蠟燭的人",
+"line":"點一下牌，就能看說明。",
+"buy":"用 {{n}} 買下",
+"cut":"移除一張牌",
+"cutText":"從牌組裡拿掉一張牌。",
+"leave":"繼續走"
+},
+"event":{
+"well":{
+"0":"爬下去",
+"1":"喝一口",
+"2":"走過去",
+"name":"水井",
+"line":"深處有東西在發亮。"
+},
+"statue":{
+"0":"把一張牌放在它手上",
+"1":"拿走它腳邊的硬幣",
+"name":"盲眼雕像",
+"line":"它的雙手攤開著。"
+},
+"forge":{
+"0":"細心打磨",
+"1":"把火吹旺",
+"name":"冷掉的鍛爐",
+"line":"還有一塊炭亮著。"
+},
+"peddler":{
+"0":"用一年壽命交換",
+"1":"幫忙背一段路",
+"name":"行商",
+"line":"行囊上掛著一張張面具。"
+},
+"travellers":{
+"0":"一起用餐",
+"1":"要一些藥",
+"name":"火堆旁的旅人",
+"line":"他們挪出位置給你。"
+},
+"mirror":{
+"0":"舉起一張牌",
+"1":"望進自己的雙眼",
+"name":"破掉的鏡子",
+"line":"你的提燈正回望著你。"
+},
+"altar":{
+"0":"把手臂伸進去，直到肩膀",
+"1":"投入你的硬幣",
+"2":"讓它燒著吧",
+"name":"沉沒的祭壇",
+"line":"黑水底下，有光在燃燒。"
+},
+"stillpool":{
+"0":"用一點光來釣魚",
+"1":"拄著杖涉水進去",
+"2":"繞過去",
+"name":"靜止的水潭",
+"line":"水底有個長長的東西翻了個身。"
+},
+"ferryman":{
+"0":"花錢坐個乾爽的位子",
+"1":"拿起一支槳",
+"2":"試穿一雙",
+"name":"擺渡人",
+"line":"他的船上堆滿舊鞋。"
+},
+"candlemaker":{
+"0":"坐好，讓她照著做個蠟像",
+"1":"給她一張牌來捲",
+"2":"幫她攪一攪鍋子",
+"name":"做蠟燭的人",
+"line":"她需要燈芯。什麼燈芯都好。"
+},
+"sleepinggiant":{
+"0":"拔下鬆動的牙",
+"1":"翻翻他的口袋",
+"2":"踮著腳走過去",
+"name":"沉睡的巨人",
+"line":"你把他的膝蓋當成了階梯。"
+},
+"wetlibrary":{
+"0":"弄乾一張好書頁",
+"1":"涉水去遠處的書架",
+"2":"燒掉最乾的那些取暖",
+"name":"淹沒的圖書館",
+"line":"書都被水泡得發脹。"
+},
+"lostchild":{
+"0":"送他回家",
+"1":"分他一點你的火",
+"2":"搖搖頭",
+"name":"樓梯上的孩子",
+"line":"他什麼也不說，只伸出一隻手。"
+},
+"smalldoor":{
+"0":"坐下來吃",
+"1":"收下它給你的東西",
+"name":"小門",
+"line":"門後，有一桌為兩個人擺好的飯菜。"
+},
+"wetchest":{
+"0":"砸開",
+"1":"慢慢撬",
+"2":"別去動它",
+"name":"泡脹的箱子",
+"line":"木頭自己合上了。"
+},
+"leechbarrel":{
+"0":"讓牠們喝一點",
+"1":"把桶子推倒",
+"2":"把它滾下樓梯",
+"name":"木桶",
+"line":"它嗡嗡作響，摸起來溫溫的。"
+},
+"driftbottle":{
+"0":"讀信",
+"1":"留下瓶子",
+"2":"寫封回信",
+"name":"漂來的瓶子",
+"line":"裡面有一封信，沒有名字。"
+},
+"sunkenbell":{
+"0":"潛下去拿裡面的提燈",
+"1":"敲它一下",
+"2":"在岸邊聽",
+"name":"沉沒的鐘",
+"line":"魚在裡面游進游出。"
+},
+"mossbed":{
+"0":"睡到自然醒",
+"1":"閉目養神",
+"2":"看看底下",
+"name":"苔蘚床",
+"line":"有人在這裡睡了很久。"
+},
+"swingingcage":{
+"0":"轉動鑰匙",
+"1":"只拿走鑰匙",
+"2":"把你的水遞進去",
+"name":"搖晃的籠子",
+"line":"鑰匙就插在鎖上。有個東西背對著你坐著。"
+},
+"chainclerk":{
+"0":"在他指的地方簽名",
+"1":"付手續費",
+"2":"撕掉那一頁",
+"name":"鎖鏈書記官",
+"line":"你還沒報上名字，他就已經寫下了。"
+},
+"furnacemouth":{
+"0":"丟一張牌進去",
+"1":"把手伸進炭火",
+"2":"餵它一件信物",
+"name":"爐口",
+"line":"你一靠近，它就張開。"
+},
+"crowcourt":{
+"0":"坐上那張椅子",
+"1":"認罪",
+"2":"替別人說話",
+"name":"烏鴉法庭",
+"line":"十二隻烏鴉，一張空椅子。"
+},
+"mutebell":{
+"0":"把你的聲音借給它",
+"1":"用拳頭敲它",
+"2":"把負擔掛在上面",
+"3":"任它沉默",
+"name":"沒有舌頭的鐘",
+"line":"它想被人聽見。"
+},
+"chainbridge":{
+"0":"跑過去",
+"1":"爬過去",
+"2":"過去之後把橋砍斷",
+"name":"鐵鍊橋",
+"line":"空隙比鐵鍊還多。"
+},
+"coinhammer":{
+"0":"把手放在旁邊",
+"1":"放一張牌在下面",
+"2":"替關節上油",
+"name":"鑄幣鎚",
+"line":"放在下面的東西，它照樣會敲。"
+},
+"deadletters":{
+"0":"拿走那一封",
+"1":"讀一封陌生人的信",
+"2":"燒信暖手",
+"name":"無法投遞的信箱",
+"line":"其中一封是你的筆跡。"
+},
+"stocks":{
+"0":"放他走",
+"1":"問他藏在哪裡",
+"2":"拿走他的靴子",
+"name":"枷鎖裡的小偷",
+"line":"他咧嘴一笑，露出僅有的四顆牙。"
+},
+"loosestone":{
+"0":"把它拔出來",
+"1":"搆得到的就拿走",
+"name":"鬆動的石頭",
+"line":"後面已經有什麼東西在啃了。"
+},
+"sootchoir":{
+"0":"和他們一起唱",
+"1":"坐下來聽",
+"2":"吹熄他們的蠟燭",
+"name":"煤灰唱詩班",
+"line":"他們唱著歌，卻不張嘴。"
+},
+"scales":{
+"0":"放上一件信物",
+"1":"放上一年壽命",
+"2":"用手把它壓平",
+"name":"耐心的天平",
+"line":"有一邊是空的。"
+},
+"humjar":{
+"0":"把它帶走",
+"1":"打破它",
+"2":"把蓋子蓋回去",
+"name":"低語的罐子",
+"line":"它知道你想聽什麼。"
+},
+"oilstore":{
+"0":"把每個瓶子都裝滿",
+"1":"用油擦你的手杖",
+"2":"擦乾淨，把油布賣掉",
+"name":"油庫",
+"line":"每層架子都在滴油。"
+},
+"starcrumb":{
+"0":"吃掉它",
+"1":"包好帶走",
+"2":"睡在它旁邊",
+"name":"一粒星屑",
+"line":"它燒穿了四層樓。"
+},
+"moonbowl":{
+"0":"喝下月亮",
+"1":"攪一攪",
+"2":"用它洗你的手杖",
+"name":"碗裡的月亮",
+"line":"上面並沒有窗戶。"
+},
+"stoppedclock":{
+"0":"把它從牆上拿下來",
+"1":"替它上發條",
+"2":"坐著等這個鐘頭過去",
+"name":"停走的鐘",
+"line":"兩根指針都指著你。"
+},
+"glassgarden":{
+"0":"摘下哭泣的花",
+"1":"在花間慢慢走",
+"2":"揮動你的手杖",
+"name":"玻璃花園",
+"line":"這裡沒有一樣東西彎過腰。"
+},
+"smallking":{
+"0":"扳開他的手",
+"1":"和他交換禮物",
+"2":"鞠個躬，留下一張牌",
+"name":"小國王",
+"line":"他的王冠太大。他的手還握著。"
+},
+"thorncradle":{
+"0":"把窩捧出來",
+"1":"搖一會兒",
+"2":"把硬幣抖下來",
+"name":"荊棘搖籃",
+"line":"沒人看的時候，它會搖。"
+},
+"warmegg":{
+"0":"拿一顆小一點的",
+"1":"靠著它",
+"2":"敲一敲",
+"name":"溫熱的蛋",
+"line":"它和你一樣高，正在作夢。"
+},
+"walleye":{
+"0":"瞪回去",
+"1":"問它看見了什麼",
+"2":"用圍巾把它遮住",
+"name":"牆上的眼睛",
+"line":"你進來之後，它一次也沒眨過。"
+},
+"whatitsees":{
+"0":"趕路的那個",
+"1":"回頭的那個",
+"2":"放手的那個",
+"name":"它看見的",
+"line":"三道樓梯上，有三個你。"
+},
+"followshadow":{
+"0":"餵牠",
+"1":"轉身面對牠",
+"2":"加快腳步",
+"name":"跟著你的影子",
+"line":"它不是你的。你的在這裡。"
+},
+"lastlamplighter":{
+"0":"扶穩他的手",
+"1":"拿走火柴",
+"2":"替他守夜",
+"name":"最後的點燈人",
+"line":"只剩一根火柴，和一雙發抖的手。"
+},
+"statueyard":{
+"0":"搬一尊出去",
+"1":"替一尊拂去灰塵",
+"2":"站到它們中間",
+"name":"雕像院",
+"line":"最新的那尊看起來很驚訝。"
+},
+"blindwindow":{
+"0":"撬下一塊",
+"1":"等它先動",
+"2":"拉上窗簾",
+"name":"沒有外面的窗",
+"line":"裡面有什麼在學你，卻慢了半拍。"
+},
+"washstone":{
+"0":"全部洗掉",
+"1":"把一張牌洗薄",
+"name":"洗衣石",
+"line":"這裡的水往上流。"
+},
+"collector":{
+"0":"他說多少就付多少",
+"1":"一行一行跟他爭",
+"2":"用血來抵",
+"name":"收帳人",
+"line":"他有你的名字，還有一只小袋子。"
+},
+"bonesetter":{
+"0":"請他好好治",
+"1":"讓學徒練練手",
+"2":"幫他們提燈",
+"name":"接骨師傅",
+"line":"檯子是乾淨的。地板不是。"
+},
+"oldsong":{
+"0":"重新學一遍",
+"1":"跟著哼",
+"2":"用你自己的唱法",
+"name":"記得那首歌的人",
+"line":"第二段你已經忘了。"
+},
+"twodoors":{
+"0":"暖的那扇",
+"1":"冷的那扇",
+"2":"都不選",
+"name":"兩扇門",
+"line":"一扇暖，一扇冷。"
+},
+"needleseller":{
+"0":"一包針",
+"1":"止痛的東西",
+"2":"替她穿線",
+"3":"繼續走",
+"name":"賣針的人",
+"line":"她的針全都指著同一個方向。"
+},
+"sleepersdream":{
+"0":"走進去",
+"1":"跨過去",
+"2":"輕輕叫醒他",
+"name":"沉睡者的夢",
+"line":"夢流了出來，灑了一地。"
+},
+"dreamshallow":{
+"0":"往深處走",
+"1":"醒來",
+"name":"淹過腳踝",
+"line":"這裡的硬幣是黃昏做的。"
+},
+"dreamdeep":{
+"0":"憋住呼吸",
+"1":"醒來",
+"name":"淹過頭頂",
+"line":"有人一直替你留著這個。"
+},
+"breathingstair":{
+"0":"跟著呼吸往上走",
+"1":"趁兩次呼吸之間跑",
+"2":"在鬆動的階梯下塞一張牌",
+"name":"會呼吸的樓梯",
+"line":"它在你腳下起起伏伏。"
+}
+},
+"twist":{
+"title":"你要怎麼登塔？",
+"line":"選一種，整趟登塔都有效。",
+"gift":{
+"name":"禮物"
+},
+"small":{
+"name":"小提燈"
+},
+"great":{
+"name":"大提燈"
+},
+"shaded":{
+"name":"煤灰"
+},
+"thin":{
+"name":"微薄的生命"
+},
+"bright":{
+"name":"明亮的夜"
+},
+"mixed":{
+"name":"陌生的手牌"
+},
+"cold":{
+"name":"冷卻的爐火"
+},
+"strangers":{
+"name":"陌生人"
+},
+"wide":{
+"name":"更多選擇"
+},
+"bargain":{
+"name":"交易"
+},
+"hurried":{
+"name":"趕路"
+},
+"brittle":{
+"name":"易碎的夜"
+},
+"salve":{
+"name":"慢藥膏"
+},
+"sharp":{
+"name":"磨利"
+},
+"purse":{
+"name":"鼓鼓的錢包"
+},
+"twotops":{
+"name":"塔頂雙王"
+},
+"hotblood":{
+"name":"熱血"
+},
+"cellar":{
+"name":"藥瓶窖"
+},
+"market":{
+"name":"趕集日"
+},
+"pack":{
+"name":"沉重的行囊"
+},
+"thrifty":{
+"name":"節儉的火"
+},
+"fullhands":{
+"name":"滿手"
+},
+"shutdoors":{
+"name":"緊閉的門"
+},
+"rednight":{
+"name":"紅夜"
+},
+"bluenight":{
+"name":"藍夜"
+},
+"narrow":{
+"name":"更少選擇"
+},
+"fellows":{
+"name":"旅伴"
+},
+"shortwick":{
+"name":"短燈芯"
+},
+"wings":{
+"name":"翅膀"
+},
+"strongcompany":{
+"name":"強敵成群"
+},
+"threes":{
+"name":"三張一組"
+},
+"hunt":{
+"name":"尋找信物"
+},
+"treasures":{
+"name":"只要珍寶"
+},
+"drafted":{
+"name":"親手挑選"
+},
+"heap":{
+"name":"一堆牌"
+},
+"eggshell":{
+"name":"蛋殼"
+},
+"endless":{
+"name":"沒有塔頂"
+}
+},
+"night":{
+"less":"輕鬆一點的夜",
+"more":"艱難一點的夜",
+"pick":"選哪一夜",
+"name":"第 {{n}} 夜",
+"gentle":"最溫和的一趟。",
+"all":"先前每一夜的考驗，也都一起到來。",
+"adds":{
+"hp":"敵人的生命多 {{n}}%。",
+"elite":"強敵的生命再多 {{n}}%。",
+"boss":"首領的生命再多 {{n}}%。",
+"hit":"敵人每次攻擊多 {{n}} 點傷害。",
+"weary":"打倒首領後，回復的生命少四分之一。",
+"shade":"從每一部的第六層起，戰鬥開始時有一朵影焰。",
+"poor":"找到的硬幣少 {{n}}%。",
+"hard1":"敵人學會了更狠的招式。",
+"hard2":"強敵學會了更狠的招式。",
+"hard3":"首領學會了更狠的招式。",
+"guard":"敵人一開始就有 {{n}} 格擋。",
+"deepens":"黑暗提早 {{n}} 回合變深。",
+"wrath":"有敵人倒下時，其他敵人獲得 {{n}} 力量。",
+"cold":"休息時少回復 {{n}}% 的生命。",
+"gust":"每 {{n}} 回合，會有一陣風吹熄你的最後一朵火焰。",
+"spill":"提燈的紅焰和藍焰減弱 {{n}}%。",
+"soot":"影焰隨熾燃一起燃燒時，所有敵人回復 {{n}} 點生命。",
+"damp":"戰鬥的第一回合少 {{n}} 燈油。",
+"gloom":"對上首領時，提燈裡一開始就有 {{n}} 朵影焰。"
+}
+},
+"foe":{
+"gnawer":"啃咬者",
+"shellback":"負殼獸",
+"ragwing":"襤褸之翼",
+"mirejaw":"泥沼大口",
+"briar":"荊棘人",
+"veil":"面紗者",
+"antlered":"燭角鹿",
+"coil":"鎖鏈蛇",
+"sleeper":"啃咬者",
+"youngshell":"負殼獸",
+"youngbox":"鐵箱",
+"youngstoker":"冰冷的司爐",
+"firemoth":"鏽蛾",
+"youngstag":"燭角鹿",
+"youngjaw":"泥沼大口",
+"brood":"幼獸",
+"pup":"啃咬者",
+"flit":"襤褸之翼",
+"nighteater":"吞食之夜",
+"nightbrood":"生育之夜",
+"nightveil":"帷幕之夜",
+"leechling":"食光蛭",
+"snuffer":"熄燈者",
+"coldeel":"寒鰻",
+"wickthief":"偷芯賊",
+"siltcrab":"泥蟹",
+"turnkey":"獄卒",
+"cagebird":"籠中鳥",
+"chainhound":"鎖鏈獵犬",
+"rustmoth":"鏽蛾",
+"strongbox":"鐵箱",
+"tallier":"記帳人",
+"hangsack":"懸吊的麻袋",
+"sackling":"小麻袋",
+"sootmonk":"煤灰修士",
+"smokechild":"煙之子",
+"stoker":"冰冷的司爐",
+"giltrat":"鍍金鼠",
+"warden":"籠監",
+"inmate":"籠中者",
+"lefthand":"左手",
+"righthand":"右手",
+"chainloom":"鎖鏈織機",
+"greatcage":"巨籠",
+"houndmaster":"犬舍之主",
+"kennelhound":"犬舍獵犬",
+"coldfurnace":"冷卻的熔爐",
+"frostmote":"霜塵",
+"redstork":"紅鸛",
+"windkite":"風鳶",
+"longeye":"長眼",
+"roofbeast":"屋頂獸",
+"emptyknight":"空心騎士",
+"glassboar":"玻璃野豬",
+"moonmoth":"月蛾",
+"bellhusk":"鐘殼",
+"mourner":"哀悼者",
+"fallenstar":"隕星",
+"elderowl":"老貓頭鷹",
+"middleowl":"瞌睡貓頭鷹",
+"youngowl":"小貓頭鷹",
+"starclock":"星鐘",
+"blindmoon":"盲月",
+"duskkeeper":"守暮者",
+"dawnkeeper":"守曉者",
+"glassqueen":"玻璃女王",
+"darklamp":"黑暗點燈人",
+"firstdark":"最初的黑暗",
+"nightling":"夜之子",
+"ferryman":"溺死的擺渡人"
+},
+"got":{
+"polish":"打磨好了：{{name}}",
+"coins_other":"{{count}} 枚硬幣",
+"vial":"你找到一個藥瓶：{{name}}",
+"cut":"「{{name}}」已離開你的牌組。",
+"losekeep":"你失去了「{{name}}」。"
+},
+"over":{
+"first":"第一盞燈亮了",
+"firstLine":"但塔還高得很。",
+"second":"更高，也更亮",
+"secondLine":"現在，往上的路由你自己選。你的一張牌會與你同行。",
+"third":"你認得路了",
+"thirdLine":"夜就在最頂端等著。",
+"higher":"往更高處",
+"title":"主畫面",
+"again":"再登一次",
+"won":"大燈燃起",
+"wonLine":"曙光沿著高塔灑落。",
+"lost":"提燈熄滅了",
+"lessonLost":"往上的路還開著。再試一次吧。",
+"fourthLost":"整座高塔正等著你。",
+"by":"你敗給了{{foe}}：傷害 {{n}}，擋下 {{held}}。",
+"floors":"登上的樓層：{{n}}",
+"light":"最強的熾燃：{{n}}",
+"top":"抵達塔頂",
+"life":"剩餘生命：{{n}}",
+"quick_other":"用了 {{count}} 回合",
+"newBest":"這是你目前最好的一趟！",
+"toBest":"離你的最佳成績還差 {{n}} 分。",
+"sparks":"帶上去的火種：{{n}}",
+"deeds":"新的事蹟",
+"end":{
+"wick":"威克把舊提燈掛回鉤上。今晚，塔下的每條街都亮著燈。",
+"mora":"飛蛾一齊飛起，第一次朝著清晨飛去。",
+"tobin":"托賓敲響大鐘，只敲了一下。遠遠的塔下，鐘聲一口接一口地回應。",
+"isolde":"伊索德朝大燈的新玻璃呵了口氣，陽光透進來，映出繽紛的顏色。"
+}
+},
+"day":{
+"title":"今日之塔",
+"once":"一天一次機會",
+"of":"{{day}}開始的登塔",
+"climb":"登上今日之塔",
+"done":"你今天拿到 {{score}} 分。",
+"yesterday":"昨天第一名：{{name}}，{{score}} 分"
+},
+"week":{
+"none":"這週還沒有人登塔。你可以當第一個。",
+"title":"本週",
+"fresh":"每週一重新開始",
+"together_other":"本週大家一起登上了 {{count}} 層。"
+},
+"records":{
+"title":"你的登塔紀錄",
+"best":"最佳",
+"last":"你最近的分數，也包括今日之塔。",
+"runs":"登塔次數",
+"wins":"登頂次數",
+"more":"名字與紀錄",
+"nameless":"排行榜上不要顯示我的名字",
+"clear":"刪除我的紀錄",
+"clearSure":"再按一次就全部刪除，正在進行的登塔也會刪掉"
+},
+"menu":{
+"title":"選單",
+"music":"音樂",
+"sure":"還有牌能打時，結束回合前先問我",
+"fast":"全部加快",
+"leave":"回到主畫面",
+"give":"放棄這趟登塔",
+"giveLine":"登塔就到這裡。目前的分數會保留。",
+"giveLesson":"登塔就到這裡。你什麼也不會失去。",
+"giveUp":"放棄"
+},
+"help":{
+"title":"玩法",
+"embers":"紅焰熾燃後，生命只剩 {{n}} 點或更少的敵人會就此燃盡。",
+"lantern":"你打出的每張牌，都會點亮一朵同色的火焰。所有位置都亮起時，提燈就會熾燃：紅焰灼燒所有敵人，藍焰保護你，金焰讓你抽牌並獲得燈油。同一種顏色連得越長，威力越強，最多算到五朵。"
+},
+"act":{
+"1":"淹沒的樓層",
+"2":"懸空的牢籠",
+"3":"敞開的塔冠",
+"4":"夜的裡面",
+"floor":"{{name}} · 第 {{n}} 層",
+"n":"第 {{n}} 部"
+},
+"hero":{
+"wick":{
+"name":"威克",
+"line":"點燈人。把同色的火焰連成一場盛大的熾燃。"
+},
+"mora":{
+"name":"莫拉",
+"line":"養蛾人。守著一點小小的光，飛蛾便趁著光撲咬。"
+},
+"tobin":{
+"name":"托賓",
+"line":"敲鐘人。先把鐘掛起來，再讓它們在同一刻齊響。"
+},
+"isolde":{
+"name":"伊索德",
+"line":"吹玻璃的人。她的玻璃殼不會消失，誰打碎它就割傷誰。她也可以搶先打碎。"
+}
+},
+"say":{
+"plus":"{{n}}（{{what}} +{{a}}）",
+"per":"{{what}} {{a}}",
+"if":"若{{if}}：{{do}}",
+"ifAlso":"此外，若{{if}}：{{do}}",
+"repeated":"{{n}} 次：{{do}}",
+"else":"否則：{{do}}",
+"when":"只有{{if}}時才能打出。",
+"on":"{{on}}：{{do}}",
+"every":"{{on}}，每 {{n}} 次：{{do}}",
+"onceTurn":"{{on}}，每回合一次：{{do}}",
+"always":"整場戰鬥中，{{do}}",
+"held":"若回合結束時還在手中：{{do}}",
+"next":"下回合：{{do}}",
+"toll_other":"{{count}} 回合後鐘響：{{do}}",
+"all":"全部",
+"onceFight":"{{on}}，每場戰鬥一次：{{do}}",
+"uses_other":"{{on}}，總共只有 {{count}} 次：{{do}}",
+"onIf":"{{on}}，若{{if}}",
+"each":"{{what}}：{{do}}"
+},
+"count":{
+"r":"每朵紅焰",
+"s":"每朵藍焰",
+"a":"每朵金焰",
+"p":"每朵白焰",
+"k":"每朵影焰",
+"lit":"每朵亮著的火焰",
+"room":"提燈每個空位",
+"hand":"每張手牌",
+"draw":"每張還沒抽的牌",
+"spent":"每張用過的牌",
+"burnt":"每張燒掉的牌",
+"x":"每點花掉的燈油",
+"wound":"牠每點創傷",
+"dim":"牠每回合黯淡",
+"smoulder":"牠每點悶燒",
+"guard":"每點格擋",
+"might":"每點力量",
+"oil":"每點剩下的燈油",
+"shone":"本回合每次熾燃",
+"blazes":"這場戰鬥每次熾燃",
+"played":"本回合先前每打出一張牌",
+"red":"本回合每打出一張紅牌",
+"blue":"本回合每打出一張藍牌",
+"gold":"本回合每打出一張金牌",
+"foes":"每個在場的敵人",
+"hurt":"這場戰鬥每失去一次生命",
+"gone":"每缺少十點生命",
+"turn":"這場戰鬥每過一回合",
+"deck":"牌組裡每張牌",
+"moths":"每隻飛蛾",
+"glass":"每點玻璃",
+"tolls":"每口掛著的鐘",
+"keeps":"每件信物"
+},
+"cond":{
+"joined":"有 {{n}} 朵同色火焰相鄰",
+"last":"最後一朵火焰是{{color}}色",
+"will":"敵人正要攻擊",
+"half":"你的生命不超過一半",
+"atleast":"{{what}}：{{n}} 或更多",
+"below":"{{what}}：少於 {{n}}",
+"none":"{{what}}：沒有",
+"blazed":"提燈在本回合熾燃過",
+"few":{
+"r":"亮著的紅焰少於 {{n}} 朵",
+"s":"亮著的藍焰少於 {{n}} 朵",
+"a":"亮著的金焰少於 {{n}} 朵",
+"p":"亮著的白焰少於 {{n}} 朵",
+"k":"亮著的影焰少於 {{n}} 朵",
+"lit":"亮著的火焰少於 {{n}} 朵",
+"hand":"手牌少於 {{n}} 張",
+"draw":"還沒抽的牌少於 {{n}} 張",
+"spent":"用過的牌少於 {{n}} 張",
+"burnt":"燒掉的牌少於 {{n}} 張",
+"wound":"敵人的創傷少於 {{n}}",
+"dim":"敵人的黯淡少於 {{n}} 回合",
+"smoulder":"敵人的悶燒少於 {{n}}",
+"guard":"你的格擋少於 {{n}}",
+"might":"你的力量少於 {{n}}",
+"oil":"你剩下的燈油少於 {{n}}",
+"shone":"提燈在本回合熾燃少於 {{n}} 次",
+"blazes":"提燈在這場戰鬥熾燃少於 {{n}} 次",
+"played":"本回合先前打出的牌少於 {{n}} 張",
+"red":"本回合打出的紅牌少於 {{n}} 張",
+"blue":"本回合打出的藍牌少於 {{n}} 張",
+"gold":"本回合打出的金牌少於 {{n}} 張",
+"foes":"只有一個敵人在場",
+"hurt":"這場戰鬥失去生命少於 {{n}} 次",
+"turn":"還沒到第 {{n}} 回合",
+"deck":"牌組少於 {{n}} 張牌",
+"moths":"飛蛾少於 {{n}} 隻",
+"glass":"你的玻璃少於 {{n}}",
+"tolls":"掛著的鐘少於 {{n}} 口"
+},
+"no":{
+"r":"沒有紅焰亮著",
+"s":"沒有藍焰亮著",
+"a":"沒有金焰亮著",
+"p":"沒有白焰亮著",
+"k":"沒有影焰亮著",
+"lit":"沒有火焰亮著",
+"hand":"你沒有手牌",
+"draw":"沒有還沒抽的牌",
+"spent":"沒有用過的牌",
+"burnt":"還沒有牌被燒掉",
+"wound":"敵人沒有創傷",
+"dim":"敵人沒有黯淡",
+"smoulder":"敵人沒有悶燒",
+"guard":"你沒有格擋",
+"might":"你沒有力量",
+"oil":"你沒有剩下的燈油",
+"shone":"提燈在本回合還沒熾燃",
+"blazes":"提燈在這場戰鬥還沒熾燃過",
+"played":"這是本回合的第一張牌",
+"red":"本回合沒有打出紅牌",
+"blue":"本回合沒有打出藍牌",
+"gold":"本回合沒有打出金牌",
+"foes":"沒有敵人在場",
+"hurt":"這場戰鬥還沒失去過生命",
+"turn":"戰鬥還沒開始",
+"deck":"你的牌組是空的",
+"moths":"你沒有飛蛾",
+"glass":"你沒有玻璃",
+"tolls":"沒有掛著的鐘"
+},
+"at":{
+"r":"至少亮著 {{count}} 朵紅焰",
+"s":"至少亮著 {{count}} 朵藍焰",
+"a":"至少亮著 {{count}} 朵金焰",
+"p":"至少亮著 {{count}} 朵白焰",
+"k":"至少亮著 {{count}} 朵影焰",
+"lit":"至少亮著 {{count}} 朵火焰",
+"hand":"手中至少還有 {{count}} 張牌",
+"draw":"還沒抽的牌至少有 {{count}} 張",
+"spent":"用過的牌至少有 {{count}} 張",
+"burnt":"至少燒掉了 {{count}} 張牌",
+"wound":"敵人至少有 {{count}} 創傷",
+"dim":"敵人至少還會黯淡 {{count}} 回合",
+"smoulder":"敵人至少有 {{count}} 悶燒",
+"guard":"你至少有 {{count}} 格擋",
+"might":"你至少有 {{count}} 力量",
+"oil":"你至少還剩 {{count}} 燈油",
+"shone":"提燈在本回合至少熾燃過 {{count}} 次",
+"blazes":"提燈在這場戰鬥至少熾燃過 {{count}} 次",
+"played":"本回合先前至少打出過 {{count}} 張牌",
+"red":"本回合至少打出過 {{count}} 張紅牌",
+"blue":"本回合至少打出過 {{count}} 張藍牌",
+"gold":"本回合至少打出過 {{count}} 張金牌",
+"foes":"至少有 {{count}} 個敵人在場",
+"hurt":"這場戰鬥至少失去過 {{count}} 次生命",
+"turn":"到了第 {{count}} 回合以後",
+"deck":"牌組至少有 {{count}} 張牌",
+"moths":"你至少有 {{count}} 隻飛蛾",
+"glass":"你至少有 {{count}} 玻璃",
+"tolls":"至少掛著 {{count}} 口鐘"
+},
+"one":{
+"r":"有紅焰亮著",
+"s":"有藍焰亮著",
+"a":"有金焰亮著",
+"p":"有白焰亮著",
+"k":"有影焰亮著",
+"lit":"有火焰亮著",
+"hand":"手中還有牌",
+"draw":"還有沒抽的牌",
+"spent":"有用過的牌",
+"burnt":"有牌被燒掉",
+"wound":"敵人有創傷",
+"dim":"敵人黯淡",
+"smoulder":"敵人正在悶燒",
+"guard":"你有格擋",
+"might":"你有力量",
+"oil":"你還有燈油",
+"shone":"提燈在本回合熾燃過",
+"blazes":"提燈在這場戰鬥熾燃過",
+"played":"本回合先前打出過牌",
+"red":"本回合打出過紅牌",
+"blue":"本回合打出過藍牌",
+"gold":"本回合打出過金牌",
+"foes":"有敵人在場",
+"hurt":"這場戰鬥失去過生命",
+"turn":"戰鬥已經開始",
+"deck":"牌組裡有牌",
+"moths":"你有飛蛾",
+"glass":"你有玻璃",
+"tolls":"有鐘掛著"
+}
+},
+"on":{
+"fight":"戰鬥開始時",
+"turn":"你的回合開始時",
+"end":"你的回合結束時",
+"play":"打出牌時",
+"play_r":"打出紅牌時",
+"play_s":"打出藍牌時",
+"play_a":"打出金牌時",
+"shine":"提燈熾燃時",
+"whole":"四朵以上相連的火焰熾燃時",
+"hurt":"失去生命時",
+"held":"完全擋下攻擊時",
+"kill":"有敵人倒下時",
+"burnt":"有牌被燒掉時",
+"shuffle":"用過的牌重新洗牌時",
+"wounded":"給予敵人創傷時",
+"guarded":"獲得格擋時",
+"drink":"使用藥瓶時",
+"ring":"鐘響時",
+"shattered":"你的玻璃碎裂時",
+"won":"戰鬥勝利時",
+"shine_r":"紅焰熾燃時",
+"shine_s":"藍焰熾燃時",
+"shine_a":"金焰熾燃時",
+"take":"拿到它時",
+"floor":"每到一層",
+"rest":"來到休息處時",
+"shop":"來到商店時",
+"event":"遇到奇異的事時",
+"chest":"打開寶箱時",
+"polish":"打磨一張牌時",
+"card":"有牌加入牌組時",
+"boss":"首領倒下時"
+},
+"climb":{
+"tower":"整座高塔",
+"full":"短塔"
+},
+"own":{
+"title":"我的走法",
+"line":"隨你高興安排這趟登塔。不列入排行。",
+"seed":"塔的編號",
+"any":"隨意",
+"go":"我的走法：第 {{floor}} 層／共 {{all}} 層"
+},
+"more":{
+"oil_other":"每回合多 {{count}} 燈油。",
+"oilLess":"每回合少 {{n}} 燈油。",
+"hand_other":"每回合多抽 {{count}} 張牌。",
+"handLess_other":"每回合少抽 {{count}} 張牌。",
+"first_other":"每場戰鬥的第一回合多抽 {{count}} 張牌。",
+"size":"提燈能多放 {{n}} 朵火焰。",
+"sizeLess":"提燈能放的火焰少 {{n}} 朵。",
+"long":"兩朵以上的{{color}}焰相連時，威力會多算一朵。",
+"long3":"三朵相連的火焰，威力等同四朵。",
+"blaze":"提燈的紅焰和藍焰增強 {{n}}%。",
+"blazeLess":"提燈的紅焰和藍焰減弱 {{n}}%。",
+"blazeOf":"提燈熾燃時，{{color}}焰增強 {{n}}%。",
+"blazeOfLess":"提燈熾燃時，{{color}}焰減弱 {{n}}%。",
+"offer_other":"戰鬥後可選的牌多 {{count}} 張。",
+"offerLess_other":"戰鬥後可選的牌少 {{count}} 張。",
+"vials_other":"能多帶 {{count}} 個藥瓶。",
+"vialsLess":"少帶 {{n}} 個藥瓶。",
+"price":"商店貴 {{n}}%。",
+"priceLess":"商店便宜 {{n}}%。",
+"rest":"休息時多回復生命上限的 {{n}}%。",
+"restLess":"休息時少回復生命上限的 {{n}}%。",
+"coins":"找到的硬幣多 {{n}}%。",
+"coinsLess":"找到的硬幣少 {{n}}%。",
+"keepguard":"你的回合開始時，最多保留 {{n}} 格擋。",
+"keepoil":"沒用完的燈油會留下來。",
+"keephand":"沒打出的牌會留在手中。",
+"glassmost":"玻璃上限增加 {{n}}。",
+"nodraw":"你的回合中無法抽牌。",
+"norest":"在休息處不能選「休息」。",
+"noshop":"商店不讓你進門。",
+"nopolish":"在休息處不能打磨牌。",
+"nocoins":"你再也找不到硬幣。",
+"noheal":"你無法回復生命。",
+"foehp":"敵人的生命多 {{n}}%。",
+"foehpLess":"敵人的生命少 {{n}}%。",
+"foemight":"敵人每次攻擊多 {{n}} 點傷害。",
+"foemightLess":"敵人每次攻擊少 {{n}} 點傷害。",
+"revive":"只有一次：倒下時，你帶著 {{n}}% 的生命起身。",
+"shade":"每場戰鬥開始時有一朵影焰。",
+"cold":"沒有休息處。那裡改放一件信物。",
+"strangers":"會出現每一位登塔者的牌。",
+"glassmostLess":"玻璃上限減少 {{n}}。",
+"two":"塔頂有兩個首領等著你。",
+"wings":"你可以走到下一層的任何地方。",
+"strong":"從每一部的第六層起，一半的戰鬥會遇上強敵。",
+"threefold":"選的每張牌，都會拿到三張。",
+"hunt":"普通戰鬥不給牌，改為留下一件信物。",
+"rares":"戰鬥後只會出現稀有牌。",
+"endless":"高塔沒有盡頭。三部不斷輪迴，每一輪所有敵人都會更強。"
+},
+"way":{
+"nothing":"什麼也沒發生。",
+"hp":"失去 {{n}} 點生命。",
+"heal":"回復 {{n}} 點生命。",
+"healall":"回復全部生命。",
+"healpart":"回復生命上限的 {{n}}%。",
+"most":"生命上限增加 {{n}}。",
+"mostLess":"生命上限減少 {{n}}。",
+"mostpart":"生命上限降到 {{n}}%。",
+"coins_other":"獲得 {{count}} 枚硬幣。",
+"pay_other":"支付 {{count}} 枚硬幣。",
+"vials_other":"獲得 {{count}} 個藥瓶。",
+"named":"獲得「{{name}}」。",
+"polish_other":"隨機打磨 {{count}} 張牌。",
+"polishall":"你所有的牌都會打磨。",
+"swap_other":"起始牌中有 {{count}} 張換成別的牌。",
+"rare":"從三張稀有牌裡選一張。",
+"cards":"從三張牌裡選一張。",
+"cards2":"從三張少見的牌裡選一張。",
+"anycards":"從三張無主的牌裡選一張。",
+"card":"「{{name}}」加入你的牌組。",
+"keep":"從三件信物裡選一件。",
+"keepBoss":"從三件首領信物裡選一件。",
+"gain_other":"隨機獲得 {{count}} 件信物。",
+"gainBoss":"隨機獲得一件首領信物。",
+"losekeep":"隨機失去一件信物。",
+"cut_other":"從牌組裡移除 {{count}} 張牌。",
+"choosePolish_other":"選 {{count}} 張牌打磨。",
+"copy_other":"複製牌組裡的 {{count}} 張牌。",
+"change_other":"把牌組裡的 {{count}} 張牌換成別的牌。",
+"cutburdens":"所有負擔離開你的牌組。",
+"fight":"戰鬥：{{names}}。",
+"odds":"{{n}}% 機率：{{do}}",
+"oddsElse":"否則：{{do}}",
+"embers_other":"下一場戰鬥開始時有 {{count}} 朵白焰。",
+"go":"看看會發生什麼事。",
+"needCoins":"需要 {{n}} 枚硬幣。",
+"needHp":"需要 {{n}} 點生命。",
+"needKeeps":"需要一件信物。",
+"needBurdens":"需要一張負擔。",
+"needVials":"需要一個藥瓶。",
+"cardMany":"{{n}} 張「{{name}}」加入你的牌組。",
+"draft_other":"你的牌組是空的：從三張牌裡選一張，共選 {{count}} 次。",
+"heap_other":"你的牌組是隨機的 {{count}} 張牌。"
+},
+"trait":{
+"rage":"每次熾燃都會給牠 {{n}} 力量。",
+"idle":"若你的回合沒有熾燃就結束，牠會獲得 {{n}} 力量。",
+"hide":"在你的一個回合裡，牠最多失去 {{n}} 點生命。",
+"shy":"每次攻擊最多對牠造成 {{n}} 點傷害。",
+"shell":"牠的格擋不會在牠的回合開始時消失。",
+"split":"牠倒下時，會跑出兩個小的。",
+"wrath":"別的敵人倒下時，牠獲得 {{n}} 力量。",
+"last":"牠倒下時會有動作：{{do}}",
+"flameeater":"{{color}}焰熾燃時，每朵火焰讓牠回復 {{n}} 點生命。",
+"count":"你每打出 {{n}} 張牌：{{do}}"
+},
+"ask":{
+"burn_other":"選 {{count}} 張牌燒掉",
+"throw_other":"選 {{count}} 張牌丟掉",
+"shape":"選一張牌，在這場戰鬥中打磨",
+"hand_other":"選 {{count}} 張牌加入手牌",
+"top_other":"選 {{count}} 張牌放到牌堆最上面",
+"copy_other":"選 {{count}} 張牌複製到手牌",
+"do":"就這張"
+},
+"spark":{
+"have":"火種：{{n}}/3"
+},
+"deed":{
+"up-wick":{
+"name":"點燈人之路",
+"text":"用威克登上整座高塔的塔頂。"
+},
+"up-mora":{
+"name":"飛蛾之路",
+"text":"用莫拉登上整座高塔的塔頂。"
+},
+"up-tobin":{
+"name":"鐘之路",
+"text":"用托賓登上整座高塔的塔頂。"
+},
+"up-isolde":{
+"name":"玻璃之路",
+"text":"用伊索德登上整座高塔的塔頂。"
+},
+"short-top":{
+"name":"走短梯",
+"text":"登上短塔的塔頂。"
+},
+"first-dark":{
+"name":"根底之光",
+"text":"帶著三顆火種上去，終結最初的黑暗。"
+},
+"night-5":{
+"name":"五夜",
+"text":"在第 5 夜或更難的夜，登上整座高塔的塔頂。"
+},
+"night-10":{
+"name":"十夜",
+"text":"在第 10 夜或更難的夜，登上整座高塔的塔頂。"
+},
+"night-15":{
+"name":"十五夜",
+"text":"在第 15 夜或更難的夜，登上整座高塔的塔頂。"
+},
+"night-21":{
+"name":"長夜之最",
+"text":"在第 21 夜登上整座高塔的塔頂。"
+},
+"boss-1":{
+"name":"離開水面",
+"text":"打倒第一部的首領。"
+},
+"boss-2":{
+"name":"掙脫鎖鏈",
+"text":"打倒第二部的首領。"
+},
+"boss-3":{
+"name":"雲層之上",
+"text":"打倒第三部的首領。"
+},
+"clean-elite":{
+"name":"毫髮無傷",
+"text":"不失去生命就打倒一個強敵。"
+},
+"clean-boss":{
+"name":"碰不到我",
+"text":"不失去生命就打倒一個首領。"
+},
+"one-turn":{
+"name":"一氣呵成",
+"text":"在第一回合贏得一場戰鬥。"
+},
+"boss-quick":{
+"name":"趁牠沒醒",
+"text":"在 4 回合內打倒一個首領。"
+},
+"long-fight":{
+"name":"撐過去了",
+"text":"贏得一場持續 15 回合的戰鬥。"
+},
+"last-life":{
+"name":"命懸一線",
+"text":"贏得戰鬥時，生命只剩 3 點以下。"
+},
+"light-150":{
+"name":"山谷裡也看得見",
+"text":"讓一次熾燃的光芒達到 150。"
+},
+"light-400":{
+"name":"第二個太陽",
+"text":"讓一次熾燃的光芒達到 400。"
+},
+"three-blazes":{
+"name":"接二連三",
+"text":"讓提燈在一回合內熾燃 3 次。"
+},
+"blow-100":{
+"name":"手很重",
+"text":"一次行動奪走敵人 100 點生命。"
+},
+"blow-250":{
+"name":"片甲不留",
+"text":"一次行動奪走敵人 250 點生命。"
+},
+"guard-100":{
+"name":"銅牆鐵壁",
+"text":"同時擁有 100 格擋。"
+},
+"might-15":{
+"name":"力大如牛",
+"text":"在一場戰鬥中擁有 15 力量。"
+},
+"thorns-12":{
+"name":"別碰",
+"text":"在一場戰鬥中擁有 12 荊棘。"
+},
+"played-15":{
+"name":"手腳俐落",
+"text":"在一回合內打出 15 張牌。"
+},
+"hand-10":{
+"name":"兩手滿滿",
+"text":"手中同時有 9 張牌。"
+},
+"burnt-12":{
+"name":"燒個精光",
+"text":"在一場戰鬥中燒掉 12 張牌。"
+},
+"lit-6":{
+"name":"更長的燈芯",
+"text":"用威克同時點亮 6 朵火焰。"
+},
+"moths-40":{
+"name":"蛾群",
+"text":"讓 40 隻飛蛾圍著燈光。"
+},
+"tolls-5":{
+"name":"編鐘",
+"text":"同時掛起 5 口鐘。"
+},
+"glass-30":{
+"name":"玻璃之屋",
+"text":"站在 30 玻璃後面。"
+},
+"smoulder-50":{
+"name":"慢火",
+"text":"讓一個敵人的悶燒達到 50。"
+},
+"wound-30":{
+"name":"千瘡百孔",
+"text":"給予一個敵人 30 創傷。"
+},
+"small-deck":{
+"name":"薄薄一疊",
+"text":"帶著 15 張以下的牌登頂。"
+},
+"big-deck":{
+"name":"全部家當",
+"text":"帶著 40 張以上的牌登頂。"
+},
+"all-polished":{
+"name":"一塵不染",
+"text":"登頂時每張牌都打磨過。"
+},
+"no-rare":{
+"name":"平凡之物",
+"text":"不帶稀有牌登上整座高塔的塔頂。"
+},
+"burdens-4":{
+"name":"重擔之下",
+"text":"牌組裡帶著 4 張負擔登頂。"
+},
+"full-life":{
+"name":"清晨般神清氣爽",
+"text":"生命全滿登頂。"
+},
+"quick-top":{
+"name":"一口氣登頂",
+"text":"在 60 回合內登上整座高塔的塔頂。"
+},
+"coins-600":{
+"name":"口袋沉甸甸",
+"text":"身上帶著 600 枚硬幣。"
+},
+"keeps-20":{
+"name":"掛鉤全滿",
+"text":"帶著 20 件信物。"
+},
+"runs-10":{
+"name":"再一次",
+"text":"完成 10 趟登塔。"
+},
+"runs-100":{
+"name":"再再一次",
+"text":"完成 100 趟登塔。"
+},
+"days-7":{
+"name":"每個傍晚",
+"text":"連續 7 天攀登今日之塔。"
+},
+"found-250":{
+"name":"好奇的眼睛",
+"text":"在塔裡見過 250 種不同的東西。"
+},
+"found-600":{
+"name":"無所隱藏",
+"text":"在塔裡見過 600 種不同的東西。"
+},
+"keeps-few":{
+"name":"空掛鉤",
+"text":"帶著 4 件以下的信物，登上整座高塔的塔頂。"
+},
+"coins-none":{
+"name":"沒錢給擺渡人",
+"text":"登頂時硬幣在 5 枚以下。"
+},
+"unpolished":{
+"name":"原來的樣子",
+"text":"登頂時沒有一張打磨過的牌。"
+},
+"no-red":{
+"name":"沒有紅焰",
+"text":"一張紅牌也不帶就登頂。"
+},
+"rares-8":{
+"name":"一手奇珍",
+"text":"帶著 8 張稀有牌登頂。"
+},
+"fell-3":{
+"name":"一網打盡",
+"text":"一次行動打倒 3 個敵人。"
+},
+"oil-8":{
+"name":"滿溢",
+"text":"同時擁有 8 燈油。"
+},
+"dim-8":{
+"name":"幾乎沒影子",
+"text":"讓一個敵人累積到 8 回合黯淡。"
+},
+"vials-4":{
+"name":"叮叮噹噹",
+"text":"同時帶著 4 個藥瓶。"
+},
+"most-100":{
+"name":"厚厚的蠟",
+"text":"生命上限達到 100。"
+}
+},
+"book":{
+"title":"圖鑑",
+"of":"{{n}}/{{all}}",
+"any":"無主的",
+"burden":"負擔及其他",
+"did":"已完成",
+"again":"再登一次這座塔",
+"tabs":{
+"cards":"牌",
+"keeps":"信物",
+"vials":"藥瓶",
+"foes":"敵人",
+"deeds":"事蹟",
+"past":"過去的登塔"
+},
+"none":{
+"cards":"這裡的東西你都還沒見過。",
+"keeps":"你還沒找到信物。",
+"vials":"你還沒找到藥瓶。",
+"foes":"你還沒遇到敵人。",
+"past":"你還沒有登塔的紀錄。"
+},
+"life":"生命 {{n}}。"
+}
 }

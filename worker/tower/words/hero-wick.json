@@ -1,0 +1,190 @@
+{
+ "en": {
+  "card": {
+   "lowcut": "Low Cut",
+   "sidestep": "Side Step",
+   "rake": "Rake the Coals",
+   "firstblow": "First Blow",
+   "pry": "Pry Open",
+   "hookhaul": "Hook and Haul",
+   "stair": "Hold the Stair",
+   "nightwatch": "Night Watch",
+   "crosslight": "Cross Light",
+   "trim": "Trim the Wick",
+   "pilot": "Pilot Light",
+   "fuse": "Slow Fuse",
+   "burngold": "Burn the Gold",
+   "countfires": "Count the Fires",
+   "finecracks": "Fine Cracks",
+   "pourout": "Pour It All",
+   "patchwork": "Patchwork",
+   "lastword": "Last Word",
+   "coldfront": "Cold Front",
+   "rebuff": "Bounce Back",
+   "stillwater": "Still Water",
+   "thickcoat": "Thick Coat",
+   "redthread": "Red Thread",
+   "cooldown": "Cool Down",
+   "bellows": "Bellows",
+   "quickmatch": "Quick Match",
+   "relay": "Pass It On",
+   "setorder": "Set in Order",
+   "opening": "Opening Move",
+   "redtide": "All Is Red",
+   "turntide": "Turn the Tide",
+   "spreading": "Spreading Crack",
+   "greatfire": "Great Fire",
+   "deepwinter": "Deep Winter",
+   "unmoved": "Unmoved",
+   "wholeheart": "Whole Heart",
+   "wildfire": "Wildfire",
+   "drinkfire": "Drink the Fire",
+   "oldscars": "Old Scars",
+   "openhand": "Open Hand",
+   "goldneedles": "Gold Needles",
+   "eveningstar": "Evening Star"
+  },
+  "keep": {
+   "oilcan": {
+    "name": "Brass Oil Can",
+    "text": "The first time each fight that four joined flames blaze, gain 1 oil and draw 1 card."
+   },
+   "poker": {
+    "name": "Iron Poker",
+    "text": "After you play a red card, if two joined flames are lit, hit a foe by chance for 3."
+   },
+   "tongs": {
+    "name": "Ember Tongs",
+    "text": "When four or more joined flames blaze, light one white flame. It takes the color beside it."
+   },
+   "frostkey": {
+    "name": "Frost Key",
+    "text": "The first hit each turn that your guard holds whole hits all foes for 6."
+   },
+   "cellardoor": {
+    "name": "Cellar Door",
+    "text": "Up to 10 of your guard stays when your turn begins."
+   },
+   "matchcase": {
+    "name": "Match Case",
+    "text": "Every fourth blaze gives 1 oil and 1 card."
+   },
+   "smokering": {
+    "name": "Smoke Ring",
+    "text": "The second and each later blaze of a turn hits all foes for 8."
+   },
+   "rustnail": {
+    "name": "Rusty Nail",
+    "text": "Each fight begins with all foes wounded 4."
+   },
+   "redawl": {
+    "name": "Red Awl",
+    "text": "The first time each turn that you wound a foe, draw 1 card."
+   },
+   "twocord": {
+    "name": "Two-Color Cord",
+    "text": "The first blue card you play after a red one each turn gives 3 might for that turn."
+   }
+  },
+  "hero": {
+   "wick": {
+    "name": "Wick",
+    "line": "The lamplighter. Joins flames of one color into one great blaze."
+   }
+  }
+ },
+ "ko": {
+  "card": {
+   "lowcut": "낮게 베기",
+   "sidestep": "옆걸음",
+   "rake": "숯 헤집기",
+   "firstblow": "첫 타격",
+   "pry": "벌리기",
+   "hookhaul": "걸어 당기기",
+   "stair": "계단 지키기",
+   "nightwatch": "밤샘 지킴",
+   "crosslight": "엇갈린 빛",
+   "trim": "심지 다듬기",
+   "pilot": "씨불",
+   "fuse": "느린 도화선",
+   "burngold": "금빛 태우기",
+   "countfires": "불 세기",
+   "finecracks": "실금",
+   "pourout": "다 붓기",
+   "patchwork": "조각보",
+   "lastword": "마지막 한마디",
+   "coldfront": "찬 기운",
+   "rebuff": "되받기",
+   "stillwater": "고요한 물",
+   "thickcoat": "두꺼운 외투",
+   "redthread": "붉은 실",
+   "cooldown": "식히기",
+   "bellows": "풀무",
+   "quickmatch": "빠른 성냥",
+   "relay": "불 건네기",
+   "setorder": "차례 맞추기",
+   "opening": "첫수",
+   "redtide": "온통 붉게",
+   "turntide": "물길 돌리기",
+   "spreading": "번지는 금",
+   "greatfire": "큰불",
+   "deepwinter": "깊은 겨울",
+   "unmoved": "꿈쩍 않기",
+   "wholeheart": "온 마음",
+   "wildfire": "들불",
+   "drinkfire": "불 마시기",
+   "oldscars": "오랜 흉터",
+   "openhand": "활짝 편 손",
+   "goldneedles": "금바늘",
+   "eveningstar": "저녁별"
+  },
+  "keep": {
+   "oilcan": {
+    "name": "놋기름통",
+    "text": "싸움마다 처음으로 같은 색 넷이 이어져 타오르면 기름 +1, 카드 1장."
+   },
+   "poker": {
+    "name": "쇠부지깽이",
+    "text": "붉은 카드를 낸 뒤 이어진 불꽃이 둘 이상 켜져 있으면 적 하나에게 무작위로 피해 3."
+   },
+   "tongs": {
+    "name": "불씨 집게",
+    "text": "넷 이상 이어진 불꽃이 타오르면 흰 불꽃 하나를 켜요. 흰 불꽃은 옆 불꽃의 색이 돼요."
+   },
+   "frostkey": {
+    "name": "서리 열쇠",
+    "text": "차례마다 처음으로 막기가 공격을 다 받아 내면 모든 적에게 피해 6."
+   },
+   "cellardoor": {
+    "name": "지하실 문",
+    "text": "내 차례가 와도 막기가 10까지 남아요."
+   },
+   "matchcase": {
+    "name": "성냥갑",
+    "text": "네 번째 타오름마다 기름 +1, 카드 1장."
+   },
+   "smokering": {
+    "name": "연기 고리",
+    "text": "한 차례에 두 번째부터는 타오를 때마다 모든 적에게 피해 8."
+   },
+   "rustnail": {
+    "name": "녹슨 못",
+    "text": "싸움마다 모든 적이 상처 4로 시작해요."
+   },
+   "redawl": {
+    "name": "붉은 송곳",
+    "text": "차례마다 처음으로 상처를 낼 때 카드 1장."
+   },
+   "twocord": {
+    "name": "두 빛깔 끈",
+    "text": "차례마다 붉은 카드 뒤에 처음 낸 푸른 카드가 그 차례 동안 힘 +3."
+   }
+  },
+  "hero": {
+   "wick": {
+    "name": "위크",
+    "line": "등지기예요. 같은 색 불꽃을 이어 한 번에 크게 태워요."
+   }
+  }
+ }
+}

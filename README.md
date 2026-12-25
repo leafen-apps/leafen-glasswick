@@ -1,6 +1,6 @@
 <p align="center"><img src="screenshots/title.png" alt="Glasswick: a lamplighter with a red scarf stands at the foot of a dark tower" width="100%"></p>
 
-<h1 align="center">Glasswick</h1>
+<h1 align="center">Glasswick: Card Roguelike</h1>
 
 <p align="center"><b>Every card you play is a flame. Fill the lantern, and it blazes.</b><br>
 Climb the tower that swallowed the light, floor by floor, with a deck you build on the way.</p>
@@ -25,10 +25,16 @@ When every place is lit, it all comes down at once: **red burns every foe, blue 
 
 ### And the way up is yours
 
-Shops, strange meetings, keepsakes, a quiet fire. At the top waits one of three faces of the night. No two climbs go the same way.
+Shops, strange meetings, keepsakes, a quiet fire. Forty-eight floors through drowned halls, hanging cages and frozen roofs, four more in the dark above for whoever carries three embers up, or ten when there's little time. No two climbs go the same way.
 
 </td>
 </tr></table>
+
+## Four who climb
+
+<p align="center"><img src="screenshots/heroes.png" alt="Wick, Mora, Tobin and Isolde, each at the foot of the tower" width="100%"></p>
+
+**Wick** joins flames of one color and burns everything at once. **Mora** keeps her light alive, for every flame calls her moths. **Tobin** hangs bells now that will ring later. **Isolde** blows a shell of glass, and chooses when it breaks. Everyone is there from your first day.
 
 ## Where will you go next?
 
@@ -37,6 +43,8 @@ Shops, strange meetings, keepsakes, a quiet fire. At the top waits one of three 
 ## The tower of the day
 
 Once a day, everyone on your server climbs **the same tower, with the same cards on offer**. See who got the furthest, and who was first yesterday. A new one stands there tomorrow.
+
+And when a tower is climbed, there is a higher night, a way of your own with rules you choose, a book of everything you've met, and sixty deeds to be done.
 
 <table><tr>
 <td align="center"><img src="screenshots/day.png" alt="A fight on a phone in the light theme" width="270"><br><br><sub>By day</sub></td>

@@ -1,0 +1,54 @@
+{
+ "en": {
+  "act": {
+   "3": "The Open Crown"
+  },
+  "foe": {
+   "frostmote": "Frost Mote",
+   "redstork": "Red Stork",
+   "windkite": "Wind Kite",
+   "longeye": "Long Eye",
+   "roofbeast": "Roof Beast",
+   "emptyknight": "Empty Knight",
+   "glassboar": "Glass Boar",
+   "moonmoth": "Moon Moth",
+   "bellhusk": "Bell Husk",
+   "mourner": "Mourner",
+   "fallenstar": "Fallen Star",
+   "elderowl": "Old Owl",
+   "middleowl": "Drowsy Owl",
+   "youngowl": "Young Owl",
+   "starclock": "Star Clock",
+   "blindmoon": "The Blind Moon",
+   "duskkeeper": "Keeper of Dusk",
+   "dawnkeeper": "Keeper of Dawn",
+   "glassqueen": "The Glass Queen"
+  }
+ },
+ "ko": {
+  "act": {
+   "3": "열린 꼭대기"
+  },
+  "foe": {
+   "frostmote": "서리 티끌",
+   "redstork": "붉은 황새",
+   "windkite": "바람연",
+   "longeye": "먼눈",
+   "roofbeast": "지붕 짐승",
+   "emptyknight": "빈 기사",
+   "glassboar": "유리 멧돼지",
+   "moonmoth": "달나방",
+   "bellhusk": "종 껍데기",
+   "mourner": "우는 이",
+   "fallenstar": "떨어진 별",
+   "elderowl": "늙은 올빼미",
+   "middleowl": "졸린 올빼미",
+   "youngowl": "어린 올빼미",
+   "starclock": "별시계",
+   "blindmoon": "눈먼 달",
+   "duskkeeper": "땅거미지기",
+   "dawnkeeper": "새벽지기",
+   "glassqueen": "유리 여왕"
+  }
+ }
+}

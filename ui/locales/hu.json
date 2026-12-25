@@ -1,476 +1,2795 @@
 {
-  "name": "Glasswick",
-  "tagline": "Mássz fel a toronyba, amely elnyelte a fényt.",
-  "title": {
-    "climb": "Fel a toronyba",
-    "go": "Tovább felfelé",
-    "where": "Szint: {{floor}}/{{all}} · {{hp}} élet",
-    "skip": "Játszottam már ilyennel"
-  },
-  "sound": "Hang",
-  "close": "Bezárás",
-  "back": "Vissza",
-  "end": "Kör vége",
-  "endSure": "Nyomd meg újra a végéhez",
-  "you": "Te",
-  "nameless": "Valaki",
-  "cut": "A szerver nem érhető el. Újrapróbálom.",
-  "waiting": "Várakozás a szerverre.",
-  "lost_one": "{{count}} itteni lépés visszavonva: máshol folytattad a játékot.",
-  "lost_other": "{{count}} itteni lépés visszavonva: máshol folytattad a játékot.",
-  "changed": "A torony megváltozott. A mászásod {{score}} ponttal véget ért.",
-  "elsewhere": {
-    "title": "Máshol játszol",
-    "line": "Ez a mászás egy másik képernyőn van nyitva.",
-    "here": "Játék itt"
-  },
-  "rekindled": "A lámpás újra lángra kap. Fél élettel felállsz.",
-  "floor": {
-    "of": "{{n}}/{{all}}"
-  },
-  "color": {
-    "r": "piros",
-    "s": "kék",
-    "a": "arany",
-    "p": "fehér"
-  },
-  "press": "Húzd felfelé, vagy nyomd meg újra a kijátszáshoz.",
-  "lamp": {
-    "r": "Piros lángok: {{n}} sebzés minden ellenségnek.",
-    "rWhole": "A teljes fellobbanás gyengíti őket: negyedével kisebbet ütnek.",
-    "s": "Kék lángok: {{n}} védelem.",
-    "sWhole": "A teljes fellobbanás minden ellenségnek 22 sebzést is okoz.",
-    "a": "Arany lángok: +{{n}} kártya.",
-    "aWhole": "A teljes fellobbanás több olajat is hoz."
-  },
-  "oil_one": "{{count}} csepp olaj",
-  "oil_other": "{{count}} csepp olaj",
-  "pot": "Olaj",
-  "pile": {
-    "draw": "Húzható kártyák",
-    "spent": "Elhasznált kártyák"
-  },
-  "deck": {
-    "title_one": "A paklid · {{count}} kártya",
-    "title_other": "A paklid · {{count}} kártya",
-    "see_one": "Paklid megnézése ({{count}} kártya)",
-    "see_other": "Paklid megnézése ({{count}} kártya)",
-    "line": "Koppints egy kártyára, hogy elolvasd."
-  },
-  "hint": {
-    "drag": "Húzz egy kártyát a bestiára.",
-    "guard": "Mindjárt {{n}} erővel üt. A kék kártyák védenek.",
-    "lantern": "Minden kijátszott kártya láng lesz. Négynél a lámpás fellobban!",
-    "charge": "Mély lélegzetet vesz. A következő körben nagyot üt.",
-    "oil": "A kártyák olajba kerülnek. Körönként három csepp jár.",
-    "end": "Elfogyott az olaj? Fejezd be a kört. Új kártyák jönnek.",
-    "join": "Az azonos színek egymás mellett sokkal erősebbek.",
-    "two": "Ami két cseppbe kerül, két lángot gyújt.",
-    "gold": "Arany kártya jött. Olcsó, és újakat húz.",
-    "white": "A fehér láng átveszi a mellette lévő színét.",
-    "shade": "Az árnyékláng nem tesz semmit, és elválasztja a színeket.",
-    "half": "Elnyelte a lángjaidat! Jön a legnagyobb csapása.",
-    "thorns": "Tüskék: ha kártyával megütöd, az neked is fáj.",
-    "dimmed": "Eltompultál: negyedével gyengébbet ütsz.",
-    "foeguard": "Előbb a kék pajzs fogja fel az ütéseidet.",
-    "might": "Erőt gyűjt. Minden ütése nagyobb lesz.",
-    "wound": "A sebzett ellenségnek minden ütés jobban fáj.",
-    "vial": "Koppints egy fiolára, ha kell. Nem kér olajat.",
-    "dark": "Mélyül a sötét. Az ellenség körről körre erősebb."
-  },
-  "sign": {
-    "guard": "A védelem fogja fel előbb az ütéseket. A tiéd a következő köröd elején eltűnik.",
-    "oil": "Olajjal fizetsz a kártyákért. Körönként három csepp jár; ami megmarad, elvész.",
-    "might": "Az erő minden ütéshez hozzáadódik.",
-    "wound": "A seb hozzáadódik minden ütéshez, amely ezt az ellenséget éri. Körönként a harmada begyógyul.",
-    "dim": "Tompulás: ennyi körön át negyedével gyengébbek az ütések.",
-    "thorns": "Tüskék: kártyával ütve minden ütés ennyit sebez rajtad.",
-    "sun": "Minden fellobbanás ennyivel minden ellenséget is megéget.",
-    "halo": "Minden fellobbanás ennyi védelmet is ad.",
-    "eye": "Körönként ennyivel több kártyát húzol.",
-    "white": "A fehér láng átveszi a mellette lévő láng színét.",
-    "shade": "Az árnyékláng helyet foglal, és elválasztja a színeket.",
-    "charge": "Mély lélegzet: a következő körben nagyon erős csapás jön."
-  },
-  "plan": {
-    "is": "Mire készül",
-    "hit": "{{n}} erővel üt.",
-    "hits": "{{n}} erővel üt, {{times}} alkalommal.",
-    "guard": "Védekezik.",
-    "might": "Erőt gyűjt.",
-    "dim": "Eltompít téged.",
-    "thorns": "Tüskéket növeszt.",
-    "shade": "Árnyéklángot tesz a lámpásodba.",
-    "charge": "Mély lélegzetet vesz: utána nagyon erős csapás jön.",
-    "call": "Hívja a kicsinyeit.",
-    "none": "Alszik."
-  },
-  "do": {
-    "hit": "{{n}} sebzés.",
-    "hitTimes": "{{n}} sebzés, {{times}} alkalommal.",
-    "hitAll": "{{n}} sebzés minden ellenségnek.",
-    "hitAllTimes": "{{n}} sebzés minden ellenségnek, {{times}} alkalommal.",
-    "again": "Ha a lámpás fellobbant ebben a körben, még {{n}} sebzés.",
-    "hitwounds": "{{n}} sebzés, és sebpontonként még {{a}}.",
-    "hitlights": "{{n}} sebzés, és még {{a}} minden {{color}} lángért.",
-    "guard": "{{n}} védelem.",
-    "guardlights": "{{n}} védelem, és még {{a}} minden {{color}} lángért.",
-    "snuff": "Oltsd el az utolsó lángot.",
-    "white": "Az utolsó láng fehér lesz, és átveszi a mellette lévő színét.",
-    "cleanse": "Az árnyéklángok kékek lesznek.",
-    "now": "A lámpás most fellobban.",
-    "draw_one": "Húzz {{count}} kártyát.",
-    "draw_other": "Húzz {{count}} kártyát.",
-    "oil": "+{{n}} olaj.",
-    "might": "+{{n}} erő.",
-    "heal": "+{{n}} élet.",
-    "wound": "{{n}} seb.",
-    "woundAll": "{{n}} seb minden ellenségnek.",
-    "dim": "{{count}} tompulás.",
-    "dimAll": "{{count}} tompulás minden ellenségnek.",
-    "add": "Gyújts még egy lángot. Színe: {{color}}.",
-    "copy": "Gyújts még egy olyan lángot, mint az utolsó.",
-    "fill": "Töltsd meg a lámpást arany lángokkal.",
-    "mightAlways": "A harc végéig +{{n}} erő.",
-    "sunAlways": "A harc végéig minden fellobbanás {{n}} sebzést is okoz minden ellenségnek.",
-    "haloAlways": "A harc végéig minden fellobbanás {{n}} védelmet is ad.",
-    "eyeAlways_one": "A harc végéig körönként húzz még {{count}} kártyát.",
-    "eyeAlways_other": "A harc végéig körönként húzz még {{count}} kártyát."
-  },
-  "card": {
-    "lights_one": "{{count}} lángot gyújt.",
-    "lights_other": "{{count}} lángot gyújt.",
-    "once": "Harconként egyszer.",
-    "slash": "Vágás",
-    "ward": "Hárítás",
-    "notch": "Rovátka",
-    "breath": "Lélegzet",
-    "sweep": "Kaszálás",
-    "flurry": "Pengevihar",
-    "heavyblow": "Súlyos csapás",
-    "spark": "Szikra",
-    "longflame": "Hosszú láng",
-    "afterglow": "Utófény",
-    "reddawn": "Vörös hajnal",
-    "backdraft": "Visszacsapás",
-    "reopen": "Régi seb",
-    "kindle": "Gyújtás",
-    "emberrain": "Parázseső",
-    "fallingstar": "Hullócsillag",
-    "quickguard": "Gyors védés",
-    "irondoor": "Vasajtó",
-    "mist": "Hideg köd",
-    "deepwell": "Mély kút",
-    "bluehour": "Kék óra",
-    "pinchout": "Kanócoltás",
-    "shadowfeast": "Sötétkorty",
-    "rime": "Zúzmara",
-    "moonwater": "Holdvíz",
-    "hightide": "Dagály",
-    "oildrop": "Utolsó csepp",
-    "bleach": "Fehérítés",
-    "mark": "Bélyeg",
-    "whiteflame": "Fehér láng",
-    "echo": "Visszhang",
-    "wardrum": "Harci dob",
-    "clearsight": "Tiszta látás",
-    "halo": "Fénykoszorú",
-    "sunfire": "Naptűz",
-    "highnoon": "Delelő nap"
-  },
-  "vial": {
-    "drink": "Használat",
-    "aim": "Koppints egy ellenségre.",
-    "fire": "Palackba zárt tűz",
-    "fireText": "18 sebzés egy ellenségnek.",
-    "stone": "Kőpor",
-    "stoneText": "14 védelem.",
-    "oil": "Lámpaolaj",
-    "oilText": "+2 olaj.",
-    "sight": "Éles szem",
-    "sightText": "Húzz 3 kártyát.",
-    "mend": "Új bőr",
-    "mendText": "+12 élet.",
-    "white": "Fehér szesz",
-    "whiteText": "Gyújts két fehér lángot. Átveszik a mellettük lévő színét."
-  },
-  "keeps": "Talizmánok",
-  "keep": {
-    "title": "Válassz egy talizmánt",
-    "whetstone": {
-      "name": "Fenőkő",
-      "text": "Minden harcot 1 erővel kezdesz."
-    },
-    "bluecloak": {
-      "name": "Kék köpeny",
-      "text": "Minden harcot 8 védelemmel kezdesz."
-    },
-    "longwick": {
-      "name": "Hosszú kanóc",
-      "text": "A harc első körében 1 csepp olajjal és 1 kártyával több jár."
-    },
-    "smalllantern": {
-      "name": "Kis lámpás",
-      "text": "A lámpásban három láng fér el. Három összeérő úgy ég, mint négy."
-    },
-    "greatlantern": {
-      "name": "Nagy lámpás",
-      "text": "A lámpásban öt láng fér el, és minden harcot két fehérrel kezd."
-    },
-    "ruby": {
-      "name": "Piros üveg",
-      "text": "Két vagy több összeérő piros láng úgy ég, mintha eggyel több volna."
-    },
-    "sapphire": {
-      "name": "Kék üveg",
-      "text": "Két vagy több összeérő kék láng úgy ég, mintha eggyel több volna."
-    },
-    "amber": {
-      "name": "Arany üveg",
-      "text": "Két vagy több összeérő arany láng úgy ég, mintha eggyel több volna."
-    },
-    "bread": {
-      "name": "Barna kenyér",
-      "text": "Minden harc után +5 élet."
-    },
-    "needle": {
-      "name": "Forró tű",
-      "text": "Ha a piros fellobban, minden ellenség 2 sebet kap. A sebzett ellenségnek minden ütés jobban fáj."
-    },
-    "bell": {
-      "name": "Repedt harang",
-      "text": "Minden körben az első fellobbanás 4 védelmet ad."
-    },
-    "whitewax": {
-      "name": "Fehér viasz",
-      "text": "Minden harcot egy fehér lánggal kezdesz. Átveszi a mellette lévő színét."
-    }
-  },
-  "place": {
-    "fight": "Harc",
-    "elite": "Erős ellenség",
-    "event": "Valami különös",
-    "shop": "Bolt",
-    "chest": "Kincs",
-    "rest": "Pihenőhely",
-    "boss": "Az éj"
-  },
-  "map": {
-    "first": "Válaszd ki, merre mész.",
-    "next": "Merre tovább?",
-    "only": "Tovább felfelé."
-  },
-  "cards": {
-    "title": "Válassz egy kártyát",
-    "line": "Koppints egy kártyára, hogy elolvasd.",
-    "take": "Elveszem",
-    "none": "Egyik sem kell",
-    "have_one": "{{count}} {{color}} kártyád van.",
-    "have_other": "{{count}} {{color}} kártyád van."
-  },
-  "choose": {
-    "polish": "Csiszolás",
-    "polishLine": "A csiszolt kártya végleg erősebb.",
-    "cut": "Eltávolítás",
-    "cutLine": "Kevesebb kártya közül hamarabb visszatérnek a jók.",
-    "copy": "Másolás",
-    "copyLine": "Kapsz még egyet ugyanabból a kártyából."
-  },
-  "rest": {
-    "title": "Csendes zug",
-    "heal": "Pihenés",
-    "healText": "+{{n}} élet. Most {{hp}} / {{most}}.",
-    "polish": "Kártya csiszolása",
-    "polishText": "Egy kártya végleg erősebb lesz.",
-    "bank": "A parázs betakarása",
-    "bankText": "+{{n}} élet, és a következő harcot két fehér lánggal kezded."
-  },
-  "shop": {
-    "title": "A gyertyaárus",
-    "line": "Koppints egy kártyára, hogy elolvasd.",
-    "buy": "Megveszem: {{n}}",
-    "cut": "Kártya eltávolítása",
-    "cutText": "Végy ki egy kártyát a paklidból.",
-    "leave": "Továbbmegyek"
-  },
-  "event": {
-    "well": {
-      "name": "A kút",
-      "line": "Valami csillan mélyen odalent.",
-      "0": "Lemászom",
-      "0Text": "Elvesztesz 9 életet. Három talizmánból választhatsz egyet.",
-      "1": "Iszom belőle",
-      "1Text": "+14 élet.",
-      "2": "Elmegyek mellette",
-      "2Text": "Nem történik semmi."
-    },
-    "statue": {
-      "name": "A vak szobor",
-      "line": "A két keze nyitva.",
-      "0": "Kártyát teszek a kezébe",
-      "0Text": "Távolíts el egy kártyát a paklidból.",
-      "1": "Elveszem a lábánál lévő érméket",
-      "1Text": "Kapsz 30 érmét."
-    },
-    "forge": {
-      "name": "A kihűlt kovácsműhely",
-      "line": "Egy darab szén még izzik.",
-      "0": "Gonddal dolgozom",
-      "0Text": "Válassz egy kártyát csiszolásra.",
-      "1": "Magasra szítom a tüzet",
-      "1Text": "Elvesztesz 8 életet. Két véletlen kártya csiszolt lesz."
-    },
-    "peddler": {
-      "name": "A vándorárus",
-      "line": "A batyujáról maszkok lógnak.",
-      "0": "Odaadok egy évet",
-      "0Text": "A teljes életed 6-tal csökken. Három ritka kártyából választhatsz egyet.",
-      "1": "Viszem egy darabig a batyut",
-      "1Text": "Kapsz 25 érmét."
-    },
-    "travellers": {
-      "name": "Vándorok a tűznél",
-      "line": "Helyet szorítanak neked.",
-      "0": "Velük eszem",
-      "0Text": "A teljes életed 6-tal nő.",
-      "1": "Orvosságot kérek",
-      "1Text": "Kapsz 2 fiolát."
-    },
-    "mirror": {
-      "name": "A törött tükör",
-      "line": "A lámpásod visszanéz rád.",
-      "0": "Feltartok egy kártyát",
-      "0Text": "Másolj le egy kártyát a paklidból.",
-      "1": "A saját szemembe nézek",
-      "1Text": "+8 élet."
-    }
-  },
-  "twist": {
-    "title": "Hogyan mászol fel?",
-    "line": "Válassz egyet. Az egész mászás alatt tart.",
-    "gift": {
-      "name": "Ajándék",
-      "text": "Egy talizmánnal kezdesz."
-    },
-    "small": {
-      "name": "Kis lámpás",
-      "text": "Három láng fér el benne, és három összeérő úgy ég, mint négy."
-    },
-    "great": {
-      "name": "Nagy lámpás",
-      "text": "Öt láng fér el benne, és két fehérrel kezd."
-    },
-    "shaded": {
-      "name": "Korom",
-      "text": "Minden harc egy árnyéklánggal kezdődik. Az ellenségeknek tizedével kevesebb az életük."
-    },
-    "thin": {
-      "name": "Vékony élet",
-      "text": "Legfeljebb 42 életed lehet, és minden harc után 8 visszatér."
-    },
-    "bright": {
-      "name": "Fényes éj",
-      "text": "A piros és a kék másfélszer olyan erősen lobban fel. Az ellenségek 2-vel nagyobbat ütnek."
-    },
-    "mixed": {
-      "name": "Idegen lapok",
-      "text": "Az első kártyáid közül négy más. Legfeljebb 46 életed lehet."
-    },
-    "cold": {
-      "name": "Hideg tűzhelyek",
-      "text": "Nincs pihenés. Helyette egy talizmán vár."
-    }
-  },
-  "night": {
-    "0": "Első éj",
-    "1": "Második éj",
-    "2": "Harmadik éj",
-    "3": "Negyedik éj",
-    "0Text": "A legszelídebb mászás.",
-    "1Text": "Erősebb ellenségek. A 6. szinttől árnyéklángok. Pontszám ×1,3",
-    "2Text": "Az ellenségek védelemmel kezdenek, és nagyobbat ütnek. Pontszám ×1,65",
-    "3Text": "Hamarabb mélyül a sötét. Pontszám ×2"
-  },
-  "foe": {
-    "gnawer": "Rágcsa",
-    "shellback": "Páncélhátú",
-    "ragwing": "Rongyszárny",
-    "mirejaw": "Láptorkú",
-    "briar": "Tüskebokor",
-    "veil": "Fátyol",
-    "antlered": "Agancsos",
-    "coil": "Lánctekercs",
-    "sleeper": "Rágcsa",
-    "youngjaw": "Láptorkú",
-    "brood": "Kicsiny",
-    "pup": "Rágcsa",
-    "flit": "Rongyszárny",
-    "nighteater": "Felfaló Éj",
-    "nightbrood": "Anya Éj",
-    "nightveil": "Fátyol Éj"
-  },
-  "got": {
-    "polish": "Megcsiszolt kártya: {{name}}",
-    "coins_one": "{{count}} érme",
-    "coins_other": "{{count}} érme",
-    "vial": "Találtál egy fiolát: {{name}}"
-  },
-  "over": {
-    "first": "Ég az első fény",
-    "firstLine": "De a torony sokkal magasabbra nyúlik.",
-    "second": "Magasabban, fényesebben",
-    "secondLine": "Mostantól te választod az utat felfelé. Minden mászás új kártyákkal kezdődik.",
-    "third": "Már ismered az utat",
-    "thirdLine": "A legtetején az éj vár.",
-    "higher": "Még magasabbra",
-    "title": "Kezdőképernyő",
-    "again": "Új mászás",
-    "won": "Ég a nagy lámpa",
-    "wonLine": "A hajnal végigömlik a tornyon.",
-    "lost": "A lámpás kialszik",
-    "by": "{{foe}} legyőzött: {{n}} sebzés, ebből {{held}} kivédve.",
-    "floors": "Megmászott szintek: {{n}}",
-    "light": "Legnagyobb fellobbanás: {{n}}",
-    "top": "Feljutottál a csúcsra",
-    "life": "Megmaradt élet: {{n}}",
-    "quick_one": "{{count}} kör alatt",
-    "quick_other": "{{count}} kör alatt",
-    "newBest": "Ez az eddigi legjobb mászásod!",
-    "toBest": "{{n}} pont hiányzik a rekordodhoz."
-  },
-  "day": {
-    "title": "A nap tornya",
-    "once": "Naponta egy próba",
-    "climb": "A mai torony",
-    "done": "Ma {{score}} pontot értél el.",
-    "yesterday": "Tegnap az első: {{name}}, {{score}}"
-  },
-  "week": {
-    "title": "Ez a hét",
-    "fresh": "Hétfőn újrakezdődik",
-    "together_one": "Ezen a héten együtt {{count}} szintet másztatok meg.",
-    "together_other": "Ezen a héten együtt {{count}} szintet másztatok meg."
-  },
-  "records": {
-    "title": "A mászásaid",
-    "best": "Legjobb",
-    "runs": "Mászások",
-    "wins": "Csúcson",
-    "more": "Név és eredmények",
-    "nameless": "Ne szerepeljen a nevem a ranglistákon",
-    "clear": "Eredményeim törlése",
-    "clearSure": "Nyomd meg újra, és mindet törlöd"
-  },
-  "menu": {
-    "title": "Menü",
-    "sure": "Kérdezzen rá, ha kijátszható kártyával zárom a kört",
-    "leave": "Vissza a kezdőképernyőre",
-    "give": "Mászás feladása",
-    "giveLine": "A mászás itt véget ér. Az eddigi pontszámod megmarad.",
-    "giveUp": "Feladom"
-  },
-  "help": {
-    "title": "Hogyan működik",
-    "lantern": "Minden kijátszott kártya a saját színében gyújt lángot. Ha minden hely ég, a lámpás fellobban: a piros minden ellenséget éget, a kék téged véd, az arany kártyát húz és olajat ad. Minél hosszabb az egyszínű sor, annál erősebb."
-  }
+"name":"Glasswick",
+"tagline":"Mássz fel a toronyba, amely elnyelte a fényt.",
+"title":{
+"climb":"Fel a toronyba",
+"go":"Tovább felfelé",
+"where":"Szint: {{floor}}/{{all}} · {{hp}} élet",
+"skip":"Játszottam már ilyennel",
+"skipped":"Ez a rövid torony. A teljes torony és még három mászó a kezdőképernyőn vár."
+},
+"sound":"Hang",
+"close":"Bezárás",
+"back":"Vissza",
+"end":"Kör vége",
+"endSure":"Nyomd meg újra a végéhez",
+"you":"Te",
+"nameless":"Valaki",
+"cut":"A szerver nem érhető el. Újrapróbálom.",
+"cannot":"Ez a mászás nem folytatható úgy, ahogy félbemaradt, ezért ott ér véget, ahol tartott.",
+"waiting":"Várakozás a szerverre.",
+"lost_one":"{{count}} itteni lépés visszavonva: máshol folytattad a játékot.",
+"lost_other":"{{count}} itteni lépés visszavonva: máshol folytattad a játékot.",
+"changed":"A torony megváltozott. A mászásod {{score}} ponttal véget ért.",
+"changedDay":"A torony megváltozott. Az elejéről újra megmászhatod.",
+"elsewhere":{
+"title":"Máshol játszol",
+"line":"Ez a mászás egy másik képernyőn van nyitva.",
+"here":"Játék itt"
+},
+"rekindled":"A lámpás újra lángra kap. Fél élettel felállsz.",
+"rekindledLast":"Még egyszer lángra kapott, utoljára. Ha újra elesel, a mászásnak vége.",
+"floor":{
+"of":"{{n}}/{{all}}"
+},
+"color":{
+"r":"piros",
+"s":"kék",
+"a":"arany",
+"p":"fehér",
+"k":"árnyék",
+"n":"láng nélküli"
+},
+"press":"Húzd felfelé, vagy nyomd meg újra a kijátszáshoz.",
+"lamp":{
+"r":"Piros lángok: {{n}} sebzés minden ellenségnek.",
+"rWhole":"A teljes fellobbanás gyengíti őket: negyedével kisebbet ütnek.",
+"s":"Kék lángok: {{n}} védelem.",
+"sWhole":"A teljes fellobbanás minden ellenségnek {{n}} sebzést is okoz.",
+"a":"Arany lángok: +{{n}} kártya.",
+"aWhole":"A teljes fellobbanás több olajat is hoz."
+},
+"oil_one":"{{count}} csepp olaj",
+"oil_other":"{{count}} csepp olaj",
+"pot":"Olaj",
+"pile":{
+"draw":"Húzható kártyák",
+"spent":"Elhasznált kártyák",
+"name":{
+"spent":"elhasznált kártyáid",
+"draw":"húzópaklid",
+"burnt":"hamu",
+"hand":"kezed"
+}
+},
+"deck":{
+"title_one":"A paklid · {{count}} kártya",
+"title_other":"A paklid · {{count}} kártya",
+"see_one":"Paklid megnézése ({{count}} kártya)",
+"see_other":"Paklid megnézése ({{count}} kártya)",
+"line":"Koppints egy kártyára, hogy elolvasd."
+},
+"hint":{
+"drag":"Húzz egy kártyát a bestiára.",
+"guard":"Mindjárt {{n}} erővel üt. A kék kártyák védenek.",
+"lantern":"Minden kijátszott kártya láng lesz. Ha a lámpás megtelik, fellobban!",
+"charge":"Mély lélegzetet vesz. A következő körben nagyot üt.",
+"oil":"A kártyák olajba kerülnek. A kanna minden körben újra megtelik.",
+"end":"Elfogyott az olaj? Fejezd be a kört. Új kártyák jönnek.",
+"join":"Az azonos színek egymás mellett sokkal erősebbek.",
+"two":"Ami két cseppbe kerül, két lángot gyújt.",
+"gold":"Arany kártya jött. Az arany újabb kártyákat hoz, vagy olajat.",
+"white":"A fehér láng átveszi a mellette lévő színét.",
+"shade":"Az árnyékláng nem tesz semmit, és elválasztja a színeket.",
+"half":"Elnyelte a lángjaidat! Jön a legnagyobb csapása.",
+"thorns":"Tüskék: ha kártyával megütöd, az neked is fáj.",
+"dimmed":"Eltompultál: negyedével gyengébbet ütsz.",
+"foeguard":"Előbb a kék pajzs fogja fel az ütéseidet.",
+"might":"Erőt gyűjt. Minden ütése nagyobb lesz.",
+"wound":"A sebzett ellenségnek minden ütés jobban fáj.",
+"vial":"Koppints egy fiolára, ha kell. Nem kér olajat.",
+"dark":"Mélyül a sötét. Az ellenség körről körre erősebb.",
+"moths":"Hagyj égve lángokat a köröd végén: mindegyik harapni küldi az összes lepkét. A fellobbanás a lepkéid felét elégeti.",
+"tolls":"Ennyi kör múlva kondul meg a harang. Minden fellobbanás közelebb hozza.",
+"glass":"Az üveg a védelem után fogja fel az ütést, és megmarad. Törd össze te magad egy nagy csapásért.",
+"burden":"A teher csak a helyet foglalja. A boltban eltávolíthatod.",
+"ask":"Válassz egy kártyát.",
+"spark":"Fejezd be ezt a harcot fellobbanással, és tiéd egy zsarátnok. Három ilyen megnyitja az utat az éjbe.",
+"foedim":"Eltompult: egy ideig negyedével gyengébbet üt."
+},
+"sign":{
+"guard":"A védelem fogja fel előbb az ütéseket. A tiéd a következő köröd elején eltűnik.",
+"oil":"Olajjal fizetsz a kártyákért. A kanna minden körben újra megtelik; ami benne marad, elvész.",
+"might":"Az erő minden ütéshez hozzáadódik.",
+"wound":"A seb hozzáadódik minden ütéshez, amely ezt az ellenséget éri. Körönként a harmada begyógyul.",
+"dim":"Tompulás: ennyi körön át negyedével gyengébbek az ütések.",
+"thorns":"Tüskék: kártyával ütve minden ütés ennyit sebez rajtad.",
+"sun":"Minden fellobbanás ennyivel minden ellenséget is megéget.",
+"halo":"Minden fellobbanás ennyi védelmet is ad.",
+"eye":"Körönként ennyivel több kártyát húzol.",
+"white":"A fehér láng átveszi a mellette lévő láng színét.",
+"shade":"Az árnyékláng helyet foglal, és elválasztja a színeket.",
+"charge":"Mély lélegzet: a következő körben nagyon erős csapás jön.",
+"surge":"Erő csak erre a körre: a piros kártyáid és a piros fellobbanás nagyobbat üt.",
+"firm":"A védő kártyáid ennyivel több védelmet adnak.",
+"frail":"Törékeny: a kártyáid negyedével kevesebb védelmet adnak.",
+"lamp":"Körönként ennyivel több olaj.",
+"moths":"Lepkék. A köröd végén minden égő láng egyszer harapni küldi az összes lepkét. A fellobbanás a felüket elégeti, és a piros nagyobbat üt tőlük.",
+"glass":"Üveg. A védelem után fogja fel az ütést, és körről körre megmarad. Amennyit egy ellenség letör belőle, annyi sebzést kap ő is.",
+"tolls":"Harangok, és hogy hány kör múlva kondulnak meg. Minden fellobbanás eggyel közelebb hozza őket. Ha kettő vagy több szól egyszerre, minden ellenség eltompul.",
+"smoulder":"Parázslás: a köre elején ennyi életet veszít, aztán mindig eggyel kevesebbet.",
+"asleep":"Alszik, amíg meg nem ütik.",
+"always":"Amit a kártyáid a harc végéig tesznek.",
+"count":"Ennyi további kártyád után tesz valamit."
+},
+"plan":{
+"is":"Mire készül",
+"hit":"{{n}} erővel üt.",
+"hits":"{{n}} erővel üt, {{times}} alkalommal.",
+"guard":"Védekezik.",
+"might":"Erőt gyűjt.",
+"dim":"Eltompít téged.",
+"thorns":"Tüskéket növeszt.",
+"shade":"Árnyéklángot tesz a lámpásodba.",
+"charge":"Mély lélegzetet vesz: utána nagyon erős csapás jön.",
+"call":"Hívja a kicsinyeit.",
+"guardall":"Minden ellenséget véd: {{n}}.",
+"mightall":"Minden ellenség {{n}} erőt kap.",
+"heal":"{{n}} életet gyógyul.",
+"healall":"Minden ellenség {{n}} életet gyógyul.",
+"foul_one":"{{count}} lángodat árnyékká változtatja.",
+"foul_other":"{{count}} lángodat árnyékká változtatja.",
+"snuff_one":"Eloltja az utolsó lángodat.",
+"snuff_other":"Eloltja az utolsó {{count}} lángodat.",
+"snuffAll":"Eloltja az egész lámpásodat.",
+"give_one":"Ezt keveri a kártyáid közé: {{name}}.",
+"give_other":"Ezt keveri a kártyáid közé: {{count}} × {{name}}.",
+"steal":"Legfeljebb {{n}} érmét lop tőled.",
+"frail":"Törékennyé tesz: a kártyáid negyedével kevesebb védelmet adnak.",
+"chain_one":"A következő körben {{count}} kártyával kevesebbet húzol.",
+"chain_other":"A következő körben {{count}} kártyával kevesebbet húzol.",
+"cleanse":"Lerázza magáról a sebeit.",
+"flee":"Elmenekül.",
+"die":"Szétesik.",
+"sleep":"Alszik, amíg meg nem ütik.",
+"guardBy":"Védekezik: {{n}}.",
+"mightBy":"Erőt gyűjt: {{n}}.",
+"dimBy":"Eltompít téged: {{n}}.",
+"thornsBy":"Tüskéket növeszt: {{n}}.",
+"chargeBy":"Mély lélegzetet vesz: legközelebb {{n}} erővel üt."
+},
+"do":{
+"hit":"{{n}} sebzés.",
+"hitTimes":"{{n}} sebzés, {{times}} alkalommal.",
+"hitAll":"{{n}} sebzés minden ellenségnek.",
+"hitAllTimes":"{{n}} sebzés minden ellenségnek, {{times}} alkalommal.",
+"again":"Ha a lámpás fellobbant ebben a körben, még {{n}} sebzés.",
+"hitwounds":"{{n}} sebzés, és sebpontonként még {{a}}.",
+"hitlights":"{{n}} sebzés, és még {{a}} minden {{color}} lángért.",
+"guard":"{{n}} védelem.",
+"guardlights":"{{n}} védelem, és még {{a}} minden {{color}} lángért.",
+"snuff":"Oltsd el az utolsó lángot.",
+"white":"Az utolsó égő láng fehér lesz, és átveszi a mellette lévő színét.",
+"cleanse":"Az árnyéklángok kékek lesznek.",
+"now":"A lámpás most fellobban.",
+"draw_one":"Húzz {{count}} kártyát.",
+"draw_other":"Húzz {{count}} kártyát.",
+"oil":"+{{n}} olaj.",
+"might":"+{{n}} erő.",
+"heal":"+{{n}} élet.",
+"wound":"{{n}} seb.",
+"woundAll":"{{n}} seb minden ellenségnek.",
+"dim":"{{count}} tompulás.",
+"dimAll":"{{count}} tompulás minden ellenségnek.",
+"add":"Gyújts még egy lángot. Színe: {{color}}.",
+"copy":"Gyújts még egy olyan lángot, mint az utolsó.",
+"fill":"Töltsd meg a lámpást arany lángokkal.",
+"mightAlways":"A harc végéig +{{n}} erő.",
+"sunAlways":"A harc végéig minden fellobbanás {{n}} sebzést is okoz minden ellenségnek.",
+"haloAlways":"A harc végéig minden fellobbanás {{n}} védelmet is ad.",
+"eyeAlways_one":"A harc végéig körönként húzz még {{count}} kártyát.",
+"eyeAlways_other":"A harc végéig körönként húzz még {{count}} kártyát.",
+"hitAny":"{{n}} sebzés egy véletlen ellenségnek.",
+"hitAnyTimes":"{{n}} sebzés véletlen ellenségnek, {{times}} alkalommal.",
+"hitLow":"{{n}} sebzés a leggyengébb ellenségnek.",
+"hitLowTimes":"{{n}} sebzés a leggyengébb ellenségnek, {{times}} alkalommal.",
+"lose":"−{{n}} élet.",
+"mightLess":"−{{n}} erő.",
+"thorns":"+{{n}} tüske.",
+"surge":"+{{n}} erő ebben a körben.",
+"firm":"A védő kártyáid {{n}} ponttal több védelmet adnak ebben a harcban.",
+"woundLow":"{{n}} seb a leggyengébb ellenségnek.",
+"woundAny":"{{n}} seb egy véletlen ellenségnek.",
+"dimLow":"{{n}} tompulás a leggyengébb ellenségnek.",
+"dimAny":"{{n}} tompulás egy véletlen ellenségnek.",
+"smoulder":"{{n}} parázslás.",
+"smoulderAll":"{{n}} parázslás minden ellenségnek.",
+"smoulderAny":"{{n}} parázslás egy véletlen ellenségnek.",
+"smoulderLow":"{{n}} parázslás a leggyengébb ellenségnek.",
+"sap":"−{{n}} erő az ellenségnek.",
+"sapAll":"−{{n}} erő minden ellenségnek.",
+"strip":"Törd át a védelmét.",
+"stripAll":"Törd át minden ellenség védelmét.",
+"addMany":"Gyújts még {{n}} lángot. Színük: {{color}}.",
+"fillWith":"Töltsd meg a lámpást lángokkal. Színük: {{color}}.",
+"snuffMany":"Oltsd el az utolsó {{n}} lángot.",
+"snuffAll":"Olts el minden lángot.",
+"tint":"Minden {{from}} láng {{color}} lesz.",
+"tintAll":"Minden láng {{color}} lesz.",
+"stay":"A következő fellobbanás égve hagyja az utolsó lángot.",
+"makeHand":"A kezedbe kerül: {{n}} × {{card}}.",
+"makeDraw":"A húzópaklidba keveredik: {{n}} × {{card}}.",
+"makeSpent":"Az elhasznált kártyáid közé kerül: {{n}} × {{card}}.",
+"burn_one":"Égess el {{count}} kártyát a kezedből.",
+"burn_other":"Égess el {{count}} kártyát a kezedből.",
+"burnAll":"Égesd el az egész kezed.",
+"burnAny":"Egy véletlen kártya elég a kezedből.",
+"burnColor":"Égess el minden {{color}} kártyát a kezedből.",
+"throw_one":"Dobj el {{count}} kártyát a kezedből.",
+"throw_other":"Dobj el {{count}} kártyát a kezedből.",
+"throwAll":"Dobd el az egész kezed.",
+"throwAny":"Dobj el egy véletlen kártyát a kezedből.",
+"throwColor":"Dobj el minden {{color}} kártyát a kezedből.",
+"pickHand":"Végy a kezedbe {{n}} kártyát innen: {{pile}}.",
+"pickTop":"Tégy a húzópaklid tetejére {{n}} kártyát innen: {{pile}}.",
+"pickCopy":"Másolj a kezedbe {{n}} kártyát innen: {{pile}}.",
+"shape":"Csiszolj meg egy kártyát a kezedben erre a harcra.",
+"shapeAll":"Csiszold meg az egész kezed erre a harcra.",
+"free_one":"A következő kártyád ebben a körben ingyenes.",
+"free_other":"A következő {{count}} kártyád ebben a körben ingyenes.",
+"freeColor_one":"A következő {{color}} kártyád ebben a körben ingyenes.",
+"freeColor_other":"A következő {{count}} {{color}} kártyád ebben a körben ingyenes.",
+"twice_one":"A következő kártyád ebben a körben mindent kétszer tesz.",
+"twice_other":"A következő {{count}} kártyád ebben a körben mindent kétszer tesz.",
+"lampAlways":"A harc végéig körönként +{{n}} olaj.",
+"roomAlways":"A harc végéig {{n}} lánggal több fér a lámpásba.",
+"endturn":"A köröd véget ér.",
+"coins":"+{{n}} érme.",
+"most":"A teljes életed ennyivel nő: {{n}}.",
+"moth_one":"Hívj {{count}} lepkét.",
+"moth_other":"Hívj {{count}} lepkét.",
+"glass":"+{{n}} üveg.",
+"shatter":"Törd össze az üveged: ugyanannyi sebzés.",
+"shatterTimes":"Törd össze az üveged: ugyanannyi sebzés, {{times}} alkalommal.",
+"shatterAll":"Törd össze az üveged: ugyanannyi sebzés minden ellenségnek.",
+"shatterAllTimes":"Törd össze az üveged: ugyanannyi sebzés minden ellenségnek, {{times}} alkalommal.",
+"ring":"Minden harang {{n}} körrel közelebb kerül.",
+"bite":"Minden lepke harap.",
+"biteTimes":"Minden lepke harap, {{times}} alkalommal.",
+"oilLess":"−{{n}} olaj.",
+"firmLess":"A védő kártyáid {{n}} ponttal kevesebb védelmet adnak ebben a harcban.",
+"drawSum":"Húzott kártyák: {{n}}.",
+"mothSum":"Hívott lepkék: {{n}}.",
+"coinsLess":"−{{n}} érme.",
+"surgeThen":"+{{n}} erő arra a körre.",
+"twiceThen_one":"Akkor a következő kártya mindent kétszer tesz.",
+"twiceThen_other":"Akkor a következő {{count}} kártya mindent kétszer tesz.",
+"freeThen_one":"Akkor a következő kártya ingyenes.",
+"freeThen_other":"Akkor a következő {{count}} kártya ingyenes."
+},
+"card":{
+"lights_one":"Ez a kártya {{count}} lángot gyújt.",
+"lights_other":"Ez a kártya {{count}} lángot gyújt.",
+"once":"Harconként egyszer.",
+"slash":"Vágás",
+"ward":"Hárítás",
+"notch":"Rovátka",
+"breath":"Lélegzet",
+"sweep":"Kaszálás",
+"flurry":"Pengevihar",
+"heavyblow":"Súlyos csapás",
+"spark":"Szikra",
+"longflame":"Hosszú láng",
+"afterglow":"Utófény",
+"reddawn":"Vörös hajnal",
+"backdraft":"Visszacsapás",
+"reopen":"Régi seb",
+"kindle":"Gyújtás",
+"emberrain":"Parázseső",
+"fallingstar":"Hullócsillag",
+"quickguard":"Gyors védés",
+"irondoor":"Vasajtó",
+"mist":"Hideg köd",
+"deepwell":"Mély kút",
+"bluehour":"Kék óra",
+"pinchout":"Kanócoltás",
+"shadowfeast":"Sötétkorty",
+"rime":"Zúzmara",
+"moonwater":"Holdvíz",
+"hightide":"Dagály",
+"oildrop":"Utolsó csepp",
+"bleach":"Fehérítés",
+"mark":"Bélyeg",
+"whiteflame":"Fehér láng",
+"echo":"Visszhang",
+"wardrum":"Harci dob",
+"clearsight":"Tiszta látás",
+"halo":"Fénykoszorú",
+"sunfire":"Naptűz",
+"highnoon":"Delelő nap",
+"lowcut":"Mély vágás",
+"sidestep":"Oldallépés",
+"rake":"Parázskotrás",
+"firstblow":"Első ütés",
+"pry":"Felfeszítés",
+"hookhaul":"Kampó és rántás",
+"stair":"Állj a lépcsőn",
+"nightwatch":"Éjjeli őr",
+"crosslight":"Keresztfény",
+"trim":"Kanócnyesés",
+"pilot":"Őrláng",
+"fuse":"Lassú kanóc",
+"burngold":"Aranyégetés",
+"countfires":"Tűzszámlálás",
+"finecracks":"Hajszálrepedés",
+"pourout":"Mind kiöntöm",
+"patchwork":"Foltozás",
+"lastword":"Utolsó szó",
+"coldfront":"Hidegfront",
+"rebuff":"Visszapattan",
+"stillwater":"Állóvíz",
+"thickcoat":"Vastag kabát",
+"redthread":"Vörös fonál",
+"cooldown":"Lehűlés",
+"bellows":"Fújtató",
+"quickmatch":"Fürge gyufa",
+"relay":"Add tovább",
+"setorder":"Rendrakás",
+"opening":"Nyitó lépés",
+"redtide":"Minden piros",
+"turntide":"Fordul az ár",
+"spreading":"Terjedő repedés",
+"greatfire":"Nagy tűz",
+"deepwinter":"Mély tél",
+"unmoved":"Rendíthetetlen",
+"wholeheart":"Teljes szívvel",
+"wildfire":"Futótűz",
+"drinkfire":"Tűzkorty",
+"oldscars":"Régi hegek",
+"openhand":"Nyitott kéz",
+"goldneedles":"Aranytűk",
+"eveningstar":"Esthajnalcsillag",
+"fleeting":"Elég, ha nem játszod ki.",
+"keeps":"A kezedben marad.",
+"first":"Mindig az első kezedben van.",
+"stuck":"Nem játszható ki.",
+"unlit":"Nem gyújt lángot.",
+"x":"Az összes olajadat elkölti.",
+"burden":"Teher",
+"sparehand":"Pót kéz",
+"borrowedoil":"Olaj hitelbe",
+"roadsalt":"Útszóró só",
+"darkdeal":"Sötét alku",
+"darkstairs":"Le a sötétbe",
+"whitewash":"Meszelés",
+"swapgoods":"Árucsere",
+"sharedsoup":"Közös leves",
+"longrope":"Hosszú kötél",
+"secondlook":"Nézd meg újra",
+"loosechange":"Aprópénz",
+"snowball":"Guruló hó",
+"tavernbrawl":"Kocsmai bunyó",
+"travellight":"Kevés poggyász",
+"restawhile":"Kis pihenő",
+"passcup":"Friss él",
+"holdcards":"Mindent megtart",
+"ambush":"Az ajtó mögül",
+"walkingsong":"Menetdal",
+"wintercoat":"Télikabát",
+"fullmoon":"Telihold",
+"doitagain":"Kétszer is",
+"hush":"Csitt",
+"smokesignals":"Füstjelek",
+"biggerlamp":"Még egy polc",
+"oilspring":"Olajforrás",
+"thickwalls":"Tégláról téglára",
+"throwall":"Dobj mindent",
+"oldfriends":"Ki a hamuból",
+"shakeoff":"Rázd le",
+"wholepurse":"Az utolsó cseppig",
+"laststand":"Háttal a falnak",
+"sleepinggiant":"Óriásébresztő",
+"northernlights":"Sarki fény",
+"emptyhands":"Üres kezek",
+"hedgemaze":"Tövissövény",
+"peatfire":"Tőzegtűz",
+"freshair":"Friss levegő",
+"ashes":"Hamu",
+"leadweight":"Ólomsúly",
+"deepsplinter":"Mély szálka",
+"wetwick":"Nedves kanóc",
+"coldwhisper":"Hideg suttogás",
+"shakinghands":"Remegő kéz",
+"leakingcan":"Lyukas kanna",
+"unpaidbill":"Kifizetetlen számla",
+"baddream":"Rossz álom",
+"deadweight":"Törött szobor",
+"oldgrief":"Régi bánat",
+"shadowstain":"Árnyékfolt",
+"hunger":"Éhség",
+"creepingrot":"Kúszó rothadás",
+"soot":"Korom",
+"cobweb":"Pókháló",
+"cinder":"Forró salak",
+"matchhead":"Meggyújtott gyufa",
+"dewdrop":"Harmatcsepp",
+"goldleaf":"Aranyfüst",
+"scald":"Forrázás",
+"cloakfold":"Köpenyredő",
+"opensleeve":"Nyitott ruhaujj",
+"cuphand":"Tenyérnyi védelem",
+"wingcut":"Szárnyvágás",
+"ashsweep":"Hamuseprés",
+"coalpoke":"Parázspiszkálás",
+"cinderpinch":"Csipet parázs",
+"doublewick":"Kettős kanóc",
+"shakelamp":"Lámparázás",
+"brightedge":"Fényes él",
+"lowburn":"Halk égés",
+"lampswing":"Lámpalendítés",
+"downlining":"Pehelybélés",
+"dustveil":"Porfátyol",
+"wingwall":"Szárnyfal",
+"stillhands":"Csendes kezek",
+"heavycloak":"Nehéz köpeny",
+"shutters":"Zsalugáter",
+"eyedust":"Por a szembe",
+"sugarwater":"Cukros víz",
+"lure":"Kis csali",
+"porchlight":"Tornácfény",
+"sortthrough":"Válogatás",
+"oilput":"Félretett olaj",
+"dampcloth":"Nyirkos kendő",
+"unlitblade":"Fénytelen penge",
+"pinchwick":"Elcsípett kanóc",
+"gnawclean":"Tisztára rágva",
+"fanembers":"Parázslegyezés",
+"wingedflame":"Szárnyas láng",
+"tallflame":"Magas láng",
+"moltendrip":"Olvadt csepp",
+"beforeburst":"Kipukkadás előtt",
+"singedhand":"Megpörkölt kéz",
+"stirash":"Hamukavarás",
+"singedwing":"Pörkölt szárny",
+"longburn":"Hosszú égés",
+"sparkrain":"Szikraeső",
+"tippedoil":"Kidőlt olaj",
+"nestwall":"Fészek a falban",
+"cocoon":"Báb",
+"chokedust":"Fojtó por",
+"nightlight":"Éjfél után",
+"bareroom":"Kopár szoba",
+"nightmilk":"Éji tej",
+"steadyhand":"Biztos kéz",
+"manywings":"Sok szárny",
+"warmash":"Meleg hamu",
+"mothcharm":"Lepkebűvölő",
+"goldpollen":"Arany virágpor",
+"readbylight":"Lámpafénynél",
+"sweetsmoke":"Édes füst",
+"borrowoil":"Kölcsönolaj",
+"foundagain":"Meglett",
+"comeback":"Visszatérnek",
+"twinpale":"Sápadt ikrek",
+"evenhand":"Egyenlő kéz",
+"darkcall":"Hívás a sötétbe",
+"hoodlamp":"Csuklyás lámpa",
+"wingstorm":"Szárnyvihar",
+"wholeblaze":"Egy nagy lobbanás",
+"ashgarden":"Hamukert",
+"burningwings":"Égő szárnyak",
+"longnight":"A leghosszabb éj",
+"intofire":"Be a tűzbe",
+"mothmantle":"Lepkepalást",
+"longsleep":"Hosszú álom",
+"moonfilm":"Hártyás hold",
+"healdust":"Gyógyító por",
+"mothqueen":"Lepkekirálynő",
+"widerlamp":"Tágabb lámpás",
+"wingbeat":"Szárnycsapás",
+"twinshadow":"Ikerárnyék",
+"steadyoil":"Állandó olaj",
+"wholebite":"Lámpaoltás",
+"keptflame":"Őrzött láng",
+"moonrise":"Holdkelte",
+"swing":"Kalapácslendítés",
+"brace":"Vesd meg a lábad",
+"handbell":"Kézi harang",
+"tug":"Zsinórrántás",
+"deepbell":"Mély harang",
+"crackedbell":"Hasadt harang",
+"sheepbells":"Birkakolomp",
+"widearc":"Széles ív",
+"ironhead":"Vasfej",
+"backswing":"Visszalendítés",
+"clapper":"Laza harangnyelv",
+"slowstep":"Lassú lépés",
+"waitingblow":"Váró csapás",
+"shoulderin":"Vállal neki",
+"muffledbell":"Tompított harang",
+"bronzewall":"Bronzfal",
+"widestance":"A járom alatt",
+"waxrag":"Viasz és rongy",
+"leanin":"Dőlj bele",
+"lowhum":"Mély zúgás",
+"doorsill":"Küszöb",
+"tinbell":"Bádogharang",
+"windchime":"Szélcsengő",
+"handoverhand":"Kéz kéz után",
+"cuppedear":"Hegyezd a füled",
+"chalkmark":"Krétajel",
+"thinbell":"Vékony harang",
+"barerope":"Csupasz kötél",
+"struckbronze":"Vert bronz",
+"towerbell":"Toronyharang",
+"twinbells":"Ikerharang",
+"secondblow":"Míg tántorognak",
+"nailhail":"Szögzápor",
+"rustbell":"Rozsdás harang",
+"ropeburn":"Kötélégés",
+"pound":"Csak üsd",
+"splinterbell":"Repülő szilánkok",
+"heldhammer":"Még nehezebb",
+"breakframe":"Kerettörés",
+"coldiron":"Edzett vas",
+"eveningbell":"Esti harang",
+"countstrokes":"Ütésszámlálás",
+"underbell":"A harang alatt",
+"bellskirt":"Tüskés perem",
+"ringingears":"Csengő fül",
+"towerwalls":"Vastag falak",
+"wetrope":"Vizes kötél",
+"twohands":"Két kézzel",
+"wearythem":"Kifárasztás",
+"oldknees":"Vén térdek",
+"pullrope":"Csüngj a kötélen",
+"bellwatch":"Harangvirrasztás",
+"samehour":"Kétszer kondul",
+"slowoil":"Olajharang",
+"middaybell":"Déli harang",
+"errand":"Harangegér",
+"polishbronze":"Bronzfényezés",
+"lightyoke":"Tedd le a jármot",
+"moonbell":"Holdharang",
+"plumbweight":"Holtsúly",
+"greatbell":"A nagyharang",
+"thirteenth":"Utolsó kondulás",
+"secondpeal":"A harang fogai",
+"longpeal":"Hosszú harangszó",
+"fullswing":"Teljes lendület",
+"swayingyoke":"Ringó járom",
+"fallenbell":"Ejtsd le a harangot",
+"bareyoke":"Üres gerenda",
+"nightbell":"Éji harang",
+"unhurried":"Sietség nélkül",
+"outsideknock":"Kopogás kintről",
+"lullaby":"Lassú altató",
+"stoppedhour":"Megállt óra",
+"alltogether":"Mind egyszerre",
+"tirelesshand":"Fáradhatatlan kéz",
+"goldtongue":"Aranynyelv",
+"castanew":"Újraöntés",
+"goldenhour":"Aranyóra",
+"pipejab":"Fúvócsőszúrás",
+"apron":"Bőrkötény",
+"firstbreath":"Első lehelet",
+"glasstap":"Koccints az üvegre",
+"knockloose":"Üsd le róla",
+"splinters":"Szilánkok",
+"glowingend":"Izzó vég",
+"barehands":"Puszta kéz",
+"swingpipe":"Csőlendítés",
+"cinderthrow":"Lapát parázs",
+"sparkspit":"Köpködő szikrák",
+"openstance":"Nyílt állás",
+"setdown":"Nehéz merőkanál",
+"scorchmark":"Perzselésnyom",
+"thinpane":"Vékony tábla",
+"gatherglass":"Üvegszedés",
+"doublewall":"Kettős fal",
+"startover":"Kezdd újra",
+"steamcloud":"Gőzfelhő",
+"lowstool":"Alacsony zsámoly",
+"slowcooling":"Lassú hűtés",
+"foldedcloth":"Hajtott kendő",
+"deepbreath":"Hosszú lélegzet",
+"burntfinger":"Megégett ujj",
+"feedfurnace":"Kemenceetetés",
+"sweepup":"Söprögetés",
+"handfulsand":"Marék homok",
+"sparkseed":"Tűzmag",
+"quicktap":"Gyors koppintás",
+"leanonglass":"Támaszkodj rá",
+"secondgather":"Második merítés",
+"feverblow":"Lázas ütés",
+"openfurnace":"Nyitott kemence",
+"moltenpour":"Olvadt öntés",
+"fancoals":"Szítsd a szenet",
+"fulltoburst":"Kipukkadásig",
+"jaggededge":"Csorba él",
+"feverheat":"Lázforróság",
+"whitehot":"Fehéren izzó",
+"brightshards":"Fényes cserepek",
+"sharprim":"Éles perem",
+"bigbubble":"Nagy buborék",
+"annealed":"Lassú kemence",
+"safebehind":"Biztonság mögötte",
+"sealcrack":"Repedéstapasztás",
+"shelfrow":"Teli polc",
+"quench":"Lehűtés",
+"bluntit":"Karomtompítás",
+"steadyhands":"Nyugodt kezek",
+"sitdown":"Üld ki",
+"meltagain":"Olvaszd újra",
+"fetchback":"Hozd vissza",
+"wincing":"Összerándulás",
+"savebreath":"Spórolj a levegővel",
+"eyeforit":"Jó szem",
+"scrapbucket":"Cserepes vödör",
+"goldrim":"Aranyperem",
+"heatcrack":"Hőrepedés",
+"leftglow":"Utolsó izzás",
+"clearcast":"Tiszta üveg",
+"greatcrash":"Nagy csörömpölés",
+"lastheat":"Utolsó hő",
+"livingfurnace":"Élő kemence",
+"blowandbreak":"Fújd és törd",
+"furnacemouth":"Kemencetorok",
+"glassheart":"Üvegszív",
+"overblown":"Túlfújva",
+"glasshouse":"Üvegház",
+"stainedlight":"Színes fény",
+"manylayers":"Rétegre réteg",
+"sistershell":"Ikerburok",
+"glassscar":"Üvegheg",
+"neverout":"Sosem alszik ki",
+"finework":"Finom munka",
+"allbreath":"Minden lélegzeted",
+"widemouth":"Tág száj",
+"ringingshards":"Csengő cserepek",
+"prismlight":"Megtört fény"
+},
+"vial":{
+"drink":"Használat",
+"aim":"Koppints egy ellenségre.",
+"fire":{
+"name":"Palackba zárt tűz"
+},
+"stone":{
+"name":"Kőpor"
+},
+"oil":{
+"name":"Lámpaolaj"
+},
+"sight":{
+"name":"Éles szem"
+},
+"mend":{
+"name":"Új bőr"
+},
+"white":{
+"name":"Fehér szesz"
+},
+"auto":"Magától működik, amikor elesnél: felállsz az életed {{n}}%-ával.",
+"pour":"Kiöntöm",
+"full":"Nincs hely több fiolának.",
+"hail":{
+"name":"Jégeső üvegben"
+},
+"fog":{
+"name":"Sűrű köd"
+},
+"briarsap":{
+"name":"Tövisnedv"
+},
+"acid":{
+"name":"Maratósav"
+},
+"slowfire":{
+"name":"Lassú tűz"
+},
+"courage":{
+"name":"Piros bátorság"
+},
+"rustwater":{
+"name":"Rozsdavíz"
+},
+"bluewater":{
+"name":"Kék víz"
+},
+"redink":{
+"name":"Piros tinta"
+},
+"springwater":{
+"name":"Forrásvíz"
+},
+"matchjar":{
+"name":"Üveg gyufa"
+},
+"quicklime":{
+"name":"Égetett mész"
+},
+"runnerwax":{
+"name":"Futóviasz"
+},
+"mothdust":{
+"name":"Lepkepor"
+},
+"bronzewater":{
+"name":"Bronzvíz"
+},
+"meltedglass":{
+"name":"Olvadt üveg"
+},
+"breather":{
+"name":"Lopott lélegzet"
+},
+"doubledram":{
+"name":"Dupla korty"
+},
+"irontonic":{
+"name":"Vastonik"
+},
+"silverpolish":{
+"name":"Ezüstfényező"
+},
+"mirrorwater":{
+"name":"Tükörvíz"
+},
+"ashtea":{
+"name":"Hamutea"
+},
+"liquidgold":{
+"name":"Folyékony arany"
+},
+"midnightoil":{
+"name":"Éjféli olaj"
+},
+"nectar":{
+"name":"Éji nektár"
+},
+"echowater":{
+"name":"Visszhangvíz"
+},
+"coolingsalt":{
+"name":"Repesztő só"
+},
+"lastember":{
+"name":"Utolsó zsarátnok"
+},
+"everoil":{
+"name":"Soha el nem fogyó olaj"
+},
+"starwater":{
+"name":"Csillagvíz"
+},
+"sleepdraught":{
+"name":"Altatóital"
+},
+"giantmilk":{
+"name":"Óriástej"
+},
+"stormjar":{
+"name":"Palackozott vihar"
+},
+"redbargain":{
+"name":"Piros alku"
+},
+"sunjar":{
+"name":"Napfény üvegben"
+},
+"sunset":{
+"name":"Palackozott alkony"
+},
+"none":"Hely egy fiolának. Útközben találhatsz néhányat."
+},
+"keeps":"Talizmánok",
+"keep":{
+"title":"Válassz egy talizmánt",
+"whetstone":{
+"name":"Forgó fenőkő"
+},
+"bluecloak":{
+"name":"Kék köpeny"
+},
+"longwick":{
+"name":"Hosszú kanóc"
+},
+"smalllantern":{
+"name":"Kis lámpás"
+},
+"greatlantern":{
+"name":"Nagy lámpás"
+},
+"ruby":{
+"name":"Piros üveg"
+},
+"sapphire":{
+"name":"Kék üveg"
+},
+"amber":{
+"name":"Arany üveg"
+},
+"bread":{
+"name":"Barna kenyér"
+},
+"needle":{
+"name":"Forró tű"
+},
+"bell":{
+"name":"Repedt harang"
+},
+"whitewax":{
+"name":"Fehér viasz"
+},
+"oilcan":{
+"name":"Réz olajoskanna",
+"text":"Harconként először, amikor négy összeérő láng fellobban: +1 olaj, és húzz 1 kártyát."
+},
+"poker":{
+"name":"Piszkavas",
+"text":"Miután piros kártyát játszol ki, ha két összeérő láng ég: 3 sebzés egy véletlen ellenségnek."
+},
+"tongs":{
+"name":"Parázsfogó",
+"text":"Amikor négy vagy több összeérő láng lobban fel, gyújts egy fehér lángot. Átveszi a mellette lévő színét."
+},
+"frostkey":{
+"name":"Dérkulcs",
+"text":"Körönként az első ütés, amelyet a védelmed teljesen felfog, 6 sebzést okoz minden ellenségnek."
+},
+"cellardoor":{
+"name":"Pinceajtó",
+"text":"A köröd elején legfeljebb 10 védelmed megmarad."
+},
+"matchcase":{
+"name":"Gyufatartó",
+"text":"Minden negyedik fellobbanás 1 olajat és 1 kártyát ad."
+},
+"smokering":{
+"name":"Füstkarika",
+"text":"Egy kör második és minden további fellobbanása 8 sebzést okoz minden ellenségnek."
+},
+"rustnail":{
+"name":"Rozsdás szög",
+"text":"Minden harc elején minden ellenség 4 sebet kap."
+},
+"redawl":{
+"name":"Piros ár",
+"text":"Amikor egy körben először sebzel meg egy ellenséget, húzz 1 kártyát."
+},
+"twocord":{
+"name":"Kétszínű zsinór",
+"text":"Körönként az első kék kártya, amelyet piros után játszol ki, 3 erőt ad arra a körre."
+},
+"none":"Itt hagyom őket",
+"sandbag":{
+"name":"Kis homokzsák"
+},
+"candleend":{
+"name":"Gyertyacsonkok"
+},
+"matchtin":{
+"name":"Doboz gyufa"
+},
+"eyedropper":{
+"name":"Szemcseppentő"
+},
+"gatelatch":{
+"name":"Kapuretesz"
+},
+"burninglens":{
+"name":"Gyújtólencse"
+},
+"honeycomb":{
+"name":"Lépesméz"
+},
+"snailshell":{
+"name":"Csigaház"
+},
+"bluefeather":{
+"name":"Kék toll"
+},
+"saltpouch":{
+"name":"Sótartó zacskó"
+},
+"brassbutton":{
+"name":"Rézgomb"
+},
+"copperkettle":{
+"name":"Rézüst"
+},
+"luckypenny":{
+"name":"Tiszta garas"
+},
+"sootbrush":{
+"name":"Kéménykefe"
+},
+"tinwhistle":{
+"name":"Bádogsíp"
+},
+"oilskin":{
+"name":"Viaszosvászon csuklya"
+},
+"fishhook":{
+"name":"Horog"
+},
+"walkingstick":{
+"name":"Sétabot"
+},
+"teatin":{
+"name":"Teásdoboz"
+},
+"wickerbasket":{
+"name":"Vesszőkosár"
+},
+"rustedkey":{
+"name":"Berozsdált kulcs"
+},
+"peddlertoken":{
+"name":"Vándorárus zsetonja"
+},
+"chamois":{
+"name":"Puha bőr"
+},
+"bedwarmer":{
+"name":"Ágymelegítő"
+},
+"damprag":{
+"name":"Nyirkos rongy"
+},
+"gildedcomb":{
+"name":"Aranyozott fésű"
+},
+"coalscuttle":{
+"name":"Szenesvödör"
+},
+"glassstopper":{
+"name":"Csiszolt dugó"
+},
+"paperbird":{
+"name":"Papírmadár"
+},
+"nightlight":{
+"name":"Éjjeli fény"
+},
+"lowcandle":{
+"name":"Pislákoló gyertya"
+},
+"wornboots":{
+"name":"Viseltes csizma"
+},
+"sewingpin":{
+"name":"Gombostűk"
+},
+"shieldstrap":{
+"name":"Pajzsszíj"
+},
+"pepperpot":{
+"name":"Borsszóró"
+},
+"hailstone":{
+"name":"Örök jégszem"
+},
+"sandtimer":{
+"name":"Homokóra"
+},
+"quiltlining":{
+"name":"Steppelt bélés"
+},
+"tuningfork":{
+"name":"Hangvilla"
+},
+"paintedeggs":{
+"name":"Festett tojások"
+},
+"bramblecrown":{
+"name":"Szederkorona"
+},
+"fogbottle":{
+"name":"Párás ablak"
+},
+"drumstick":{
+"name":"Dobverő"
+},
+"embernail":{
+"name":"Izzó szög"
+},
+"herbpouch":{
+"name":"Csokor gyógyfű"
+},
+"toppledcrown":{
+"name":"Ledőlt korona"
+},
+"snuffbox":{
+"name":"Tubákos szelence"
+},
+"polishingrag":{
+"name":"Polírkorong"
+},
+"pavingstone":{
+"name":"Utcakő"
+},
+"keyring":{
+"name":"Kulcskarika"
+},
+"rainhat":{
+"name":"Esőkalap"
+},
+"tornpage":{
+"name":"Kitépett lap"
+},
+"waspjar":{
+"name":"Darázsfészek"
+},
+"emberpot":{
+"name":"Parazsas fazék"
+},
+"ragshears":{
+"name":"Rongyolló"
+},
+"carriedcoal":{
+"name":"Hordozott parázs"
+},
+"glowingstub":{
+"name":"Izzó csonk"
+},
+"echoshell":{
+"name":"Visszhangkagyló"
+},
+"grindwheel":{
+"name":"Köszörűkő"
+},
+"standingstone":{
+"name":"Állókő"
+},
+"chimney":{
+"name":"Magas kémény"
+},
+"prism":{
+"name":"Prizma"
+},
+"ashurn":{
+"name":"Hamvveder"
+},
+"unbrokenmug":{
+"name":"Ép bögre"
+},
+"hiddencandle":{
+"name":"Rejtett gyertya"
+},
+"runnermedal":{
+"name":"Futóérem"
+},
+"openedtrap":{
+"name":"Lecsapott csapda"
+},
+"redflint":{
+"name":"Piros tűzkő"
+},
+"deepbowl":{
+"name":"Mély tál"
+},
+"goldbalance":{
+"name":"Aranymérleg"
+},
+"sunstone":{
+"name":"Napkő"
+},
+"ramshorn":{
+"name":"Kosszarv"
+},
+"coldiron":{
+"name":"Hidegvas"
+},
+"brokenmirror":{
+"name":"Törött tükör"
+},
+"emptyframe":{
+"name":"Üres keret"
+},
+"heavysatchel":{
+"name":"Nehéz tarisznya"
+},
+"fallencomet":{
+"name":"Lehullott üstökös"
+},
+"falsebottom":{
+"name":"Dupla fenék"
+},
+"clockhand":{
+"name":"Óramutató"
+},
+"fireflyjar":{
+"name":"Szentjánosbogarak"
+},
+"bleachpowder":{
+"name":"Fakító nap"
+},
+"millwheel":{
+"name":"Malomkerék"
+},
+"strangemap":{
+"name":"Különös térkép"
+},
+"threestrand":{
+"name":"Háromágú kanóc"
+},
+"bankedstove":{
+"name":"Betakart kályha"
+},
+"weathercock":{
+"name":"Szélkakas"
+},
+"scarmap":{
+"name":"Rovátkás öv"
+},
+"candleclock":{
+"name":"Gyertyaóra"
+},
+"blackoil":{
+"name":"Fekete olaj"
+},
+"crackedglobe":{
+"name":"Repedt bura"
+},
+"hollowbook":{
+"name":"Kivájt könyv"
+},
+"stoneyoke":{
+"name":"Kőjárom"
+},
+"widebrazier":{
+"name":"Széles parázstartó"
+},
+"keyholelamp":{
+"name":"Kulcslyuklámpa"
+},
+"frozenhearth":{
+"name":"Befagyott tűzhely"
+},
+"sealedheart":{
+"name":"Lepecsételt szív"
+},
+"judgescales":{
+"name":"A bíró kalapácsa"
+},
+"thirstysword":{
+"name":"Szomjas kard"
+},
+"raggedsack":{
+"name":"Rongyos zsák"
+},
+"nailedcrate":{
+"name":"Leszögelt láda"
+},
+"razor":{
+"name":"Borbélyborotva"
+},
+"twinmold":{
+"name":"Ikeröntőforma"
+},
+"dyevat":{
+"name":"Festőkád"
+},
+"bannedseal":{
+"name":"Száműzött pecsétje"
+},
+"bareflame":{
+"name":"Csupasz láng"
+},
+"siegewall":{
+"name":"Toronypajzs"
+},
+"whitelightning":{
+"name":"Fagyott villám"
+},
+"weepingcandle":{
+"name":"Síró gyertya"
+},
+"gravedust":{
+"name":"Sírpor"
+},
+"twofacedmask":{
+"name":"Kétarcú maszk"
+},
+"bottlebelt":{
+"name":"Palacköv"
+},
+"drinkinghorn":{
+"name":"Ivókürt"
+},
+"tallystick":{
+"name":"Rovásbot"
+},
+"letterstack":{
+"name":"Köteg levél"
+},
+"broom":{
+"name":"Nyírfaseprű"
+},
+"loupe":{
+"name":"Ékszerésznagyító"
+},
+"keymold":{
+"name":"Kulcsforma"
+},
+"coinpress":{
+"name":"Érmeverő"
+},
+"windupsoldier":{
+"name":"Felhúzós katona"
+},
+"foldingumbrella":{
+"name":"Összecsukható esernyő"
+},
+"rocketbox":{
+"name":"Doboz rakéta"
+},
+"oilcask":{
+"name":"Olajoshordó"
+},
+"parcel":{
+"name":"Megkésett csomag"
+},
+"featherbed":{
+"name":"Tollágy"
+},
+"tweezers":{
+"name":"Ezüstcsipesz"
+},
+"shadowcup":{
+"name":"Árnyékpohár"
+},
+"blackegg":{
+"name":"Fekete tojás"
+},
+"whisperjar":{
+"name":"Suttogó befőttes"
+},
+"lastcoin":{
+"name":"A király utolsó érméje"
+},
+"waxdouble":{
+"name":"Viaszmás"
+},
+"gianttooth":{
+"name":"Óriásfog"
+},
+"thornnest":{
+"name":"Tüskefészek"
+},
+"mirrorshard":{
+"name":"Tükörszilánk"
+},
+"dreamingstone":{
+"name":"Álmodó kő"
+},
+"stoppedwatch":{
+"name":"Megállt zsebóra"
+},
+"redeye":{
+"name":"Vörös szem"
+},
+"tameshadow":{
+"name":"Szelíd árnyék"
+},
+"unsentletter":{
+"name":"Elküldetlen levél"
+},
+"thiefglove":{
+"name":"Tolvajkesztyű"
+},
+"frozentear":{
+"name":"Fagyott könny"
+},
+"drownedlantern":{
+"name":"Vízbe fúlt lámpás"
+},
+"gauzeshade":{
+"name":"Gézernyő"
+},
+"dustjar":{
+"name":"Üveg por"
+},
+"feltring":{
+"name":"Filckarika"
+},
+"papermoth":{
+"name":"Papírlepke"
+},
+"brasscomb":{
+"name":"Rézfésű"
+},
+"lampglass":{
+"name":"Repedt lámpaüveg"
+},
+"silverpin":{
+"name":"Ezüsttű"
+},
+"coalscoop":{
+"name":"Szenes lapátka"
+},
+"widecage":{
+"name":"Tág drótkalitka"
+},
+"oldcloak":{
+"name":"Molyrágta köpeny"
+},
+"yokebell":{
+"name":"Tölgyfajárom"
+},
+"ropeglove":{
+"name":"Kopott kesztyű"
+},
+"beeswax":{
+"name":"Darab méhviasz"
+},
+"ropeend":{
+"name":"Kötélvég"
+},
+"bruisebell":{
+"name":"Horpadt kolomp"
+},
+"leadclapper":{
+"name":"Ólom harangnyelv"
+},
+"smallgong":{
+"name":"Kis gong"
+},
+"deafcap":{
+"name":"Filcsapka"
+},
+"patientpurse":{
+"name":"Türelmes olajpalack"
+},
+"stormtongue":{
+"name":"Viharnyelv"
+},
+"oldpipe":{
+"name":"Régi fúvócső"
+},
+"scorchedglove":{
+"name":"Perzselt kesztyű"
+},
+"glassbeads":{
+"name":"Gyöngysor"
+},
+"bluemarble":{
+"name":"Kék üveggolyó"
+},
+"waterpail":{
+"name":"Vizesvödör"
+},
+"windowlatch":{
+"name":"Ablakretesz"
+},
+"cinderpan":{
+"name":"Hamutepsi"
+},
+"thickpane":{
+"name":"Vastag tábla"
+},
+"goldhammer":{
+"name":"Aranykalapács"
+},
+"furnacekey":{
+"name":"Kemencekulcs"
+}
+},
+"place":{
+"fight":"Harc",
+"elite":"Erős ellenség",
+"event":"Valami különös",
+"shop":"Bolt",
+"chest":"Kincs",
+"rest":"Pihenőhely",
+"boss":"Az éj"
+},
+"map":{
+"first":"Válaszd ki, merre mész.",
+"next":"Merre tovább?",
+"only":"Tovább felfelé."
+},
+"cards":{
+"title":"Válassz egy kártyát",
+"line":"Válassz egyet ezek közül.",
+"bring":"Vigyél magaddal egy kártyát",
+"trade":"Ennek helyére: {{card}}",
+"take":"Elveszem",
+"none":"Egyik sem kell",
+"have_one":"{{count}} {{color}} kártyád van.",
+"have_other":"{{count}} {{color}} kártyád van."
+},
+"choose":{
+"not":"Ezt a lapot nem lehet kiválasztani.",
+"polish":"Csiszolás",
+"polishLine":"A csiszolt kártya végleg erősebb.",
+"cut":"Eltávolítás",
+"cutLine":"Kevesebb kártya közül hamarabb visszatérnek a jók.",
+"copy":"Másolás",
+"copyLine":"Kapsz még egyet ugyanabból a kártyából.",
+"change":"Csere",
+"changeLine":"Véletlenszerűen egy másik kártya lesz belőle.",
+"left_one":"Még {{count}} van hátra.",
+"left_other":"Még {{count}} van hátra."
+},
+"rest":{
+"title":"Csendes zug",
+"heal":"Pihenés",
+"healText":"+{{n}} élet. Most {{hp}} / {{most}}.",
+"polish":"Kártya csiszolása",
+"polishText":"Egy kártya végleg erősebb lesz.",
+"bank":"A parázs betakarása"
+},
+"shop":{
+"title":"A gyertyaárus",
+"line":"Koppints egy kártyára, hogy elolvasd.",
+"buy":"Megveszem: {{n}}",
+"cut":"Kártya eltávolítása",
+"cutText":"Végy ki egy kártyát a paklidból.",
+"leave":"Továbbmegyek"
+},
+"event":{
+"well":{
+"0":"Lemászom",
+"1":"Iszom belőle",
+"2":"Elmegyek mellette",
+"name":"A kút",
+"line":"Valami csillan mélyen odalent."
+},
+"statue":{
+"0":"Kártyát teszek a kezébe",
+"1":"Elveszem a lábánál lévő érméket",
+"name":"A vak szobor",
+"line":"A két keze nyitva."
+},
+"forge":{
+"0":"Gonddal dolgozom",
+"1":"Magasra szítom a tüzet",
+"name":"A kihűlt kovácsműhely",
+"line":"Egy darab szén még izzik."
+},
+"peddler":{
+"0":"Odaadok egy évet",
+"1":"Viszem egy darabig a batyut",
+"name":"A vándorárus",
+"line":"A batyujáról maszkok lógnak."
+},
+"travellers":{
+"0":"Velük eszem",
+"1":"Orvosságot kérek",
+"name":"Vándorok a tűznél",
+"line":"Helyet szorítanak neked."
+},
+"mirror":{
+"0":"Feltartok egy kártyát",
+"1":"A saját szemembe nézek",
+"name":"A törött tükör",
+"line":"A lámpásod visszanéz rád."
+},
+"altar":{
+"0":"Vállig belenyúlok",
+"1":"Beledobom az érméimet",
+"2":"Hagyom égni",
+"name":"Az elsüllyedt oltár",
+"line":"Fény ég a fekete víz alatt."
+},
+"stillpool":{
+"0":"Egy morzsa fénnyel horgászom",
+"1":"Begázolok a kampósbotommal",
+"2":"Megkerülöm",
+"name":"A mozdulatlan tó",
+"line":"Valami hosszú megfordul odalent."
+},
+"ferryman":{
+"0":"Fizetek egy száraz helyért",
+"1":"Evezőt fogok",
+"2":"Felpróbálok egy párat",
+"name":"A révész",
+"line":"A csónakja tele van régi cipőkkel."
+},
+"candlemaker":{
+"0":"Mozdulatlanul ülök egy viaszmáshoz",
+"1":"Adok neki egy kártyát, hadd sodorja",
+"2":"Megkavarom neki az üstöt",
+"name":"A gyertyaöntő",
+"line":"Kanóc kell neki. Bármilyen kanóc."
+},
+"sleepinggiant":{
+"0":"Kihúzom a laza fogát",
+"1":"Átkutatom a zsebeit",
+"2":"Lábujjhegyen továbbmegyek",
+"name":"Az alvó óriás",
+"line":"A térdét lépcsőnek nézted."
+},
+"wetlibrary":{
+"0":"Megszárítok egy jó oldalt",
+"1":"Elgázolok a távoli polcokig",
+"2":"Elégetem a legszárazabbakat, hogy melegedjek",
+"name":"A vízbe fúlt könyvtár",
+"line":"A könyvek megdagadtak a víztől."
+},
+"lostchild":{
+"0":"Hazakísérem",
+"1":"Adok neki a tüzemből",
+"2":"Megrázom a fejem",
+"name":"A gyerek a lépcsőn",
+"line":"Nem szól semmit, csak kinyújtja a kezét."
+},
+"smalldoor":{
+"0":"Leülök és eszem",
+"1":"Elfogadom, amit ad",
+"name":"A kis ajtó",
+"line":"Mögötte két személyre terített asztal."
+},
+"wetchest":{
+"0":"Feltöröm",
+"1":"Lassan dolgozom rajta",
+"2":"Békén hagyom",
+"name":"A megdagadt láda",
+"line":"A fa magától zárult be."
+},
+"leechbarrel":{
+"0":"Hagyom, hadd igyanak egy kicsit",
+"1":"Felborítom",
+"2":"Legurítom a lépcsőn",
+"name":"A hordó",
+"line":"Zümmög, és meleg a tapintása."
+},
+"driftbottle":{
+"0":"Elolvasom",
+"1":"Megtartom az üveget",
+"2":"Választ írok",
+"name":"A sodródó palack",
+"line":"Levél van benne, név nélkül."
+},
+"sunkenbell":{
+"0":"Lemerülök a benne lévő lámpásért",
+"1":"Egyszer megkondítom",
+"2":"A partról hallgatom",
+"name":"Az elsüllyedt harang",
+"line":"Halak úsznak ki-be rajta."
+},
+"mossbed":{
+"0":"Alszom, amíg fel nem ébredek",
+"1":"Lehunyom a szemem",
+"2":"Benézek alá",
+"name":"A mohaágy",
+"line":"Valaki sokáig aludt itt."
+},
+"swingingcage":{
+"0":"Elfordítom a kulcsot",
+"1":"Csak a kulcsot veszem el",
+"2":"Beadom neki a vizemet",
+"name":"A himbálózó kalitka",
+"line":"A kulcs a zárban van. Valami háttal ül neked."
+},
+"chainclerk":{
+"0":"Aláírom, ahol mutatja",
+"1":"Kifizetem a díjat",
+"2":"Kitépem az oldalt",
+"name":"A láncok írnoka",
+"line":"Leírja a neved, mielőtt megmondanád."
+},
+"furnacemouth":{
+"0":"Bedobok egy kártyát",
+"1":"A parázsba nyúlok",
+"2":"Megetetek vele egy talizmánt",
+"name":"A kemence torka",
+"line":"Kinyílik, ha közel mész."
+},
+"crowcourt":{
+"0":"Beülök a székbe",
+"1":"Bűnösnek vallom magam",
+"2":"Más mellett szólok",
+"name":"A varjak bírósága",
+"line":"Tizenkét varjú, és egy üres szék."
+},
+"mutebell":{
+"0":"Kölcsönadom neki a hangom",
+"1":"Rácsapok az öklömmel",
+"2":"Ráakasztom a terhemet",
+"3":"Hagyom némán",
+"name":"A nyelv nélküli harang",
+"line":"Szeretné, ha hallanák."
+},
+"chainbridge":{
+"0":"Futok",
+"1":"Kúszom",
+"2":"Elvágom magam mögött",
+"name":"A lánchíd",
+"line":"Több benne a rés, mint a lánc."
+},
+"coinhammer":{
+"0":"Mellé teszem a kezem",
+"1":"Alá teszek egy kártyát",
+"2":"Megolajozom az ízületeit",
+"name":"Az érmeverő kalapács",
+"line":"Még mindig lebélyegez mindent, amit alá tesznek."
+},
+"deadletters":{
+"0":"Elveszem azt az egyet",
+"1":"Elolvasom egy idegenét",
+"2":"Fölöttük melengetem a kezem",
+"name":"A holt levelek doboza",
+"line":"Az egyiken a te kézírásod van."
+},
+"stocks":{
+"0":"Elengedem",
+"1":"Megkérdezem, hová rejtette",
+"2":"Elveszem a csizmáját",
+"name":"A tolvaj a kalodában",
+"line":"Mind a négy fogával mosolyog."
+},
+"loosestone":{
+"0":"Kihúzom",
+"1":"Elveszem, amit elérek",
+"name":"A laza kő",
+"line":"Mögötte valami már rágcsál."
+},
+"sootchoir":{
+"0":"Velük énekelek",
+"1":"Leülök és hallgatom",
+"2":"Elfújom a gyertyáikat",
+"name":"A koromkórus",
+"line":"Úgy énekelnek, hogy ki sem nyitják a szájukat."
+},
+"scales":{
+"0":"Egy talizmánt teszek rá",
+"1":"Egy évet teszek rá",
+"2":"Kiegyenlítem a kezemmel",
+"name":"A türelmes mérleg",
+"line":"Az egyik serpenyő üres."
+},
+"humjar":{
+"0":"Magammal viszem",
+"1":"Összetöröm",
+"2":"Visszateszem a fedelét",
+"name":"A suttogó üveg",
+"line":"Tudja, mit szeretnél hallani."
+},
+"oilstore":{
+"0":"Megtöltök minden palackot",
+"1":"Bedörzsölöm vele a kampósbotom",
+"2":"Feltörlöm, és eladom a rongyokat",
+"name":"Az olajraktár",
+"line":"Minden polc csöpög."
+},
+"starcrumb":{
+"0":"Megeszem",
+"1":"Becsomagolom és elviszem",
+"2":"Mellette alszom",
+"name":"Egy csillag morzsája",
+"line":"Négy szinten át lyukat égetett."
+},
+"moonbowl":{
+"0":"Megiszom a holdat",
+"1":"Megkavarom",
+"2":"Megmosom benne a kampósbotom",
+"name":"A hold egy tálban",
+"line":"Nincs fölötte ablak."
+},
+"stoppedclock":{
+"0":"Leveszem a falról",
+"1":"Felhúzom",
+"2":"Kiülöm az órát",
+"name":"A megállt óra",
+"line":"Mindkét mutatója rád mutat."
+},
+"glassgarden":{
+"0":"Leszakítom a síró virágot",
+"1":"Lassan átsétálok köztük",
+"2":"Meglendítem a kampósbotom",
+"name":"Az üvegkert",
+"line":"Itt soha semmi nem hajolt meg."
+},
+"smallking":{
+"0":"Kinyitom a kezét",
+"1":"Ajándékot cserélek vele",
+"2":"Meghajlok, és ott hagyok egy kártyát",
+"name":"A kis király",
+"line":"A koronája túl nagy. A keze még mindig zárva."
+},
+"thorncradle":{
+"0":"Kiemelem a fészket",
+"1":"Ringatom egy kicsit",
+"2":"Kirázom belőle az érméket",
+"name":"A tövisbölcső",
+"line":"Ringatózik, ha senki sem nézi."
+},
+"warmegg":{
+"0":"Elveszek egy kisebbet",
+"1":"Nekidőlök",
+"2":"Kopogok",
+"name":"A meleg tojás",
+"line":"Akkora, mint te, és álmodik."
+},
+"walleye":{
+"0":"Visszabámulok",
+"1":"Megkérdezem, mit lát",
+"2":"Ráterítem a sálamat",
+"name":"A szem a falban",
+"line":"Nem pislogott, mióta bejöttél."
+},
+"whatitsees":{
+"0":"Aki sietett",
+"1":"Aki visszanézett",
+"2":"Aki elengedte",
+"name":"Amit lát",
+"line":"Három te, három lépcsőn."
+},
+"followshadow":{
+"0":"Megetetem",
+"1":"Megfordulok, és szembenézek vele",
+"2":"Gyorsabban megyek",
+"name":"Az árnyék, amely követ",
+"line":"Nem a tiéd. A tiéd itt van."
+},
+"lastlamplighter":{
+"0":"Megtartom a kezét",
+"1":"Elveszem a gyufát",
+"2":"Leváltom az őrségben",
+"name":"Az utolsó lámpagyújtó",
+"line":"Egyetlen gyufa, és remegő kezek."
+},
+"statueyard":{
+"0":"Kiviszek egyet",
+"1":"Leporolok egyet",
+"2":"Közéjük állok",
+"name":"A szobrok udvara",
+"line":"A legújabb meglepettnek látszik."
+},
+"blindwindow":{
+"0":"Kifeszítek egy darabot",
+"1":"Megvárom, hogy ő menjen előbb",
+"2":"Behúzom a függönyt",
+"name":"Az ablak, amelyen túl nincs semmi",
+"line":"Valami benne késve utánoz téged."
+},
+"washstone":{
+"0":"Mindent lemosok",
+"1":"Vékonyra mosok egy kártyát",
+"name":"A mosókő",
+"line":"Itt felfelé folyik a víz."
+},
+"collector":{
+"0":"Kifizetem, amit mond",
+"1":"Minden tételen vitatkozom",
+"2":"Inkább vért kínálok",
+"name":"A behajtó",
+"line":"Nála a neved, és egy kis táska."
+},
+"bonesetter":{
+"0":"Rendesen megcsináltatom",
+"1":"Hadd gyakoroljon a tanítvány",
+"2":"Tartom nekik a lámpát",
+"name":"A csontrakó",
+"line":"Az asztal tiszta. A padló nem."
+},
+"oldsong":{
+"0":"Újra megtanulom",
+"1":"Vele dúdolom",
+"2":"A magam módján éneklem",
+"name":"Aki ismeri a dalt",
+"line":"Elfelejtetted a második versszakot."
+},
+"twodoors":{
+"0":"A meleget",
+"1":"A hideget",
+"2":"Egyiket sem",
+"name":"Két ajtó",
+"line":"Az egyik meleg. A másik hideg."
+},
+"needleseller":{
+"0":"Egy levél tű",
+"1":"Valamit a fájdalomra",
+"2":"Befűzöm őket neki",
+"3":"Továbbmegyek",
+"name":"A tűárus",
+"line":"Minden tűje ugyanarra mutat."
+},
+"sleepersdream":{
+"0":"Belépek",
+"1":"Átlépem",
+"2":"Gyengéden felébresztem",
+"name":"Az alvó álma",
+"line":"Kiömlött a padlóra."
+},
+"dreamshallow":{
+"0":"Mélyebbre megyek",
+"1":"Felébredek",
+"name":"Bokáig ér",
+"line":"Az érmék itt estéből vannak."
+},
+"dreamdeep":{
+"0":"Visszatartom a lélegzetem",
+"1":"Felébredek",
+"name":"Fejed fölött",
+"line":"Valaki ezt neked őrizte."
+},
+"breathingstair":{
+"0":"A lélegzettel együtt lépek",
+"1":"Két lélegzet közt átfutok",
+"2":"Kártyát csúsztatok a laza fok alá",
+"name":"A lélegző lépcső",
+"line":"Emelkedik és süllyed alattad."
+}
+},
+"twist":{
+"title":"Hogyan mászol fel?",
+"line":"Válassz egyet. Az egész mászás alatt tart.",
+"gift":{
+"name":"Ajándék"
+},
+"small":{
+"name":"Kis lámpás"
+},
+"great":{
+"name":"Nagy lámpás"
+},
+"shaded":{
+"name":"Korom"
+},
+"thin":{
+"name":"Vékony élet"
+},
+"bright":{
+"name":"Fényes éj"
+},
+"mixed":{
+"name":"Idegen lapok"
+},
+"cold":{
+"name":"Hideg tűzhelyek"
+},
+"strangers":{
+"name":"Idegenek"
+},
+"wide":{
+"name":"Bő választék"
+},
+"bargain":{
+"name":"Az alku"
+},
+"hurried":{
+"name":"Sietősen"
+},
+"brittle":{
+"name":"Törékeny éj"
+},
+"salve":{
+"name":"Lassú kenőcs"
+},
+"sharp":{
+"name":"Kifenve"
+},
+"purse":{
+"name":"Teli erszény"
+},
+"twotops":{
+"name":"Ketten a csúcson"
+},
+"hotblood":{
+"name":"Forró vér"
+},
+"cellar":{
+"name":"Fiolás pince"
+},
+"market":{
+"name":"Vásárnap"
+},
+"pack":{
+"name":"Nehéz batyu"
+},
+"thrifty":{
+"name":"Takarékos láng"
+},
+"fullhands":{
+"name":"Teli kéz"
+},
+"shutdoors":{
+"name":"Zárt ajtók"
+},
+"rednight":{
+"name":"Vörös éj"
+},
+"bluenight":{
+"name":"Kék éj"
+},
+"narrow":{
+"name":"Szűk választék"
+},
+"fellows":{
+"name":"Útitársak"
+},
+"shortwick":{
+"name":"Rövid kanóc"
+},
+"wings":{
+"name":"Szárnyak"
+},
+"strongcompany":{
+"name":"Erős társaság"
+},
+"threes":{
+"name":"Hármasával"
+},
+"hunt":{
+"name":"Talizmánvadászat"
+},
+"treasures":{
+"name":"Csupa kincs"
+},
+"drafted":{
+"name":"Kézzel válogatva"
+},
+"heap":{
+"name":"A kupac"
+},
+"eggshell":{
+"name":"Tojáshéj"
+},
+"endless":{
+"name":"Nincs teteje"
+}
+},
+"night":{
+"less":"Könnyebb éj",
+"more":"Nehezebb éj",
+"pick":"Melyik éj",
+"name":"{{n}}. éj",
+"gentle":"A legszelídebb mászás.",
+"all":"Mindaz, amit a korábbi éjek hoznak, ezzel is vele jár.",
+"adds":{
+"hp":"Az ellenségeknek {{n}}%-kal több az életük.",
+"elite":"Az erős ellenségeknek további {{n}}%-kal több az életük.",
+"boss":"A főellenségeknek további {{n}}%-kal több az életük.",
+"hit":"Az ellenségek {{n}} ponttal nagyobbat ütnek.",
+"weary":"Főellenségek után negyedével kevesebbet gyógyulsz.",
+"shade":"Minden rész hatodik szintjétől a harcok egy árnyéklánggal kezdődnek.",
+"poor":"{{n}}%-kal kevesebb érmét találsz.",
+"hard1":"Az ellenségek egy gonoszabb fogást is ismernek.",
+"hard2":"Az erős ellenségek egy gonoszabb fogást is ismernek.",
+"hard3":"A főellenségek egy gonoszabb fogást is ismernek.",
+"guard":"Az ellenségek {{n}} védelemmel kezdenek.",
+"deepens":"A sötét {{n}} körrel hamarabb mélyül.",
+"wrath":"Ha egy ellenség elesik, a többi {{n}} erőt kap.",
+"cold":"A pihenés {{n}}%-kal kevesebbet gyógyít az életedből.",
+"gust":"Minden {{n}}. körben a szél elfújja az utolsó lángodat.",
+"spill":"A lámpás pirosa és kékje {{n}}%-kal gyengébben ég.",
+"soot":"Ha egy fellobbanásban árnyékláng is ég, minden ellenség {{n}} életet gyógyul.",
+"damp":"A harc első körében {{n}} olajjal kevesebbed van.",
+"gloom":"Főellenség ellen a lámpásod {{n}} árnyéklánggal kezd."
+}
+},
+"foe":{
+"gnawer":"Rágcsa",
+"shellback":"Páncélhátú",
+"ragwing":"Rongyszárny",
+"mirejaw":"Láptorkú",
+"briar":"Tüskebokor",
+"veil":"Fátyol",
+"antlered":"Agancsos",
+"coil":"Lánctekercs",
+"sleeper":"Rágcsa",
+"youngshell":"Páncélhátú",
+"youngbox":"Vasláda",
+"youngstoker":"Hideg Fűtő",
+"firemoth":"Rozsdalepke",
+"youngstag":"Agancsos",
+"youngjaw":"Láptorkú",
+"brood":"Kicsiny",
+"pup":"Rágcsa",
+"flit":"Rongyszárny",
+"nighteater":"Felfaló Éj",
+"nightbrood":"Anya Éj",
+"nightveil":"Fátyol Éj",
+"leechling":"Fénypióca",
+"snuffer":"Koppantó",
+"coldeel":"Hideg Angolna",
+"wickthief":"Kanóctolvaj",
+"siltcrab":"Iszaprák",
+"turnkey":"Kulcsár",
+"cagebird":"Kalitkamadár",
+"chainhound":"Láncos Kutya",
+"rustmoth":"Rozsdalepke",
+"strongbox":"Vasláda",
+"tallier":"Rovó",
+"hangsack":"Függő Zsák",
+"sackling":"Zsákocska",
+"sootmonk":"Koromszerzetes",
+"smokechild":"Füstgyerek",
+"stoker":"Hideg Fűtő",
+"giltrat":"Aranyozott Patkány",
+"warden":"Kalitkaőr",
+"inmate":"Kalitkába Zárt",
+"lefthand":"Bal Kéz",
+"righthand":"Jobb Kéz",
+"chainloom":"Láncszövő",
+"greatcage":"A Nagy Kalitka",
+"houndmaster":"A Kutyák Ura",
+"kennelhound":"Falkakutya",
+"coldfurnace":"A Hideg Kemence",
+"frostmote":"Dérpihe",
+"redstork":"Vörös Gólya",
+"windkite":"Szélsárkány",
+"longeye":"Hosszú Szem",
+"roofbeast":"Tetőszörny",
+"emptyknight":"Üres Lovag",
+"glassboar":"Üvegvadkan",
+"moonmoth":"Holdlepke",
+"bellhusk":"Harangburok",
+"mourner":"Gyászoló",
+"fallenstar":"Hullott Csillag",
+"elderowl":"Vén Bagoly",
+"middleowl":"Álmos Bagoly",
+"youngowl":"Ifjú Bagoly",
+"starclock":"Csillagóra",
+"blindmoon":"A Vak Hold",
+"duskkeeper":"Az Alkony Őre",
+"dawnkeeper":"A Hajnal Őre",
+"glassqueen":"Az Üvegkirálynő",
+"darklamp":"Sötét Lámpagyújtó",
+"firstdark":"Az Első Sötét",
+"nightling":"Éjfióka",
+"ferryman":"Fulladt Révész"
+},
+"got":{
+"polish":"Megcsiszolt kártya: {{name}}",
+"coins_one":"{{count}} érme",
+"coins_other":"{{count}} érme",
+"vial":"Találtál egy fiolát: {{name}}",
+"cut":"Kikerült a paklidból: {{name}}.",
+"losekeep":"Elveszett: {{name}}."
+},
+"over":{
+"first":"Ég az első fény",
+"firstLine":"De a torony sokkal magasabbra nyúlik.",
+"second":"Magasabban, fényesebben",
+"secondLine":"Mostantól te választod az utat felfelé. És egy kártyád veled tart.",
+"third":"Már ismered az utat",
+"thirdLine":"A legtetején az éj vár.",
+"higher":"Még magasabbra",
+"title":"Kezdőképernyő",
+"again":"Új mászás",
+"won":"Ég a nagy lámpa",
+"wonLine":"A hajnal végigömlik a tornyon.",
+"lost":"A lámpás kialszik",
+"lessonLost":"Az út felfelé még nyitva áll. Próbáld újra.",
+"fourthLost":"A teljes torony vár.",
+"by":"{{foe}} legyőzött: {{n}} sebzés, ebből {{held}} kivédve.",
+"floors":"Megmászott szintek: {{n}}",
+"light":"Legnagyobb fellobbanás: {{n}}",
+"top":"Feljutottál a csúcsra",
+"life":"Megmaradt élet: {{n}}",
+"quick_one":"{{count}} kör alatt",
+"quick_other":"{{count}} kör alatt",
+"newBest":"Ez az eddigi legjobb mászásod!",
+"toBest":"{{n}} pont hiányzik a rekordodhoz.",
+"sparks":"Felvitt zsarátnokok: {{n}}",
+"deeds":"Új tettek",
+"end":{
+"wick":"Wick a kampójára akasztja az öreg lámpást. Ma éjjel odalent minden utcában ég egy fény.",
+"mora":"A lepkék mind egyszerre szállnak fel, és most először a reggel felé repülnek.",
+"tobin":"Tobin egyszer megkondítja a nagy harangot. Messze lent sorra felelnek rá a harangok.",
+"isolde":"Isolde rálehel a lámpa új üvegére, és a nap színesen süt át rajta."
+}
+},
+"day":{
+"title":"A nap tornya",
+"once":"Naponta egy próba",
+"of":"Kezdve: {{day}}",
+"climb":"A mai torony",
+"done":"Ma {{score}} pontot értél el.",
+"yesterday":"Tegnap az első: {{name}}, {{score}}"
+},
+"week":{
+"none":"Ezen a héten még nem volt mászás. A tiéd lehet az első.",
+"title":"Ez a hét",
+"fresh":"Hétfőn újrakezdődik",
+"together_one":"Ezen a héten együtt {{count}} szintet másztatok meg.",
+"together_other":"Ezen a héten együtt {{count}} szintet másztatok meg."
+},
+"records":{
+"title":"A mászásaid",
+"best":"Legjobb",
+"last":"Az utolsó pontszámaid, köztük a nap tornyáé is.",
+"runs":"Mászások",
+"wins":"Csúcson",
+"more":"Név és eredmények",
+"nameless":"Ne szerepeljen a nevem a ranglistákon",
+"clear":"Eredményeim törlése",
+"clearSure":"Nyomd meg újra, és mindet törlöd, a mostani mászásoddal együtt"
+},
+"menu":{
+"title":"Menü",
+"music":"Zene",
+"sure":"Kérdezzen rá, ha kijátszható kártyával zárom a kört",
+"fast":"Minden gyorsabb",
+"leave":"Vissza a kezdőképernyőre",
+"give":"Mászás feladása",
+"giveLine":"A mászás itt véget ér. Az eddigi pontszámod megmarad.",
+"giveLesson":"A mászás itt véget ér. Semmi sem vész el.",
+"giveUp":"Feladom"
+},
+"help":{
+"title":"Hogyan működik",
+"embers":"Akinek egy vörös fellobbanás {{n}} vagy kevesebb életet hagy, az elhamvad.",
+"lantern":"Minden kijátszott kártya a saját színében gyújt lángot. Ha minden hely ég, a lámpás fellobban: a piros minden ellenséget éget, a kék téged véd, az arany kártyát húz és olajat ad. Minél hosszabb az egyszínű sor, annál erősebb, legfeljebb ötig."
+},
+"act":{
+"1":"A vízbe fúlt szintek",
+"2":"A függő kalitkák",
+"3":"A nyitott korona",
+"4":"Az éj belsejében",
+"floor":"{{name}} · {{n}}. szint",
+"n":"{{n}}. rész"
+},
+"hero":{
+"wick":{
+"name":"Wick",
+"line":"A lámpagyújtó. Egyszínű lángokat fűz egyetlen nagy fellobbanássá."
+},
+"mora":{
+"name":"Mora",
+"line":"A lepkék őrzője. Kis fényt tart életben, és a lepkéi annál harapnak."
+},
+"tobin":{
+"name":"Tobin",
+"line":"A harangozó. Most felakasztja a harangokat, aztán mind egy pillanatban zuhan le."
+},
+"isolde":{
+"name":"Isolde",
+"line":"Üvegfúvó. Az üvegburka megmarad, és megvágja, aki összetöri. Lehet, hogy ő töri össze előbb."
+}
+},
+"say":{
+"plus":"{{n}} (+{{a}} minden {{what}} után)",
+"per":"{{a}} minden {{what}} után",
+"if":"Ha {{if}}: {{do}}",
+"ifAlso":"Továbbá, ha {{if}}: {{do}}",
+"repeated":"{{n}} alkalommal: {{do}}",
+"else":"Ha nem: {{do}}",
+"when":"Csak akkor, ha {{if}}.",
+"on":"{{on}}: {{do}}",
+"every":"{{on}}, minden {{n}}. alkalommal: {{do}}",
+"onceTurn":"{{on}}, körönként egyszer: {{do}}",
+"always":"A harc végéig. {{do}}",
+"held":"Ha a kör végén a kezedben van: {{do}}",
+"next":"A következő körben: {{do}}",
+"toll_one":"{{count}} kör múlva megkondul a harang: {{do}}",
+"toll_other":"{{count}} kör múlva megkondul a harang: {{do}}",
+"all":"mind",
+"onceFight":"{{on}}, harconként egyszer: {{do}}",
+"uses_one":"{{on}}, csak {{count}} alkalommal: {{do}}",
+"uses_other":"{{on}}, csak {{count}} alkalommal: {{do}}",
+"onIf":"{{on}}, ha {{if}}",
+"each":"Minden {{what}} után: {{do}}"
+},
+"count":{
+"r":"piros láng",
+"s":"kék láng",
+"a":"arany láng",
+"p":"fehér láng",
+"k":"árnyékláng",
+"lit":"égő láng",
+"room":"szabad lámpáshely",
+"hand":"kézben tartott kártya",
+"draw":"húzópaklidban lévő kártya",
+"spent":"elhasznált kártya",
+"burnt":"elégett kártya",
+"x":"elköltött csepp olaj",
+"wound":"rajta lévő seb",
+"dim":"rajta lévő tompuláspont",
+"smoulder":"rajta lévő parázspont",
+"guard":"védelempont",
+"might":"erőpont",
+"oil":"megmaradt csepp olaj",
+"shone":"ebben a körben történt fellobbanás",
+"blazes":"ebben a harcban történt fellobbanás",
+"played":"ebben a körben előtte kijátszott kártya",
+"red":"ebben a körben kijátszott piros kártya",
+"blue":"ebben a körben kijátszott kék kártya",
+"gold":"ebben a körben kijátszott arany kártya",
+"foes":"álló ellenség",
+"hurt":"ebben a harcban történt életvesztés",
+"gone":"tíz hiányzó élet",
+"turn":"ebben a harcban eltelt kör",
+"deck":"paklidban lévő kártya",
+"moths":"lepke",
+"glass":"üvegpont",
+"tolls":"függő harang",
+"keeps":"talizmán"
+},
+"cond":{
+"joined":"{{n}} egyszínű láng van egymás mellett",
+"last":"az utolsó láng {{color}}",
+"will":"az ellenség ütni készül",
+"half":"legfeljebb fél életed van",
+"atleast":"{{what}}: legalább {{n}}",
+"below":"{{what}}: kevesebb mint {{n}}",
+"none":"nincs {{what}}",
+"blazed":"a lámpás fellobbant ebben a körben",
+"few":{
+"r":"{{n}} piros lángnál kevesebb ég",
+"s":"{{n}} kék lángnál kevesebb ég",
+"a":"{{n}} arany lángnál kevesebb ég",
+"p":"{{n}} fehér lángnál kevesebb ég",
+"k":"{{n}} árnyéklángnál kevesebb ég",
+"lit":"{{n}} lángnál kevesebb ég",
+"hand":"{{n}} kártyánál kevesebb van a kezedben",
+"draw":"{{n}} kártyánál kevesebb van a húzópaklidban",
+"spent":"{{n}} elhasznált kártyánál kevesebb van",
+"burnt":"{{n}} kártyánál kevesebb égett el",
+"wound":"az ellenségen {{n}} sebnél kevesebb van",
+"dim":"az ellenség tompulása {{n}} körnél rövidebb",
+"smoulder":"az ellenség parázslása {{n}} alatt van",
+"guard":"{{n}} alatt van a védelmed",
+"might":"{{n}} alatt van az erőd",
+"oil":"{{n}} cseppnél kevesebb olajad maradt",
+"shone":"a lámpás {{n}} alkalomnál kevesebbszer lobbant fel ebben a körben",
+"blazes":"a lámpás {{n}} alkalomnál kevesebbszer lobbant fel ebben a harcban",
+"played":"{{n}} kártyánál kevesebbet játszottál ki előtte ebben a körben",
+"red":"{{n}} piros kártyánál kevesebbet játszottál ki ebben a körben",
+"blue":"{{n}} kék kártyánál kevesebbet játszottál ki ebben a körben",
+"gold":"{{n}} arany kártyánál kevesebbet játszottál ki ebben a körben",
+"foes":"csak egy ellenség áll",
+"hurt":"{{n}} alkalomnál kevesebbszer veszítettél életet ebben a harcban",
+"turn":"a {{n}}. kör még nem jött el",
+"deck":"{{n}} kártyánál kevesebb van a paklidban",
+"moths":"{{n}} lepkénél kevesebbed van",
+"glass":"{{n}} üvegnél kevesebbed van",
+"tolls":"{{n}} harangnál kevesebb függ"
+},
+"no":{
+"r":"nem ég piros láng",
+"s":"nem ég kék láng",
+"a":"nem ég arany láng",
+"p":"nem ég fehér láng",
+"k":"nem ég árnyékláng",
+"lit":"nem ég láng",
+"hand":"üres a kezed",
+"draw":"üres a húzópaklid",
+"spent":"nincs elhasznált kártyád",
+"burnt":"nem égett el kártya",
+"wound":"az ellenségen nincs seb",
+"dim":"az ellenség nincs eltompulva",
+"smoulder":"az ellenség nem parázslik",
+"guard":"nincs védelmed",
+"might":"nincs erőd",
+"oil":"nem maradt olajad",
+"shone":"a lámpás nem lobbant fel ebben a körben",
+"blazes":"a lámpás nem lobbant fel ebben a harcban",
+"played":"ez a kör első kártyája",
+"red":"nem játszottál ki piros kártyát ebben a körben",
+"blue":"nem játszottál ki kék kártyát ebben a körben",
+"gold":"nem játszottál ki arany kártyát ebben a körben",
+"foes":"nem áll egy ellenség sem",
+"hurt":"nem veszítettél életet ebben a harcban",
+"turn":"a harc még nem kezdődött el",
+"deck":"üres a paklid",
+"moths":"nincs lepkéd",
+"glass":"nincs üveged",
+"tolls":"nem függ harang"
+},
+"at":{
+"r":"legalább {{count}} piros láng ég",
+"s":"legalább {{count}} kék láng ég",
+"a":"legalább {{count}} arany láng ég",
+"p":"legalább {{count}} fehér láng ég",
+"k":"legalább {{count}} árnyékláng ég",
+"lit":"legalább {{count}} láng ég",
+"hand":"még legalább {{count}} kártya van a kezedben",
+"draw":"legalább {{count}} kártya van a húzópaklidban",
+"spent":"legalább {{count}} elhasznált kártyád van",
+"burnt":"legalább {{count}} kártya elégett",
+"wound":"az ellenségen legalább {{count}} seb van",
+"dim":"az ellenség tompulása legalább {{count}} kör",
+"smoulder":"az ellenség parázslása legalább {{count}}",
+"guard":"legalább {{count}} védelmed van",
+"might":"legalább {{count}} erőd van",
+"oil":"legalább {{count}} csepp olajad maradt",
+"shone":"a lámpás legalább {{count}} alkalommal fellobbant ebben a körben",
+"blazes":"a lámpás legalább {{count}} alkalommal fellobbant ebben a harcban",
+"played":"legalább {{count}} kártyát kijátszottál előtte ebben a körben",
+"red":"legalább {{count}} piros kártyát kijátszottál ebben a körben",
+"blue":"legalább {{count}} kék kártyát kijátszottál ebben a körben",
+"gold":"legalább {{count}} arany kártyát kijátszottál ebben a körben",
+"foes":"legalább {{count}} ellenség áll",
+"hurt":"legalább {{count}} alkalommal veszítettél életet ebben a harcban",
+"turn":"már legalább a {{count}}. kör tart",
+"deck":"legalább {{count}} kártya van a paklidban",
+"moths":"legalább {{count}} lepkéd van",
+"glass":"legalább {{count}} üveged van",
+"tolls":"legalább {{count}} harang függ"
+},
+"one":{
+"r":"ég piros láng",
+"s":"ég kék láng",
+"a":"ég arany láng",
+"p":"ég fehér láng",
+"k":"ég árnyékláng",
+"lit":"ég láng",
+"hand":"van még kártya a kezedben",
+"draw":"van kártya a húzópaklidban",
+"spent":"van elhasznált kártyád",
+"burnt":"elégett már kártya",
+"wound":"az ellenségen van seb",
+"dim":"az ellenség eltompult",
+"smoulder":"az ellenség parázslik",
+"guard":"van védelmed",
+"might":"van erőd",
+"oil":"maradt olajad",
+"shone":"a lámpás fellobbant ebben a körben",
+"blazes":"a lámpás fellobbant ebben a harcban",
+"played":"játszottál ki előtte kártyát ebben a körben",
+"red":"játszottál ki piros kártyát ebben a körben",
+"blue":"játszottál ki kék kártyát ebben a körben",
+"gold":"játszottál ki arany kártyát ebben a körben",
+"foes":"áll még ellenség",
+"hurt":"veszítettél életet ebben a harcban",
+"turn":"a harc elkezdődött",
+"deck":"van kártya a paklidban",
+"moths":"van lepkéd",
+"glass":"van üveged",
+"tolls":"függ harang"
+}
+},
+"on":{
+"fight":"Amikor harc kezdődik",
+"turn":"A köröd elején",
+"end":"A köröd végén",
+"play":"Amikor kijátszol egy kártyát",
+"play_r":"Amikor kijátszol egy piros kártyát",
+"play_s":"Amikor kijátszol egy kék kártyát",
+"play_a":"Amikor kijátszol egy arany kártyát",
+"shine":"Amikor a lámpás fellobban",
+"whole":"Amikor négy vagy több összeérő láng fellobban",
+"hurt":"Amikor életet veszítesz",
+"held":"Amikor teljesen kivédesz egy ütést",
+"kill":"Amikor egy ellenség elesik",
+"burnt":"Amikor egy kártya elég",
+"shuffle":"Amikor az elhasznált kártyáid újrakeverednek",
+"wounded":"Amikor megsebzel egy ellenséget",
+"guarded":"Amikor védelmet kapsz",
+"drink":"Amikor fiolát használsz",
+"ring":"Amikor egy harang megkondul",
+"shattered":"Amikor az üveged összetörik",
+"won":"Amikor megnyered a harcot",
+"shine_r":"Amikor a piros fellobban",
+"shine_s":"Amikor a kék fellobban",
+"shine_a":"Amikor az arany fellobban",
+"take":"Amikor elveszed",
+"floor":"Minden szinten",
+"rest":"Amikor pihenőhelyre érsz",
+"shop":"Amikor boltba érsz",
+"event":"Amikor valami különösre bukkansz",
+"chest":"Amikor kinyitsz egy ládát",
+"polish":"Amikor megcsiszolsz egy kártyát",
+"card":"Amikor kártya kerül a paklidba",
+"boss":"Amikor egy főellenség elesik"
+},
+"climb":{
+"tower":"A teljes torony",
+"full":"A rövid torony"
+},
+"own":{
+"title":"A magam módján",
+"line":"Állítsd be a mászást úgy, ahogy szeretnéd. A ranglistákba nem számít bele.",
+"seed":"A torony száma",
+"any":"bármelyik",
+"go":"A magam módján: szint {{floor}}/{{all}}"
+},
+"more":{
+"oil_one":"Körönként {{count}} olajjal több.",
+"oil_other":"Körönként {{count}} olajjal több.",
+"oilLess":"Körönként {{n}} olajjal kevesebb.",
+"hand_one":"Körönként {{count}} kártyával több.",
+"hand_other":"Körönként {{count}} kártyával több.",
+"handLess_one":"Körönként {{count}} kártyával kevesebb.",
+"handLess_other":"Körönként {{count}} kártyával kevesebb.",
+"first_one":"A harc első körében {{count}} kártyával több.",
+"first_other":"A harc első körében {{count}} kártyával több.",
+"size":"A lámpásba {{n}} lánggal több fér.",
+"sizeLess":"A lámpásba {{n}} lánggal kevesebb fér.",
+"long":"Két vagy több összeérő {{color}} láng úgy ég, mintha eggyel több volna.",
+"long3":"Három összeérő láng úgy ég, mint négy.",
+"blaze":"A lámpás pirosa és kékje {{n}}%-kal erősebben ég.",
+"blazeLess":"A lámpás pirosa és kékje {{n}}%-kal gyengébben ég.",
+"blazeOf":"Fellobbanáskor {{n}}%-kal erősebben ég minden {{color}} láng.",
+"blazeOfLess":"Fellobbanáskor {{n}}%-kal gyengébben ég minden {{color}} láng.",
+"offer_one":"Harc után {{count}} kártyával több közül választhatsz.",
+"offer_other":"Harc után {{count}} kártyával több közül választhatsz.",
+"offerLess_one":"Harc után {{count}} kártyával kevesebb közül választhatsz.",
+"offerLess_other":"Harc után {{count}} kártyával kevesebb közül választhatsz.",
+"vials_one":"{{count}} fiolával többnek van hely.",
+"vials_other":"{{count}} fiolával többnek van hely.",
+"vialsLess":"{{n}} fiolával kevesebbnek van hely.",
+"price":"A boltok {{n}}%-kal drágábbak.",
+"priceLess":"A boltok {{n}}%-kal olcsóbbak.",
+"rest":"A pihenés a teljes életed {{n}}%-ával többet gyógyít.",
+"restLess":"A pihenés a teljes életed {{n}}%-ával kevesebbet gyógyít.",
+"coins":"{{n}}%-kal több érmét találsz.",
+"coinsLess":"{{n}}%-kal kevesebb érmét találsz.",
+"keepguard":"A köröd elején legfeljebb {{n}} védelmed megmarad.",
+"keepoil":"A fel nem használt olaj megmarad.",
+"keephand":"A ki nem játszott kártyák a kezedben maradnak.",
+"glassmost":"{{n}} ponttal több üveged lehet.",
+"nodraw":"A köröd alatt nem húzhatsz kártyát.",
+"norest":"Pihenőhelyen nem választhatod ezt: „Pihenés”.",
+"noshop":"A boltok zárva vannak előtted.",
+"nopolish":"Pihenőhelyen nem csiszolhatsz kártyát.",
+"nocoins":"Nem találsz több érmét.",
+"noheal":"Nem gyógyulhatsz.",
+"foehp":"Az ellenségeknek {{n}}%-kal több az életük.",
+"foehpLess":"Az ellenségeknek {{n}}%-kal kevesebb az életük.",
+"foemight":"Az ellenségek {{n}} ponttal nagyobbat ütnek.",
+"foemightLess":"Az ellenségek {{n}} ponttal kisebbet ütnek.",
+"revive":"Egyszer, amikor elesnél, felállsz az életed {{n}}%-ával.",
+"shade":"Minden harc egy árnyéklánggal kezdődik.",
+"cold":"Nincs pihenés. Helyette egy talizmán vár.",
+"strangers":"Minden hős kártyáiból kapsz ajánlatot.",
+"glassmostLess":"{{n}} ponttal kevesebb üveged lehet.",
+"two":"A csúcson két főellenség vár.",
+"wings":"A következő szinten bármelyik helyre léphetsz.",
+"strong":"Minden rész hatodik szintjétől a harcok felét erős ellenségekkel vívod.",
+"threefold":"Minden kártya, amelyet választasz, három példányban kerül a paklidba.",
+"hunt":"A közönséges harcok után kártyák helyett talizmánt kapsz.",
+"rares":"Harcok után csak ritka kártyákból választhatsz.",
+"endless":"A toronynak sosincs vége. A három része újra meg újra visszatér, és minden alkalommal minden ellenség erősebb."
+},
+"way":{
+"nothing":"Nem történik semmi.",
+"hp":"Elvesztesz {{n}} életet.",
+"heal":"+{{n}} élet.",
+"healall":"Az összes életed visszatér.",
+"healpart":"A teljes életed {{n}}%-a visszatér.",
+"most":"A teljes életed ennyivel nő: {{n}}.",
+"mostLess":"A teljes életed ennyivel csökken: {{n}}.",
+"mostpart":"A teljes életed {{n}}%-ra csökken.",
+"coins_one":"Kapsz {{count}} érmét.",
+"coins_other":"Kapsz {{count}} érmét.",
+"pay_one":"Fizetsz {{count}} érmét.",
+"pay_other":"Fizetsz {{count}} érmét.",
+"vials_one":"Kapsz {{count}} fiolát.",
+"vials_other":"Kapsz {{count}} fiolát.",
+"named":"Ezt kapod: {{name}}.",
+"polish_one":"{{count}} véletlen kártya csiszolt lesz.",
+"polish_other":"{{count}} véletlen kártya csiszolt lesz.",
+"polishall":"Minden kártyád csiszolt lesz.",
+"swap_one":"Az első kártyáid közül {{count}} másikra cserélődik.",
+"swap_other":"Az első kártyáid közül {{count}} másikra cserélődik.",
+"rare":"Három ritka kártyából választhatsz egyet.",
+"cards":"Három kártyából választhatsz egyet.",
+"cards2":"Három nem mindennapi kártyából választhatsz egyet.",
+"anycards":"Három gazdátlan kártyából választhatsz egyet.",
+"card":"A paklidba kerül: {{name}}.",
+"keep":"Három talizmánból választhatsz egyet.",
+"keepBoss":"Három főellenség-talizmánból választhatsz egyet.",
+"gain_one":"Kapsz {{count}} véletlen talizmánt.",
+"gain_other":"Kapsz {{count}} véletlen talizmánt.",
+"gainBoss":"Kapsz egy véletlen főellenség-talizmánt.",
+"losekeep":"Elvesztesz egy véletlen talizmánt.",
+"cut_one":"Távolíts el {{count}} kártyát a paklidból.",
+"cut_other":"Távolíts el {{count}} kártyát a paklidból.",
+"choosePolish_one":"Válassz {{count}} kártyát csiszolásra.",
+"choosePolish_other":"Válassz {{count}} kártyát csiszolásra.",
+"copy_one":"Másolj le {{count}} kártyát a paklidból.",
+"copy_other":"Másolj le {{count}} kártyát a paklidból.",
+"change_one":"Cserélj le {{count}} kártyát a paklidból.",
+"change_other":"Cserélj le {{count}} kártyát a paklidból.",
+"cutburdens":"Minden teher kikerül a paklidból.",
+"fight":"Harc: {{names}}.",
+"odds":"{{n}}% eséllyel: {{do}}",
+"oddsElse":"Különben: {{do}}",
+"embers_one":"A következő harc {{count}} fehér lánggal kezdődik.",
+"embers_other":"A következő harc {{count}} fehér lánggal kezdődik.",
+"go":"Meglátod, mi jön.",
+"needCoins":"{{n}} érme kell hozzá.",
+"needHp":"{{n}} élet kell hozzá.",
+"needKeeps":"Talizmán kell hozzá.",
+"needBurdens":"Teher kell hozzá.",
+"needVials":"Fiola kell hozzá.",
+"cardMany":"A paklidba kerül: {{n}} × {{name}}.",
+"draft_one":"A paklid üres: {{count}} alkalommal választasz három kártyából egyet.",
+"draft_other":"A paklid üres: {{count}} alkalommal választasz három kártyából egyet.",
+"heap_one":"A paklid {{count}} véletlen kártyából áll.",
+"heap_other":"A paklid {{count}} véletlen kártyából áll."
+},
+"trait":{
+"rage":"Minden fellobbanás {{n}} erőt ad neki.",
+"idle":"Ha a köröd fellobbanás nélkül ér véget, {{n}} erőt kap.",
+"hide":"Egy körödben legfeljebb {{n}} életet veszít.",
+"shy":"Egyetlen ütés sem vesz el tőle {{n}} életnél többet.",
+"shell":"A védelme nem múlik el a köre elején.",
+"split":"Amikor elesik, két kisebb bújik elő.",
+"wrath":"Ha egy másik ellenség elesik, {{n}} erőt kap.",
+"last":"Elesés közben tesz valamit: {{do}}",
+"flameeater":"Ha fellobban ez a szín: {{color}}, lángonként {{n}} életet gyógyul.",
+"count":"Minden {{n}}. kijátszott kártyád után: {{do}}"
+},
+"ask":{
+"burn_one":"Válassz {{count}} kártyát, amely elég",
+"burn_other":"Válassz {{count}} kártyát, amely elég",
+"throw_one":"Válassz {{count}} eldobandó kártyát",
+"throw_other":"Válassz {{count}} eldobandó kártyát",
+"shape":"Válassz egy kártyát, amelyet erre a harcra megcsiszolsz",
+"hand_one":"Végy a kezedbe {{count}} kártyát",
+"hand_other":"Végy a kezedbe {{count}} kártyát",
+"top_one":"Tégy {{count}} kártyát a húzópaklid tetejére",
+"top_other":"Tégy {{count}} kártyát a húzópaklid tetejére",
+"copy_one":"Másolj {{count}} kártyát a kezedbe",
+"copy_other":"Másolj {{count}} kártyát a kezedbe",
+"do":"Ezt"
+},
+"spark":{
+"have":"Zsarátnok: {{n}} / 3"
+},
+"deed":{
+"up-wick":{
+"name":"A lámpagyújtó útja",
+"text":"Juss fel a teljes torony csúcsára Wickkel."
+},
+"up-mora":{
+"name":"A lepke útja",
+"text":"Juss fel a teljes torony csúcsára Morával."
+},
+"up-tobin":{
+"name":"A harang útja",
+"text":"Juss fel a teljes torony csúcsára Tobinnal."
+},
+"up-isolde":{
+"name":"Az üveg útja",
+"text":"Juss fel a teljes torony csúcsára Isoldével."
+},
+"short-top":{
+"name":"A rövid lépcsőn",
+"text":"Juss fel a rövid torony csúcsára."
+},
+"first-dark":{
+"name":"Fény a gyökérnél",
+"text":"Vidd fel mindhárom zsarátnokot, és vess véget az Első Sötétnek."
+},
+"night-5":{
+"name":"Öt éj",
+"text":"Juss fel a teljes torony csúcsára az 5. vagy nehezebb éjen."
+},
+"night-10":{
+"name":"Tíz éj",
+"text":"Juss fel a teljes torony csúcsára a 10. vagy nehezebb éjen."
+},
+"night-15":{
+"name":"Tizenöt éj",
+"text":"Juss fel a teljes torony csúcsára a 15. vagy nehezebb éjen."
+},
+"night-21":{
+"name":"Minden éj közt a leghosszabb",
+"text":"Juss fel a teljes torony csúcsára a 21. éjen."
+},
+"boss-1":{
+"name":"Ki a vízből",
+"text":"Győzd le az első rész főellenségét."
+},
+"boss-2":{
+"name":"Ki a láncokból",
+"text":"Győzd le a második rész főellenségét."
+},
+"boss-3":{
+"name":"A felhők fölött",
+"text":"Győzd le a harmadik rész főellenségét."
+},
+"clean-elite":{
+"name":"Egy karcolás sem",
+"text":"Győzz le egy erős ellenséget életvesztés nélkül."
+},
+"clean-boss":{
+"name":"Érintetlenül",
+"text":"Győzz le egy főellenséget életvesztés nélkül."
+},
+"one-turn":{
+"name":"Egy lélegzettel",
+"text":"Nyerj meg egy harcot az első körödben."
+},
+"boss-quick":{
+"name":"Mielőtt felébredt",
+"text":"Győzz le egy főellenséget 4 körön belül."
+},
+"long-fight":{
+"name":"Aki tovább bírta",
+"text":"Nyerj meg egy harcot, amely 15 körig tartott."
+},
+"last-life":{
+"name":"Hajszálon",
+"text":"Nyerj meg egy harcot úgy, hogy legfeljebb 3 életed marad."
+},
+"light-150":{
+"name":"A völgyből is látni",
+"text":"Ragyogjon egy fellobbanás 150 erővel."
+},
+"light-400":{
+"name":"Második nap",
+"text":"Ragyogjon egy fellobbanás 400 erővel."
+},
+"three-blazes":{
+"name":"Három egymás után",
+"text":"Lobbanjon fel a lámpás 3 alkalommal egy körben."
+},
+"blow-100":{
+"name":"Nehéz kéz",
+"text":"Végy el 100 életet egy ellenségtől egyetlen lépéssel."
+},
+"blow-250":{
+"name":"Semmi sem áll",
+"text":"Végy el 250 életet egy ellenségtől egyetlen lépéssel."
+},
+"guard-100":{
+"name":"A fal",
+"text":"Legyen egyszerre 100 védelmed."
+},
+"might-15":{
+"name":"Erős, mint az ökör",
+"text":"Legyen 15 erőd egy harcban."
+},
+"thorns-12":{
+"name":"Hozzá ne érj",
+"text":"Legyen 12 tüskéd egy harcban."
+},
+"played-15":{
+"name":"Fürge ujjak",
+"text":"Játssz ki 15 kártyát egy körben."
+},
+"hand-10":{
+"name":"Tele mindkét kéz",
+"text":"Tarts egyszerre 9 kártyát a kezedben."
+},
+"burnt-12":{
+"name":"Égjen el mind",
+"text":"Égess el 12 kártyát egy harcban."
+},
+"lit-6":{
+"name":"Hosszabb kanóc",
+"text":"Wickkel égjen egyszerre 6 lángod."
+},
+"moths-40":{
+"name":"A raj",
+"text":"Legyen 40 lepke a fény körül."
+},
+"tolls-5":{
+"name":"Harangjáték",
+"text":"Függjön egyszerre 5 harangod."
+},
+"glass-30":{
+"name":"Az üvegház",
+"text":"Állj 30 üveg mögött."
+},
+"smoulder-50":{
+"name":"Lassú tűz",
+"text":"Érje el egy ellenség parázslása az 50-et."
+},
+"wound-30":{
+"name":"Lyukas, mint a szita",
+"text":"Ejts 30 sebet egy ellenségen."
+},
+"small-deck":{
+"name":"Vékony köteg",
+"text":"Érj fel egy csúcsra legfeljebb 15 kártyával."
+},
+"big-deck":{
+"name":"Mindenem",
+"text":"Érj fel egy csúcsra legalább 40 kártyával."
+},
+"all-polished":{
+"name":"Makulátlan",
+"text":"Érj fel egy csúcsra úgy, hogy minden kártyád csiszolt."
+},
+"no-rare":{
+"name":"Egyszerű dolgok",
+"text":"Juss fel a teljes torony csúcsára ritka kártya nélkül."
+},
+"burdens-4":{
+"name":"A teher alatt",
+"text":"Érj fel egy csúcsra 4 teherrel a paklidban."
+},
+"full-life":{
+"name":"Friss, mint a reggel",
+"text":"Érj fel egy csúcsra úgy, hogy minden életed megvan."
+},
+"quick-top":{
+"name":"Fel egy szuszra",
+"text":"Juss fel a teljes torony csúcsára 60 körön belül."
+},
+"coins-600":{
+"name":"Nehéz zsebek",
+"text":"Legyen nálad 600 érme."
+},
+"keeps-20":{
+"name":"Minden kampó tele",
+"text":"Legyen nálad 20 talizmán."
+},
+"runs-10":{
+"name":"Újra",
+"text":"Fejezz be 10 mászást."
+},
+"runs-100":{
+"name":"És megint újra",
+"text":"Fejezz be 100 mászást."
+},
+"days-7":{
+"name":"Minden este",
+"text":"Mászd meg a nap tornyát 7 egymást követő napon."
+},
+"found-250":{
+"name":"Kíváncsi szem",
+"text":"Találkozz 250 különböző dologgal a toronyban."
+},
+"found-600":{
+"name":"Semmi sem rejtve",
+"text":"Találkozz 600 különböző dologgal a toronyban."
+},
+"keeps-few":{
+"name":"Üres fogasok",
+"text":"Juss fel a teljes torony csúcsára legfeljebb 4 talizmánnal."
+},
+"coins-none":{
+"name":"A révésznek semmi",
+"text":"Érj fel a csúcsra legfeljebb 5 érmével."
+},
+"unpolished":{
+"name":"Ahogy jöttek",
+"text":"Érj fel a csúcsra csiszolt kártya nélkül."
+},
+"no-red":{
+"name":"Piros láng nélkül",
+"text":"Érj fel a csúcsra egyetlen piros kártya nélkül."
+},
+"rares-8":{
+"name":"Egy marék csoda",
+"text":"Érj fel a csúcsra 8 ritka kártyával."
+},
+"fell-3":{
+"name":"Mind egyszerre",
+"text":"Dönts le 3 ellenséget egyetlen lépéssel."
+},
+"oil-8":{
+"name":"Csordultig",
+"text":"Legyen egyszerre 8 csepp olajad."
+},
+"dim-8":{
+"name":"Már alig árnyék",
+"text":"Halmozz 8 tompulást egyetlen ellenségre."
+},
+"vials-4":{
+"name":"Csilingelve",
+"text":"Legyen nálad egyszerre 4 fiola."
+},
+"most-100":{
+"name":"Vastag viasz",
+"text":"Érje el a teljes életed a 100-at."
+}
+},
+"book":{
+"title":"A könyv",
+"of":"{{n}} / {{all}}",
+"any":"Bárkié",
+"burden":"Terhek és egyebek",
+"did":"Kész",
+"again":"Mászd meg újra ezt",
+"tabs":{
+"cards":"Kártyák",
+"keeps":"Talizmánok",
+"vials":"Fiolák",
+"foes":"Ellenségek",
+"deeds":"Tettek",
+"past":"Korábbi mászások"
+},
+"none":{
+"cards":"Ezek közül még eggyel sem találkoztál.",
+"keeps":"Még nem találtál talizmánt.",
+"vials":"Még nem találtál fiolát.",
+"foes":"Még nem találkoztál ellenséggel.",
+"past":"Még nincs mögötted mászás."
+},
+"life":"Élet: {{n}}."
+}
 }

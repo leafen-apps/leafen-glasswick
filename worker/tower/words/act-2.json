@@ -1,0 +1,58 @@
+{
+ "en": {
+  "act": {
+   "2": "The Hanging Cages"
+  },
+  "foe": {
+   "turnkey": "Turnkey",
+   "cagebird": "Cage Bird",
+   "chainhound": "Chain Hound",
+   "rustmoth": "Rust Moth",
+   "strongbox": "Iron Chest",
+   "tallier": "Tally Man",
+   "hangsack": "Hanging Sack",
+   "sackling": "Sackling",
+   "sootmonk": "Soot Monk",
+   "smokechild": "Smoke Child",
+   "stoker": "Cold Stoker",
+   "giltrat": "Gilt Rat",
+   "warden": "Cage Warden",
+   "inmate": "Caged One",
+   "lefthand": "Left Hand",
+   "righthand": "Right Hand",
+   "chainloom": "Chain Loom",
+   "greatcage": "The Great Cage",
+   "houndmaster": "The Kennel Lord",
+   "kennelhound": "Kennel Hound",
+   "coldfurnace": "The Cold Furnace"
+  }
+ },
+ "ko": {
+  "act": {
+   "2": "매달린 새장"
+  },
+  "foe": {
+   "turnkey": "열쇠지기",
+   "cagebird": "새장새",
+   "chainhound": "사슬개",
+   "rustmoth": "녹나방",
+   "strongbox": "무쇠궤",
+   "tallier": "셈꾼",
+   "hangsack": "매달린 자루",
+   "sackling": "자루 새끼",
+   "sootmonk": "검댕 수도사",
+   "smokechild": "연기 아이",
+   "stoker": "식은 화부",
+   "giltrat": "금칠한 쥐",
+   "warden": "새장 간수",
+   "inmate": "갇힌 것",
+   "lefthand": "왼손",
+   "righthand": "오른손",
+   "chainloom": "사슬 베틀",
+   "greatcage": "거대한 새장",
+   "houndmaster": "사냥개 주인",
+   "kennelhound": "사냥개",
+   "coldfurnace": "식은 용광로"
+  }
+ }
+}
